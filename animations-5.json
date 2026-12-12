@@ -352,22 +352,6 @@
   "featured": true
  },
  {
-  "id": "page-preloader-bar",
-  "ar": "شريط تحميل الصفحة",
-  "en": "Page Preloader",
-  "cat": "تحميل",
-  "preview": "pill",
-  "dur": 1800,
-  "ease": "ease-out",
-  "css": "@keyframes kf_page_preloader_bar{from{width:0}to{width:100%}}\n.anim-page-preloader-bar{animation:kf_page_preloader_bar 1800ms ease-out both}",
-  "desc": "شريط رفيع أعلى الصفحة بيتقدم لحد ما المحتوى يجهز.",
-  "tags": [
-   "تحميل",
-   "صفحة"
-  ],
-  "featured": true
- },
- {
   "id": "page-preloader-logo",
   "ar": "لوجو بيتنفس",
   "en": "Logo Preloader",
@@ -393,22 +377,6 @@
   "ease": "linear",
   "css": "@keyframes kf_skeleton_card{0%{background-position:-200% 0}100%{background-position:200% 0}}\n.anim-skeleton-card{animation:kf_skeleton_card 1500ms linear both;background-image:linear-gradient(90deg,rgba(148,163,184,.12) 25%,rgba(148,163,184,.3) 37%,rgba(148,163,184,.12) 63%);background-size:200% 100%;}",
   "desc": "هيكل رمادي بلمعة بيمشي عليه لحد ما البيانات توصل.",
-  "tags": [
-   "تحميل",
-   "هيكل"
-  ],
-  "featured": true
- },
- {
-  "id": "skeleton-list",
-  "ar": "هيكل قائمة",
-  "en": "Skeleton List",
-  "cat": "تحميل",
-  "preview": "page",
-  "dur": 1600,
-  "ease": "linear",
-  "css": "@keyframes kf_skeleton_list{0%{background-position:-200% 0}100%{background-position:200% 0}}\n.anim-skeleton-list{animation:kf_skeleton_list 1600ms linear both;background-image:linear-gradient(90deg,rgba(148,163,184,.12) 25%,rgba(148,163,184,.3) 37%,rgba(148,163,184,.12) 63%);background-size:200% 100%;}",
-  "desc": "صفوف قائمة بهيكل رمادي بلمعة.",
   "tags": [
    "تحميل",
    "هيكل"
