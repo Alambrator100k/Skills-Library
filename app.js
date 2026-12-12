@@ -615,10 +615,15 @@
     } catch (e) { state.favs = {}; }
     paintFavCount();
 
-    const files = [['anim', 'animations.json'], ['pal', 'palettes.json'],
-      ['themes', 'themes.json'], ['prompts', 'prompts.json'], ['skills', 'skills.json']];
-    const res = await Promise.all(files.map(([k, url]) => fetch(url).then(r => r.json()).catch(() => [])));
-    files.forEach(([k], i) => { DATA[k] = res[i] || []; });
+    // أي ملفات محتوى إضافية بتتقرأ تلقائيًا: animations-2.json، animations-3.json ...
+    const ANIM_FILES = ['animations.json', 'animations-2.json', 'animations-3.json', 'animations-4.json'];
+    const load = (url) => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
+    const [animParts, pal, themes, prompts, skills] = await Promise.all([
+      Promise.all(ANIM_FILES.map(load)), load('palettes.json'), load('themes.json'),
+      load('prompts.json'), load('skills.json')
+    ]);
+    DATA.anim = animParts.flat();
+    DATA.pal = pal || []; DATA.themes = themes || []; DATA.prompts = prompts || []; DATA.skills = skills || [];
 
     injectAnimCss();
     state.route = parseHash();

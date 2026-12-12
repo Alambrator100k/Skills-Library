@@ -1,0 +1,638 @@
+[
+ {
+  "id": "scroll-rise",
+  "ar": "ظهور مع التمرير",
+  "en": "Scroll Rise",
+  "cat": "تمرير",
+  "preview": "box",
+  "dur": 700,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_scroll_rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:translateY(0)}}\n.anim-scroll-rise{animation:kf_scroll_rise 700ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "العنصر بيطلع وهو داخل الشاشة. اربطها بـIntersectionObserver عند threshold 0.15.",
+  "tags": [
+   "تمرير",
+   "ظهور"
+  ],
+  "featured": true
+ },
+ {
+  "id": "scroll-fade-scale",
+  "ar": "تمرير بتكبير",
+  "en": "Scroll Fade Scale",
+  "cat": "تمرير",
+  "preview": "box",
+  "dur": 760,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_scroll_fade_scale{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}\n.anim-scroll-fade-scale{animation:kf_scroll_fade_scale 760ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "يظهر ويكبر مع التمرير. أهدى من الفيد أب.",
+  "tags": [
+   "تمرير",
+   "تكبير"
+  ],
+  "featured": true
+ },
+ {
+  "id": "scroll-stagger",
+  "ar": "تتابع قائمة",
+  "en": "Scroll Stagger",
+  "cat": "تمرير",
+  "preview": "card",
+  "dur": 620,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_scroll_stagger{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}\n.anim-scroll-stagger{animation:kf_scroll_stagger 620ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "لكروت القائمة: كل كارت بيتأخر 80ms عن اللي قبله بـanimation-delay.",
+  "tags": [
+   "تمرير",
+   "قائمة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "scroll-parallax",
+  "ar": "بارالاكس",
+  "en": "Parallax Drift",
+  "cat": "تمرير",
+  "preview": "card",
+  "dur": 1200,
+  "ease": "linear",
+  "css": "@keyframes kf_scroll_parallax{from{transform:translateY(-14px) scale(1.06)}to{transform:translateY(14px) scale(1.06)}}\n.anim-scroll-parallax{animation:kf_scroll_parallax 1200ms linear both}",
+  "desc": "حركة بطيئة مع التمرير لخلفية أو صورة. استخدم transform بس عشان الأداء.",
+  "tags": [
+   "تمرير",
+   "بارالاكس"
+  ],
+  "featured": true
+ },
+ {
+  "id": "scroll-clip",
+  "ar": "كشف مع التمرير",
+  "en": "Scroll Clip",
+  "cat": "تمرير",
+  "preview": "card",
+  "dur": 900,
+  "ease": "cubic-bezier(.65,0,.35,1)",
+  "css": "@keyframes kf_scroll_clip{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}\n.anim-scroll-clip{animation:kf_scroll_clip 900ms cubic-bezier(.65,0,.35,1) both}",
+  "desc": "الصورة بتتكشف من تحت لفوق مع النزول.",
+  "tags": [
+   "تمرير",
+   "كشف"
+  ],
+  "featured": true
+ },
+ {
+  "id": "scroll-progress",
+  "ar": "شريط قراءة",
+  "en": "Reading Progress",
+  "cat": "تمرير",
+  "preview": "pill",
+  "dur": 1000,
+  "ease": "linear",
+  "css": "@keyframes kf_scroll_progress{from{width:0}to{width:100%}}\n.anim-scroll-progress{animation:kf_scroll_progress 1000ms linear both}",
+  "desc": "شريط أعلى الصفحة بيتحرك مع نسبة التمرير.",
+  "tags": [
+   "تمرير",
+   "تقدم"
+  ],
+  "featured": true
+ },
+ {
+  "id": "draw-line",
+  "ar": "رسم خط",
+  "en": "Draw Line",
+  "cat": "رسم",
+  "preview": "card",
+  "dur": 1600,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_draw_line{from{stroke-dashoffset:var(--len,300)}to{stroke-dashoffset:0}}\n.anim-draw-line{animation:kf_draw_line 1600ms cubic-bezier(.22,.61,.36,1) both;fill:none;stroke:currentColor;stroke-width:2.5;stroke-dasharray:300;}",
+  "desc": "الخط بيرسم نفسه. حط stroke-dasharray يساوي طول المسار.",
+  "tags": [
+   "رسم",
+   "SVG"
+  ],
+  "featured": true
+ },
+ {
+  "id": "draw-circle",
+  "ar": "رسم دايرة",
+  "en": "Draw Circle",
+  "cat": "رسم",
+  "preview": "box",
+  "dur": 1400,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_draw_circle{from{stroke-dashoffset:302}to{stroke-dashoffset:0}}\n.anim-draw-circle{animation:kf_draw_circle 1400ms cubic-bezier(.22,.61,.36,1) both;fill:none;stroke:currentColor;stroke-width:3;stroke-dasharray:302;border-radius:50%;}",
+  "desc": "دايرة بترسم حوالين نفسها. للعدادات.",
+  "tags": [
+   "رسم",
+   "SVG"
+  ],
+  "featured": true
+ },
+ {
+  "id": "icon-pop",
+  "ar": "أيقونة بتقفز",
+  "en": "Icon Pop",
+  "cat": "رسم",
+  "preview": "box",
+  "dur": 520,
+  "ease": "cubic-bezier(.34,1.56,.64,1)",
+  "css": "@keyframes kf_icon_pop{0%{transform:scale(.5);opacity:0}70%{transform:scale(1.12);opacity:1}100%{transform:scale(1)}}\n.anim-icon-pop{animation:kf_icon_pop 520ms cubic-bezier(.34,1.56,.64,1) both}",
+  "desc": "أيقونة بتظهر بقفزة صغيرة.",
+  "tags": [
+   "رسم",
+   "أيقونة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "logo-reveal",
+  "ar": "كشف لوجو",
+  "en": "Logo Reveal",
+  "cat": "رسم",
+  "preview": "text",
+  "dur": 1200,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_logo_reveal{from{clip-path:inset(0 100% 0 0);opacity:.6}to{clip-path:inset(0 0 0 0);opacity:1}}\n.anim-logo-reveal{animation:kf_logo_reveal 1200ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "اللوجو بيتكشف من اليمين. مناسب لشاشة البداية.",
+  "tags": [
+   "رسم",
+   "لوجو"
+  ],
+  "featured": true
+ },
+ {
+  "id": "tilt-3d",
+  "ar": "ميل ثلاثي",
+  "en": "Tilt 3D",
+  "cat": "ثلاثي الأبعاد",
+  "preview": "card",
+  "dur": 500,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_tilt_3d{from{transform:perspective(800px) rotateX(0) rotateY(0)}to{transform:perspective(800px) rotateX(8deg) rotateY(-10deg)}}\n.anim-tilt-3d{animation:kf_tilt_3d 500ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الكارت بيميل في اتجاه الماوس. اربطها بحركة المؤشر.",
+  "tags": [
+   "3D",
+   "كارت"
+  ],
+  "featured": true
+ },
+ {
+  "id": "cube-spin",
+  "ar": "مكعب بيلف",
+  "en": "Cube Spin",
+  "cat": "ثلاثي الأبعاد",
+  "preview": "box",
+  "dur": 4000,
+  "ease": "linear",
+  "css": "@keyframes kf_cube_spin{from{transform:perspective(600px) rotateY(0)}to{transform:perspective(600px) rotateY(360deg)}}\n.anim-cube-spin{animation:kf_cube_spin 4000ms linear both}",
+  "desc": "لفة كاملة بمنظور. للأشكال ثلاثية الأبعاد.",
+  "tags": [
+   "3D",
+   "دوران"
+  ],
+  "featured": true
+ },
+ {
+  "id": "flip-card",
+  "ar": "كارت بيتقلب",
+  "en": "Flip Card",
+  "cat": "ثلاثي الأبعاد",
+  "preview": "card",
+  "dur": 800,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_flip_card{from{transform:perspective(900px) rotateY(0)}to{transform:perspective(900px) rotateY(180deg)}}\n.anim-flip-card{animation:kf_flip_card 800ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الكارت بيتقلب ويبان وشه التاني. محتاج backface-visibility.",
+  "tags": [
+   "3D",
+   "كارت"
+  ],
+  "featured": true
+ },
+ {
+  "id": "depth-rise",
+  "ar": "صعود بعمق",
+  "en": "Depth Rise",
+  "cat": "ثلاثي الأبعاد",
+  "preview": "card",
+  "dur": 900,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_depth_rise{from{opacity:0;transform:perspective(900px) translateZ(-160px) rotateX(12deg)}to{opacity:1;transform:perspective(900px) translateZ(0) rotateX(0)}}\n.anim-depth-rise{animation:kf_depth_rise 900ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "بيطلع من العمق ناحية الشاشة.",
+  "tags": [
+   "3D",
+   "ظهور"
+  ],
+  "featured": true
+ },
+ {
+  "id": "hover-lift-3d",
+  "ar": "رفع ثلاثي",
+  "en": "Hover Lift 3D",
+  "cat": "ثلاثي الأبعاد",
+  "preview": "card",
+  "dur": 420,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_hover_lift_3d{from{transform:perspective(800px) translateZ(0);box-shadow:0 8px 20px rgba(0,0,0,.18)}to{transform:perspective(800px) translateZ(40px);box-shadow:0 26px 50px rgba(0,0,0,.28)}}\n.anim-hover-lift-3d{animation:kf_hover_lift_3d 420ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "يرتفع ناحية المستخدم عند المرور.",
+  "tags": [
+   "3D",
+   "هوفر"
+  ],
+  "featured": true
+ },
+ {
+  "id": "link-underline",
+  "ar": "خط الرابط",
+  "en": "Link Underline",
+  "cat": "تفاعل",
+  "preview": "text",
+  "dur": 420,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_link_underline{from{background-size:0% 2px}to{background-size:100% 2px}}\n.anim-link-underline{animation:kf_link_underline 420ms cubic-bezier(.22,.61,.36,1) both;background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 100%;}",
+  "desc": "خط بيتكوّن تحت الرابط عند المرور.",
+  "tags": [
+   "هوفر",
+   "رابط"
+  ],
+  "featured": true
+ },
+ {
+  "id": "image-zoom",
+  "ar": "تكبير الصورة",
+  "en": "Image Zoom",
+  "cat": "تفاعل",
+  "preview": "card",
+  "dur": 600,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_image_zoom{from{transform:scale(1)}to{transform:scale(1.08)}}\n.anim-image-zoom{animation:kf_image_zoom 600ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الصورة بتكبر جوه إطارها. حط overflow:hidden على الأب.",
+  "tags": [
+   "هوفر",
+   "صورة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "icon-rotate-hover",
+  "ar": "دوران أيقونة",
+  "en": "Icon Rotate",
+  "cat": "تفاعل",
+  "preview": "box",
+  "dur": 420,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_icon_rotate_hover{from{transform:rotate(0)}to{transform:rotate(90deg)}}\n.anim-icon-rotate-hover{animation:kf_icon_rotate_hover 420ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "أيقونة بتلف ربع لفة عند المرور.",
+  "tags": [
+   "هوفر",
+   "أيقونة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "arrow-slide",
+  "ar": "سهم بيتحرك",
+  "en": "Arrow Slide",
+  "cat": "تفاعل",
+  "preview": "pill",
+  "dur": 420,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_arrow_slide{from{transform:translateX(0)}to{transform:translateX(-5px)}}\n.anim-arrow-slide{animation:kf_arrow_slide 420ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "سهم بيتزحلق ناحية الاتجاه، إشارة إن العنصر لينك.",
+  "tags": [
+   "هوفر",
+   "سهم"
+  ],
+  "featured": true
+ },
+ {
+  "id": "border-draw",
+  "ar": "حد بيترسم",
+  "en": "Border Draw",
+  "cat": "تفاعل",
+  "preview": "card",
+  "dur": 600,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_border_draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}\n.anim-border-draw{animation:kf_border_draw 600ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "حد الكارت بيترسم من اليمين لليسار.",
+  "tags": [
+   "هوفر",
+   "حد"
+  ],
+  "featured": true
+ },
+ {
+  "id": "press-fill",
+  "ar": "تعبئة زرار",
+  "en": "Press Fill",
+  "cat": "تفاعل",
+  "preview": "pill",
+  "dur": 600,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_press_fill{from{background-position:0 0}to{background-position:100% 0}}\n.anim-press-fill{animation:kf_press_fill 600ms cubic-bezier(.22,.61,.36,1) both;background-image:linear-gradient(90deg,transparent 50%,rgba(255,255,255,.45) 50%);background-size:200% 100%;}",
+  "desc": "لون الزرار بيتملى عند الضغط.",
+  "tags": [
+   "هوفر",
+   "زرار"
+  ],
+  "featured": true
+ },
+ {
+  "id": "loader-bars",
+  "ar": "شرايط تحميل",
+  "en": "Loader Bars",
+  "cat": "تحميل",
+  "preview": "pill",
+  "dur": 900,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_loader_bars{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}\n.anim-loader-bars{animation:kf_loader_bars 900ms ease-in-out both}",
+  "desc": "شرايط بتطلع وتنزل بالتتابع.",
+  "tags": [
+   "تحميل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "loader-orbit",
+  "ar": "مدار تحميل",
+  "en": "Loader Orbit",
+  "cat": "تحميل",
+  "preview": "box",
+  "dur": 1200,
+  "ease": "linear",
+  "css": "@keyframes kf_loader_orbit{from{transform:rotate(0) translateX(16px)}to{transform:rotate(360deg) translateX(16px)}}\n.anim-loader-orbit{animation:kf_loader_orbit 1200ms linear both}",
+  "desc": "نقطة بتلف حوالين مركز.",
+  "tags": [
+   "تحميل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "loader-pulse-ring",
+  "ar": "حلقة نابضة",
+  "en": "Pulse Ring",
+  "cat": "تحميل",
+  "preview": "box",
+  "dur": 1600,
+  "ease": "ease-out",
+  "css": "@keyframes kf_loader_pulse_ring{0%{box-shadow:0 0 0 0 rgba(99,102,241,.5)}100%{box-shadow:0 0 0 26px rgba(99,102,241,0)}}\n.anim-loader-pulse-ring{animation:kf_loader_pulse_ring 1600ms ease-out both}",
+  "desc": "هالة بتنتشر وتختفي. لانتظار طويل.",
+  "tags": [
+   "تحميل",
+   "نبض"
+  ],
+  "featured": true
+ },
+ {
+  "id": "skeleton-sweep",
+  "ar": "مسح الهيكل",
+  "en": "Skeleton Sweep",
+  "cat": "تحميل",
+  "preview": "card",
+  "dur": 1500,
+  "ease": "linear",
+  "css": "@keyframes kf_skeleton_sweep{from{transform:translateX(-100%)}to{transform:translateX(100%)}}\n.anim-skeleton-sweep{animation:kf_skeleton_sweep 1500ms linear both;background-image:linear-gradient(90deg,transparent,rgba(148,163,184,.45),transparent);}",
+  "desc": "لمعة بتمسح الهيكل من جنب لجنب.",
+  "tags": [
+   "تحميل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "spinner-slice",
+  "ar": "قوس بيلف",
+  "en": "Spinner Slice",
+  "cat": "تحميل",
+  "preview": "box",
+  "dur": 800,
+  "ease": "linear",
+  "css": "@keyframes kf_spinner_slice{from{transform:rotate(0)}to{transform:rotate(360deg)}}\n.anim-spinner-slice{animation:kf_spinner_slice 800ms linear both}",
+  "desc": "قوس بيلف بسرعة ثابتة. خفيف جدًا.",
+  "tags": [
+   "تحميل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "text-highlight",
+  "ar": "تظليل قلم",
+  "en": "Highlighter",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 700,
+  "ease": "ease-out",
+  "css": "@keyframes kf_text_highlight{from{background-size:0% 45%}to{background-size:100% 45%}}\n.anim-text-highlight{animation:kf_text_highlight 700ms ease-out both;background-image:linear-gradient(120deg,rgba(250,204,21,.55),rgba(250,204,21,.55));background-repeat:no-repeat;background-position:0 88%;}",
+  "desc": "تظليل بيتكوّن تحت النص زي قلم فسفوري.",
+  "tags": [
+   "نص",
+   "تأكيد"
+  ],
+  "featured": true
+ },
+ {
+  "id": "text-roll",
+  "ar": "عجلة أرقام",
+  "en": "Number Roll",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 900,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_text_roll{from{transform:translateY(100%);opacity:0}to{transform:translateY(0);opacity:1}}\n.anim-text-roll{animation:kf_text_roll 900ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الرقم بيطلع من تحت مكانه. للعدادات والإحصائيات.",
+  "tags": [
+   "نص",
+   "عداد"
+  ],
+  "featured": true
+ },
+ {
+  "id": "text-split-in",
+  "ar": "حروف متفرقة",
+  "en": "Letters In",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 700,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_text_split_in{from{opacity:0;transform:translateY(10px) rotate(-6deg)}to{opacity:1;transform:translateY(0) rotate(0)}}\n.anim-text-split-in{animation:kf_text_split_in 700ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "لكل حرف في span مع delay متزايد.",
+  "tags": [
+   "نص",
+   "حروف"
+  ],
+  "featured": true
+ },
+ {
+  "id": "text-underline-sweep",
+  "ar": "خط تحت الكلمة",
+  "en": "Underline Sweep",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 520,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_text_underline_sweep{from{background-size:0% 3px}to{background-size:100% 3px}}\n.anim-text-underline-sweep{animation:kf_text_underline_sweep 520ms cubic-bezier(.22,.61,.36,1) both;background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 100%;}",
+  "desc": "خط سميك بيتكوّن تحت الكلمة.",
+  "tags": [
+   "نص",
+   "تأكيد"
+  ],
+  "featured": true
+ },
+ {
+  "id": "text-glow",
+  "ar": "نص بيتوهج",
+  "en": "Text Glow",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 2200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_text_glow{0%,100%{text-shadow:0 0 0 rgba(99,102,241,0)}50%{text-shadow:0 0 22px rgba(99,102,241,.75)}}\n.anim-text-glow{animation:kf_text_glow 2200ms ease-in-out both}",
+  "desc": "توهج نابض على النص. للعناوين الليلية.",
+  "tags": [
+   "نص",
+   "توهج"
+  ],
+  "featured": true
+ },
+ {
+  "id": "text-slide-swap",
+  "ar": "تبديل كلمة",
+  "en": "Word Swap",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 1200,
+  "ease": "cubic-bezier(.65,0,.35,1)",
+  "css": "@keyframes kf_text_slide_swap{0%,45%{transform:translateY(0)}50%,95%{transform:translateY(-100%)}100%{transform:translateY(-200%)}}\n.anim-text-slide-swap{animation:kf_text_slide_swap 1200ms cubic-bezier(.65,0,.35,1) both}",
+  "desc": "تبديل كلمات في نفس المكان. للهيرو.",
+  "tags": [
+   "نص",
+   "هيرو"
+  ],
+  "featured": true
+ },
+ {
+  "id": "bg-scanlines",
+  "ar": "خطوط شاشة",
+  "en": "Scanlines",
+  "cat": "خلفيات",
+  "preview": "card",
+  "dur": 2000,
+  "ease": "linear",
+  "css": "@keyframes kf_bg_scanlines{from{background-position:0 0}to{background-position:0 8px}}\n.anim-bg-scanlines{animation:kf_bg_scanlines 2000ms linear both;background-image:repeating-linear-gradient(0deg,rgba(148,163,184,.35) 0 1px,transparent 1px 4px);}",
+  "desc": "خطوط رفيعة بتمشي لتحت. إحساس شاشة قديمة.",
+  "tags": [
+   "خلفية",
+   "نمط"
+  ],
+  "featured": true
+ },
+ {
+  "id": "bg-glow-move",
+  "ar": "توهج بيتحرك",
+  "en": "Glow Move",
+  "cat": "خلفيات",
+  "preview": "card",
+  "dur": 9000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_bg_glow_move{0%,100%{background-position:0% 0%}50%{background-position:100% 100%}}\n.anim-bg-glow-move{animation:kf_bg_glow_move 9000ms ease-in-out both;background-image:radial-gradient(45% 45% at 30% 30%,rgba(99,102,241,.65),transparent),radial-gradient(40% 40% at 70% 70%,rgba(34,211,238,.55),transparent);background-size:200% 200%;}",
+  "desc": "بقعة ضوء بتتحرك في الخلفية.",
+  "tags": [
+   "خلفية",
+   "توهج"
+  ],
+  "featured": true
+ },
+ {
+  "id": "bg-noise",
+  "ar": "حبيبات",
+  "en": "Grain",
+  "cat": "خلفيات",
+  "preview": "card",
+  "dur": 1200,
+  "ease": "steps(6,end)",
+  "css": "@keyframes kf_bg_noise{0%{transform:translate(0,0)}100%{transform:translate(-4px,4px)}}\n.anim-bg-noise{animation:kf_bg_noise 1200ms steps(6,end) both}",
+  "desc": "حبيبات خفيفة بتتحرك. بتدّي إحساس فيلم.",
+  "tags": [
+   "خلفية",
+   "حبيبات"
+  ],
+  "featured": true
+ },
+ {
+  "id": "bg-sweep",
+  "ar": "مسح ضوئي",
+  "en": "Light Sweep",
+  "cat": "خلفيات",
+  "preview": "card",
+  "dur": 3200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_bg_sweep{0%{transform:translateX(-120%)}60%,100%{transform:translateX(120%)}}\n.anim-bg-sweep{animation:kf_bg_sweep 3200ms ease-in-out both}",
+  "desc": "شعاع ضوء بيعدي على الخلفية كل فترة.",
+  "tags": [
+   "خلفية",
+   "ضوء"
+  ],
+  "featured": true
+ },
+ {
+  "id": "reveal-mask-text",
+  "ar": "كشف نص بقناع",
+  "en": "Mask Text",
+  "cat": "ظهور",
+  "preview": "text",
+  "dur": 900,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_reveal_mask_text{from{clip-path:inset(0 0 100% 0);transform:translateY(6px)}to{clip-path:inset(0 0 -8% 0);transform:translateY(0)}}\n.anim-reveal-mask-text{animation:kf_reveal_mask_text 900ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "النص بيتكشف من تحت قناع، أنضف من التدرج.",
+  "tags": [
+   "ظهور",
+   "نص"
+  ],
+  "featured": true
+ },
+ {
+  "id": "blur-up-card",
+  "ar": "كارت من الضباب",
+  "en": "Blur Up Card",
+  "cat": "ظهور",
+  "preview": "card",
+  "dur": 760,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_blur_up_card{from{opacity:0;filter:blur(8px);transform:translateY(18px) scale(.98)}to{opacity:1;filter:blur(0);transform:translateY(0) scale(1)}}\n.anim-blur-up-card{animation:kf_blur_up_card 760ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "كارت بيطلع من الضباب ويثبت.",
+  "tags": [
+   "ظهور",
+   "كارت"
+  ],
+  "featured": true
+ },
+ {
+  "id": "zoom-blur-in",
+  "ar": "زوم بضباب",
+  "en": "Zoom Blur In",
+  "cat": "ظهور",
+  "preview": "card",
+  "dur": 700,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_zoom_blur_in{from{opacity:0;transform:scale(1.15);filter:blur(10px)}to{opacity:1;transform:scale(1);filter:blur(0)}}\n.anim-zoom-blur-in{animation:kf_zoom_blur_in 700ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "بيدخل من قريب وهو بيوضح.",
+  "tags": [
+   "ظهور",
+   "ضباب"
+  ],
+  "featured": true
+ },
+ {
+  "id": "stack-in",
+  "ar": "كروت متراكبة",
+  "en": "Stack In",
+  "cat": "ظهور",
+  "preview": "card",
+  "dur": 800,
+  "ease": "cubic-bezier(.34,1.56,.64,1)",
+  "css": "@keyframes kf_stack_in{0%{opacity:0;transform:translateY(30px) rotate(-3deg)}100%{opacity:1;transform:translateY(0) rotate(0)}}\n.anim-stack-in{animation:kf_stack_in 800ms cubic-bezier(.34,1.56,.64,1) both}",
+  "desc": "كروت بتدخل متراكبة وبتستقر.",
+  "tags": [
+   "ظهور",
+   "كارت"
+  ],
+  "featured": true
+ }
+]
