@@ -397,21 +397,6 @@
   "featured": true
  },
  {
-  "id": "spinner-slice",
-  "ar": "قوس بيلف",
-  "en": "Spinner Slice",
-  "cat": "تحميل",
-  "preview": "box",
-  "dur": 800,
-  "ease": "linear",
-  "css": "@keyframes kf_spinner_slice{from{transform:rotate(0)}to{transform:rotate(360deg)}}\n.anim-spinner-slice{animation:kf_spinner_slice 800ms linear both}",
-  "desc": "قوس بيلف بسرعة ثابتة. خفيف جدًا.",
-  "tags": [
-   "تحميل"
-  ],
-  "featured": true
- },
- {
   "id": "text-highlight",
   "ar": "تظليل قلم",
   "en": "Highlighter",
