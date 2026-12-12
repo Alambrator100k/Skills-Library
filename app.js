@@ -166,6 +166,14 @@
     if (a.preview === 'text') return `<div class="sample text">الإمبراطور</div>`;
     if (a.preview === 'pill') return `<div class="sample pill">اضغط هنا</div>`;
     if (a.preview === 'card') return `<div class="sample card"></div>`;
+    if (a.preview === 'image') return `<div class="sample image"></div>`;
+    if (a.preview === 'page') return `<div class="sample page"><b style="--i:0"></b><b style="--i:1"></b><b style="--i:2"></b><b style="--i:3"></b></div>`;
+    if (a.preview === 'cursor') return `<div class="sample cursor"></div>`;
+    if (a.preview === 'gallery') return `<div class="sample gallery"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i></div>`;
+    if (a.preview === 'letters') {
+      const word = 'Motion';
+      return `<div class="sample letters">` + word.split('').map((c, i) => `<span style="--i:${i}">${c}</span>`).join('') + `</div>`;
+    }
     return `<div class="sample"></div>`;
   };
 
@@ -616,7 +624,7 @@
     paintFavCount();
 
     // أي ملفات محتوى إضافية بتتقرأ تلقائيًا: animations-2.json، animations-3.json ...
-    const ANIM_FILES = ['animations.json', 'animations-2.json', 'animations-3.json', 'animations-4.json'];
+    const ANIM_FILES = ['animations.json', 'animations-2.json', 'animations-3.json', 'animations-4.json', 'animations-5.json'];
     const load = (url) => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
     const [animParts, pal, themes, prompts, skills] = await Promise.all([
       Promise.all(ANIM_FILES.map(load)), load('palettes.json'), load('themes.json'),

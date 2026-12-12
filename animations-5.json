@@ -1,0 +1,642 @@
+[
+ {
+  "id": "type-terminal",
+  "ar": "كتابة تيرمنال",
+  "en": "Terminal Typing",
+  "cat": "كتابة",
+  "preview": "text",
+  "dur": 2600,
+  "ease": "steps(28,end)",
+  "css": "@keyframes kf_type_terminal{from{width:0}to{width:100%}}\n.anim-type-terminal{animation:kf_type_terminal 2600ms steps(28,end) both;white-space:nowrap;overflow:hidden;display:inline-block;max-width:100%;border-inline-end:2px solid currentColor;}",
+  "desc": "سطر بيتكتب زي التيرمنال مع مؤشر بيرمش. محتاج white-space:nowrap و overflow:hidden.",
+  "tags": [
+   "كتابة",
+   "تيرمنال"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-letters",
+  "ar": "حروف بالتتابع",
+  "en": "Letters Stagger",
+  "cat": "كتابة",
+  "preview": "letters",
+  "dur": 700,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_type_letters{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}\n.anim-type-letters{animation:kf_type_letters 700ms cubic-bezier(.22,.61,.36,1) both}\n.anim-type-letters > *{animation:kf_type_letters 700ms cubic-bezier(.22,.61,.36,1) both;animation-delay:calc(var(--i,0) * 60ms);}",
+  "desc": "كل حرف بيظهر لوحده. اقسم النص لسبانات وحط animation-delay متزايد لكل واحد. مهم: تقسيم الحروف العربية بيقطع اتصالها، فالحركة دي تنفع للإنجليزي أو لكلمات مفردة.",
+  "tags": [
+   "كتابة",
+   "حروف"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-code-lines",
+  "ar": "سطور كود",
+  "en": "Code Lines",
+  "cat": "كتابة",
+  "preview": "page",
+  "dur": 900,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_type_code_lines{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}\n.anim-type-code-lines{animation:kf_type_code_lines 900ms cubic-bezier(.22,.61,.36,1) both}\n.anim-type-code-lines > *{animation:kf_type_code_lines 900ms cubic-bezier(.22,.61,.36,1) both;animation-delay:calc(var(--i,0) * 140ms);}",
+  "desc": "سطور الكود بتظهر ورا بعض. كل سطر في عنصر لوحده.",
+  "tags": [
+   "كتابة",
+   "كود"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-caret",
+  "ar": "مؤشر بيرمش",
+  "en": "Caret Blink",
+  "cat": "كتابة",
+  "preview": "text",
+  "dur": 900,
+  "ease": "steps(1,end)",
+  "css": "@keyframes kf_type_caret{0%,50%{border-color:currentColor}51%,100%{border-color:transparent}}\n.anim-type-caret{animation:kf_type_caret 900ms steps(1,end) both;border-inline-end:2px solid currentColor;padding-inline-end:2px;display:inline-block;}",
+  "desc": "مؤشر الكتابة اللي بيرمش جانب النص.",
+  "tags": [
+   "كتابة",
+   "مؤشر"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-write-delete",
+  "ar": "كتابة ومسح",
+  "en": "Write Delete",
+  "cat": "كتابة",
+  "preview": "text",
+  "dur": 4000,
+  "ease": "linear",
+  "css": "@keyframes kf_type_write_delete{0%{width:0}40%{width:100%}60%{width:100%}100%{width:0}}\n.anim-type-write-delete{animation:kf_type_write_delete 4000ms linear both;white-space:nowrap;overflow:hidden;display:inline-block;border-inline-end:2px solid currentColor;}",
+  "desc": "بيكتب السطر وبعدها بيمسحه ويعيد. للعناوين المتحركة.",
+  "tags": [
+   "كتابة",
+   "عنوان"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-handwrite",
+  "ar": "كتابة باليد",
+  "en": "Handwriting",
+  "cat": "كتابة",
+  "preview": "text",
+  "dur": 2600,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_type_handwrite{from{stroke-dashoffset:500}to{stroke-dashoffset:0}}\n.anim-type-handwrite{animation:kf_type_handwrite 2600ms cubic-bezier(.22,.61,.36,1) both;fill:none;stroke:currentColor;stroke-width:2;stroke-dasharray:500;}",
+  "desc": "نص SVG بيرسم نفسه زي الكتابة باليد. محتاج stroke-dasharray بطول المسار.",
+  "tags": [
+   "كتابة",
+   "SVG"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-highlight-sweep",
+  "ar": "قلم تظليل",
+  "en": "Marker Sweep",
+  "cat": "كتابة",
+  "preview": "text",
+  "dur": 900,
+  "ease": "ease-out",
+  "css": "@keyframes kf_type_highlight_sweep{from{background-size:0% 42%}to{background-size:100% 42%}}\n.anim-type-highlight-sweep{animation:kf_type_highlight_sweep 900ms ease-out both;background-image:linear-gradient(120deg,rgba(250,204,21,.6),rgba(250,204,21,.6));background-repeat:no-repeat;background-position:0 88%;}",
+  "desc": "قلم تظليل بيمر على النص من اليمين.",
+  "tags": [
+   "كتابة",
+   "تظليل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-fade-words",
+  "ar": "كلمات بتظهر",
+  "en": "Word Fade",
+  "cat": "كتابة",
+  "preview": "text",
+  "dur": 900,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_type_fade_words{from{opacity:0;filter:blur(4px)}to{opacity:1;filter:blur(0)}}\n.anim-type-fade-words{animation:kf_type_fade_words 900ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "كل كلمة بتظهر لوحدها من غير حركة مكان.",
+  "tags": [
+   "كتابة",
+   "كلمات"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-shift-lines",
+  "ar": "سطور بتطلع",
+  "en": "Line Rise",
+  "cat": "كتابة",
+  "preview": "page",
+  "dur": 800,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_type_shift_lines{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}\n.anim-type-shift-lines{animation:kf_type_shift_lines 800ms cubic-bezier(.22,.61,.36,1) both}\n.anim-type-shift-lines > *{animation:kf_type_shift_lines 800ms cubic-bezier(.22,.61,.36,1) both;animation-delay:calc(var(--i,0) * 120ms);}",
+  "desc": "سطر النص بيطلع من تحت. استخدمه لكل فقرة على حدة.",
+  "tags": [
+   "كتابة",
+   "سطور"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-cursor-move",
+  "ar": "مؤشر بيتنقل",
+  "en": "Cursor Move",
+  "cat": "كتابة",
+  "preview": "cursor",
+  "dur": 1600,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_type_cursor_move{0%{transform:translate(-18px,10px)}45%{transform:translate(10px,-6px)}100%{transform:translate(-4px,6px)}}\n.anim-type-cursor-move{animation:kf_type_cursor_move 1600ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "مؤشر بيتنقل بين نقط على الشاشة. للفيديوهات التوضيحية.",
+  "tags": [
+   "كتابة",
+   "مؤشر"
+  ],
+  "featured": true
+ },
+ {
+  "id": "img-clip-circle",
+  "ar": "كشف دايرة",
+  "en": "Circle Reveal Image",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 900,
+  "ease": "cubic-bezier(.65,0,.35,1)",
+  "css": "@keyframes kf_img_clip_circle{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(78% at 50% 50%)}}\n.anim-img-clip-circle{animation:kf_img_clip_circle 900ms cubic-bezier(.65,0,.35,1) both}",
+  "desc": "الصورة بتتكشف من دايرة في النص.",
+  "tags": [
+   "صور",
+   "كشف"
+  ],
+  "featured": true
+ },
+ {
+  "id": "img-curtain-split",
+  "ar": "ستارة بتفتح",
+  "en": "Curtain Split",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 1000,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_img_curtain_split{from{clip-path:inset(0 50% 0 50%)}to{clip-path:inset(0 0 0 0)}}\n.anim-img-curtain-split{animation:kf_img_curtain_split 1000ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الصورة بتتكشف من النص للجوانب زي ستارة.",
+  "tags": [
+   "صور",
+   "كشف"
+  ],
+  "featured": true
+ },
+ {
+  "id": "img-blur-sharp",
+  "ar": "من الضباب للوضوح",
+  "en": "Blur To Sharp",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 900,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_img_blur_sharp{from{opacity:.3;filter:blur(14px) saturate(.6)}to{opacity:1;filter:blur(0) saturate(1)}}\n.anim-img-blur-sharp{animation:kf_img_blur_sharp 900ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الصورة بتوضح وتتشبع لونها.",
+  "tags": [
+   "صور",
+   "ضباب"
+  ],
+  "featured": true
+ },
+ {
+  "id": "img-zoom-pan",
+  "ar": "زوم وتحريك",
+  "en": "Zoom Pan",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 7000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_img_zoom_pan{0%{transform:scale(1.02) translate(0,0)}100%{transform:scale(1.14) translate(-2%,-1%)}}\n.anim-img-zoom-pan{animation:kf_img_zoom_pan 7000ms ease-in-out both}",
+  "desc": "كين بيرنز بطيء: الصورة بتكبر وتتحرك بهدوء.",
+  "tags": [
+   "صور",
+   "سينمائي"
+  ],
+  "featured": true
+ },
+ {
+  "id": "img-tilt-3d",
+  "ar": "ميل ثلاثي",
+  "en": "Image Tilt",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 600,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_img_tilt_3d{from{transform:perspective(800px) rotateX(0) rotateY(0)}to{transform:perspective(800px) rotateX(7deg) rotateY(-9deg)}}\n.anim-img-tilt-3d{animation:kf_img_tilt_3d 600ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الصورة بتميل في اتجاه الماوس. اربطها بحركة المؤشر.",
+  "tags": [
+   "صور",
+   "3D"
+  ],
+  "featured": true
+ },
+ {
+  "id": "img-wipe-compare",
+  "ar": "مقارنة سحب",
+  "en": "Wipe Compare",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 1200,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_img_wipe_compare{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}\n.anim-img-wipe-compare{animation:kf_img_wipe_compare 1200ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "طبقة تانية بتتكشف فوق الأولى، زي مقارنة قبل/بعد.",
+  "tags": [
+   "صور",
+   "مقارنة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "gallery-slide-x",
+  "ar": "معرض بينزلق",
+  "en": "Gallery Slide",
+  "cat": "صور ومعارض",
+  "preview": "gallery",
+  "dur": 600,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_gallery_slide_x{from{transform:translateX(-20px);opacity:.6}to{transform:translateX(0);opacity:1}}\n.anim-gallery-slide-x{animation:kf_gallery_slide_x 600ms cubic-bezier(.22,.61,.36,1) both}\n.anim-gallery-slide-x > *{animation:kf_gallery_slide_x 600ms cubic-bezier(.22,.61,.36,1) both;animation-delay:calc(var(--i,0) * 80ms);}",
+  "desc": "صور المعرض بتدخل من جنب. حط animation-delay متزايد لكل صورة.",
+  "tags": [
+   "معرض",
+   "سلايدر"
+  ],
+  "featured": true
+ },
+ {
+  "id": "gallery-coverflow",
+  "ar": "كوفرفلو",
+  "en": "Coverflow",
+  "cat": "صور ومعارض",
+  "preview": "gallery",
+  "dur": 900,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_gallery_coverflow{0%{transform:perspective(700px) rotateY(-35deg) translateZ(-40px);opacity:.6}100%{transform:perspective(700px) rotateY(0) translateZ(0);opacity:1}}\n.anim-gallery-coverflow{animation:kf_gallery_coverflow 900ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الصور بتلف في الفضاء وتستقر في النص. للمعارض ثلاثية الأبعاد.",
+  "tags": [
+   "معرض",
+   "3D"
+  ],
+  "featured": true
+ },
+ {
+  "id": "gallery-fade-cycle",
+  "ar": "تبديل تلاشي",
+  "en": "Fade Cycle",
+  "cat": "صور ومعارض",
+  "preview": "gallery",
+  "dur": 3000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_gallery_fade_cycle{0%,30%{opacity:1}40%,90%{opacity:0}100%{opacity:1}}\n.anim-gallery-fade-cycle{animation:kf_gallery_fade_cycle 3000ms ease-in-out both}",
+  "desc": "صور بتتبدل بالتلاشي في نفس المكان.",
+  "tags": [
+   "معرض",
+   "تبديل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "gallery-flip",
+  "ar": "صور بتتقلب",
+  "en": "Card Flip",
+  "cat": "صور ومعارض",
+  "preview": "gallery",
+  "dur": 800,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_gallery_flip{0%{transform:rotateY(0)}50%{transform:rotateY(90deg)}100%{transform:rotateY(0)}}\n.anim-gallery-flip{animation:kf_gallery_flip 800ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "صورة بتتقلب وتظهر من جديد.",
+  "tags": [
+   "معرض",
+   "3D"
+  ],
+  "featured": true
+ },
+ {
+  "id": "gallery-mosaic",
+  "ar": "فسيفساء",
+  "en": "Mosaic",
+  "cat": "صور ومعارض",
+  "preview": "gallery",
+  "dur": 900,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_gallery_mosaic{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}\n.anim-gallery-mosaic{animation:kf_gallery_mosaic 900ms cubic-bezier(.22,.61,.36,1) both}\n.anim-gallery-mosaic > *{animation:kf_gallery_mosaic 900ms cubic-bezier(.22,.61,.36,1) both;animation-delay:calc(var(--i,0) * 70ms);}",
+  "desc": "الصور بتظهر مربعات صغيرة وتتجمع. حط delay متزايد لكل مربع.",
+  "tags": [
+   "معرض",
+   "شبكة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "img-shadow-lift",
+  "ar": "صورة بترتفع",
+  "en": "Image Lift",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 420,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_img_shadow_lift{from{transform:translateY(0);box-shadow:0 10px 24px -18px rgba(0,0,0,.7)}to{transform:translateY(-6px);box-shadow:0 26px 44px -24px rgba(0,0,0,.85)}}\n.anim-img-shadow-lift{animation:kf_img_shadow_lift 420ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الصورة بترتفع وظلها بيكبر عند المرور.",
+  "tags": [
+   "صور",
+   "هوفر"
+  ],
+  "featured": true
+ },
+ {
+  "id": "page-preloader-bar",
+  "ar": "شريط تحميل الصفحة",
+  "en": "Page Preloader",
+  "cat": "تحميل",
+  "preview": "pill",
+  "dur": 1800,
+  "ease": "ease-out",
+  "css": "@keyframes kf_page_preloader_bar{from{width:0}to{width:100%}}\n.anim-page-preloader-bar{animation:kf_page_preloader_bar 1800ms ease-out both}",
+  "desc": "شريط رفيع أعلى الصفحة بيتقدم لحد ما المحتوى يجهز.",
+  "tags": [
+   "تحميل",
+   "صفحة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "page-preloader-logo",
+  "ar": "لوجو بيتنفس",
+  "en": "Logo Preloader",
+  "cat": "تحميل",
+  "preview": "box",
+  "dur": 1600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_page_preloader_logo{0%,100%{transform:scale(.94);opacity:.7}50%{transform:scale(1.04);opacity:1}}\n.anim-page-preloader-logo{animation:kf_page_preloader_logo 1600ms ease-in-out both}",
+  "desc": "لوجو بينبض في شاشة التحميل.",
+  "tags": [
+   "تحميل",
+   "شاشة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "skeleton-card",
+  "ar": "هيكل كارت",
+  "en": "Skeleton Card",
+  "cat": "تحميل",
+  "preview": "page",
+  "dur": 1500,
+  "ease": "linear",
+  "css": "@keyframes kf_skeleton_card{0%{background-position:-200% 0}100%{background-position:200% 0}}\n.anim-skeleton-card{animation:kf_skeleton_card 1500ms linear both;background-image:linear-gradient(90deg,rgba(148,163,184,.12) 25%,rgba(148,163,184,.3) 37%,rgba(148,163,184,.12) 63%);background-size:200% 100%;}",
+  "desc": "هيكل رمادي بلمعة بيمشي عليه لحد ما البيانات توصل.",
+  "tags": [
+   "تحميل",
+   "هيكل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "skeleton-list",
+  "ar": "هيكل قائمة",
+  "en": "Skeleton List",
+  "cat": "تحميل",
+  "preview": "page",
+  "dur": 1600,
+  "ease": "linear",
+  "css": "@keyframes kf_skeleton_list{0%{background-position:-200% 0}100%{background-position:200% 0}}\n.anim-skeleton-list{animation:kf_skeleton_list 1600ms linear both;background-image:linear-gradient(90deg,rgba(148,163,184,.12) 25%,rgba(148,163,184,.3) 37%,rgba(148,163,184,.12) 63%);background-size:200% 100%;}",
+  "desc": "صفوف قائمة بهيكل رمادي بلمعة.",
+  "tags": [
+   "تحميل",
+   "هيكل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "spinner-dual-ring",
+  "ar": "حلقة مزدوجة",
+  "en": "Dual Ring",
+  "cat": "تحميل",
+  "preview": "box",
+  "dur": 900,
+  "ease": "linear",
+  "css": "@keyframes kf_spinner_dual_ring{from{transform:rotate(0)}to{transform:rotate(360deg)}}\n.anim-spinner-dual-ring{animation:kf_spinner_dual_ring 900ms linear both;border-radius:50%;border:3px solid rgba(148,163,184,.25);border-top-color:currentColor;border-bottom-color:currentColor;}",
+  "desc": "حلقتين بيلفوا. اللودر الأخف اللي شكله محترم.",
+  "tags": [
+   "تحميل",
+   "لودر"
+  ],
+  "featured": true
+ },
+ {
+  "id": "loader-progress-circle",
+  "ar": "دايرة تقدم",
+  "en": "Progress Circle",
+  "cat": "تحميل",
+  "preview": "box",
+  "dur": 2000,
+  "ease": "ease-out",
+  "css": "@keyframes kf_loader_progress_circle{from{stroke-dashoffset:302}to{stroke-dashoffset:0}}\n.anim-loader-progress-circle{animation:kf_loader_progress_circle 2000ms ease-out both;fill:none;stroke:currentColor;stroke-width:4;stroke-dasharray:302;border-radius:50%;}",
+  "desc": "دايرة بتتملى حسب نسبة التحميل. محتاجة stroke-dasharray.",
+  "tags": [
+   "تحميل",
+   "تقدم"
+  ],
+  "featured": true
+ },
+ {
+  "id": "loader-dots-text",
+  "ar": "نقاط نص",
+  "en": "Text Dots",
+  "cat": "تحميل",
+  "preview": "text",
+  "dur": 1400,
+  "ease": "steps(3,end)",
+  "css": "@keyframes kf_loader_dots_text{0%{opacity:.3}33%{opacity:.6}66%,100%{opacity:1}}\n.anim-loader-dots-text{animation:kf_loader_dots_text 1400ms steps(3,end) both}",
+  "desc": "نقاط بعد كلمة «جاري التحميل».",
+  "tags": [
+   "تحميل",
+   "نص"
+  ],
+  "featured": true
+ },
+ {
+  "id": "loader-shimmer-block",
+  "ar": "لمعة بلوك",
+  "en": "Shimmer Block",
+  "cat": "تحميل",
+  "preview": "card",
+  "dur": 1400,
+  "ease": "linear",
+  "css": "@keyframes kf_loader_shimmer_block{0%{background-position:-150% 0}100%{background-position:250% 0}}\n.anim-loader-shimmer-block{animation:kf_loader_shimmer_block 1400ms linear both;background-image:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);background-size:200% 100%;}",
+  "desc": "لمعة بتمشي على بلوك رمادي.",
+  "tags": [
+   "تحميل",
+   "هيكل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "tap-ripple",
+  "ar": "موجة لمس",
+  "en": "Tap Ripple",
+  "cat": "تفاعل ولمس",
+  "preview": "pill",
+  "dur": 700,
+  "ease": "ease-out",
+  "css": "@keyframes kf_tap_ripple{0%{box-shadow:0 0 0 0 rgba(99,102,241,.55)}100%{box-shadow:0 0 0 26px rgba(99,102,241,0)}}\n.anim-tap-ripple{animation:kf_tap_ripple 700ms ease-out both}",
+  "desc": "موجة بتطلع من نقطة اللمس على الزرار.",
+  "tags": [
+   "لمس",
+   "زرار"
+  ],
+  "featured": true
+ },
+ {
+  "id": "swipe-hint",
+  "ar": "تلميح سحب",
+  "en": "Swipe Hint",
+  "cat": "تفاعل ولمس",
+  "preview": "gallery",
+  "dur": 1600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_swipe_hint{0%,100%{transform:translateX(0)}50%{transform:translateX(-10px)}}\n.anim-swipe-hint{animation:kf_swipe_hint 1600ms ease-in-out both}",
+  "desc": "الصور بتتحرك شوية عشان تقول إن فيه سحب.",
+  "tags": [
+   "لمس",
+   "سحب"
+  ],
+  "featured": true
+ },
+ {
+  "id": "cursor-grow",
+  "ar": "مؤشر بيكبر",
+  "en": "Cursor Grow",
+  "cat": "تفاعل ولمس",
+  "preview": "cursor",
+  "dur": 300,
+  "ease": "ease-out",
+  "css": "@keyframes kf_cursor_grow{from{transform:scale(1)}to{transform:scale(1.8)}}\n.anim-cursor-grow{animation:kf_cursor_grow 300ms ease-out both}",
+  "desc": "مؤشر بيكبر على العناصر القابلة للضغط.",
+  "tags": [
+   "تفاعل",
+   "مؤشر"
+  ],
+  "featured": true
+ },
+ {
+  "id": "magnetic-button",
+  "ar": "زرار مغناطيسي",
+  "en": "Magnetic Button",
+  "cat": "تفاعل ولمس",
+  "preview": "pill",
+  "dur": 260,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_magnetic_button{from{transform:translate(0,0)}to{transform:translate(-4px,-4px)}}\n.anim-magnetic-button{animation:kf_magnetic_button 260ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الزرار بيتحرك ناحية المؤشر. محتاج JS يحدد الإزاحة.",
+  "tags": [
+   "تفاعل",
+   "زرار"
+  ],
+  "featured": true
+ },
+ {
+  "id": "long-press",
+  "ar": "ضغط طويل",
+  "en": "Long Press",
+  "cat": "تفاعل ولمس",
+  "preview": "pill",
+  "dur": 1400,
+  "ease": "linear",
+  "css": "@keyframes kf_long_press{from{background-size:0% 100%}to{background-size:100% 100%}}\n.anim-long-press{animation:kf_long_press 1400ms linear both;background-image:linear-gradient(90deg,rgba(255,255,255,.45),rgba(255,255,255,.45));background-repeat:no-repeat;}",
+  "desc": "تعبئة بتتقدم أثناء الضغط الطويل.",
+  "tags": [
+   "لمس",
+   "ضغط"
+  ],
+  "featured": true
+ },
+ {
+  "id": "pull-refresh",
+  "ar": "سحب للتحديث",
+  "en": "Pull To Refresh",
+  "cat": "تفاعل ولمس",
+  "preview": "pill",
+  "dur": 1200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_pull_refresh{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(8px) rotate(180deg)}}\n.anim-pull-refresh{animation:kf_pull_refresh 1200ms ease-in-out both}",
+  "desc": "سهم بيلف لما تسحب لتحت للتحديث.",
+  "tags": [
+   "لمس",
+   "تحديث"
+  ],
+  "featured": true
+ },
+ {
+  "id": "hover-overlay",
+  "ar": "طبقة عند المرور",
+  "en": "Hover Overlay",
+  "cat": "تفاعل ولمس",
+  "preview": "image",
+  "dur": 420,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_hover_overlay{from{opacity:0}to{opacity:1}}\n.anim-hover-overlay{animation:kf_hover_overlay 420ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "طبقة داكنة بتظهر فوق الصورة مع نص عند المرور.",
+  "tags": [
+   "تفاعل",
+   "صور"
+  ],
+  "featured": true
+ },
+ {
+  "id": "focus-glow",
+  "ar": "توهج تركيز",
+  "en": "Focus Glow",
+  "cat": "تفاعل ولمس",
+  "preview": "pill",
+  "dur": 320,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_focus_glow{from{box-shadow:0 0 0 0 rgba(99,102,241,0)}to{box-shadow:0 0 0 4px rgba(99,102,241,.3)}}\n.anim-focus-glow{animation:kf_focus_glow 320ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "حقل أو زرار بيتوهج عند التركيز بالكيبورد.",
+  "tags": [
+   "تفاعل",
+   "وصول"
+  ],
+  "featured": true
+ },
+ {
+  "id": "toggle-slide",
+  "ar": "سويتش",
+  "en": "Switch Slide",
+  "cat": "تفاعل ولمس",
+  "preview": "pill",
+  "dur": 300,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_toggle_slide{from{transform:translateX(0)}to{transform:translateX(22px)}}\n.anim-toggle-slide{animation:kf_toggle_slide 300ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "مفتاح بيتزحلق من جنب لجنب.",
+  "tags": [
+   "لمس",
+   "اختيار"
+  ],
+  "featured": true
+ },
+ {
+  "id": "press-scale",
+  "ar": "ضغطة",
+  "en": "Press Scale",
+  "cat": "تفاعل ولمس",
+  "preview": "pill",
+  "dur": 220,
+  "ease": "ease-out",
+  "css": "@keyframes kf_press_scale{0%{transform:scale(1)}45%{transform:scale(.95)}100%{transform:scale(1)}}\n.anim-press-scale{animation:kf_press_scale 220ms ease-out both}",
+  "desc": "الزرار بيصغر لحظة الضغط وبيرجع.",
+  "tags": [
+   "لمس",
+   "زرار"
+  ],
+  "featured": true
+ }
+]
