@@ -4,11 +4,14 @@ import subprocess
 import collections
 
 out = subprocess.run(
-    ["gh", "issue", "list", "--state", "all", "--limit", "300", "--json", "number,title,body"],
+    ["gh", "issue", "list", "--state", "all", "--limit", "400",
+     "--json", "number,title,body,createdAt"],
     capture_output=True, text=True,
 ).stdout
+items = json.loads(out or "[]")
+items.sort(key=lambda it: it.get("createdAt") or "")
 files = collections.defaultdict(dict)
-for it in json.loads(out or "[]"):
+for it in items:
     title = (it.get("title") or "").strip()
     if not title.startswith("LIBFILE:"):
         continue
