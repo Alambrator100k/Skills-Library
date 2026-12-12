@@ -293,9 +293,9 @@
   "en": "VHS Jitter",
   "cat": "سينما وCRT",
   "preview": "image",
-  "dur": 2400,
+  "dur": 600,
   "ease": "steps(2,end)",
-  "css": "@keyframes kf_crt_vhs_jitter{0%,100%{transform:translate(0,0) skewX(0)}25%{transform:translate(-2px,1px) skewX(.6deg)}50%{transform:translate(2px,-1px) skewX(-.6deg)}75%{transform:translate(-1px,0) skewX(.3deg)}}\n.anim-crt-vhs-jitter{animation:kf_crt_vhs_jitter 2400ms steps(2,end) both}",
+  "css": "@keyframes kf_crt_vhs_jitter{0%,100%{transform:translate(0,0) skewX(0)}25%{transform:translate(-2px,1px) skewX(.6deg)}50%{transform:translate(2px,-1px) skewX(-.6deg)}75%{transform:translate(-1px,0) skewX(.3deg)}}\n.anim-crt-vhs-jitter{animation:kf_crt_vhs_jitter 600ms steps(4,end) both}",
   "desc": "رجفة أفقية خفيفة زي شريط فيديو قديم.",
   "tags": [
    "CRT",
