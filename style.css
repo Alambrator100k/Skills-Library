@@ -288,15 +288,15 @@ p{margin:0}
 
 /* ── skills ── */
 .skill-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
-.skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 15px;display:flex;flex-direction:column;gap:7px;transition:border-color .16s,transform .16s}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 15px;display:flex;flex-direction:column;gap:7px;transition:border-color .16s,transform .16s;overflow:hidden;min-width:0}
 .skill:hover{border-color:var(--accent);transform:translateY(-2px)}
 .skill-top{display:flex;align-items:center;gap:8px;justify-content:space-between}
-.skill-name{font:600 13.5px var(--mono);direction:ltr;text-align:left;word-break:break-all;line-height:1.45}
+.skill-name{font:600 13.5px var(--mono);direction:ltr;text-align:left;word-break:break-all;line-height:1.45;min-width:0;overflow-wrap:anywhere}
 .skill .cat{font-size:11px;color:var(--muted);background:var(--surface-2);border-radius:6px;padding:2px 8px;white-space:nowrap}
-.skill p{font-size:12.5px;color:var(--muted);line-height:1.65;direction:ltr;text-align:left}
+.skill p{font-size:12.5px;color:var(--muted);line-height:1.65;direction:ltr;text-align:left;overflow-wrap:anywhere}
 .skill-foot{display:flex;gap:6px;margin-top:auto;padding-top:4px;flex-wrap:wrap}
 .install{direction:ltr;text-align:left;font:500 11.5px var(--mono);color:var(--muted);background:var(--bg-2);
-  border:1px solid var(--line-soft);border-radius:7px;padding:5px 8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0}
+  border:1px solid var(--line-soft);border-radius:7px;padding:5px 8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1 1 100%;min-width:0;max-width:100%}
 
 /* ── roadmap ── */
 .timeline{position:relative;margin-top:8px;padding-inline-start:22px}
@@ -402,3 +402,6 @@ p{margin:0}
   font-size:28px;font-weight:700;color:var(--text);
 }
 .sample.letters span{display:inline-block}
+
+/* تمييز العنصر الجديد بعد «عرض المزيد» */
+.just-added{box-shadow:0 0 0 2px var(--accent), 0 12px 26px -18px var(--accent);transition:box-shadow .3s}

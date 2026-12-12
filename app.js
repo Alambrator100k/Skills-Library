@@ -137,6 +137,8 @@
     const stages = $$('.anim-stage', root);
     if (!stages.length) return;
     stages.forEach(stage => {
+      if (stage.dataset.mounted) return;
+      stage.dataset.mounted = '1';
       const id = stage.dataset.anim;
       const item = DATA.anim.find(a => a.id === id);
       if (!item) return;
@@ -321,6 +323,16 @@
       </article>`).join('')}</div>`;
   }
 
+  const promptCard = (p) => `<article class="prompt">
+        <div class="prompt-top"><b>${esc(p.title)}</b><span class="cat">${esc(p.cat)}</span></div>
+        <p class="clamp" data-body>${esc(p.body)}</p>
+        <div class="prompt-foot">
+          <button class="btn sm primary" data-act="copy-prompt" data-id="${esc(p.title)}"><svg class="ico"><use href="#i-copy"/></svg>انسخ البرومبت</button>
+          <button class="btn sm ghost" data-act="expand">اقرأ الكل</button>
+          <span style="margin-inline-start:auto">${starBtn('prompt', p.title)}</span>
+        </div>
+      </article>`;
+
   function viewPrompts() {
     const cats = ['الكل'].concat([...new Set(DATA.prompts.map(p => p.cat))]);
     const f = state.filters.prompts;
@@ -331,17 +343,20 @@
         <span class="muted" style="font-size:13px">${list.length} نتيجة</span>
       </div>
       <div class="chips">${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="prompts:cat:${esc(c)}">${esc(c)}${c !== 'الكل' ? `<b>${DATA.prompts.filter(p => p.cat === c).length}</b>` : ''}</button>`).join('')}</div>
-      <div class="prompt-grid">${shown.map((p, i) => `<article class="prompt">
-        <div class="prompt-top"><b>${esc(p.title)}</b><span class="cat">${esc(p.cat)}</span></div>
-        <p class="clamp" data-body>${esc(p.body)}</p>
-        <div class="prompt-foot">
-          <button class="btn sm primary" data-act="copy-prompt" data-id="${esc(p.title)}"><svg class="ico"><use href="#i-copy"/></svg>انسخ البرومبت</button>
-          <button class="btn sm ghost" data-act="expand">اقرأ الكل</button>
-          <span style="margin-inline-start:auto">${starBtn('prompt', p.title)}</span>
-        </div>
-      </article>`).join('')}</div>
+      <div class="prompt-grid">${shown.map(promptCard).join('')}</div>
       ${list.length > shown.length ? `<div style="text-align:center;margin-top:22px"><button class="btn" data-act="more" data-type="prompts">عرض المزيد (${list.length - shown.length})</button></div>` : ''}`;
   }
+
+  const skillCard = (s) => `<article class="skill">
+        <div class="skill-top"><span class="skill-name">${esc(s.repoPath || s.repo)}</span><span class="cat">${esc(s.cat)}</span></div>
+        <p>${esc(s.desc || 'بدون وصف في المصدر.')}</p>
+        <div class="skill-foot">
+          <code class="install">${esc(s.install)}</code>
+          <button class="btn sm" data-act="copy-text" data-text="${esc(s.install)}" aria-label="انسخ أمر التثبيت"><svg class="ico"><use href="#i-copy"/></svg></button>
+          <a class="btn sm primary" href="${esc(s.url)}" target="_blank" rel="noopener"><svg class="ico"><use href="#i-link"/></svg>افتح</a>
+          ${starBtn('skill', s.url)}
+        </div>
+      </article>`;
 
   function viewSkills() {
     const cats = ['الكل'].concat([...new Set(DATA.skills.map(s => s.cat))]);
@@ -358,16 +373,7 @@
         <button class="chip ${f.featured ? 'on' : ''}" data-filter="skills:featured:1">المميزة بس</button>
         ${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="skills:cat:${esc(c)}">${esc(c)}${c !== 'الكل' ? `<b>${DATA.skills.filter(s => s.cat === c).length}</b>` : ''}</button>`).join('')}
       </div>
-      <div class="skill-list">${shown.map(s => `<article class="skill">
-        <div class="skill-top"><span class="skill-name">${esc(s.repoPath || s.repo)}</span><span class="cat">${esc(s.cat)}</span></div>
-        <p>${esc(s.desc || 'بدون وصف في المصدر.')}</p>
-        <div class="skill-foot">
-          <code class="install">${esc(s.install)}</code>
-          <button class="btn sm" data-act="copy-text" data-text="${esc(s.install)}" aria-label="انسخ أمر التثبيت"><svg class="ico"><use href="#i-copy"/></svg></button>
-          <a class="btn sm primary" href="${esc(s.url)}" target="_blank" rel="noopener"><svg class="ico"><use href="#i-link"/></svg>افتح</a>
-          ${starBtn('skill', s.url)}
-        </div>
-      </article>`).join('')}</div>
+      <div class="skill-list">${shown.map(skillCard).join('')}</div>
       ${list.length > shown.length ? `<div style="text-align:center;margin-top:22px"><button class="btn" data-act="more" data-type="skills">عرض المزيد (${list.length - shown.length})</button></div>` : ''}`;
   }
 
@@ -537,6 +543,28 @@
     window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   }
 
+  function listFor(type) {
+    if (type === 'anim') {
+      const f = state.filters.anim;
+      let l = DATA.anim;
+      if (f.cat !== 'الكل') l = l.filter(a => a.cat === f.cat);
+      if (f.featured) l = l.filter(a => a.featured);
+      return l;
+    }
+    if (type === 'prompts') {
+      const f = state.filters.prompts;
+      return f.cat === 'الكل' ? DATA.prompts : DATA.prompts.filter(p => p.cat === f.cat);
+    }
+    if (type === 'skills') {
+      const f = state.filters.skills;
+      let l = DATA.skills;
+      if (f.cat !== 'الكل') l = l.filter(s => s.cat === f.cat);
+      if (f.featured) l = l.filter(s => s.featured);
+      return l;
+    }
+    return [];
+  }
+
   function parseHash() {
     const h = location.hash.replace(/^#\/?/, '');
     const [route] = h.split('?');
@@ -639,8 +667,28 @@
       }
       if (act === 'more') {
         const type = t.dataset.type;
-        state.shown[type] += CHUNK;
-        render();
+        const list = listFor(type);
+        const prev = state.shown[type];
+        const next = Math.min(prev + CHUNK, list.length);
+        const slice = list.slice(prev, next);
+        state.shown[type] = next;
+        const gridSel = { anim: '.anim-grid', prompts: '.prompt-grid', skills: '.skill-list' }[type];
+        const renderOne = { anim: animCard, prompts: promptCard, skills: skillCard }[type];
+        const grid = $(gridSel);
+        if (!grid) return;
+        const firstIdx = grid.children.length;
+        grid.insertAdjacentHTML('beforeend', slice.map(renderOne).join(''));
+        if (type === 'anim') mountPreviews(grid);
+        const left = list.length - next;
+        if (left <= 0) { const w = t.parentElement; if (w) w.remove(); }
+        else t.textContent = `عرض المزيد (${left})`;
+        const target = grid.children[firstIdx];
+        if (target) {
+          const y = target.getBoundingClientRect().top + window.scrollY - 76;
+          window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+          target.classList.add('just-added');
+          setTimeout(() => target.classList.remove('just-added'), 1400);
+        }
         return;
       }
     });
