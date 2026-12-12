@@ -30,6 +30,7 @@
     { id: 'themes', ar: 'الثيمات', icon: 'i-theme', key: 'themes' },
     { id: 'prompts', ar: 'البرومبتات', icon: 'i-prompt', key: 'prompts' },
     { id: 'skills', ar: 'المهارات', icon: 'i-skill', key: 'skills' },
+    { id: 'sources', ar: 'المصادر', icon: 'i-link' },
     { id: 'roadmap', ar: 'خريطة التطوير', icon: 'i-map' }
   ];
   const TABS = ['home', 'anim', 'colors', 'prompts', 'skills'];
@@ -351,7 +352,7 @@
     const shown = list.slice(0, state.shown.skills);
     return `<div class="section-head">
         <div><h2>المهارات</h2><p>${DATA.skills.length} مهارة من جيت هاب، كل رابط اتفحص وردّ 200. المميزة ${DATA.skills.filter(s => s.featured).length}. الأمر جاهز للنسخ.</p></div>
-        <span class="muted" style="font-size:13px">${list.length} نتيجة</span>
+        <a class="btn sm" href="#/sources">المصادر</a>
       </div>
       <div class="chips">
         <button class="chip ${f.featured ? 'on' : ''}" data-filter="skills:featured:1">المميزة بس</button>
@@ -447,6 +448,47 @@
       sec('مهارات', 'skills', byType.skill, s => `<article class="skill"><div class="skill-top"><span class="skill-name">${esc(s.repoPath || s.repo)}</span><span class="cat">${esc(s.cat)}</span></div><p>${esc(s.desc || '')}</p><div class="skill-foot"><code class="install">${esc(s.install)}</code><a class="btn sm primary" href="${esc(s.url)}" target="_blank" rel="noopener">افتح</a></div></article>`);
   }
 
+
+  const SOURCES = [
+    { group: 'مكتبات حركة وواجهات', items: [
+      { n: 'Animate.css', u: 'https://github.com/animate-css/animate.css', d: 'أشهر مكتبة أنيميشن CSS جاهزة. مرجع للأسماء والمنحنيات.' },
+      { n: 'Animista', u: 'https://animista.net/', d: 'مولّد أنيميشن CSS بتتحكم في المدة والمنحنى وتاخد الكود.' },
+      { n: 'Hover.css', u: 'https://github.com/IanLunn/Hover', d: 'مكتبة تأثيرات مرور على الأزرار والروابط.' },
+      { n: 'Magic Animations', u: 'https://github.com/miniMAC/magic', d: 'تأثيرات حركة غير تقليدية وسريعة.' },
+      { n: 'anime.js', u: 'https://github.com/juliangarnier/anime', d: 'محرك حركة بالجافاسكريبت للحركات المركّبة.' },
+      { n: 'GSAP', u: 'https://gsap.com/', d: 'أقوى محرك حركة للويب، للتايم لاين والـScroll.' },
+      { n: 'Motion', u: 'https://motion.dev/', d: 'مكتبة حركة حديثة خفيفة، بديل لـFramer Motion.' },
+      { n: 'AOS', u: 'https://github.com/michalsnik/aos', d: 'ظهور العناصر عند التمرير بأسطر قليلة.' },
+      { n: 'Lottie', u: 'https://github.com/airbnb/lottie-web', d: 'تشغيل حركات After Effects كـJSON في المتصفح.' },
+      { n: 'Tailwind Animate', u: 'https://github.com/jamiebuilds/tailwindcss-animate', d: 'إضافات حركة لمشاريع Tailwind.' },
+      { n: 'css-doodle', u: 'https://github.com/css-doodle/css-doodle', d: 'رسم أنماط وخلفيات بالـCSS.' }
+    ]},
+    { group: 'قوائم مهارات وأدوات', items: [
+      { n: 'awesome-agent-skills', u: 'https://github.com/VoltAgent/awesome-agent-skills', d: 'أكبر قائمة مهارات وكلاء، مختارة من فرق حقيقية.' },
+      { n: 'awesome-claude-code', u: 'https://github.com/hesreallyhim/awesome-claude-code', d: 'أوامر وقواعد وأدوات لـClaude Code.' },
+      { n: 'awesome-claude-skills (BehiSecc)', u: 'https://github.com/BehiSecc/awesome-claude-skills', d: 'قائمة مهارات مصنّفة بالمهام.' },
+      { n: 'awesome-claude-skills (Composio)', u: 'https://github.com/ComposioHQ/awesome-claude-skills', d: 'مهارات وتكاملات جاهزة.' },
+      { n: 'awesome-claude-skills (travisvn)', u: 'https://github.com/travisvn/awesome-claude-skills', d: 'مهارات مختارة ومجرّبة.' },
+      { n: 'anthropics/skills', u: 'https://github.com/anthropics/skills', d: 'المهارات الرسمية من أنثروبيك.' }
+    ]}
+  ];
+
+  function viewSources() {
+    return `<div class="section-head">
+        <div><h2>المصادر</h2><p>كل حاجة في المكتبة لها مصدر معروف. دي المكتبات والقوائم اللي بنجمع منها، وكلها متحققة.</p></div>
+      </div>` +
+      SOURCES.map(g => `<div class="res-group"><h3>${esc(g.group)}<span>${g.items.length}</span></h3>
+        <div class="skill-list">${g.items.map(i => `<article class="skill">
+          <div class="skill-top"><span class="skill-name">${esc(i.n)}</span></div>
+          <p style="direction:rtl;text-align:right">${esc(i.d)}</p>
+          <div class="skill-foot"><a class="btn sm primary" href="${esc(i.u)}" target="_blank" rel="noopener">
+            <svg class="ico"><use href="#i-link"/></svg>افتح المصدر</a></div>
+        </article>`).join('')}</div></div>`).join('') +
+      `<div class="empty" style="text-align:right;margin-top:8px">
+        <b>ملاحظة:</b> الأنيميشن اللي في المكتبة مكتوب بإيد هنا، مش منسوخ من المكتبات دي. المكتبات دي مصادر تعلّم ومراجع، وأي عنصر مستقبلي يتاخد منها هيتكتب معاه اسمه وترخيصه.
+      </div>`;
+  }
+
   function viewSearch() {
     const q = norm(state.query);
     const hit = (o) => norm([o.ar, o.en, o.title, o.name, o.repo, o.desc, o.body, (o.tags || []).join(' '), o.cat].join(' ')).includes(q);
@@ -478,6 +520,7 @@
     else if (r === 'themes') html = viewThemes();
     else if (r === 'prompts') html = viewPrompts();
     else if (r === 'skills') html = viewSkills();
+    else if (r === 'sources') html = viewSources();
     else if (r === 'roadmap') html = viewRoadmap();
     else if (r === 'favs') html = viewFavs();
     else if (r === 'search') html = viewSearch();
