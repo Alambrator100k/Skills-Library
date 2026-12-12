@@ -543,22 +543,6 @@
   "featured": true
  },
  {
-  "id": "text-underline-grow",
-  "ar": "خط بيطول",
-  "en": "Underline Grow",
-  "cat": "نص",
-  "preview": "text",
-  "dur": 520,
-  "ease": "cubic-bezier(.22,.61,.36,1)",
-  "css": "@keyframes kf_text_underline_grow{from{background-size:0% 2px}to{background-size:100% 2px}}\n.anim-text-underline-grow{animation:kf_text_underline_grow 520ms cubic-bezier(.22,.61,.36,1) both;background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 100%;}",
-  "desc": "خط بيطول تحت الكلمة من اليمين.",
-  "tags": [
-   "نص",
-   "تأكيد"
-  ],
-  "featured": true
- },
- {
   "id": "text-shake",
   "ar": "رجفة نص",
   "en": "Text Shake",
@@ -587,22 +571,6 @@
   "tags": [
    "حركة",
    "طفو"
-  ],
-  "featured": true
- },
- {
-  "id": "rotate-slow",
-  "ar": "دوران هادي",
-  "en": "Rotate Slow",
-  "cat": "حركة مستمرة",
-  "preview": "box",
-  "dur": 14000,
-  "ease": "linear",
-  "css": "@keyframes kf_rotate_slow{from{transform:rotate(0)}to{transform:rotate(360deg)}}\n.anim-rotate-slow{animation:kf_rotate_slow 14000ms linear both}",
-  "desc": "لفة بطيئة جدًا للأشكال.",
-  "tags": [
-   "حركة",
-   "دوران"
   ],
   "featured": true
  },
@@ -946,7 +914,7 @@
   "preview": "pill",
   "dur": 1600,
   "ease": "cubic-bezier(.22,.61,.36,1)",
-  "css": "@keyframes kf_loader_progress_indeterminate{0%{margin-inline-start:0;width:20%}50%{width:45%}100%{margin-inline-start:80%;width:20%}}\n.anim-loader-progress-indeterminate{animation:kf_loader_progress_indeterminate 1600ms cubic-bezier(.22,.61,.36,1) both}",
+  "css": "@keyframes kf_loader_progress_indeterminate{0%{transform:translateX(-60%) scaleX(.3)}50%{transform:translateX(0) scaleX(.7)}100%{transform:translateX(60%) scaleX(.3)}}\n.anim-loader-progress-indeterminate{animation:kf_loader_progress_indeterminate 1600ms cubic-bezier(.22,.61,.36,1) both}",
   "desc": "شريط تقدم مالهاش نسبة معروفة.",
   "tags": [
    "تحميل"
