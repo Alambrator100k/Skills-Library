@@ -842,7 +842,7 @@
   "preview": "box",
   "dur": 1400,
   "ease": "steps(1,end)",
-  "css": "@keyframes kf_blink{0%,60%{opacity:1}61%,100%{opacity:.15}}\n.anim-blink{animation:kf_blink 1400ms steps(1,end) both}",
+  "css": "@keyframes kf_blink{0%,45%{opacity:1}46%,100%{opacity:.15}}\n.anim-blink{animation:kf_blink 1400ms steps(1,end) both}",
   "desc": "يظهر ويختفي بمقاطع حادة.",
   "tags": [
    "حركة",
@@ -1433,22 +1433,6 @@
   "tags": [
    "واجهة",
    "تنبيه"
-  ],
-  "featured": true
- },
- {
-  "id": "pull-refresh",
-  "ar": "سحب للتحديث",
-  "en": "Pull Refresh",
-  "cat": "واجهة",
-  "preview": "pill",
-  "dur": 1400,
-  "ease": "ease-in-out",
-  "css": "@keyframes kf_pull_refresh{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(10px) rotate(180deg)}}\n.anim-pull-refresh{animation:kf_pull_refresh 1400ms ease-in-out both}",
-  "desc": "سهم السحب للتحديث بيلف.",
-  "tags": [
-   "واجهة",
-   "تحميل"
   ],
   "featured": true
  },
