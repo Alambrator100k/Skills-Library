@@ -1,0 +1,386 @@
+[
+ {
+  "id": "scene-card-stack",
+  "ar": "رزمة كروت بتلف",
+  "en": "Card Stack Spin",
+  "cat": "مشاهد 3D",
+  "preview": "gallery",
+  "dur": 4000,
+  "ease": "linear",
+  "css": "@keyframes kf_scene_card_stack{0%{transform:perspective(900px) rotateY(0) translateZ(0)}100%{transform:perspective(900px) rotateY(360deg) translateZ(0)}}\n.anim-scene-card-stack{animation:kf_scene_card_stack 4000ms linear both}",
+  "desc": "الكروت بتلف حوالين نفسها كأنها على ترابيزة دوّارة. حط preserve-3d على الأب.",
+  "tags": [
+   "3D",
+   "مشهد"
+  ],
+  "featured": true
+ },
+ {
+  "id": "scene-tunnel",
+  "ar": "نفق بيتقدم",
+  "en": "Tunnel Zoom",
+  "cat": "مشاهد 3D",
+  "preview": "image",
+  "dur": 3000,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_scene_tunnel{0%{transform:perspective(600px) translateZ(-220px);opacity:.2}60%{opacity:1}100%{transform:perspective(600px) translateZ(60px);opacity:0}}\n.anim-scene-tunnel{animation:kf_scene_tunnel 3000ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الصورة بتيجي من العمق وتعدّي قدامك. لانتقالات سينمائية.",
+  "tags": [
+   "3D",
+   "انتقال"
+  ],
+  "featured": true
+ },
+ {
+  "id": "scene-isometric",
+  "ar": "رفع أيزومتري",
+  "en": "Isometric Lift",
+  "cat": "مشاهد 3D",
+  "preview": "card",
+  "dur": 700,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_scene_isometric{from{transform:rotateX(55deg) rotateZ(-45deg) translateZ(0)}to{transform:rotateX(55deg) rotateZ(-45deg) translateZ(28px)}}\n.anim-scene-isometric{animation:kf_scene_isometric 700ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "العنصر بيرتفع في مستوى مائل زي رسومات الألعاب.",
+  "tags": [
+   "3D",
+   "أيزومتري"
+  ],
+  "featured": true
+ },
+ {
+  "id": "scene-depth-layers",
+  "ar": "طبقات بعمق",
+  "en": "Depth Layers",
+  "cat": "مشاهد 3D",
+  "preview": "gallery",
+  "dur": 1200,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_scene_depth_layers{0%{transform:translateZ(0) scale(1)}100%{transform:translateZ(40px) scale(1.04)}}\n.anim-scene-depth-layers{animation:kf_scene_depth_layers 1200ms cubic-bezier(.22,.61,.36,1) both}\n.anim-scene-depth-layers > *{animation:kf_scene_depth_layers 1200ms cubic-bezier(.22,.61,.36,1) both;animation-delay:calc(var(--i,0) * -180ms);}",
+  "desc": "طبقات بتتحرك بسرعات مختلفة. حط translateZ مختلف لكل طبقة.",
+  "tags": [
+   "3D",
+   "بارالاكس"
+  ],
+  "featured": true
+ },
+ {
+  "id": "scene-flip-book",
+  "ar": "دفتر بيتقلب",
+  "en": "Flip Book",
+  "cat": "مشاهد 3D",
+  "preview": "card",
+  "dur": 1200,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_scene_flip_book{0%{transform:perspective(800px) rotateY(0);transform-origin:right}100%{transform:perspective(800px) rotateY(-160deg);transform-origin:right}}\n.anim-scene-flip-book{animation:kf_scene_flip_book 1200ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الصفحة بتتقلب من اليمين للشمال زي دفتر.",
+  "tags": [
+   "3D",
+   "كتاب"
+  ],
+  "featured": true
+ },
+ {
+  "id": "scene-cube-faces",
+  "ar": "وشوش مكعب",
+  "en": "Cube Faces",
+  "cat": "مشاهد 3D",
+  "preview": "box",
+  "dur": 2400,
+  "ease": "cubic-bezier(.65,0,.35,1)",
+  "css": "@keyframes kf_scene_cube_faces{0%{transform:perspective(700px) rotateX(-20deg) rotateY(0)}50%{transform:perspective(700px) rotateX(20deg) rotateY(180deg)}100%{transform:perspective(700px) rotateX(-20deg) rotateY(360deg)}}\n.anim-scene-cube-faces{animation:kf_scene_cube_faces 2400ms cubic-bezier(.65,0,.35,1) both}",
+  "desc": "مكعب بيلف على محورين. لكل وش transform خاص بيه.",
+  "tags": [
+   "3D",
+   "مكعب"
+  ],
+  "featured": true
+ },
+ {
+  "id": "morph-blob",
+  "ar": "بقعة بتتحول",
+  "en": "Blob Morph",
+  "cat": "مورفينج",
+  "preview": "box",
+  "dur": 6000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_morph_blob{0%,100%{border-radius:42% 58% 63% 37%/51% 44% 56% 49%}33%{border-radius:63% 37% 41% 59%/42% 62% 38% 58%}66%{border-radius:37% 63% 58% 42%/61% 39% 61% 39%}}\n.anim-morph-blob{animation:kf_morph_blob 6000ms ease-in-out both}",
+  "desc": "الشكل بيتحول بين حالات عضوية بسلاسة.",
+  "tags": [
+   "مورفينج",
+   "شكل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "morph-polygon",
+  "ar": "تحول مضلع",
+  "en": "Polygon Morph",
+  "cat": "مورفينج",
+  "preview": "box",
+  "dur": 3000,
+  "ease": "cubic-bezier(.65,0,.35,1)",
+  "css": "@keyframes kf_morph_polygon{0%{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}33%{clip-path:polygon(50% 0,100% 38%,82% 100%,18% 100%,0 38%)}66%{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}100%{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}}\n.anim-morph-polygon{animation:kf_morph_polygon 3000ms cubic-bezier(.65,0,.35,1) both}",
+  "desc": "بيتحول من معيّن لمضلع خماسي ويرجع. clip-path بينمورف لو عدد النقط ثابت.",
+  "tags": [
+   "مورفينج",
+   "clip-path"
+  ],
+  "featured": true
+ },
+ {
+  "id": "morph-squircle",
+  "ar": "تحول سكويركل",
+  "en": "Squircle Morph",
+  "cat": "مورفينج",
+  "preview": "box",
+  "dur": 2600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_morph_squircle{0%,100%{border-radius:26%}50%{border-radius:50%}}\n.anim-morph-squircle{animation:kf_morph_squircle 2600ms ease-in-out both}",
+  "desc": "مربع بيبقى دايرة وبيرجع. أساس أشكال الأيقونات الحديثة.",
+  "tags": [
+   "مورفينج",
+   "شكل"
+  ],
+  "featured": true
+ },
+ {
+  "id": "morph-wave",
+  "ar": "حافة موجية",
+  "en": "Wave Edge",
+  "cat": "مورفينج",
+  "preview": "card",
+  "dur": 3200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_morph_wave{0%,100%{border-radius:0 0 40% 12%/0 0 22% 40%}50%{border-radius:0 0 12% 40%/0 0 40% 22%}}\n.anim-morph-wave{animation:kf_morph_wave 3200ms ease-in-out both}",
+  "desc": "حافة العنصر بتتموج زي الماء.",
+  "tags": [
+   "مورفينج",
+   "حافة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "morph-star",
+  "ar": "نجمة بتكبر",
+  "en": "Star Morph",
+  "cat": "مورفينج",
+  "preview": "box",
+  "dur": 2400,
+  "ease": "cubic-bezier(.65,0,.35,1)",
+  "css": "@keyframes kf_morph_star{0%{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}50%{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);transform:rotate(36deg) scale(1.08)}100%{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);transform:rotate(72deg)}}\n.anim-morph-star{animation:kf_morph_star 2400ms cubic-bezier(.65,0,.35,1) both}",
+  "desc": "نجمة بتلف وتكبر. للتقييمات والمكافآت.",
+  "tags": [
+   "مورفينج",
+   "نجمة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-marquee-bands",
+  "ar": "شرايط نص متقاطعة",
+  "en": "Marquee Bands",
+  "cat": "تايبوجرافي حركي",
+  "preview": "text",
+  "dur": 12000,
+  "ease": "linear",
+  "css": "@keyframes kf_type_marquee_bands{from{transform:translateX(0)}to{transform:translateX(-50%)}}\n.anim-type-marquee-bands{animation:kf_type_marquee_bands 12000ms linear both}",
+  "desc": "شريطين نص بيمشوا في اتجاهين متعاكسين. كرر النص مرتين في كل شريط.",
+  "tags": [
+   "تايبوجرافي",
+   "شريط"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-outline-stack",
+  "ar": "نص مكرر بحدود",
+  "en": "Outline Stack",
+  "cat": "تايبوجرافي حركي",
+  "preview": "text",
+  "dur": 900,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_type_outline_stack{0%{opacity:0;transform:translateY(10px) scale(.96)}100%{opacity:1;transform:translateY(0) scale(1)}}\n.anim-type-outline-stack{animation:kf_type_outline_stack 900ms cubic-bezier(.22,.61,.36,1) both;text-shadow:1px 0 var(--accent),2px 0 var(--accent-2),3px 0 rgba(99,102,241,.35);}",
+  "desc": "عنوان بحدود متكررة وراه، بيدخل بضغط خفيف.",
+  "tags": [
+   "تايبوجرافي",
+   "عنوان"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-image-fill",
+  "ar": "صورة جوه النص",
+  "en": "Image In Text",
+  "cat": "تايبوجرافي حركي",
+  "preview": "text",
+  "dur": 6000,
+  "ease": "linear",
+  "css": "@keyframes kf_type_image_fill{0%{background-position:0% 50%}100%{background-position:200% 50%}}\n.anim-type-image-fill{animation:kf_type_image_fill 6000ms linear both;background-image:linear-gradient(90deg,#6366f1,#22d3ee,#f472b6,#6366f1);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;}",
+  "desc": "صورة أو تدرج بيتحرك جوه الحروف. محتاج background-clip:text.",
+  "tags": [
+   "تايبوجرافي",
+   "صورة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-vertical",
+  "ar": "نص رأسي بيتحرك",
+  "en": "Vertical Type",
+  "cat": "تايبوجرافي حركي",
+  "preview": "text",
+  "dur": 5000,
+  "ease": "linear",
+  "css": "@keyframes kf_type_vertical{from{transform:translateY(0)}to{transform:translateY(-50%)}}\n.anim-type-vertical{animation:kf_type_vertical 5000ms linear both;writing-mode:vertical-rl;}",
+  "desc": "نص رأسي بيتحرك لفوق باستمرار. للتيكرات والشعارات.",
+  "tags": [
+   "تايبوجرافي",
+   "رأسي"
+  ],
+  "featured": true
+ },
+ {
+  "id": "type-mask-image",
+  "ar": "نص بقناع صورة",
+  "en": "Text Mask Reveal",
+  "cat": "تايبوجرافي حركي",
+  "preview": "text",
+  "dur": 1400,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_type_mask_image{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(-8% 0 0 0)}}\n.anim-type-mask-image{animation:kf_type_mask_image 1400ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "العنوان بيتكشف من تحت قناع حاد.",
+  "tags": [
+   "تايبوجرافي",
+   "كشف"
+  ],
+  "featured": true
+ },
+ {
+  "id": "crt-scanline",
+  "ar": "خطوط شاشة قديمة",
+  "en": "CRT Scanlines",
+  "cat": "سينما وCRT",
+  "preview": "image",
+  "dur": 1600,
+  "ease": "linear",
+  "css": "@keyframes kf_crt_scanline{from{background-position:0 0}to{background-position:0 6px}}\n.anim-crt-scanline{animation:kf_crt_scanline 1600ms linear both;background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.35) 0 1px,transparent 1px 4px);}",
+  "desc": "خطوط رفيعة بتمشي على الصورة. إحساس شاشة قديمة.",
+  "tags": [
+   "CRT",
+   "خطوط"
+  ],
+  "featured": true
+ },
+ {
+  "id": "crt-rgb-split",
+  "ar": "انفصال ألوان",
+  "en": "RGB Split",
+  "cat": "سينما وCRT",
+  "preview": "text",
+  "dur": 1400,
+  "ease": "linear",
+  "css": "@keyframes kf_crt_rgb_split{0%,100%{text-shadow:0 0 0 transparent}20%{text-shadow:-2px 0 #22d3ee,2px 0 #f43f5e}40%{text-shadow:2px 0 #22d3ee,-2px 0 #f43f5e}60%{text-shadow:-1px 0 #22d3ee,1px 0 #f43f5e}80%{text-shadow:none}}\n.anim-crt-rgb-split{animation:kf_crt_rgb_split 1400ms linear both}",
+  "desc": "انفصال قنوات الألوان زي إشارة مشوشة.",
+  "tags": [
+   "CRT",
+   "جليتش"
+  ],
+  "featured": true
+ },
+ {
+  "id": "crt-vhs-jitter",
+  "ar": "رجفة VHS",
+  "en": "VHS Jitter",
+  "cat": "سينما وCRT",
+  "preview": "image",
+  "dur": 2400,
+  "ease": "steps(2,end)",
+  "css": "@keyframes kf_crt_vhs_jitter{0%,100%{transform:translate(0,0) skewX(0)}25%{transform:translate(-2px,1px) skewX(.6deg)}50%{transform:translate(2px,-1px) skewX(-.6deg)}75%{transform:translate(-1px,0) skewX(.3deg)}}\n.anim-crt-vhs-jitter{animation:kf_crt_vhs_jitter 2400ms steps(2,end) both}",
+  "desc": "رجفة أفقية خفيفة زي شريط فيديو قديم.",
+  "tags": [
+   "CRT",
+   "رجفة"
+  ],
+  "featured": true
+ },
+ {
+  "id": "cinema-spotlight",
+  "ar": "بقعة ضوء",
+  "en": "Spotlight",
+  "cat": "سينما وCRT",
+  "preview": "image",
+  "dur": 3200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_cinema_spotlight{0%,100%{mask-image:radial-gradient(45% 45% at 30% 30%,#000 40%,transparent 75%)}50%{mask-image:radial-gradient(50% 50% at 70% 60%,#000 40%,transparent 75%)}}\n.anim-cinema-spotlight{animation:kf_cinema_spotlight 3200ms ease-in-out both;-webkit-mask-image:radial-gradient(45% 45% at 30% 30%,#000 40%,transparent 75%);}",
+  "desc": "بقعة ضوء بتتحرك على الصورة. محتاج mask-image.",
+  "tags": [
+   "سينما",
+   "ضوء"
+  ],
+  "featured": true
+ },
+ {
+  "id": "modern-scroll-driven",
+  "ar": "ظهور مربوط بالتمرير",
+  "en": "Scroll Driven",
+  "cat": "CSS حديث",
+  "preview": "card",
+  "dur": 900,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_modern_scroll_driven{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}\n.anim-modern-scroll-driven{animation:kf_modern_scroll_driven 900ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "ظهور بيتحرك مع تمرير الصفحة. لو حبيت تربطه بالتمرير نفسه: animation-timeline:view(); animation-range:entry 0% cover 35%.",
+  "tags": [
+   "CSS حديث",
+   "تمرير"
+  ],
+  "featured": true
+ },
+ {
+  "id": "modern-view-transition",
+  "ar": "انتقال بين صفحتين",
+  "en": "View Transition",
+  "cat": "CSS حديث",
+  "preview": "card",
+  "dur": 500,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_modern_view_transition{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:scale(1)}}\n.anim-modern-view-transition{animation:kf_modern_view_transition 500ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "الأساس اللي بيستخدمه View Transitions API بين الصفحات. حطه على العنصر المشترك.",
+  "tags": [
+   "CSS حديث",
+   "انتقال"
+  ],
+  "featured": true
+ },
+ {
+  "id": "modern-container-query",
+  "ar": "تكيّف مع الحاوية",
+  "en": "Container Query",
+  "cat": "CSS حديث",
+  "preview": "card",
+  "dur": 600,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_modern_container_query{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}\n.anim-modern-container-query{animation:kf_modern_container_query 600ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "عنصر بيتغير شكله حسب عرض الحاوية مش الشاشة. استخدم @container.",
+  "tags": [
+   "CSS حديث",
+   "حاوية"
+  ],
+  "featured": true
+ },
+ {
+  "id": "modern-has",
+  "ar": "تفاعل مع الحالة",
+  "en": "Has State",
+  "cat": "CSS حديث",
+  "preview": "pill",
+  "dur": 320,
+  "ease": "cubic-bezier(.22,.61,.36,1)",
+  "css": "@keyframes kf_modern_has{from{box-shadow:0 0 0 0 rgba(99,102,241,0)}to{box-shadow:0 0 0 3px rgba(99,102,241,.28)}}\n.anim-modern-has{animation:kf_modern_has 320ms cubic-bezier(.22,.61,.36,1) both}",
+  "desc": "تأثير بيتفعّل لما جوه العنصر حاجة معيّنة (input:focus) باستخدام :has().",
+  "tags": [
+   "CSS حديث",
+   "حالة"
+  ],
+  "featured": true
+ }
+]
