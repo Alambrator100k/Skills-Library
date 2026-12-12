@@ -1,0 +1,631 @@
+/* مكتبة الإمبراطور — app.js
+   فانيلا، بدون أي مكتبة. البيانات كلها من data/*.json */
+
+(() => {
+  'use strict';
+
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const CHUNK = 24;
+
+  const DATA = { anim: [], pal: [], themes: [], prompts: [], skills: [] };
+  const state = {
+    route: 'home',
+    query: '',
+    filters: {
+      anim: { cat: 'الكل', featured: false },
+      colors: { tag: 'الكل' },
+      themes: { mood: 'الكل' },
+      prompts: { cat: 'الكل' },
+      skills: { cat: 'الكل', featured: true }
+    },
+    shown: { anim: CHUNK, prompts: CHUNK, skills: CHUNK, pal: 999, themes: 999 },
+    favs: {}
+  };
+
+  const NAV = [
+    { id: 'home', ar: 'الرئيسية', icon: 'i-home' },
+    { id: 'anim', ar: 'الأنيميشن', icon: 'i-motion', key: 'anim' },
+    { id: 'colors', ar: 'الألوان', icon: 'i-palette', key: 'pal' },
+    { id: 'themes', ar: 'الثيمات', icon: 'i-theme', key: 'themes' },
+    { id: 'prompts', ar: 'البرومبتات', icon: 'i-prompt', key: 'prompts' },
+    { id: 'skills', ar: 'المهارات', icon: 'i-skill', key: 'skills' },
+    { id: 'roadmap', ar: 'خريطة التطوير', icon: 'i-map' }
+  ];
+  const TABS = ['home', 'anim', 'colors', 'prompts', 'skills'];
+
+  /* ───────── utils ───────── */
+  const esc = (s) => String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  const norm = (s) => String(s || '').toLowerCase()
+    .replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[\u064B-\u065F]/g, '');
+
+  let toastTimer;
+  function toast(msg) {
+    const el = $('#toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 1800);
+  }
+  async function copy(text, label) {
+    try {
+      await navigator.clipboard.writeText(text);
+      toast('اتنسخ ' + (label || ''));
+    } catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('اتنسخ ' + (label || '')); }
+      catch (_) { toast('النسخ مش متاح في المتصفح ده'); }
+      ta.remove();
+    }
+  }
+  const favKey = (type, id) => type + ':' + id;
+  function isFav(type, id) { return !!state.favs[favKey(type, id)]; }
+  function toggleFav(type, id) {
+    const k = favKey(type, id);
+    if (state.favs[k]) delete state.favs[k]; else state.favs[k] = 1;
+    try { localStorage.setItem('lib_favs', JSON.stringify(state.favs)); } catch (e) {}
+    paintFavCount();
+    return !!state.favs[k];
+  }
+  function paintFavCount() {
+    const n = Object.keys(state.favs).length;
+    const el = $('#favCount');
+    el.textContent = n;
+    el.style.display = n ? 'grid' : 'none';
+    $('#favBtn').classList.toggle('on', !!state.favs.__filter);
+  }
+  const starBtn = (type, id) =>
+    `<button class="star ${isFav(type, id) ? 'on' : ''}" data-act="fav" data-type="${type}" data-id="${esc(id)}" aria-label="أضف للمفضلة">
+       <svg class="ico"><use href="#${isFav(type, id) ? 'i-star-fill' : 'i-star'}"/></svg></button>`;
+
+  /* ───────── theme ───────── */
+  function applyTheme(mode) {
+    const dark = mode === 'dark' || (mode === 'auto' && (new Date().getHours() < 6 || new Date().getHours() >= 18));
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    const btn = $('#themeBtn');
+    if (btn) btn.innerHTML = `<svg class="ico"><use href="#${dark ? 'i-sun' : 'i-moon'}"/></svg>`;
+    const meta = document.querySelector('meta[name=theme-color]');
+    if (meta) meta.setAttribute('content', dark ? '#0B1220' : '#F7F8FB');
+  }
+  function initTheme() {
+    let mode = 'auto';
+    try { mode = localStorage.getItem('lib_theme') || 'auto'; } catch (e) {}
+    applyTheme(mode);
+    $('#themeBtn').addEventListener('click', () => {
+      const cur = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('lib_theme', cur); } catch (e) {}
+      applyTheme(cur);
+    });
+  }
+
+  /* ───────── nav ───────── */
+  function renderNav() {
+    $('#side').innerHTML = `<p class="side-title">المكتبة</p>` +
+      NAV.map(n => `<a class="nav-item" href="#/${n.id}" data-nav="${n.id}">
+        <svg class="ico"><use href="#${n.icon}"/></svg><span>${n.ar}</span>
+        ${n.key ? `<b data-count="${n.key}">0</b>` : ''}</a>`).join('') +
+      `<div class="side-note">كل حاجة هنا متحققة وشغالة. المهارات بروابط جيت هاب اتفحصت واحدة واحدة، والأنيميشن بيتشغّل قدامك قبل ما تاخده.<br><br>
+        <a href="https://github.com/Alambrator100k/Skills-Library" target="_blank" rel="noopener">المستودع على جيت هاب</a></div>`;
+
+    $('#tabbar').innerHTML = TABS.map(id => {
+      const n = NAV.find(x => x.id === id);
+      return `<a class="tab" href="#/${n.id}" data-nav="${n.id}">
+        <svg class="ico"><use href="#${n.icon}"/></svg><span>${n.ar.replace('الأنيميشن', 'أنيميشن').replace('البرومبتات', 'برومبتات')}</span></a>`;
+    }).join('');
+  }
+  function paintNav() {
+    const r = state.route;
+    $$('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === r));
+    $$('[data-count]').forEach(b => { b.textContent = DATA[b.dataset.count].length.toLocaleString('ar-EG'); });
+  }
+
+  /* ───────── animation preview engine ───────── */
+  let styleEl;
+  function injectAnimCss() {
+    styleEl = document.createElement('style');
+    styleEl.textContent = DATA.anim.map(a => a.css).join('\n');
+    document.head.appendChild(styleEl);
+  }
+  const LOOP_CATS = ['حركة مستمرة', 'خلفيات'];
+
+  function mountPreviews(root) {
+    const stages = $$('.anim-stage', root);
+    if (!stages.length) return;
+    stages.forEach(stage => {
+      const id = stage.dataset.anim;
+      const item = DATA.anim.find(a => a.id === id);
+      if (!item) return;
+      const sample = $('.sample', stage);
+      const loop = LOOP_CATS.includes(item.cat);
+      const cls = 'anim-' + id;
+      if (loop) { sample.style.animationIterationCount = 'infinite'; sample.classList.add(cls); return; }
+      let timer = null;
+      const play = () => {
+        sample.classList.remove(cls);
+        void sample.offsetWidth;
+        sample.classList.add(cls);
+      };
+      play();
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach(e => {
+          if (e.isIntersecting && !timer) timer = setInterval(play, Math.max(2400, item.dur + 1400));
+          else if (!e.isIntersecting && timer) { clearInterval(timer); timer = null; }
+        });
+      }, { threshold: .15 });
+      io.observe(stage);
+      stage.dataset.timer = '1';
+    });
+  }
+
+  /* ───────── views ───────── */
+  const sampleFor = (a) => {
+    if (a.preview === 'text') return `<div class="sample text">الإمبراطور</div>`;
+    if (a.preview === 'pill') return `<div class="sample pill">اضغط هنا</div>`;
+    if (a.preview === 'card') return `<div class="sample card"></div>`;
+    return `<div class="sample"></div>`;
+  };
+
+  function animCard(a) {
+    return `<article class="anim-card" data-card="${esc(a.id)}">
+      <div class="anim-stage" data-anim="${esc(a.id)}" title="اضغط لإعادة التشغيل">
+        ${sampleFor(a)}
+        <span class="replay"><svg class="ico"><use href="#i-play"/></svg></span>
+      </div>
+      <div class="anim-body">
+        <div class="anim-title">
+          <b>${esc(a.ar)}</b>
+          <small>${esc(a.en)}</small>
+        </div>
+        <p class="anim-desc">${esc(a.desc)}</p>
+        <div class="anim-foot">
+          <span class="tag">${esc(a.cat)}</span>
+          <span class="tag">${a.dur}ms</span>
+          ${a.tags.filter(t => t !== a.cat).slice(0, 2).map(t => `<span class="tag">${esc(t)}</span>`).join('')}
+          <span style="margin-inline-start:auto;display:flex;gap:4px">
+            ${starBtn('anim', a.id)}
+            <button class="btn sm ghost" data-act="code" data-id="${esc(a.id)}">
+              <svg class="ico"><use href="#i-code"/></svg>الكود
+            </button>
+          </span>
+        </div>
+      </div>
+      <div class="code-panel" data-panel="${esc(a.id)}">
+        <pre><code>${esc(a.css)}</code></pre>
+        <div class="code-actions">
+          <button class="btn sm primary" data-act="copy-code" data-id="${esc(a.id)}">
+            <svg class="ico"><use href="#i-copy"/></svg>انسخ CSS
+          </button>
+          <button class="btn sm" data-act="copy-html" data-id="${esc(a.id)}">
+            <svg class="ico"><use href="#i-copy"/></svg>انسخ HTML
+          </button>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  function viewHome() {
+    const total = DATA.anim.length + DATA.pal.length + DATA.themes.length + DATA.prompts.length + DATA.skills.length;
+    const latestAnim = DATA.anim.slice(0, 3);
+    return `<section class="hero">
+      <span class="eyebrow">مكتبة واحدة بدل ما تدوّر في عشرة مواقع</span>
+      <h1>كل حاجة بتبنيها،<br><em>بتفاصيلها الجاهزة.</em></h1>
+      <p class="lead">أنيميشن CSS بمعاينة حقيقية شغالة جانب الكود، لوحات ألوان وثيمات كاملة، برومبتات مكتوبة بعناية، وأكثر من ٤٨٠ مهارة من جيت هاب بروابط اتفحصت واحدة واحدة. مفيش حاجة هنا «شكلها شغالة».</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#/anim"><svg class="ico"><use href="#i-motion"/></svg>ابدأ من الأنيميشن</a>
+        <a class="btn" href="#/skills"><svg class="ico"><use href="#i-skill"/></svg>المهارات الجاهزة</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>${DATA.anim.length}</b><span>أنيميشن CSS</span></div>
+        <div class="stat"><b>${DATA.pal.length}</b><span>لوحة ألوان</span></div>
+        <div class="stat"><b>${DATA.themes.length}</b><span>ثيم كامل</span></div>
+        <div class="stat"><b>${DATA.prompts.length}</b><span>برومبت جاهز</span></div>
+        <div class="stat"><b>${DATA.skills.length}</b><span>مهارة متحققة</span></div>
+      </div>
+    </section>
+
+    <section style="margin-top:34px">
+      <div class="section-head">
+        <div><h2>ابدأ من هنا</h2><p>كل قسم مقسّم عشان توصل للي محتاجه في ثانيتين.</p></div>
+      </div>
+      <div class="quick">
+        <a class="qcard" href="#/anim"><svg class="ico"><use href="#i-motion"/></svg><b>الأنيميشن</b><span>${DATA.anim.length} حركة مقسّمة: ظهور، خروج، حركة مستمرة، نص، واجهة، خلفيات. كل واحدة بكودها.</span></a>
+        <a class="qcard" href="#/colors"><svg class="ico"><use href="#i-palette"/></svg><b>الألوان</b><span>${DATA.pal.length} لوحة بخمس درجات، بأكواد HEX جاهزة للنسخ.</span></a>
+        <a class="qcard" href="#/themes"><svg class="ico"><use href="#i-theme"/></svg><b>الثيمات</b><span>${DATA.themes.length} ثيم كامل بخلفية وسطح ونص ولون إجراء، ومعاينة حية لكل واحد.</span></a>
+        <a class="qcard" href="#/prompts"><svg class="ico"><use href="#i-prompt"/></svg><b>البرومبتات</b><span>${DATA.prompts.length} برومبت مقسّمين على ١٠ مجالات: تصميم، كود، فيديو، أمان، وغيرهم.</span></a>
+        <a class="qcard" href="#/skills"><svg class="ico"><use href="#i-skill"/></svg><b>المهارات</b><span>${DATA.skills.length} مهارة من جيت هاب، فيهم ${DATA.skills.filter(s => s.featured).length} مميزة، وأمر تثبيت جاهز لكل واحدة.</span></a>
+        <a class="qcard" href="#/roadmap"><svg class="ico"><use href="#i-map"/></svg><b>خريطة التطوير</b><span>الخطة مكتوبة قدامك: إيه اللي خلص، وإيه اللي جاي، وإمتى.</span></a>
+      </div>
+    </section>
+
+    <section style="margin-top:38px">
+      <div class="section-head">
+        <div><h2>من الأنيميشن</h2><p>اضغط على أي معاينة تعيد تشغيل الحركة.</p></div>
+        <a class="btn sm" href="#/anim">كل الأنيميشن</a>
+      </div>
+      <div class="anim-grid">${latestAnim.map(animCard).join('')}</div>
+    </section>`;
+  }
+
+  function viewAnim() {
+    const f = state.filters.anim;
+    let list = DATA.anim;
+    if (f.cat !== 'الكل') list = list.filter(a => a.cat === f.cat);
+    if (f.featured) list = list.filter(a => a.featured);
+    const cats = ['الكل'].concat([...new Set(DATA.anim.map(a => a.cat))]);
+    const shown = list.slice(0, state.shown.anim);
+    return `<div class="section-head">
+        <div><h2>الأنيميشن</h2><p>${DATA.anim.length} حركة CSS مكتوبة بإيد، كل واحدة معاينتها شغالة جانب كودها. اضغط المعاينة تعيد التشغيل.</p></div>
+        <span class="muted" style="font-size:13px">${list.length} نتيجة</span>
+      </div>
+      <div class="chips">${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="anim:cat:${esc(c)}">${esc(c)}${c !== 'الكل' ? `<b>${DATA.anim.filter(a => a.cat === c).length}</b>` : ''}</button>`).join('')}</div>
+      <div class="anim-grid">${shown.map(animCard).join('')}</div>
+      ${list.length > shown.length ? `<div style="text-align:center;margin-top:22px"><button class="btn" data-act="more" data-type="anim">عرض المزيد (${list.length - shown.length})</button></div>` : ''}`;
+  }
+
+  function viewColors() {
+    const tags = ['الكل'].concat([...new Set(DATA.pal.flatMap(p => p.tags))]);
+    const f = state.filters.colors;
+    const list = f.tag === 'الكل' ? DATA.pal : DATA.pal.filter(p => p.tags.includes(f.tag));
+    return `<div class="section-head">
+        <div><h2>لوحات الألوان</h2><p>${DATA.pal.length} لوحة، كل واحدة بخمس درجات وأكواد HEX. اضغط على أي درجة تنسخ كودها.</p></div>
+        <a class="btn sm" href="#/themes">شوف الثيمات الكاملة</a>
+      </div>
+      <div class="chips">${tags.map(t => `<button class="chip ${f.tag === t ? 'on' : ''}" data-filter="colors:tag:${esc(t)}">${esc(t)}</button>`).join('')}</div>
+      <div class="pal-grid">${list.map(p => `<article class="pal">
+        <div class="swatches">${p.colors.map(c => `<button class="sw" style="background:${esc(c)}" data-act="copy-text" data-text="${esc(c)}" title="انسخ ${esc(c)}"><span>${esc(c)}</span></button>`).join('')}</div>
+        <div class="pal-body"><b>${esc(p.ar)}</b><small>${esc(p.en)}</small><p>${esc(p.desc)}</p>
+          <div class="anim-foot" style="padding-top:8px">
+            <span class="tag">${esc(p.tags.join(' · '))}</span>
+            <span style="margin-inline-start:auto">${starBtn('pal', p.en)}</span>
+          </div>
+        </div></article>`).join('')}</div>`;
+  }
+
+  function viewThemes() {
+    const moods = ['الكل'].concat([...new Set(DATA.themes.map(t => t.mood.split(',')[0]))]);
+    const f = state.filters.themes;
+    const list = f.mood === 'الكل' ? DATA.themes : DATA.themes.filter(t => t.mood.includes(f.mood));
+    return `<div class="section-head">
+        <div><h2>الثيمات</h2><p>${DATA.themes.length} ثيم كامل: خلفية، سطح، نص، لون إجراء، وخط. المعاينة تحت كل واحد بتشتغل بنفس ألوانه.</p></div>
+      </div>
+      <div class="chips">${moods.map(m => `<button class="chip ${f.mood === m ? 'on' : ''}" data-filter="themes:mood:${esc(m)}">${esc(m)}</button>`).join('')}</div>
+      <div class="theme-grid">${list.map(t => `<article class="theme">
+        <div class="theme-preview" style="background:${esc(t.bg[0])};color:${esc(t.text)};font-family:${esc(t.font)},system-ui">
+          <div class="tp-row"><span class="tp-dot" style="background:${esc(t.accent)}"></span><span class="tp-title">عنوان بالثيم</span></div>
+          <div class="tp-sub" style="color:${esc(t.muted)}">نص ثانوي — ${esc(t.ar)}</div>
+          <div class="tp-card" style="background:${esc(t.surface)};color:${esc(t.text)};border-radius:${t.radius}px">
+            <span>سطح الكارت</span><span style="color:${esc(t.accent2)}">٩٢٪</span>
+          </div>
+          <div class="tp-btn" style="background:${esc(t.accent)};color:#fff;border-radius:${t.radius}px">إجراء أساسي</div>
+        </div>
+        <div class="theme-body"><b>${esc(t.ar)}</b><span class="tag">${esc(t.mood)}</span>
+          <span class="tag">${esc(t.font.split(',')[0])}</span>
+          <span style="margin-inline-start:auto;display:flex;gap:4px">
+            ${starBtn('theme', t.en)}
+            <button class="btn sm ghost" data-act="copy-theme" data-id="${esc(t.en)}"><svg class="ico"><use href="#i-copy"/></svg>CSS</button>
+          </span>
+        </div>
+      </article>`).join('')}</div>`;
+  }
+
+  function viewPrompts() {
+    const cats = ['الكل'].concat([...new Set(DATA.prompts.map(p => p.cat))]);
+    const f = state.filters.prompts;
+    const list = f.cat === 'الكل' ? DATA.prompts : DATA.prompts.filter(p => p.cat === f.cat);
+    const shown = list.slice(0, state.shown.prompts);
+    return `<div class="section-head">
+        <div><h2>البرومبتات</h2><p>${DATA.prompts.length} برومبت جاهز على ١٠ مجالات. مكتوبين بصيغة: دور، مهمة، قيود، شكل المخرج.</p></div>
+        <span class="muted" style="font-size:13px">${list.length} نتيجة</span>
+      </div>
+      <div class="chips">${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="prompts:cat:${esc(c)}">${esc(c)}${c !== 'الكل' ? `<b>${DATA.prompts.filter(p => p.cat === c).length}</b>` : ''}</button>`).join('')}</div>
+      <div class="prompt-grid">${shown.map((p, i) => `<article class="prompt">
+        <div class="prompt-top"><b>${esc(p.title)}</b><span class="cat">${esc(p.cat)}</span></div>
+        <p class="clamp" data-body>${esc(p.body)}</p>
+        <div class="prompt-foot">
+          <button class="btn sm primary" data-act="copy-prompt" data-id="${esc(p.title)}"><svg class="ico"><use href="#i-copy"/></svg>انسخ البرومبت</button>
+          <button class="btn sm ghost" data-act="expand">اقرأ الكل</button>
+          <span style="margin-inline-start:auto">${starBtn('prompt', p.title)}</span>
+        </div>
+      </article>`).join('')}</div>
+      ${list.length > shown.length ? `<div style="text-align:center;margin-top:22px"><button class="btn" data-act="more" data-type="prompts">عرض المزيد (${list.length - shown.length})</button></div>` : ''}`;
+  }
+
+  function viewSkills() {
+    const cats = ['الكل'].concat([...new Set(DATA.skills.map(s => s.cat))]);
+    const f = state.filters.skills;
+    let list = DATA.skills;
+    if (f.cat !== 'الكل') list = list.filter(s => s.cat === f.cat);
+    if (f.featured) list = list.filter(s => s.featured);
+    const shown = list.slice(0, state.shown.skills);
+    return `<div class="section-head">
+        <div><h2>المهارات</h2><p>${DATA.skills.length} مهارة من جيت هاب، كل رابط اتفحص وردّ 200. المميزة ${DATA.skills.filter(s => s.featured).length}. الأمر جاهز للنسخ.</p></div>
+        <span class="muted" style="font-size:13px">${list.length} نتيجة</span>
+      </div>
+      <div class="chips">
+        <button class="chip ${f.featured ? 'on' : ''}" data-filter="skills:featured:1">المميزة بس</button>
+        ${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="skills:cat:${esc(c)}">${esc(c)}${c !== 'الكل' ? `<b>${DATA.skills.filter(s => s.cat === c).length}</b>` : ''}</button>`).join('')}
+      </div>
+      <div class="skill-list">${shown.map(s => `<article class="skill">
+        <div class="skill-top"><span class="skill-name">${esc(s.repoPath || s.repo)}</span><span class="cat">${esc(s.cat)}</span></div>
+        <p>${esc(s.desc || 'بدون وصف في المصدر.')}</p>
+        <div class="skill-foot">
+          <code class="install">${esc(s.install)}</code>
+          <button class="btn sm" data-act="copy-text" data-text="${esc(s.install)}" aria-label="انسخ أمر التثبيت"><svg class="ico"><use href="#i-copy"/></svg></button>
+          <a class="btn sm primary" href="${esc(s.url)}" target="_blank" rel="noopener"><svg class="ico"><use href="#i-link"/></svg>افتح</a>
+          ${starBtn('skill', s.url)}
+        </div>
+      </article>`).join('')}</div>
+      ${list.length > shown.length ? `<div style="text-align:center;margin-top:22px"><button class="btn" data-act="more" data-type="skills">عرض المزيد (${list.length - shown.length})</button></div>` : ''}`;
+  }
+
+  const ROADMAP = [
+    { when: 'اليوم — ١٢ ديسمبر', state: 'done', title: 'الأساس', badge: 'خلص', items: [
+      '١٠٠ أنيميشن CSS مكتوبين بإيد، بمعاينة حية جانب الكود.',
+      '٦١ لوحة ألوان و٢٤ ثيم كامل بمعاينة.',
+      '٩٠ برومبت على ١٠ مجالات.',
+      '٤٨١ مهارة من جيت هاب، كل رابط متفحص (HTTP 200)، و٢٤٩ مميزة.',
+      'المكتبة نفسها: بحث فوري، تصفية، مفضلة، وضع ليلي/نهاري أوتوماتيك.'
+    ]},
+    { when: 'الأسبوع الأول', state: 'now', title: 'التوسيع المنظم', badge: 'شغال', items: [
+      'الوصول لـ٣٠٠ أنيميشن: إضافة حركات Scroll وSVG وLottie جاهزة.',
+      '١٠٠ ثيم كامل بأكواد CSS جاهزة للنسخ، مع نسخة فاتحة وداكنة لكل ثيم.',
+      '٢٠٠ برومبت، ولكل برومبت نسخة إنجليزية جانب العربية.',
+      '١٠٠٠ مهارة، مع فلتر «شغالة على Claude / Codex / Cursor».'
+    ]},
+    { when: 'الأسبوع الثاني', state: 'next', title: 'التجربة والتنظيم', badge: 'بعد كده', items: [
+      'صفحة تفاصيل لكل أنيميشن: الكود، الشرح، ومعاينة على عناصر مختلفة (زرار، كارت، صورة).',
+      'مجموعات جاهزة: «صفحة هبوط كاملة»، «لوحة تحكم»، «متجر» — ثيم + أنيميشن + برومبت.',
+      'مولّد: تختار الحركة واللون والمدة وتاخد كود جاهز.',
+      'بحث بالكلام الطبيعي بدل الكلمات المفتاحية.'
+    ]},
+    { when: 'الأسبوع الثالث', state: 'next', title: 'النمو للـ١٠٠٠٠', badge: 'الهدف', items: [
+      '١٠٠٠ كود أنيميشن وتأثير، مقسّمين على ٢٥ تصنيف فرعي.',
+      'استيراد من مكتبات جيت هاب المفتوحة مع ذكر المصدر والترخيص لكل عنصر.',
+      'صفحة لكل تصنيف بمقدمة تشرح إمتى تستخدمه.',
+      'لوحة إحصائيات: أكتر حاجة بتتنسخ، وأكتر تصنيف بيتزار.'
+    ]},
+    { when: 'بعد كده', state: 'next', title: 'المكتبة اللي بتشتغل لوحدها', badge: 'مستمر', items: [
+      'تحديث أسبوعي للمهارات: فحص الروابط أوتوماتيك وشيل اللي اتقفل.',
+      'تصدير مجموعة كملف واحد (ZIP) تنزّلها وتستخدمها أوفلاين.',
+      'API بسيط: أي مشروع تاني يسحب منه الألوان والأنيميشن.',
+      'نسخة إنجليزية كاملة للمكتبة.'
+    ]}
+  ];
+
+  function viewRoadmap() {
+    return `<div class="section-head">
+        <div><h2>خريطة التطوير</h2><p>مكتوبة هنا وفي المستودع. كل مرحلة ليها نتيجة بتتشاف مش وعد.</p></div>
+        <a class="btn sm" href="https://github.com/Alambrator100k/Skills-Library/blob/main/ROADMAP.md" target="_blank" rel="noopener">ROADMAP.md</a>
+      </div>
+      <div class="timeline">${ROADMAP.map(p => `<div class="phase ${p.state}">
+        <h3>${esc(p.title)} <span class="when">${esc(p.when)}</span>
+          <span class="badge ${p.state === 'done' ? 'ok' : ''}">${esc(p.badge)}</span></h3>
+        <ul>${p.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>
+      </div>`).join('')}</div>
+      <div class="empty" style="margin-top:10px;text-align:right">
+        <b>قاعدة الشغل:</b> مفيش عنصر بيتضاف قبل ما يشتغل ويتشاف. العدد مش هدف في حد ذاته — اللي يهم إن كل حاجة هنا تنفع تستخدمها فورًا.
+      </div>`;
+  }
+
+
+  function viewFavs() {
+    const keys = Object.keys(state.favs).filter(k => k !== '__filter');
+    if (!keys.length) return `<div class="section-head"><div><h2>المفضلة</h2><p>لسه فاضي. دوس النجمة على أي عنصر وهيظهر هنا.</p></div></div>
+      <div class="empty">اضغط النجمة جنب أي أنيميشن أو لون أو ثيم أو برومبت أو مهارة، وهتلاقيها كلها في الصفحة دي.</div>`;
+    const byType = { anim: [], pal: [], theme: [], prompt: [], skill: [] };
+    keys.forEach(k => {
+      const i = k.indexOf(':');
+      const type = k.slice(0, i), id = k.slice(i + 1);
+      if (type === 'anim') { const a = DATA.anim.find(x => x.id === id); if (a) byType.anim.push(a); }
+      if (type === 'pal') { const a = DATA.pal.find(x => x.en === id); if (a) byType.pal.push(a); }
+      if (type === 'theme') { const a = DATA.themes.find(x => x.en === id); if (a) byType.theme.push(a); }
+      if (type === 'prompt') { const a = DATA.prompts.find(x => x.title === id); if (a) byType.prompt.push(a); }
+      if (type === 'skill') { const a = DATA.skills.find(x => x.url === id); if (a) byType.skill.push(a); }
+    });
+    const sec = (title, route, items, render) => items.length ? `<div class="res-group">
+        <h3>${title}<span>${items.length}</span></h3>
+        <div class="grid">${items.map(render).join('')}</div>
+        <a class="btn sm ghost" href="#/${route}" style="margin-top:10px">روح للقسم</a>
+      </div>` : '';
+    return `<div class="section-head"><div><h2>المفضلة</h2><p>${keys.length} عنصر محفوظ على الجهاز ده.</p></div></div>` +
+      sec('أنيميشن', 'anim', byType.anim, animCard) +
+      sec('ألوان', 'colors', byType.pal, p => `<article class="pal"><div class="swatches">${p.colors.map(c => `<span class="sw" style="background:${esc(c)}"></span>`).join('')}</div><div class="pal-body"><b>${esc(p.ar)}</b><small>${esc(p.en)}</small></div></article>`) +
+      sec('ثيمات', 'themes', byType.theme, t => `<article class="theme"><div class="theme-preview" style="background:${esc(t.bg[0])};color:${esc(t.text)}"><div class="tp-title">${esc(t.ar)}</div><div class="tp-sub" style="color:${esc(t.muted)}">${esc(t.mood)}</div><div class="tp-btn" style="background:${esc(t.accent)};color:#fff">إجراء</div></div><div class="theme-body"><b>${esc(t.ar)}</b></div></article>`) +
+      sec('برومبتات', 'prompts', byType.prompt, p => `<article class="prompt"><div class="prompt-top"><b>${esc(p.title)}</b><span class="cat">${esc(p.cat)}</span></div><p class="clamp">${esc(p.body)}</p><div class="prompt-foot"><button class="btn sm primary" data-act="copy-prompt" data-id="${esc(p.title)}">انسخ</button></div></article>`) +
+      sec('مهارات', 'skills', byType.skill, s => `<article class="skill"><div class="skill-top"><span class="skill-name">${esc(s.repoPath || s.repo)}</span><span class="cat">${esc(s.cat)}</span></div><p>${esc(s.desc || '')}</p><div class="skill-foot"><code class="install">${esc(s.install)}</code><a class="btn sm primary" href="${esc(s.url)}" target="_blank" rel="noopener">افتح</a></div></article>`);
+  }
+
+  function viewSearch() {
+    const q = norm(state.query);
+    const hit = (o) => norm([o.ar, o.en, o.title, o.name, o.repo, o.desc, o.body, (o.tags || []).join(' '), o.cat].join(' ')).includes(q);
+    const groups = [
+      ['anim', 'أنيميشن', DATA.anim.filter(hit)],
+      ['colors', 'ألوان', DATA.pal.filter(hit)],
+      ['themes', 'ثيمات', DATA.themes.filter(hit)],
+      ['prompts', 'برومبتات', DATA.prompts.filter(hit)],
+      ['skills', 'مهارات', DATA.skills.filter(hit)]
+    ];
+    const total = groups.reduce((n, g) => n + g[2].length, 0);
+    if (!total) return `<div class="section-head"><div><h2>نتائج البحث</h2><p>مفيش نتائج لـ «${esc(state.query)}». جرّب كلمة أقصر أو بالإنجليزي.</p></div></div>`;
+    return `<div class="section-head"><div><h2>نتائج «${esc(state.query)}»</h2><p>${total} نتيجة في المكتبة كلها.</p></div></div>` +
+      groups.filter(g => g[2].length).map(([route, label, list]) => `<div class="res-group">
+        <h3>${label}<span>${list.length}</span></h3>
+        ${list.slice(0, 6).map(o => `<a class="res-row" href="#/${route}"><b>${esc(o.ar || o.title || o.repo || o.en || '')}</b>
+          <small>${esc(o.cat || o.en || (o.tags || []).join(' · ') || '')}</small></a>`).join('')}
+        ${list.length > 6 ? `<a class="btn sm ghost" href="#/${route}" data-search-jump="${esc(state.query)}">شوف باقي ${list.length - 6} في ${label}</a>` : ''}
+      </div>`).join('');
+  }
+
+  /* ───────── render ───────── */
+  function render() {
+    const main = $('#main');
+    const r = state.route;
+    let html = '';
+    if (r === 'anim') html = viewAnim();
+    else if (r === 'colors') html = viewColors();
+    else if (r === 'themes') html = viewThemes();
+    else if (r === 'prompts') html = viewPrompts();
+    else if (r === 'skills') html = viewSkills();
+    else if (r === 'roadmap') html = viewRoadmap();
+    else if (r === 'favs') html = viewFavs();
+    else if (r === 'search') html = viewSearch();
+    else html = viewHome();
+    main.innerHTML = html + `<footer class="foot">
+      <a href="#/roadmap">خريطة التطوير</a>
+      <a href="https://github.com/Alambrator100k/Skills-Library" target="_blank" rel="noopener">المستودع</a>
+      <a href="#/anim">الأنيميشن</a><a href="#/skills">المهارات</a>
+      <span>مكتبة الإمبراطور · كل عنصر متحقّق</span>
+    </footer>`;
+    paintNav();
+    if (r === 'anim' || r === 'home') mountPreviews(main);
+    main.scrollTop = 0;
+    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+  }
+
+  function parseHash() {
+    const h = location.hash.replace(/^#\/?/, '');
+    const [route] = h.split('?');
+    return NAV.some(n => n.id === route) || route === 'search' || route === 'favs' ? route : 'home';
+  }
+
+  /* ───────── events ───────── */
+  function wire() {
+    window.addEventListener('hashchange', () => {
+      state.route = parseHash();
+      state.shown = { anim: CHUNK, prompts: CHUNK, skills: CHUNK, pal: 999, themes: 999 };
+      render();
+    });
+
+    $('#q').addEventListener('input', (e) => {
+      const v = e.target.value.trim();
+      state.query = v;
+      if (v.length >= 2) {
+        if (state.route !== 'search') location.hash = '#/search';
+        else render();
+      } else if (state.route === 'search') {
+        location.hash = '#/home';
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); }
+    });
+
+    $('#favBtn').addEventListener('click', () => { location.hash = '#/favs'; });
+
+    $('#main').addEventListener('click', (e) => {
+      const t = e.target.closest('[data-act],[data-filter],.anim-stage');
+      if (!t) return;
+
+      const filt = t.dataset.filter;
+      if (filt) {
+        const [sec, key, val] = filt.split(':');
+        if (sec === 'skills' && key === 'featured') state.filters.skills.featured = !state.filters.skills.featured;
+        else if (sec === 'skills') { state.filters.skills.cat = val; }
+        else state.filters[sec][key] = val;
+        state.shown[sec === 'colors' ? 'anim' : sec] = CHUNK;
+        state.shown[sec] = CHUNK;
+        render();
+        return;
+      }
+
+      const act = t.dataset.act;
+      if (!act) {
+        if (t.classList.contains('anim-stage')) replay(t);
+        return;
+      }
+      if (act === 'fav') {
+        const on = toggleFav(t.dataset.type, t.dataset.id);
+        t.classList.toggle('on', on);
+        t.innerHTML = `<svg class="ico"><use href="#${on ? 'i-star-fill' : 'i-star'}"/></svg>`;
+        toast(on ? 'اتضاف للمفضلة' : 'اتشال من المفضلة');
+        return;
+      }
+      if (act === 'code') {
+        const panel = $(`[data-panel="${t.dataset.id}"]`);
+        panel.classList.toggle('open');
+        t.classList.toggle('primary', panel.classList.contains('open'));
+        return;
+      }
+      if (act === 'copy-code') {
+        const a = DATA.anim.find(x => x.id === t.dataset.id);
+        if (a) copy(a.css, 'الكود');
+        return;
+      }
+      if (act === 'copy-html') {
+        const a = DATA.anim.find(x => x.id === t.dataset.id);
+        if (a) {
+          const cls = 'anim-' + a.id;
+          const tag = a.preview === 'text' ? `<span class="${cls}">نصك هنا</span>`
+            : a.preview === 'pill' ? `<button class="${cls}">اضغط هنا</button>`
+            : `<div class="${cls}" style="width:120px;height:120px;border-radius:16px;background:#6366f1"></div>`;
+          copy(tag, 'HTML');
+        }
+        return;
+      }
+      if (act === 'copy-text') { copy(t.dataset.text, ''); return; }
+      if (act === 'copy-prompt') {
+        const p = DATA.prompts.find(x => x.title === t.dataset.id);
+        if (p) copy(p.body, 'البرومبت');
+        return;
+      }
+      if (act === 'copy-theme') {
+        const th = DATA.themes.find(x => x.en === t.dataset.id);
+        if (th) {
+          const css = `:root{\n  --bg:${th.bg[0]};\n  --bg-alt:${th.bg[1]};\n  --surface:${th.surface};\n  --text:${th.text};\n  --muted:${th.muted};\n  --accent:${th.accent};\n  --accent-2:${th.accent2};\n  --radius:${th.radius}px;\n  --font:${th.font},system-ui,sans-serif;\n}`;
+          copy(css, 'الثيم');
+        }
+        return;
+      }
+      if (act === 'expand') {
+        const p = $('[data-body]', t.closest('.prompt'));
+        p.classList.toggle('clamp');
+        t.textContent = p.classList.contains('clamp') ? 'اقرأ الكل' : 'اقفل';
+        return;
+      }
+      if (act === 'more') {
+        const type = t.dataset.type;
+        state.shown[type] += CHUNK;
+        render();
+        return;
+      }
+    });
+  }
+
+  function replay(stage) {
+    const sample = $('.sample', stage);
+    const cls = 'anim-' + stage.dataset.anim;
+    const item = DATA.anim.find(a => a.id === stage.dataset.anim);
+    if (!item) return;
+    if (LOOP_CATS.includes(item.cat)) { sample.classList.remove(cls); void sample.offsetWidth; sample.classList.add(cls); return; }
+    sample.classList.remove(cls);
+    void sample.offsetWidth;
+    sample.classList.add(cls);
+  }
+
+  /* ───────── boot ───────── */
+  async function boot() {
+    initTheme();
+    renderNav();
+    try {
+      state.favs = JSON.parse(localStorage.getItem('lib_favs') || '{}');
+    } catch (e) { state.favs = {}; }
+    paintFavCount();
+
+    const files = [['anim', 'animations.json'], ['pal', 'palettes.json'],
+      ['themes', 'themes.json'], ['prompts', 'prompts.json'], ['skills', 'skills.json']];
+    const res = await Promise.all(files.map(([k, url]) => fetch(url).then(r => r.json()).catch(() => [])));
+    files.forEach(([k], i) => { DATA[k] = res[i] || []; });
+
+    injectAnimCss();
+    state.route = parseHash();
+    render();
+    paintNav();
+    wire();
+  }
+
+  boot();
+})();
