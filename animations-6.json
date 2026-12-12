@@ -16,22 +16,6 @@
   "featured": true
  },
  {
-  "id": "split-reveal",
-  "ar": "كشف نصفين",
-  "en": "Split Reveal",
-  "cat": "ظهور",
-  "preview": "card",
-  "dur": 1000,
-  "ease": "cubic-bezier(.22,.61,.36,1)",
-  "css": "@keyframes kf_split_reveal{from{clip-path:inset(0 50% 0 50%)}to{clip-path:inset(0 0 0 0)}}\n.anim-split-reveal{animation:kf_split_reveal 1000ms cubic-bezier(.22,.61,.36,1) both}",
-  "desc": "الكارت بيتفتح من النص للجوانب.",
-  "tags": [
-   "ظهور",
-   "كشف"
-  ],
-  "featured": true
- },
- {
   "id": "wipe-diagonal",
   "ar": "مسح مائل",
   "en": "Diagonal Wipe",
@@ -140,22 +124,6 @@
   "tags": [
    "صور",
    "سينمائي"
-  ],
-  "featured": true
- },
- {
-  "id": "img-split-slide",
-  "ar": "نصفين بيتزحلقوا",
-  "en": "Split Slide",
-  "cat": "صور ومعارض",
-  "preview": "image",
-  "dur": 1000,
-  "ease": "cubic-bezier(.22,.61,.36,1)",
-  "css": "@keyframes kf_img_split_slide{from{clip-path:inset(0 50% 0 50%)}to{clip-path:inset(0 0 0 0)}}\n.anim-img-split-slide{animation:kf_img_split_slide 1000ms cubic-bezier(.22,.61,.36,1) both}",
-  "desc": "الصورة بتتفتح من النص زي ستارة سريعة.",
-  "tags": [
-   "صور",
-   "كشف"
   ],
   "featured": true
  },
