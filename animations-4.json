@@ -575,22 +575,6 @@
   "featured": true
  },
  {
-  "id": "underline-draw",
-  "ar": "خط بيرسم",
-  "en": "Underline Draw",
-  "cat": "رسم",
-  "preview": "text",
-  "dur": 700,
-  "ease": "cubic-bezier(.22,.61,.36,1)",
-  "css": "@keyframes kf_underline_draw{from{background-size:0% 2px}to{background-size:100% 2px}}\n.anim-underline-draw{animation:kf_underline_draw 700ms cubic-bezier(.22,.61,.36,1) both;background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 100%;}",
-  "desc": "خط بيرسم تحت العنصر.",
-  "tags": [
-   "رسم",
-   "تأكيد"
-  ],
-  "featured": true
- },
- {
   "id": "arrow-flow",
   "ar": "سهم بيتدفق",
   "en": "Arrow Flow",
