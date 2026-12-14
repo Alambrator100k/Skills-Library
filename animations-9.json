@@ -1,0 +1,322 @@
+[
+ {
+  "id": "matrix3d-flip",
+  "ar": "مصفوفة 3D",
+  "en": "matrix3d Flip",
+  "cat": "ثلاثي الأبعاد",
+  "preview": "card",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_matrix3d{from{transform:matrix3d(1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1)}to{transform:matrix3d(-1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1)}}\n.anim-matrix3d-flip{animation:kf_matrix3d 2400ms ease-in-out infinite alternate}",
+  "desc": "القلب مكتوب بـmatrix3d مباشرة — تحكّم كامل في المصفوفة بدل rotateY.",
+  "tags": [
+   "matrix3d",
+   "3D",
+   "قلب"
+  ]
+ },
+ {
+  "id": "mirror-flip",
+  "ar": "مرآة",
+  "en": "Mirror Flip",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 2600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_mirror{0%,100%{transform:scaleX(1)}50%{transform:scaleX(-1)}}\n.anim-mirror-flip{animation:kf_mirror 2600ms ease-in-out infinite}",
+  "desc": "الصورة بتنعكس أفقيًا زي مرآة — scaleX سالب، مش rotateY.",
+  "tags": [
+   "مرآة",
+   "انعكاس",
+   "صورة"
+  ]
+ },
+ {
+  "id": "transform-origin-swing",
+  "ar": "محور الدوران بيتحرك",
+  "en": "Origin Swing",
+  "cat": "حركة مستمرة",
+  "preview": "box",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_origin_swing{0%,100%{transform:rotate(-16deg);transform-origin:0% 100%}50%{transform:rotate(16deg);transform-origin:100% 100%}}\n.anim-transform-origin-swing{animation:kf_origin_swing 2400ms ease-in-out infinite}",
+  "desc": "المربع بيتأرجح ومحور الدوران نفسه بيتنقل من ركن لركن — إحساس بندول.",
+  "tags": [
+   "محور",
+   "تأرجح",
+   "transform-origin"
+  ]
+ },
+ {
+  "id": "outline-offset-pulse",
+  "ar": "هالة بعيدة",
+  "en": "Outline Offset Pulse",
+  "cat": "واجهة",
+  "preview": "pill",
+  "dur": 2000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_outline_offset{0%,100%{outline:2px solid #6366f1;outline-offset:2px}50%{outline:2px solid rgba(99,102,241,.4);outline-offset:10px}}\n.sample.anim-outline-offset-pulse{outline:2px solid #6366f1;animation:kf_outline_offset 2000ms ease-in-out infinite}",
+  "desc": "حد خارجي بيسيب مسافة عن الزر ويرجع — تركيز واضح من غير ما الحجم يتغيّر.",
+  "tags": [
+   "outline",
+   "تركيز",
+   "زر"
+  ]
+ },
+ {
+  "id": "underline-offset",
+  "ar": "خط تحته مسافة",
+  "en": "Underline Offset",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 2200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_underline_offset{0%,100%{text-underline-offset:2px}50%{text-underline-offset:12px}}\n.sample.anim-underline-offset{text-decoration:underline;text-decoration-color:#6366f1;text-decoration-thickness:3px;animation:kf_underline_offset 2200ms ease-in-out infinite}",
+  "desc": "الخط اللي تحت النص بيعِد وينزل ويقرّب — من غير ما النص يتحرك.",
+  "tags": [
+   "خط",
+   "نص",
+   "underline"
+  ]
+ },
+ {
+  "id": "decoration-thickness",
+  "ar": "تخن الخط",
+  "en": "Decoration Thickness",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 2000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_dec_thick{0%,100%{text-decoration-thickness:1px}50%{text-decoration-thickness:7px}}\n.sample.anim-decoration-thickness{text-decoration:underline;text-decoration-color:#22d3ee;animation:kf_dec_thick 2000ms ease-in-out infinite}",
+  "desc": "سُمك الخط اللي تحت النص بيتغيّر لوحده — تحريك في التفاصيل مش في الحركة.",
+  "tags": [
+   "سُمك",
+   "نص",
+   "زخرفة"
+  ]
+ },
+ {
+  "id": "word-spacing-grow",
+  "ar": "تباعد الكلمات",
+  "en": "Word Spacing",
+  "cat": "تايبوجرافي حركي",
+  "preview": "text",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_word_spacing{0%,100%{word-spacing:0px}50%{word-spacing:22px}}\n.sample.anim-word-spacing-grow{white-space:nowrap;animation:kf_word_spacing 2400ms ease-in-out infinite}",
+  "desc": "الكلمات بتبعد عن بعض وترجع — يبان مع سطر فيه أكتر من كلمة.",
+  "tags": [
+   "تباعد",
+   "كلمات",
+   "نص"
+  ]
+ },
+ {
+  "id": "gap-expand",
+  "ar": "فجوة بتتوسع",
+  "en": "Gap Expand",
+  "cat": "كارت",
+  "preview": "gallery",
+  "dur": 2200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_gap_expand{0%,100%{gap:6px}50%{gap:22px}}\n.sample.anim-gap-expand{display:flex;animation:kf_gap_expand 2200ms ease-in-out infinite}",
+  "desc": "المسافة بين الكروت بتتوسع وتضيق — الـgap نفسه هو اللي بيتحرك.",
+  "tags": [
+   "gap",
+   "فجوة",
+   "كروت"
+  ]
+ },
+ {
+  "id": "grid-columns-shift",
+  "ar": "أعمدة بتتبدّل",
+  "en": "Grid Columns",
+  "cat": "كارت",
+  "preview": "gallery",
+  "dur": 2600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_grid_cols{0%,100%{grid-template-columns:52px 52px 52px}50%{grid-template-columns:96px 34px 60px}}\n.sample.anim-grid-columns-shift{display:grid;gap:8px;animation:kf_grid_cols 2600ms ease-in-out infinite}",
+  "desc": "نسب الأعمدة بتتغيّر فالكروت بتتوسع وتضيق في مكانها.",
+  "tags": [
+   "grid",
+   "أعمدة",
+   "تخطيط"
+  ]
+ },
+ {
+  "id": "flex-basis-drag",
+  "ar": "سحب مرن",
+  "en": "Flex Basis",
+  "cat": "كارت",
+  "preview": "gallery",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_flex_basis{0%,100%{flex-basis:44px}50%{flex-basis:96px}}\n.anim-flex-basis-drag i{flex-grow:0;flex-shrink:0;animation:kf_flex_basis 2400ms ease-in-out infinite;animation-delay:calc(var(--i) * 120ms)}",
+  "desc": "كل كارت بياخد مساحة أكبر ويرجع، وبفارق وقت بسيط بينهم.",
+  "tags": [
+   "flex",
+   "مساحة",
+   "كروت"
+  ]
+ },
+ {
+  "id": "line-height-breathe",
+  "ar": "سطور بتتوسع",
+  "en": "Line Height",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 2600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_line_height{0%,100%{line-height:1}50%{line-height:2.2}}\n.sample.anim-line-height-breathe{line-height:1;max-width:180px;white-space:normal;animation:kf_line_height 2600ms ease-in-out infinite}",
+  "desc": "المسافة بين السطور بتزيد وتقل — بيتشاف على أكتر من سطر.",
+  "tags": [
+   "سطور",
+   "line-height",
+   "نص"
+  ]
+ },
+ {
+  "id": "drop-shadow-text",
+  "ar": "ظل ناعم للنص",
+  "en": "Drop Shadow Text",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 2200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_drop_shadow{0%,100%{filter:drop-shadow(0 2px 0 rgba(99,102,241,.35))}50%{filter:drop-shadow(0 12px 10px rgba(99,102,241,.85))}}\n.anim-drop-shadow-text{animation:kf_drop_shadow 2200ms ease-in-out infinite}",
+  "desc": "ظل حقيقي بيتكوّن من شكل الحروف نفسها بـdrop-shadow، مش text-shadow.",
+  "tags": [
+   "ظل",
+   "drop-shadow",
+   "نص"
+  ]
+ },
+ {
+  "id": "clip-path-morph",
+  "ar": "تحوّل مسار",
+  "en": "Clip Path Morph",
+  "cat": "مورفينج",
+  "preview": "box",
+  "dur": 2600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_clip_path_morph{0%,100%{clip-path:path(\"M 10 0 L 64 0 L 64 64 L 10 64 Z\")}50%{clip-path:path(\"M 32 0 L 64 32 L 32 64 L 0 32 Z\")}}\n.anim-clip-path-morph{animation:kf_clip_path_morph 2600ms ease-in-out infinite}",
+  "desc": "المربع بيتحوّل لمعيّن عن طريق مسار clip-path بنفس عدد النقط.",
+  "tags": [
+   "clip-path",
+   "مسار",
+   "مورف"
+  ]
+ },
+ {
+  "id": "text-conic-fill",
+  "ar": "تدرّج مخروطي على النص",
+  "en": "Conic Text Fill",
+  "cat": "تايبوجرافي حركي",
+  "preview": "text",
+  "dur": 3000,
+  "ease": "linear",
+  "css": "@keyframes kf_conic_text{to{background-position:100% 100%}}\n.sample.anim-text-conic-fill{color:transparent;-webkit-background-clip:text;background-clip:text;background-image:conic-gradient(from 0deg,#6366f1,#22d3ee,#f472b6,#6366f1);background-size:200% 200%;animation:kf_conic_text 3000ms linear infinite alternate}",
+  "desc": "لون الحروف بيتلف من مخروط ألوان ماشي جوه النص نفسه.",
+  "tags": [
+   "تدرّج",
+   "نص",
+   "مخروطي"
+  ]
+ },
+ {
+  "id": "zoom-punch",
+  "ar": "تكبير CSS",
+  "en": "Zoom Punch",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 1800,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_zoom_punch{0%,100%{zoom:1}50%{zoom:1.18}}\n.anim-zoom-punch{animation:kf_zoom_punch 1800ms ease-in-out infinite}",
+  "desc": "تكبير بخاصية zoom نفسها — بيغيّر الحجم والتخطيط، مش transform.",
+  "tags": [
+   "zoom",
+   "تكبير",
+   "صورة"
+  ]
+ },
+ {
+  "id": "object-position-pan",
+  "ar": "تحريك الإطار",
+  "en": "Object Position",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 2600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_obj_pos{0%,100%{object-position:0% 50%}50%{object-position:100% 50%}}\n.sample.anim-object-position-pan{object-fit:cover;width:150px;height:100px;background-image:linear-gradient(135deg,#6366f1,#22d3ee 55%,#f472b6);animation:kf_obj_pos 2600ms ease-in-out infinite}",
+  "desc": "الصورة بتتحرك جوه إطارها من غير ما الإطار نفسه يتغيّر.",
+  "tags": [
+   "صورة",
+   "إطار",
+   "object-position"
+  ]
+ },
+ {
+  "id": "translate-prop",
+  "ar": "إزاحة مستقلة",
+  "en": "Translate Property",
+  "cat": "حركة مستمرة",
+  "preview": "box",
+  "dur": 2000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_translate_prop{0%,100%{translate:-30px 0}50%{translate:30px -14px}}\n.anim-translate-prop{animation:kf_translate_prop 2000ms ease-in-out infinite}",
+  "desc": "إزاحة بخاصية translate لوحدها، من غير transform — وبتشتغل مع أي transform تاني.",
+  "tags": [
+   "translate",
+   "إزاحة",
+   "حركة"
+  ]
+ },
+ {
+  "id": "rotate-prop",
+  "ar": "دوران مستقل",
+  "en": "Rotate Property",
+  "cat": "حركة مستمرة",
+  "preview": "box",
+  "dur": 2400,
+  "ease": "linear",
+  "css": "@keyframes kf_rotate_prop{from{rotate:0deg}to{rotate:360deg}}\n.anim-rotate-prop{animation:kf_rotate_prop 2400ms linear infinite}",
+  "desc": "الدوران بخاصية rotate المستقلة، فممكن تتحط مع translate وscale في نفس الوقت.",
+  "tags": [
+   "rotate",
+   "دوران",
+   "حركة"
+  ]
+ },
+ {
+  "id": "scale-prop",
+  "ar": "تكبير مستقل",
+  "en": "Scale Property",
+  "cat": "واجهة",
+  "preview": "pill",
+  "dur": 1600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_scale_prop{0%,100%{scale:1}50%{scale:1.12}}\n.anim-scale-prop{animation:kf_scale_prop 1600ms ease-in-out infinite}",
+  "desc": "تكبير بخاصية scale لوحدها — أنضف من transform:scale لما تحب تدمج حركات.",
+  "tags": [
+   "scale",
+   "تكبير",
+   "زر"
+  ]
+ },
+ {
+  "id": "saturate-pulse",
+  "ar": "تشبّع اللون",
+  "en": "Saturate Pulse",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 2600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_saturate{0%,100%{filter:saturate(.25)}50%{filter:saturate(2.2)}}\n.anim-saturate-pulse{animation:kf_saturate 2600ms ease-in-out infinite}",
+  "desc": "الصورة بتبدأ باهتة وتولّع تشبّع وترجع — من غير ما hue يتغيّر.",
+  "tags": [
+   "تشبّع",
+   "لون",
+   "صورة"
+  ]
+ }
+]
