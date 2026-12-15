@@ -1,0 +1,322 @@
+[
+ {
+  "id": "bg-blend-layers",
+  "ar": "دمج طبقات الخلفية",
+  "en": "Background Blend",
+  "cat": "خلفيات",
+  "preview": "image",
+  "dur": 2600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_bg_blend{0%,100%{background-blend-mode:multiply}50%{background-blend-mode:screen}}\n.sample.anim-bg-blend-layers{background-image:linear-gradient(120deg,#6366f1,#22d3ee),linear-gradient(300deg,#f472b6,#f59e0b);animation:kf_bg_blend 2600ms ease-in-out infinite}",
+  "desc": "تدرّجين فوق بعض، وطريقة دمجهم بتتغيّر من multiply لـscreen — اللون بيتحوّل من غير ما الطبقات تتحرك.",
+  "tags": [
+   "blend",
+   "خلفية",
+   "تدرّج"
+  ]
+ },
+ {
+  "id": "mix-blend-multiply",
+  "ar": "ضرب الألوان",
+  "en": "Mix Blend Multiply",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_mix_multiply{0%,100%{mix-blend-mode:multiply}50%{mix-blend-mode:screen}}\n.anim-mix-blend-multiply{animation:kf_mix_multiply 2400ms ease-in-out infinite}",
+  "desc": "الصورة بتندمج مع اللي تحتها بطريقتين مختلفتين — نفس العنصر، إحساسين.",
+  "tags": [
+   "blend",
+   "صورة",
+   "دمج"
+  ]
+ },
+ {
+  "id": "mask-composite-exclude",
+  "ar": "طرح القناع",
+  "en": "Mask Composite",
+  "cat": "مورفينج",
+  "preview": "box",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_mask_exclude{0%,100%{mask-composite:exclude;mask-size:120% 120%}50%{mask-composite:intersect;mask-size:60% 60%}}\n.anim-mask-composite-exclude{-webkit-mask-image:radial-gradient(circle at 30% 30%,#000 40%,transparent 41%),radial-gradient(circle at 70% 70%,#000 40%,transparent 41%);mask-image:radial-gradient(circle at 30% 30%,#000 40%,transparent 41%),radial-gradient(circle at 70% 70%,#000 40%,transparent 41%);animation:kf_mask_exclude 2400ms ease-in-out infinite}",
+  "desc": "قناعين فوق بعض: مرة بيتشالوا من بعض ومرة بيتقاطعوا — الشكل اللي بيظهر بيتغيّر تمامًا.",
+  "tags": [
+   "mask",
+   "قناع",
+   "مورف"
+  ]
+ },
+ {
+  "id": "column-gap-flow",
+  "ar": "فجوة الأعمدة",
+  "en": "Column Gap",
+  "cat": "تايبوجرافي حركي",
+  "preview": "text",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_col_gap{0%,100%{column-gap:4px}50%{column-gap:26px}}\n.sample.anim-column-gap-flow{columns:2;column-gap:4px;max-width:200px;white-space:normal;animation:kf_col_gap 2400ms ease-in-out infinite}",
+  "desc": "النص مقسوم عمودين، والمسافة بينهم بتتوسع وتضيق.",
+  "tags": [
+   "أعمدة",
+   "نص",
+   "تخطيط"
+  ]
+ },
+ {
+  "id": "mask-position-slide",
+  "ar": "قناع بيتزحلق",
+  "en": "Mask Position",
+  "cat": "مورفينج",
+  "preview": "image",
+  "dur": 2600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_mask_pos{0%,100%{mask-position:0% 50%}50%{mask-position:100% 50%}}\n.anim-mask-position-slide{-webkit-mask-image:linear-gradient(90deg,#000 40%,transparent 70%);mask-image:linear-gradient(90deg,#000 40%,transparent 70%);mask-size:200% 100%;animation:kf_mask_pos 2600ms ease-in-out infinite}",
+  "desc": "التلاشي بيمشي على الصورة — موضع القناع هو اللي بيتحرك مش الصورة.",
+  "tags": [
+   "mask",
+   "تدرّج",
+   "صورة"
+  ]
+ },
+ {
+  "id": "mask-size-pulse",
+  "ar": "حجم القناع",
+  "en": "Mask Size",
+  "cat": "مورفينج",
+  "preview": "image",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_mask_size{0%,100%{mask-size:30% 30%}50%{mask-size:140% 140%}}\n.anim-mask-size-pulse{-webkit-mask-image:radial-gradient(circle,#000 60%,transparent 61%);mask-image:radial-gradient(circle,#000 60%,transparent 61%);mask-repeat:no-repeat;mask-position:center;animation:kf_mask_size 2400ms ease-in-out infinite}",
+  "desc": "دايرة الكشف بتكبر وتصغر حوالين النص — zoom من غير transform.",
+  "tags": [
+   "mask",
+   "دايرة",
+   "كشف"
+  ]
+ },
+ {
+  "id": "inset-frame",
+  "ar": "إطار بيتقفل",
+  "en": "Inset Frame",
+  "cat": "واجهة",
+  "preview": "box",
+  "dur": 2200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_inset_frame{0%,100%{inset:6px 6px 6px 6px;opacity:.9}50%{inset:26px 26px 26px 26px;opacity:1}}\n.sample.anim-inset-frame{position:relative;animation:kf_inset_frame 2200ms ease-in-out infinite}",
+  "desc": "المربع بيصغر جوه مكانه عن طريق inset — مش scale، فالحواف بتفضل مستقيمة.",
+  "tags": [
+   "inset",
+   "إطار",
+   "واجهة"
+  ]
+ },
+ {
+  "id": "margin-push",
+  "ar": "هامش بيدفع",
+  "en": "Margin Push",
+  "cat": "واجهة",
+  "preview": "pill",
+  "dur": 2000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_margin_push{0%,100%{margin-inline-start:0}50%{margin-inline-start:40px}}\n.anim-margin-push{animation:kf_margin_push 2000ms ease-in-out infinite}",
+  "desc": "الزر بيتزحلق بهامشه — تحريك بيأثر على مكانه في السطر فعلًا.",
+  "tags": [
+   "هامش",
+   "إزاحة",
+   "زر"
+  ]
+ },
+ {
+  "id": "border-width-grow",
+  "ar": "حد بيخن",
+  "en": "Border Width",
+  "cat": "واجهة",
+  "preview": "card",
+  "dur": 2200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_border_w{0%,100%{border-width:1px}50%{border-width:8px}}\n.sample.anim-border-width-grow{border-style:solid;border-color:#6366f1;animation:kf_border_w 2200ms ease-in-out infinite}",
+  "desc": "الحد نفسه بيخن ويقل، والمحتوى جواه بيتزق شوية — إحساس مادي.",
+  "tags": [
+   "حد",
+   "سُمك",
+   "كارت"
+  ]
+ },
+ {
+  "id": "text-indent-slide",
+  "ar": "إزاحة أول سطر",
+  "en": "Text Indent",
+  "cat": "تايبوجرافي حركي",
+  "preview": "text",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_text_indent{0%,100%{text-indent:0}50%{text-indent:26px}}\n.sample.anim-text-indent-slide{max-width:190px;white-space:normal;animation:kf_text_indent 2400ms ease-in-out infinite}",
+  "desc": "أول سطر بس هو اللي بيتزحلق — إحساس فقرة مطبوعة.",
+  "tags": [
+   "إزاحة",
+   "نص",
+   "فقرة"
+  ]
+ },
+ {
+  "id": "decoration-color",
+  "ar": "لون الخط اللي تحت",
+  "en": "Decoration Color",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 2000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_dec_color{0%,100%{text-decoration-color:#6366f1}50%{text-decoration-color:#22d3ee}}\n.sample.anim-decoration-color{text-decoration:underline;text-decoration-thickness:4px;animation:kf_dec_color 2000ms ease-in-out infinite}",
+  "desc": "الخط اللي تحت النص بيغيّر لونه لوحده — النص ثابت والزخرفة بتنبض.",
+  "tags": [
+   "لون",
+   "زخرفة",
+   "نص"
+  ]
+ },
+ {
+  "id": "bg-color-fade",
+  "ar": "لون الخلفية",
+  "en": "Background Color",
+  "cat": "واجهة",
+  "preview": "pill",
+  "dur": 2200,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_bg_color{0%,100%{background-color:#6366f1}50%{background-color:#f472b6}}\n.sample.anim-bg-color-fade{animation:kf_bg_color 2200ms ease-in-out infinite}",
+  "desc": "لون الزر بيتنقل بين درجتين بهدوء — أبسط تحريك لوني وأكتره استخدامًا.",
+  "tags": [
+   "لون",
+   "خلفية",
+   "زر"
+  ]
+ },
+ {
+  "id": "text-color-cycle",
+  "ar": "لون النص",
+  "en": "Text Color",
+  "cat": "نص",
+  "preview": "text",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_text_color{0%,100%{color:#6366f1}50%{color:#22d3ee}}\n.anim-text-color-cycle{animation:kf_text_color 2400ms ease-in-out infinite}",
+  "desc": "لون الحروف نفسه بيتغيّر، من غير تدرّج ولا خلفية.",
+  "tags": [
+   "لون",
+   "نص",
+   "حروف"
+  ]
+ },
+ {
+  "id": "transform-trio",
+  "ar": "تلاتة مع بعض",
+  "en": "Transform Trio",
+  "cat": "حركة مستمرة",
+  "preview": "box",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_trio{0%{translate:0 0;rotate:0deg;scale:1}50%{translate:26px -10px;rotate:45deg;scale:1.15}100%{translate:0 0;rotate:360deg;scale:1}}\n.anim-transform-trio{animation:kf_trio 2400ms ease-in-out infinite}",
+  "desc": "إزاحة ودوران وتكبير في نفس الوقت، كل واحد بخاصيته المستقلة.",
+  "tags": [
+   "translate",
+   "rotate",
+   "scale"
+  ]
+ },
+ {
+  "id": "outline-color-pulse",
+  "ar": "لون الهالة",
+  "en": "Outline Color",
+  "cat": "واجهة",
+  "preview": "pill",
+  "dur": 1800,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_outline_color{0%,100%{outline-color:#6366f1}50%{outline-color:#f59e0b}}\n.sample.anim-outline-color-pulse{outline:3px solid #6366f1;outline-offset:3px;animation:kf_outline_color 1800ms ease-in-out infinite}",
+  "desc": "الهالة حوالين الزر بتغيّر لونها — تنبيه من غير ما الحجم يتغيّر.",
+  "tags": [
+   "outline",
+   "لون",
+   "تنبيه"
+  ]
+ },
+ {
+  "id": "sepia-fade",
+  "ar": "سيبيا",
+  "en": "Sepia Fade",
+  "cat": "صور ومعارض",
+  "preview": "image",
+  "dur": 2600,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_sepia{0%,100%{filter:sepia(0) saturate(1)}50%{filter:sepia(.9) saturate(.7)}}\n.anim-sepia-fade{animation:kf_sepia 2600ms ease-in-out infinite}",
+  "desc": "الصورة بتروح لصورة قديمة وترجع — sepia مع تقليل التشبّع.",
+  "tags": [
+   "sepia",
+   "صورة",
+   "فلتر"
+  ]
+ },
+ {
+  "id": "backdrop-saturate",
+  "ar": "تشبّع الزجاج",
+  "en": "Backdrop Saturate",
+  "cat": "CSS حديث",
+  "preview": "card",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_backdrop_sat{0%,100%{backdrop-filter:saturate(1)}50%{backdrop-filter:saturate(2.4)}}\n.anim-backdrop-saturate{animation:kf_backdrop_sat 2400ms ease-in-out infinite}",
+  "desc": "اللي ورا الكارت بيتشبّع ويبهت — تأثير زجاج من غير blur.",
+  "tags": [
+   "backdrop",
+   "تشبّع",
+   "زجاج"
+  ]
+ },
+ {
+  "id": "radius-corners",
+  "ar": "زوايا مختلفة",
+  "en": "Corner Morph",
+  "cat": "مورفينج",
+  "preview": "box",
+  "dur": 2400,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_radius_corners{0%,100%{border-radius:50% 8px 50% 8px}50%{border-radius:8px 50% 8px 50%}}\n.anim-radius-corners{animation:kf_radius_corners 2400ms ease-in-out infinite}",
+  "desc": "الزوايا بتتبادل بين دايرة وزاوية قائمة — شكل بيتحوّل من غير clip-path.",
+  "tags": [
+   "زوايا",
+   "border-radius",
+   "مورف"
+  ]
+ },
+ {
+  "id": "shadow-spread",
+  "ar": "ظل بيمتد",
+  "en": "Shadow Spread",
+  "cat": "واجهة",
+  "preview": "card",
+  "dur": 2000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_shadow_spread{0%,100%{box-shadow:0 0 0 0 rgba(99,102,241,.5)}50%{box-shadow:0 0 0 14px rgba(99,102,241,0)}}\n.anim-shadow-spread{animation:kf_shadow_spread 2000ms ease-in-out infinite}",
+  "desc": "ظل بيتوسع ويختفي زي موجة — إشارة «اضغط هنا» اللي بتتكرر.",
+  "tags": [
+   "ظل",
+   "موجة",
+   "تنبيه"
+  ]
+ },
+ {
+  "id": "scale-axis",
+  "ar": "تكبير محور واحد",
+  "en": "Axis Scale",
+  "cat": "حركة مستمرة",
+  "preview": "box",
+  "dur": 2000,
+  "ease": "ease-in-out",
+  "css": "@keyframes kf_scale_axis{0%,100%{transform:scale(1,.4)}50%{transform:scale(1,1.6)}}\n.anim-scale-axis{animation:kf_scale_axis 2000ms ease-in-out infinite}",
+  "desc": "المربع بيتطوّل ويقصر على محور واحد — إحساس صوت، مش تكبير عادي.",
+  "tags": [
+   "scale",
+   "محور",
+   "حركة"
+  ]
+ }
+]
