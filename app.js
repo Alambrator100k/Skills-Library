@@ -715,7 +715,7 @@
     paintFavCount();
 
     // أي ملفات محتوى إضافية بتتقرأ تلقائيًا: animations-2.json، animations-3.json ...
-    const ANIM_FILES = ['animations.json', 'animations-2.json', 'animations-3.json', 'animations-4.json', 'animations-5.json', 'animations-6.json', 'animations-7.json', 'animations-8.json', 'animations-9.json'];
+    const ANIM_FILES = ['animations.json', 'animations-2.json', 'animations-3.json', 'animations-4.json', 'animations-5.json', 'animations-6.json', 'animations-7.json', 'animations-8.json', 'animations-9.json', 'animations-10.json'];
     const load = (url) => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
     const [animParts, pal, themes, prompts, skills] = await Promise.all([
       Promise.all(ANIM_FILES.map(load)), load('palettes.json'), load('themes.json'),
