@@ -9,8 +9,8 @@
 #
 # الحمايات:
 #   - الـjob ما بيشتغلش غير لو الـissue من صاحب المستودع (OWNER).
-#   - صلاحيات الـjob: contents: write (لـgit push) وissues: read (لقريعة الـissues وبس).
-#     مفيش أي صلاحية تانية، ومفيش أي صلاحية كتابة على الـissues.
+#   - صلاحيات الـjob: contents: write (لـgit push) وissues: write (لقريعة أجزاء النشر وقفلها بعد النجاح).
+#     مفيش أي صلاحية تانية، ومفيش أي صلاحية كتابة على محتوى الـrepo غير المسارات المسموحة.
 #   - المسار لازم يطابق قائمة مسموحة حرفيًا لهذا المستودع.
 #   - مرفوض أي مسار فيه ".." أو بيبدأ بـ"/" أو تحت ".github/".
 #   - التوكن ما بيتكتبش جوه أي ملف؛ المحتوى المكتوب هو جسم الـissue وبس.
@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      issues: read
+      issues: write
     steps:
       - uses: actions/checkout@v4
       - name: Validate and write the allowlisted file
@@ -171,3 +171,59 @@ jobs:
           fi
           git commit -m "publish: $TARGET_PATH"
           git push
+
+      - name: Close the publish issues this run finished
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          TARGET_PATH: ${{ env.TARGET_PATH }}
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, re, subprocess
+
+          TITLE = os.environ.get("ISSUE_TITLE", "")
+          TARGET = os.environ.get("TARGET_PATH", "")
+          RX = re.compile(r"^LIBFILE:([A-Za-z0-9_-]{4,40}):(.+):(\d{1,3})/(\d{1,3})$")
+          NOW = datetime.datetime.now(datetime.timezone.utc)
+
+          def open_issues():
+              out = subprocess.run(
+                  ["gh", "issue", "list", "--state", "open", "--limit", "300",
+                   "--json", "number,title,createdAt"],
+                  check=True, capture_output=True, text=True)
+              return json.loads(out.stdout or "[]")
+
+          def age_min(ts):
+              try:
+                  t = datetime.datetime.fromisoformat(ts.replace("Z", "+00:00"))
+              except Exception:
+                  return 0.0
+              return (NOW - t).total_seconds() / 60.0
+
+          def close(nums):
+              for n in nums:
+                  subprocess.run(["gh", "issue", "close", str(n), "--reason", "completed"],
+                                 check=False, capture_output=True, text=True)
+                  print("closed #%d" % n)
+
+          if TARGET:
+              m = RX.match(TITLE)
+              batch, path = (m.group(1), m.group(2)) if m else ("", "")
+              todo = []
+              for it in open_issues():
+                  mm = RX.match(it.get("title") or "")
+                  if not mm:
+                      continue
+                  same_batch = mm.group(1) == batch
+                  old_same_file = mm.group(2) == path and age_min(it.get("createdAt") or "") > 15
+                  if same_batch or old_same_file:
+                      todo.append(it["number"])
+              close(sorted(set(todo)))
+          elif TITLE.strip() == "LIBCLOSE:all":
+              todo = [it["number"] for it in open_issues()
+                      if (it.get("title") or "").startswith("LIBFILE:")
+                      and age_min(it.get("createdAt") or "") > 5]
+              close(sorted(set(todo)))
+              me = [it["number"] for it in open_issues() if (it.get("title") or "").strip() == "LIBCLOSE:all"]
+              close(sorted(set(me)))
+          PY
