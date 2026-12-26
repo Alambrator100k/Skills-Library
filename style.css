@@ -290,6 +290,18 @@ p{margin:0}
 .grad-foot .tag{font-family:var(--mono)}
 .sh-preview{min-height:118px;display:grid;place-items:center;background:var(--bg-2,var(--bg));padding:18px}
 .sh-box{width:86px;height:56px;border-radius:12px;background:var(--surface);border:1px solid var(--line);display:block}
+
+/* ── icons ── */
+.icon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.icon-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
+.icon-preview{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.icon-preview svg{width:26px;height:26px}
+.icon-body{display:flex;flex-direction:column;gap:2px}
+.icon-body b{font-size:13.5px}
+.icon-body small{font-size:11px;color:var(--muted);font-family:var(--mono)}
+.icon-body p{font-size:11.5px;line-height:1.55;color:var(--muted);margin:4px 0 0}
+.icon-foot{display:flex;align-items:center;gap:6px;justify-content:center;margin-top:auto}
+@media (max-width:520px){.icon-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.grad-grid{grid-template-columns:1fr}}
 
 /* ── prompts ── */
