@@ -402,6 +402,8 @@ p{margin:0}
   font-size:28px;font-weight:700;color:var(--text);
 }
 .sample.letters span{display:inline-block}
+.sample.svg{width:96px;height:96px;border-radius:0;background:none;box-shadow:none}
+.sample.svg circle,.sample.svg path,.sample.svg line{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round}
 
 /* تمييز العنصر الجديد بعد «عرض المزيد» */
 .just-added{box-shadow:0 0 0 2px var(--accent), 0 12px 26px -18px var(--accent);transition:box-shadow .3s}
