@@ -36,7 +36,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ISSUE_TITLE: ${{ github.event.issue.title }}
-          ALLOWLIST_JSON: '["README.md", "ROADMAP.md", "animations-10.json", "animations-11.json", "animations-12.json", "animations-13.json", "animations-14.json", "animations-15.json", "animations-16.json", "animations-17.json", "animations-18.json", "animations-19.json", "animations-2.json", "animations-20.json", "animations-3.json", "animations-4.json", "animations-5.json", "animations-6.json", "animations-7.json", "animations-8.json", "animations-9.json", "animations.json", "app.js", "index.html", "palettes.json", "prompts.json", "skills.json", "style.css", "themes.json"]'
+          ALLOWLIST_JSON: '["README.md", "ROADMAP.md", "animations-10.json", "animations-11.json", "animations-12.json", "animations-13.json", "animations-14.json", "animations-15.json", "animations-16.json", "animations-17.json", "animations-18.json", "animations-19.json", "animations-2.json", "animations-20.json", "animations-3.json", "animations-4.json", "animations-5.json", "animations-6.json", "animations-7.json", "animations-8.json", "animations-9.json", "animations.json", "app.js", "gradients.json", "index.html", "palettes.json", "prompts.json", "skills.json", "style.css", "themes.json"]'
         run: |
           python3 - <<'PY'
           import base64, json, os, re, subprocess, sys
@@ -227,3 +227,4 @@ jobs:
               me = [it["number"] for it in open_issues() if (it.get("title") or "").strip() == "LIBCLOSE:all"]
               close(sorted(set(me)))
           PY
+
