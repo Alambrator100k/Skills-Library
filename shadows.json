@@ -1,0 +1,254 @@
+[
+ {
+  "id": "soft-xs",
+  "ar": "خفيف جدًا",
+  "en": "Soft XS",
+  "cat": "ناعم",
+  "value": "0 1px 2px rgba(15,23,42,.08)",
+  "css": ".shadow-soft-xs{box-shadow:0 1px 2px rgba(15,23,42,.08)}",
+  "desc": "أخف ظل ممكن — للعناصر الصغيرة والبادجات."
+ },
+ {
+  "id": "soft-sm",
+  "ar": "خفيف",
+  "en": "Soft SM",
+  "cat": "ناعم",
+  "value": "0 2px 6px rgba(15,23,42,.10)",
+  "css": ".shadow-soft-sm{box-shadow:0 2px 6px rgba(15,23,42,.10)}",
+  "desc": "ظل صغير للكروت اللي جنب بعضها."
+ },
+ {
+  "id": "soft-md",
+  "ar": "متوسط",
+  "en": "Soft MD",
+  "cat": "ناعم",
+  "value": "0 6px 18px -6px rgba(15,23,42,.18)",
+  "css": ".shadow-soft-md{box-shadow:0 6px 18px -6px rgba(15,23,42,.18)}",
+  "desc": "الظل الافتراضي للكارت — خفيف وواضح."
+ },
+ {
+  "id": "soft-lg",
+  "ar": "كبير",
+  "en": "Soft LG",
+  "cat": "ناعم",
+  "value": "0 16px 38px -18px rgba(15,23,42,.28)",
+  "css": ".shadow-soft-lg{box-shadow:0 16px 38px -18px rgba(15,23,42,.28)}",
+  "desc": "ظل كبير للأقسام اللي عايزة تطفو فوق الخلفية."
+ },
+ {
+  "id": "soft-xl",
+  "ar": "كبير جدًا",
+  "en": "Soft XL",
+  "cat": "ناعم",
+  "value": "0 32px 64px -32px rgba(15,23,42,.35)",
+  "css": ".shadow-soft-xl{box-shadow:0 32px 64px -32px rgba(15,23,42,.35)}",
+  "desc": "ظل ضخم للهيرو والمودالات."
+ },
+ {
+  "id": "hard-2",
+  "ar": "حاد ٢",
+  "en": "Hard 2",
+  "cat": "حاد",
+  "value": "4px 4px 0 rgba(15,23,42,1)",
+  "css": ".shadow-hard-2{box-shadow:4px 4px 0 rgba(15,23,42,1)}",
+  "desc": "ظل صلب من غير تمويه — ستايل نيو-بروتاليزم."
+ },
+ {
+  "id": "hard-4",
+  "ar": "حاد ٤",
+  "en": "Hard 4",
+  "cat": "حاد",
+  "value": "8px 8px 0 rgba(15,23,42,1)",
+  "css": ".shadow-hard-4{box-shadow:8px 8px 0 rgba(15,23,42,1)}",
+  "desc": "نسخة أجرأ من الظل الصلب للعناوين والأزرار."
+ },
+ {
+  "id": "hard-accent",
+  "ar": "حاد بلون",
+  "en": "Hard Accent",
+  "cat": "حاد",
+  "value": "6px 6px 0 var(--accent)",
+  "css": ".shadow-hard-accent{box-shadow:6px 6px 0 var(--accent)}",
+  "desc": "ظل صلب بلون الموقع — يربط العنصر بالهوية."
+ },
+ {
+  "id": "layer-3",
+  "ar": "ثلاث طبقات",
+  "en": "Layer 3",
+  "cat": "طبقات",
+  "value": "0 1px 2px rgba(15,23,42,.06), 0 4px 10px -4px rgba(15,23,42,.12), 0 12px 24px -12px rgba(15,23,42,.16)",
+  "css": ".shadow-layer-3{box-shadow:0 1px 2px rgba(15,23,42,.06), 0 4px 10px -4px rgba(15,23,42,.12), 0 12px 24px -12px rgba(15,23,42,.16)}",
+  "desc": "تلات ظلال مركّبة بتدّي عمق طبيعي زي ظل الشمس."
+ },
+ {
+  "id": "layer-card",
+  "ar": "كارت مركّب",
+  "en": "Card Layer",
+  "cat": "طبقات",
+  "value": "0 1px 1px rgba(15,23,42,.05), 0 8px 24px -12px rgba(15,23,42,.20)",
+  "css": ".shadow-layer-card{box-shadow:0 1px 1px rgba(15,23,42,.05), 0 8px 24px -12px rgba(15,23,42,.20)}",
+  "desc": "ظل كارت جاهز: خط رفيع تحت + تمويه واسع."
+ },
+ {
+  "id": "layer-float",
+  "ar": "عائم",
+  "en": "Floating",
+  "cat": "طبقات",
+  "value": "0 2px 4px rgba(15,23,42,.06), 0 18px 40px -20px rgba(15,23,42,.30)",
+  "css": ".shadow-layer-float{box-shadow:0 2px 4px rgba(15,23,42,.06), 0 18px 40px -20px rgba(15,23,42,.30)}",
+  "desc": "كارت عائم فوق المحتوى — مناسب للعناصر المميزة."
+ },
+ {
+  "id": "glow-indigo",
+  "ar": "توهج نيلي",
+  "en": "Indigo Glow",
+  "cat": "توهج",
+  "value": "0 0 0 1px rgba(99,102,241,.25), 0 10px 30px -10px rgba(99,102,241,.55)",
+  "css": ".shadow-glow-indigo{box-shadow:0 0 0 1px rgba(99,102,241,.25), 0 10px 30px -10px rgba(99,102,241,.55)}",
+  "desc": "توهج نيلي حوالين العنصر — للزر الأساسي."
+ },
+ {
+  "id": "glow-cyan",
+  "ar": "توهج سماوي",
+  "en": "Cyan Glow",
+  "cat": "توهج",
+  "value": "0 0 24px -4px rgba(34,211,238,.65)",
+  "css": ".shadow-glow-cyan{box-shadow:0 0 24px -4px rgba(34,211,238,.65)}",
+  "desc": "هالة سماوية ناعمة، خفيفة على العين."
+ },
+ {
+  "id": "glow-pink",
+  "ar": "توهج وردي",
+  "en": "Pink Glow",
+  "cat": "توهج",
+  "value": "0 0 28px -6px rgba(244,114,182,.7)",
+  "css": ".shadow-glow-pink{box-shadow:0 0 28px -6px rgba(244,114,182,.7)}",
+  "desc": "توهج وردي للعناصر الترفيهية."
+ },
+ {
+  "id": "glow-green",
+  "ar": "توهج أخضر",
+  "en": "Green Glow",
+  "cat": "توهج",
+  "value": "0 0 26px -6px rgba(52,211,153,.65)",
+  "css": ".shadow-glow-green{box-shadow:0 0 26px -6px rgba(52,211,153,.65)}",
+  "desc": "توهج أخضر لحالات النجاح والتأكيد."
+ },
+ {
+  "id": "glow-amber",
+  "ar": "توهج كهرماني",
+  "en": "Amber Glow",
+  "cat": "توهج",
+  "value": "0 0 26px -6px rgba(251,191,36,.7)",
+  "css": ".shadow-glow-amber{box-shadow:0 0 26px -6px rgba(251,191,36,.7)}",
+  "desc": "توهج كهرماني للتنبيهات الهادية."
+ },
+ {
+  "id": "glow-red",
+  "ar": "توهج أحمر",
+  "en": "Red Glow",
+  "cat": "توهج",
+  "value": "0 0 24px -6px rgba(248,113,113,.7)",
+  "css": ".shadow-glow-red{box-shadow:0 0 24px -6px rgba(248,113,113,.7)}",
+  "desc": "توهج أحمر للأخطاء والحذف."
+ },
+ {
+  "id": "inset-sm",
+  "ar": "داخلي خفيف",
+  "en": "Inset SM",
+  "cat": "داخلي",
+  "value": "inset 0 1px 2px rgba(15,23,42,.12)",
+  "css": ".shadow-inset-sm{box-shadow:inset 0 1px 2px rgba(15,23,42,.12)}",
+  "desc": "ظل داخلي للفورم — بيحسّس الحقل إنه غاطس."
+ },
+ {
+  "id": "inset-md",
+  "ar": "داخلي متوسط",
+  "en": "Inset MD",
+  "cat": "داخلي",
+  "value": "inset 0 2px 6px rgba(15,23,42,.18)",
+  "css": ".shadow-inset-md{box-shadow:inset 0 2px 6px rgba(15,23,42,.18)}",
+  "desc": "ظل داخلي أعمق للخانات المختارة."
+ },
+ {
+  "id": "inset-press",
+  "ar": "مضغوط",
+  "en": "Pressed",
+  "cat": "داخلي",
+  "value": "inset 0 3px 8px rgba(15,23,42,.25)",
+  "css": ".shadow-inset-press{box-shadow:inset 0 3px 8px rgba(15,23,42,.25)}",
+  "desc": "إحساس إن الزرار مضغوط لتحت."
+ },
+ {
+  "id": "ring-focus",
+  "ar": "حلقة تركيز",
+  "en": "Focus Ring",
+  "cat": "حلقة",
+  "value": "0 0 0 3px rgba(99,102,241,.35)",
+  "css": ".shadow-ring-focus{box-shadow:0 0 0 3px rgba(99,102,241,.35)}",
+  "desc": "حلقة تركيز واضحة للوصولية — تبان على أي خلفية."
+ },
+ {
+  "id": "ring-double",
+  "ar": "حلقة مزدوجة",
+  "en": "Double Ring",
+  "cat": "حلقة",
+  "value": "0 0 0 2px #fff, 0 0 0 5px rgba(99,102,241,.45)",
+  "css": ".shadow-ring-double{box-shadow:0 0 0 2px #fff, 0 0 0 5px rgba(99,102,241,.45)}",
+  "desc": "حلقتين ورا بعض — فاصل أبيض وحلقة ملونة."
+ },
+ {
+  "id": "edge-top",
+  "ar": "خط علوي",
+  "en": "Top Edge",
+  "cat": "حواف",
+  "value": "inset 0 1px 0 rgba(255,255,255,.35)",
+  "css": ".shadow-edge-top{box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}",
+  "desc": "خط فاتح على الحرف العلوي — بيدي لمسة زجاجية."
+ },
+ {
+  "id": "edge-bottom",
+  "ar": "خط سفلي",
+  "en": "Bottom Edge",
+  "cat": "حواف",
+  "value": "inset 0 -1px 0 rgba(15,23,42,.12)",
+  "css": ".shadow-edge-bottom{box-shadow:inset 0 -1px 0 rgba(15,23,42,.12)}",
+  "desc": "خط غامق تحت — يفصل الهيدر عن المحتوى."
+ },
+ {
+  "id": "neumorph",
+  "ar": "نيومورفيك",
+  "en": "Neumorphic",
+  "cat": "طبقات",
+  "value": "6px 6px 12px rgba(15,23,42,.15), -6px -6px 12px rgba(255,255,255,.7)",
+  "css": ".shadow-neumorph{box-shadow:6px 6px 12px rgba(15,23,42,.15), -6px -6px 12px rgba(255,255,255,.7)}",
+  "desc": "ظلين متعاكسين — ستايل نيومورفيك على خلفية فاتحة."
+ },
+ {
+  "id": "tooltip",
+  "ar": "تلميح",
+  "en": "Tooltip",
+  "cat": "ناعم",
+  "value": "0 8px 20px -8px rgba(15,23,42,.45)",
+  "css": ".shadow-tooltip{box-shadow:0 8px 20px -8px rgba(15,23,42,.45)}",
+  "desc": "ظل صغير قوي للتلميحات والقوائم المنسدلة."
+ },
+ {
+  "id": "modal",
+  "ar": "مودال",
+  "en": "Modal",
+  "cat": "ناعم",
+  "value": "0 40px 80px -40px rgba(15,23,42,.55)",
+  "css": ".shadow-modal{box-shadow:0 40px 80px -40px rgba(15,23,42,.55)}",
+  "desc": "ظل ضخم للمودال — بيعزل النافذة عن الصفحة."
+ },
+ {
+  "id": "sidebar",
+  "ar": "سايدبار",
+  "en": "Sidebar",
+  "cat": "حواف",
+  "value": "1px 0 0 rgba(15,23,42,.08), 8px 0 24px -18px rgba(15,23,42,.25)",
+  "css": ".shadow-sidebar{box-shadow:1px 0 0 rgba(15,23,42,.08), 8px 0 24px -18px rgba(15,23,42,.25)}",
+  "desc": "خط + ظل خفيف على حرف السايدبار."
+ }
+]
