@@ -301,6 +301,8 @@
         </div></article>`).join('')}</div>`;
   }
 
+  const GRAD_KIND_AR = { linear: 'خطي', radial: 'دائري', conic: 'مخروطي', mesh: 'شبكي' };
+
   function viewGrads() {
     const kinds = ['الكل'].concat([...new Set(DATA.grads.map(g => g.kind))]);
     const f = state.filters.grads;
@@ -309,7 +311,7 @@
         <div><h2>التدرجات</h2><p>${DATA.grads.length} تدرّج CSS جاهز: خطي، دائري، مخروطي، وشبكي. كل واحد معاينته شغالة جنب كوده.</p></div>
         <a class="btn sm" href="#/themes">شوف الثيمات الكاملة</a>
       </div>
-      <div class="chips">${kinds.map(k => `<button class="chip ${f.kind === k ? 'on' : ''}" data-filter="grads:kind:${esc(k)}">${esc(k)}</button>`).join('')}</div>
+      <div class="chips">${kinds.map(k => `<button class="chip ${f.kind === k ? 'on' : ''}" data-filter="grads:kind:${esc(k)}">${esc(GRAD_KIND_AR[k] || k)}</button>`).join('')}</div>
       <div class="grad-grid">${list.map(g => `<article class="grad-card">
         <div class="grad-preview grad-${esc(g.id)}"><span>${esc(g.ar)}</span></div>
         <div class="grad-body">
@@ -317,7 +319,7 @@
           <p>${esc(g.desc)}</p>
           <div class="grad-foot">
             <span class="tag">${esc(g.cat)}</span>
-            <span class="tag">${esc(g.kind)}</span>
+            <span class="tag">${esc(GRAD_KIND_AR[g.kind] || g.kind)}</span>
             <span style="margin-inline-start:auto;display:flex;gap:4px">
               ${starBtn('grad', g.id)}
               <button class="btn sm ghost" data-act="copy-grad" data-id="${esc(g.id)}"><svg class="ico"><use href="#i-copy"/></svg>CSS</button>
