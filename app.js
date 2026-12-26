@@ -318,7 +318,7 @@
     const f = state.filters.sections;
     const list = f.cat === 'الكل' ? DATA.sections : DATA.sections.filter(g => g.cat === f.cat);
     return `<div class="section-head">
-        <div><h2>أقسام جاهزة</h2><p>${DATA.sections.length} قسم صفحة كامل: هيرو، ميزات، أسعار، آراء، أسئلة، معرض، فريق، فورم، فوتر. المعاينة هي نفس الـHTML والـCSS اللي بيتنسخوا.</p></div>
+        <div><h2>أقسام جاهزة</h2><p>${DATA.sections.length} قسم صفحة كامل: هيرو، ميزات، أسعار، جداول، لوحات تحكم، كروت إحصائية، آراء، أسئلة، معرض، فورم، فوتر. المعاينة هي نفس الـHTML والـCSS اللي بيتنسخوا.</p></div>
         <a class="btn sm" href="#/icons">شوف الأيقونات</a>
       </div>
       <div class="chips">${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="sections:cat:${esc(c)}">${esc(c)}</button>`).join('')}</div>
