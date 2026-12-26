@@ -8,7 +8,7 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const CHUNK = 24;
 
-  const DATA = { anim: [], pal: [], themes: [], prompts: [], skills: [], grads: [], shadows: [] };
+  const DATA = { anim: [], pal: [], themes: [], prompts: [], skills: [], grads: [], shadows: [], icons: [] };
   const state = {
     route: 'home',
     query: '',
@@ -18,10 +18,11 @@
       themes: { mood: 'الكل' },
       grads: { kind: 'الكل' },
       shadows: { cat: 'الكل' },
+      icons: { cat: 'الكل' },
       prompts: { cat: 'الكل' },
       skills: { cat: 'الكل', featured: true }
     },
-    shown: { anim: CHUNK, prompts: CHUNK, skills: CHUNK, pal: 999, themes: 999, grads: 999, shadows: 999 },
+    shown: { anim: CHUNK, prompts: CHUNK, skills: CHUNK, pal: 999, themes: 999, grads: 999, shadows: 999, icons: 999 },
     favs: {}
   };
 
@@ -32,6 +33,7 @@
     { id: 'themes', ar: 'الثيمات', icon: 'i-theme', key: 'themes' },
     { id: 'grads', ar: 'التدرجات', icon: 'i-palette', key: 'grads' },
     { id: 'shadows', ar: 'الظلال', icon: 'i-theme', key: 'shadows' },
+    { id: 'icons', ar: 'الأيقونات', icon: 'i-star', key: 'icons' },
     { id: 'prompts', ar: 'البرومبتات', icon: 'i-prompt', key: 'prompts' },
     { id: 'skills', ar: 'المهارات', icon: 'i-skill', key: 'skills' },
     { id: 'sources', ar: 'المصادر', icon: 'i-link' },
@@ -224,7 +226,7 @@
   }
 
   function viewHome() {
-    const total = DATA.anim.length + DATA.pal.length + DATA.themes.length + DATA.grads.length + DATA.shadows.length + DATA.prompts.length + DATA.skills.length;
+    const total = DATA.anim.length + DATA.pal.length + DATA.themes.length + DATA.grads.length + DATA.shadows.length + DATA.icons.length + DATA.prompts.length + DATA.skills.length;
     const latestAnim = DATA.anim.slice(0, 3);
     return `<section class="hero">
       <span class="eyebrow">مكتبة واحدة بدل ما تدوّر في عشرة مواقع</span>
@@ -240,6 +242,7 @@
         <div class="stat"><b>${DATA.themes.length}</b><span>ثيم كامل</span></div>
         <div class="stat"><b>${DATA.grads.length}</b><span>تدرّج جاهز</span></div>
         <div class="stat"><b>${DATA.shadows.length}</b><span>ظل جاهز</span></div>
+        <div class="stat"><b>${DATA.icons.length}</b><span>أيقونة SVG</span></div>
         <div class="stat"><b>${DATA.prompts.length}</b><span>برومبت جاهز</span></div>
         <div class="stat"><b>${DATA.skills.length}</b><span>مهارة متحققة</span></div>
       </div>
@@ -255,6 +258,7 @@
         <a class="qcard" href="#/themes"><svg class="ico"><use href="#i-theme"/></svg><b>الثيمات</b><span>${DATA.themes.length} ثيم كامل بخلفية وسطح ونص ولون إجراء، ومعاينة حية لكل واحد.</span></a>
         <a class="qcard" href="#/grads"><svg class="ico"><use href="#i-palette"/></svg><b>التدرجات</b><span>${DATA.grads.length} تدرّج CSS جاهز: خطي ودائري ومخروطي وشبكي، بمعاينة حية وكود للنسخ.</span></a>
         <a class="qcard" href="#/shadows"><svg class="ico"><use href="#i-theme"/></svg><b>الظلال</b><span>${DATA.shadows.length} ظل box-shadow جاهز: ناعم، حاد، طبقات، توهج وداخلي — بمعاينة حية.</span></a>
+        <a class="qcard" href="#/icons"><svg class="ico"><use href="#i-star"/></svg><b>الأيقونات</b><span>${DATA.icons.length} أيقونة SVG بخط واحد، بتاخد لون النص، وكودها جاهز للنسخ.</span></a>
         <a class="qcard" href="#/prompts"><svg class="ico"><use href="#i-prompt"/></svg><b>البرومبتات</b><span>${DATA.prompts.length} برومبت مقسّمين على ١٠ مجالات: تصميم، كود، فيديو، أمان، وغيرهم.</span></a>
         <a class="qcard" href="#/skills"><svg class="ico"><use href="#i-skill"/></svg><b>المهارات</b><span>${DATA.skills.length} مهارة من جيت هاب، فيهم ${DATA.skills.filter(s => s.featured).length} مميزة، وأمر تثبيت جاهز لكل واحدة.</span></a>
         <a class="qcard" href="#/roadmap"><svg class="ico"><use href="#i-map"/></svg><b>خريطة التطوير</b><span>الخطة مكتوبة قدامك: إيه اللي خلص، وإيه اللي جاي، وإمتى.</span></a>
@@ -303,6 +307,28 @@
             <span style="margin-inline-start:auto">${starBtn('pal', p.en)}</span>
           </div>
         </div></article>`).join('')}</div>`;
+  }
+
+  function viewIcons() {
+    const cats = ['الكل'].concat([...new Set(DATA.icons.map(g => g.cat))]);
+    const f = state.filters.icons;
+    const list = f.cat === 'الكل' ? DATA.icons : DATA.icons.filter(g => g.cat === f.cat);
+    return `<div class="section-head">
+        <div><h2>الأيقونات</h2><p>${DATA.icons.length} أيقونة SVG بخط واحد (stroke)، بتاخد لون النص اللي حواليها، وكودها جاهز للنسخ. من غير أي مكتبة.</p></div>
+        <a class="btn sm" href="#/shadows">شوف الظلال</a>
+      </div>
+      <div class="chips">${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="icons:cat:${esc(c)}">${esc(c)}</button>`).join('')}</div>
+      <div class="icon-grid">${list.map(g => `<article class="icon-card">
+        <div class="icon-preview">${g.svg}</div>
+        <div class="icon-body">
+          <b>${esc(g.ar)}</b><small>${esc(g.en)}</small>
+          <p>${esc(g.desc)}</p>
+        </div>
+        <div class="icon-foot">
+          ${starBtn('icon', g.id)}
+          <button class="btn sm ghost" data-act="copy-icon" data-id="${esc(g.id)}"><svg class="ico"><use href="#i-copy"/></svg>SVG</button>
+        </div>
+      </article>`).join('')}</div>`;
   }
 
   function viewShadows() {
@@ -493,7 +519,7 @@
     const keys = Object.keys(state.favs).filter(k => k !== '__filter');
     if (!keys.length) return `<div class="section-head"><div><h2>المفضلة</h2><p>لسه فاضي. دوس النجمة على أي عنصر وهيظهر هنا.</p></div></div>
       <div class="empty">اضغط النجمة جنب أي أنيميشن أو لون أو ثيم أو برومبت أو مهارة، وهتلاقيها كلها في الصفحة دي.</div>`;
-    const byType = { anim: [], pal: [], theme: [], grad: [], shadow: [], prompt: [], skill: [] };
+    const byType = { anim: [], pal: [], theme: [], grad: [], shadow: [], icon: [], prompt: [], skill: [] };
     keys.forEach(k => {
       const i = k.indexOf(':');
       const type = k.slice(0, i), id = k.slice(i + 1);
@@ -502,6 +528,7 @@
       if (type === 'theme') { const a = DATA.themes.find(x => x.en === id); if (a) byType.theme.push(a); }
       if (type === 'grad') { const a = DATA.grads.find(x => x.id === id); if (a) byType.grad.push(a); }
       if (type === 'shadow') { const a = DATA.shadows.find(x => x.id === id); if (a) byType.shadow.push(a); }
+      if (type === 'icon') { const a = DATA.icons.find(x => x.id === id); if (a) byType.icon.push(a); }
       if (type === 'prompt') { const a = DATA.prompts.find(x => x.title === id); if (a) byType.prompt.push(a); }
       if (type === 'skill') { const a = DATA.skills.find(x => x.url === id); if (a) byType.skill.push(a); }
     });
@@ -516,6 +543,7 @@
       sec('ثيمات', 'themes', byType.theme, t => `<article class="theme"><div class="theme-preview" style="background:${esc(t.bg[0])};color:${esc(t.text)}"><div class="tp-title">${esc(t.ar)}</div><div class="tp-sub" style="color:${esc(t.muted)}">${esc(t.mood)}</div><div class="tp-btn" style="background:${esc(t.accent)};color:#fff">إجراء</div></div><div class="theme-body"><b>${esc(t.ar)}</b></div></article>`) +
       sec('تدرجات', 'grads', byType.grad, g => `<article class="grad-card"><div class="grad-preview grad-${esc(g.id)}"></div><div class="grad-body"><b>${esc(g.ar)}</b><p>${esc(g.desc)}</p></div></article>`) +
       sec('ظلال', 'shadows', byType.shadow, g => `<article class="grad-card"><div class="sh-preview"><span class="sh-box shadow-${esc(g.id)}"></span></div><div class="grad-body"><b>${esc(g.ar)}</b><p>${esc(g.desc)}</p></div></article>`) +
+      sec('أيقونات', 'icons', byType.icon, g => `<article class="icon-card"><div class="icon-preview">${g.svg}</div><div class="icon-body"><b>${esc(g.ar)}</b><small>${esc(g.en)}</small></div></article>`) +
       sec('برومبتات', 'prompts', byType.prompt, p => `<article class="prompt"><div class="prompt-top"><b>${esc(p.title)}</b><span class="cat">${esc(p.cat)}</span></div><p class="clamp">${esc(p.body)}</p><div class="prompt-foot"><button class="btn sm primary" data-act="copy-prompt" data-id="${esc(p.title)}">انسخ</button></div></article>`) +
       sec('مهارات', 'skills', byType.skill, s => `<article class="skill"><div class="skill-top"><span class="skill-name">${esc(s.repoPath || s.repo)}</span><span class="cat">${esc(s.cat)}</span></div><p>${esc(s.desc || '')}</p><div class="skill-foot"><code class="install">${esc(s.install)}</code><a class="btn sm primary" href="${esc(s.url)}" target="_blank" rel="noopener">افتح</a></div></article>`);
   }
@@ -570,6 +598,7 @@
       ['themes', 'ثيمات', DATA.themes.filter(hit)],
       ['grads', 'تدرجات', DATA.grads.filter(hit)],
       ['shadows', 'ظلال', DATA.shadows.filter(hit)],
+      ['icons', 'أيقونات', DATA.icons.filter(hit)],
       ['prompts', 'برومبتات', DATA.prompts.filter(hit)],
       ['skills', 'مهارات', DATA.skills.filter(hit)]
     ];
@@ -594,6 +623,7 @@
     else if (r === 'themes') html = viewThemes();
     else if (r === 'grads') html = viewGrads();
     else if (r === 'shadows') html = viewShadows();
+    else if (r === 'icons') html = viewIcons();
     else if (r === 'prompts') html = viewPrompts();
     else if (r === 'skills') html = viewSkills();
     else if (r === 'sources') html = viewSources();
@@ -721,6 +751,11 @@
         if (p) copy(p.body, 'البرومبت');
         return;
       }
+      if (act === 'copy-icon') {
+        const g = DATA.icons.find(x => x.id === t.dataset.id);
+        if (g) copy(g.svg, 'الأيقونة');
+        return;
+      }
       if (act === 'copy-shadow') {
         const g = DATA.shadows.find(x => x.id === t.dataset.id);
         if (g) copy(g.css, 'الظل');
@@ -797,13 +832,13 @@
     // أي ملفات محتوى إضافية بتتقرأ تلقائيًا: animations-2.json، animations-3.json ...
     const ANIM_FILES = ['animations.json', 'animations-2.json', 'animations-3.json', 'animations-4.json', 'animations-5.json', 'animations-6.json', 'animations-7.json', 'animations-8.json', 'animations-9.json', 'animations-10.json', 'animations-11.json'];
     const load = (url) => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
-    const [animParts, pal, themes, prompts, skills, grads, shadows] = await Promise.all([
+    const [animParts, pal, themes, prompts, skills, grads, shadows, icons] = await Promise.all([
       Promise.all(ANIM_FILES.map(load)), load('palettes.json'), load('themes.json'),
-      load('prompts.json'), load('skills.json'), load('gradients.json'), load('shadows.json')
+      load('prompts.json'), load('skills.json'), load('gradients.json'), load('shadows.json'), load('icons.json')
     ]);
     DATA.anim = animParts.flat();
     DATA.pal = pal || []; DATA.themes = themes || []; DATA.prompts = prompts || []; DATA.skills = skills || [];
-    DATA.grads = grads || []; DATA.shadows = shadows || [];
+    DATA.grads = grads || []; DATA.shadows = shadows || []; DATA.icons = icons || [];
 
     injectAnimCss();
     state.route = parseHash();
