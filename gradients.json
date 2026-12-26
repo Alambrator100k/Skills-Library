@@ -1,0 +1,496 @@
+[
+ {
+  "id": "dawn-glow",
+  "ar": "وهج الفجر",
+  "en": "Dawn Glow",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#FF9A8B",
+   "#FF6A88",
+   "#FF99AC"
+  ],
+  "css": ".grad-dawn-glow{background:linear-gradient(135deg, #FF9A8B, #FF6A88, #FF99AC)}",
+  "desc": "تدرّج وردي دافئ بيبدأ فاتح وينتهي مشبع — مناسب لهيدر أو كارت ترحيب."
+ },
+ {
+  "id": "ocean-depth",
+  "ar": "عمق المحيط",
+  "en": "Ocean Depth",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#0F2027",
+   "#203A43",
+   "#2C5364"
+  ],
+  "css": ".grad-ocean-depth{background:linear-gradient(180deg, #0F2027, #203A43, #2C5364)}",
+  "desc": "تلات طبقات من الأزرق الغامق بتدّي إحساس عمق — خلفية سكشن كاملة."
+ },
+ {
+  "id": "violet-pulse",
+  "ar": "نبض بنفسجي",
+  "en": "Violet Pulse",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#7F00FF",
+   "#E100FF"
+  ],
+  "css": ".grad-violet-pulse{background:linear-gradient(120deg, #7F00FF, #E100FF)}",
+  "desc": "بنفسجي مشبع للـCTA أو البادجات — لافت من غير ما يبقى فاقع."
+ },
+ {
+  "id": "sunset-ember",
+  "ar": "جمر الغروب",
+  "en": "Sunset Ember",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#F83600",
+   "#F9D423"
+  ],
+  "css": ".grad-sunset-ember{background:linear-gradient(90deg, #F83600, #F9D423)}",
+  "desc": "برتقالي لذهبي، تدرّج كلاسيكي للعروض والخصومات."
+ },
+ {
+  "id": "mint-water",
+  "ar": "نعناع مبلول",
+  "en": "Mint Water",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#43E97B",
+   "#38F9D7"
+  ],
+  "css": ".grad-mint-water{background:linear-gradient(120deg, #43E97B, #38F9D7)}",
+  "desc": "أخضر لتركواز فاتح، خفيف ومناسب لحالات النجاح."
+ },
+ {
+  "id": "deep-space",
+  "ar": "فضا غامق",
+  "en": "Deep Space",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#000428",
+   "#004E92"
+  ],
+  "css": ".grad-deep-space{background:linear-gradient(135deg, #000428, #004E92)}",
+  "desc": "كحلي غامق جدًا — خلفية هيرو داكنة بتخلي النص الأبيض يبان."
+ },
+ {
+  "id": "peach-cream",
+  "ar": "خوخ وكريم",
+  "en": "Peach Cream",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#FFE5D9",
+   "#FFD7BA",
+   "#FEC89A"
+  ],
+  "css": ".grad-peach-cream{background:linear-gradient(160deg, #FFE5D9, #FFD7BA, #FEC89A)}",
+  "desc": "درجات باستيل ناعمة لخلفيات فاتحة هادية."
+ },
+ {
+  "id": "steel-line",
+  "ar": "خط فولاذي",
+  "en": "Steel Line",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#B8C6DB",
+   "#F5F7FA"
+  ],
+  "css": ".grad-steel-line{background:linear-gradient(90deg, #B8C6DB, #F5F7FA)}",
+  "desc": "رمادي معدني لفاتح، مناسب لفواصل وأقسام محايدة."
+ },
+ {
+  "id": "berry-juice",
+  "ar": "عصير توت",
+  "en": "Berry Juice",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#C33764",
+   "#1D2671"
+  ],
+  "css": ".grad-berry-juice{background:linear-gradient(135deg, #C33764, #1D2671)}",
+  "desc": "توت غامق لكحلي — كونتراست عالي للنص الأبيض."
+ },
+ {
+  "id": "lemon-fizz",
+  "ar": "ليمون فوار",
+  "en": "Lemon Fizz",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#F6D365",
+   "#FDA085"
+  ],
+  "css": ".grad-lemon-fizz{background:linear-gradient(120deg, #F6D365, #FDA085)}",
+  "desc": "أصفر لبرتقالي فاتح، طاقة عالية من غير إزعاج."
+ },
+ {
+  "id": "royal-velvet",
+  "ar": "مخمل ملكي",
+  "en": "Royal Velvet",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#41295A",
+   "#2F0743"
+  ],
+  "css": ".grad-royal-velvet{background:linear-gradient(180deg, #41295A, #2F0743)}",
+  "desc": "بنفسجي ملكي غامق لسكشنات فخمة."
+ },
+ {
+  "id": "ice-shine",
+  "ar": "لمعة تلج",
+  "en": "Ice Shine",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#E0EAFC",
+   "#CFDEF3"
+  ],
+  "css": ".grad-ice-shine{background:linear-gradient(135deg, #E0EAFC, #CFDEF3)}",
+  "desc": "أزرق ثلجي باهت — خلفية فورم أو كارت فاتح."
+ },
+ {
+  "id": "forest-mist",
+  "ar": "ضباب الغابة",
+  "en": "Forest Mist",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#134E5E",
+   "#71B280"
+  ],
+  "css": ".grad-forest-mist{background:linear-gradient(120deg, #134E5E, #71B280)}",
+  "desc": "أخضر غابة لدرجة أفتح، طبيعي وهادي."
+ },
+ {
+  "id": "cotton-candy",
+  "ar": "شعر بنات",
+  "en": "Cotton Candy",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#FFB6C1",
+   "#87CEEB"
+  ],
+  "css": ".grad-cotton-candy{background:linear-gradient(90deg, #FFB6C1, #87CEEB)}",
+  "desc": "وردي لسماوي، تدرّج مرح للأقسام الشبابية."
+ },
+ {
+  "id": "ember-night",
+  "ar": "ليل وجمر",
+  "en": "Ember Night",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#232526",
+   "#414345"
+  ],
+  "css": ".grad-ember-night{background:linear-gradient(180deg, #232526, #414345)}",
+  "desc": "رمادي فحمي متدرج لخلفيات داكنة محايدة."
+ },
+ {
+  "id": "gold-press",
+  "ar": "ذهب مضغوط",
+  "en": "Gold Press",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#BF953F",
+   "#FCF6BA",
+   "#B38728"
+  ],
+  "css": ".grad-gold-press{background:linear-gradient(135deg, #BF953F, #FCF6BA, #B38728)}",
+  "desc": "تدرّج ذهبي معدني للعناصر المميزة والبادجات."
+ },
+ {
+  "id": "cyber-wave",
+  "ar": "موجة سايبر",
+  "en": "Cyber Wave",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#00C9FF",
+   "#92FE9D"
+  ],
+  "css": ".grad-cyber-wave{background:linear-gradient(120deg, #00C9FF, #92FE9D)}",
+  "desc": "سماوي لأخضر نيون — مناسب للتقني والجيمنج."
+ },
+ {
+  "id": "dusk-rose",
+  "ar": "وردة المغرب",
+  "en": "Dusk Rose",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#EE9CA7",
+   "#FFDDE1"
+  ],
+  "css": ".grad-dusk-rose{background:linear-gradient(160deg, #EE9CA7, #FFDDE1)}",
+  "desc": "وردي باهت جدًا لخلفية ناعمة تحت نص غامق."
+ },
+ {
+  "id": "arctic-blue",
+  "ar": "أزرق قطبي",
+  "en": "Arctic Blue",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#2193B0",
+   "#6DD5ED"
+  ],
+  "css": ".grad-arctic-blue{background:linear-gradient(135deg, #2193B0, #6DD5ED)}",
+  "desc": "أزرق ماء صافي — هيدر أو كارت إحصائية."
+ },
+ {
+  "id": "plum-night",
+  "ar": "ليل برقوقي",
+  "en": "Plum Night",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#2C0A2F",
+   "#5B1A63"
+  ],
+  "css": ".grad-plum-night{background:linear-gradient(150deg, #2C0A2F, #5B1A63)}",
+  "desc": "برقوقي غامق جدًا لخلفيات السكشنات الفخمة."
+ },
+ {
+  "id": "citrus-burst",
+  "ar": "انفجار حمضيات",
+  "en": "Citrus Burst",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#F7971E",
+   "#FFD200"
+  ],
+  "css": ".grad-citrus-burst{background:linear-gradient(90deg, #F7971E, #FFD200)}",
+  "desc": "برتقالي لذهبي قوي — زر أساسي أو شريط تنبيه."
+ },
+ {
+  "id": "sea-glass",
+  "ar": "زجاج البحر",
+  "en": "Sea Glass",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#A8EDEA",
+   "#FED6E3"
+  ],
+  "css": ".grad-sea-glass{background:linear-gradient(120deg, #A8EDEA, #FED6E3)}",
+  "desc": "تركواز باهت لوردي فاتح، إحساس زجاجي."
+ },
+ {
+  "id": "graphite",
+  "ar": "جرافيت",
+  "en": "Graphite",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#3A3A3A",
+   "#1C1C1C"
+  ],
+  "css": ".grad-graphite{background:linear-gradient(180deg, #3A3A3A, #1C1C1C)}",
+  "desc": "رمادي غامق لبعضه، مناسب لخلفيات الأكواد."
+ },
+ {
+  "id": "lilac-sky",
+  "ar": "سما بنفسجية",
+  "en": "Lilac Sky",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#C471F5",
+   "#FA71CD"
+  ],
+  "css": ".grad-lilac-sky{background:linear-gradient(135deg, #C471F5, #FA71CD)}",
+  "desc": "بنفسجي لوردي مشبع — مناسب للبروفايل والهيدر."
+ },
+ {
+  "id": "sand-dune",
+  "ar": "كثيب رملي",
+  "en": "Sand Dune",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#EACDA3",
+   "#D6AE7B"
+  ],
+  "css": ".grad-sand-dune{background:linear-gradient(160deg, #EACDA3, #D6AE7B)}",
+  "desc": "رملي دافئ للتصميمات الترابية."
+ },
+ {
+  "id": "night-blue",
+  "ar": "أزرق الليل",
+  "en": "Night Blue",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#0B1220",
+   "#1E3A5F"
+  ],
+  "css": ".grad-night-blue{background:linear-gradient(200deg, #0B1220, #1E3A5F)}",
+  "desc": "كحلي غامق بتدرّج خفيف — خلفية الموقع نفسها."
+ },
+ {
+  "id": "coral-reef",
+  "ar": "شعاب مرجانية",
+  "en": "Coral Reef",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#FF7E5F",
+   "#FEB47B"
+  ],
+  "css": ".grad-coral-reef{background:linear-gradient(120deg, #FF7E5F, #FEB47B)}",
+  "desc": "مرجاني لبرتقالي، دافئ وحيوي."
+ },
+ {
+  "id": "mint-paper",
+  "ar": "ورق نعناعي",
+  "en": "Mint Paper",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#F0FFF4",
+   "#D9F7E3"
+  ],
+  "css": ".grad-mint-paper{background:linear-gradient(180deg, #F0FFF4, #D9F7E3)}",
+  "desc": "أخضر فاتح جدًا — خلفية هادية لسكشن طويل."
+ },
+ {
+  "id": "ink-fade",
+  "ar": "حبر بيتلاشى",
+  "en": "Ink Fade",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#0F0C29",
+   "#302B63",
+   "#24243E"
+  ],
+  "css": ".grad-ink-fade{background:linear-gradient(160deg, #0F0C29, #302B63, #24243E)}",
+  "desc": "حبر غامق بتدرّج بنفسجي خفيف."
+ },
+ {
+  "id": "sun-halo",
+  "ar": "هالة شمس",
+  "en": "Sun Halo",
+  "cat": "دائري",
+  "kind": "radial",
+  "stops": [
+   "#FFE29F",
+   "#FFA99F",
+   "#FF719A"
+  ],
+  "css": ".grad-sun-halo{background:radial-gradient(circle at 50% 0%, #FFE29F, #FFA99F, #FF719A)}",
+  "desc": "تدرّج دائري من فوق — يحاكي هالة شمس على السكشن."
+ },
+ {
+  "id": "spot-light",
+  "ar": "بقعة ضوء",
+  "en": "Spot Light",
+  "cat": "دائري",
+  "kind": "radial",
+  "stops": [
+   "rgba(255,255,255,.9)",
+   "rgba(255,255,255,0)"
+  ],
+  "css": ".grad-spot-light{background:radial-gradient(circle at 50% 30%, rgba(255,255,255,.9), rgba(255,255,255,0))}",
+  "desc": "بقعة ضوء شفافة — تتقرا فوق أي خلفية داكنة."
+ },
+ {
+  "id": "teal-orb",
+  "ar": "كرة تركواز",
+  "en": "Teal Orb",
+  "cat": "دائري",
+  "kind": "radial",
+  "stops": [
+   "#00F2FE",
+   "#4FACFE"
+  ],
+  "css": ".grad-teal-orb{background:radial-gradient(circle at 30% 30%, #00F2FE, #4FACFE)}",
+  "desc": "كرة تركواز بتضيء من جنب — للعناصر المميزة."
+ },
+ {
+  "id": "vignette",
+  "ar": "تعتيم الحواف",
+  "en": "Vignette",
+  "cat": "دائري",
+  "kind": "radial",
+  "stops": [
+   "transparent",
+   "rgba(0,0,0,.6)"
+  ],
+  "css": ".grad-vignette{background:radial-gradient(ellipse at center, transparent, rgba(0,0,0,.6))}",
+  "desc": "تعتيم على الحواف — يركّز العين على النص في النص."
+ },
+ {
+  "id": "prism",
+  "ar": "منشور",
+  "en": "Prism",
+  "cat": "مخروطي",
+  "kind": "conic",
+  "stops": [
+   "#FF6B6B",
+   "#F7D794",
+   "#63E6BE",
+   "#5AA9E6",
+   "#FF6B6B"
+  ],
+  "css": ".grad-prism{background:conic-gradient(from 0deg, #FF6B6B, #F7D794, #63E6BE, #5AA9E6, #FF6B6B)}",
+  "desc": "تدرّج مخروطي بأربع ألوان — للبادجات والحواف المميزة."
+ },
+ {
+  "id": "hologram",
+  "ar": "هولوجرام",
+  "en": "Hologram",
+  "cat": "مخروطي",
+  "kind": "conic",
+  "stops": [
+   "#A0E9FF",
+   "#C8B6FF",
+   "#FFC8DD",
+   "#A0E9FF"
+  ],
+  "css": ".grad-hologram{background:conic-gradient(from 45deg, #A0E9FF, #C8B6FF, #FFC8DD, #A0E9FF)}",
+  "desc": "ألوان هولوجرام ناعمة — إحساس مستقبلي."
+ },
+ {
+  "id": "mesh-aurora",
+  "ar": "شفق شبكي",
+  "en": "Mesh Aurora",
+  "cat": "شبكي",
+  "kind": "mesh",
+  "stops": [
+   "#8EC5FC",
+   "#E0C3FC",
+   "#FBC2EB"
+  ],
+  "css": ".grad-mesh-aurora{background:radial-gradient(circle at 20% 20%, #8EC5FC 0%, transparent 60%), radial-gradient(circle at 80% 30%, #E0C3FC 0%, transparent 55%), radial-gradient(circle at 50% 90%, #FBC2EB 0%, transparent 60%), #FBC2EB}",
+  "desc": "مزيج شفق ناعم بثلاث درجات — خلفية هيرو حديثة."
+ },
+ {
+  "id": "mesh-warm",
+  "ar": "شبكة دافئة",
+  "en": "Warm Mesh",
+  "cat": "شبكي",
+  "kind": "mesh",
+  "stops": [
+   "#FDCB82",
+   "#F8A5A0",
+   "#E77F9E"
+  ],
+  "css": ".grad-mesh-warm{background:radial-gradient(circle at 20% 20%, #FDCB82 0%, transparent 60%), radial-gradient(circle at 80% 30%, #F8A5A0 0%, transparent 55%), radial-gradient(circle at 50% 90%, #E77F9E 0%, transparent 60%), #E77F9E}",
+  "desc": "ثلاث درجات دافئة مدموجة — إحساس مرسوم بالإيد."
+ }
+]
