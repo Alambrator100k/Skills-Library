@@ -288,6 +288,8 @@ p{margin:0}
 .grad-body p{font-size:12.5px;line-height:1.6;color:var(--muted);margin:0}
 .grad-foot{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:auto}
 .grad-foot .tag{font-family:var(--mono)}
+.sh-preview{min-height:118px;display:grid;place-items:center;background:var(--bg-2,var(--bg));padding:18px}
+.sh-box{width:86px;height:56px;border-radius:12px;background:var(--surface);border:1px solid var(--line);display:block}
 @media (max-width:520px){.grad-grid{grid-template-columns:1fr}}
 
 /* ── prompts ── */
