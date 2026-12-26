@@ -301,6 +301,15 @@ p{margin:0}
 .icon-body small{font-size:11px;color:var(--muted);font-family:var(--mono)}
 .icon-body p{font-size:11.5px;line-height:1.55;color:var(--muted);margin:4px 0 0}
 .icon-foot{display:flex;align-items:center;gap:6px;justify-content:center;margin-top:auto}
+
+/* ── ready sections ── */
+.sec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+.sec-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.sec-preview{background:var(--bg);padding:14px;max-height:340px;overflow:auto;border-bottom:1px solid var(--line)}
+.sec-preview a{pointer-events:none}
+.sec-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px}
+.sec-body p{font-size:12.5px;line-height:1.6;color:var(--muted);margin:0}
+@media (max-width:640px){.sec-grid{grid-template-columns:1fr}}
 @media (max-width:520px){.icon-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.grad-grid{grid-template-columns:1fr}}
 
