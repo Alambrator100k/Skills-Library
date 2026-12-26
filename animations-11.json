@@ -612,10 +612,10 @@
   "ar": "دوران مداري",
   "en": "Orbit Load",
   "cat": "تحميل",
-  "preview": "bar",
+  "preview": "box",
   "dur": 1600,
   "ease": "linear",
-  "css": "@keyframes kf_orbit{from{transform:rotate(0)}to{transform:rotate(360deg)}}\n.anim-orbit-loading{animation:kf_orbit 1600ms linear infinite;border-radius:50%}",
+  "css": "@keyframes kf_orbit{from{transform:rotate(0)}to{transform:rotate(360deg)}}\n.anim-orbit-loading{position:relative;width:44px;height:44px;background:none;box-shadow:none;border:2px solid var(--line);border-radius:50%;animation:kf_orbit 1600ms linear infinite}\n.anim-orbit-loading::after{content:\"\";position:absolute;top:-5px;left:50%;width:9px;height:9px;border-radius:50%;background:var(--accent);transform:translateX(-50%)}",
   "desc": "شريط بيتحول لدائرة بتلف — مؤشر بسيط بلا صور.",
   "tags": [
    "تحميل",
