@@ -177,6 +177,7 @@
       const word = 'Motion';
       return `<div class="sample letters">` + word.split('').map((c, i) => `<span style="--i:${i}">${c}</span>`).join('') + `</div>`;
     }
+    if (a.preview === 'svg') return `<svg class="sample svg" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="48" fill="none" stroke-width="4" stroke-dasharray="302"/><path d="M20 90 Q60 20 100 90" fill="none" stroke-width="4" stroke-dasharray="400"/></svg>`;
     return `<div class="sample"></div>`;
   };
 
