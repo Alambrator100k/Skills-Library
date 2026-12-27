@@ -196,5 +196,86 @@
   "desc": "جدول مقارنة خطتين بعلامات صح وخطوط — أوضح من كروت الأسعار لما الفروق كتير.",
   "html": "<section class=\"sec-compare-table\">\n  <table>\n    <thead><tr><th>الميزة</th><th>أساسي</th><th>احترافي</th></tr></thead>\n    <tbody>\n      <tr><td>مشاريع</td><td>٣</td><td>غير محدود</td></tr>\n      <tr><td>دعم أولوية</td><td>—</td><td>✓</td></tr>\n      <tr><td>تصدير PDF</td><td>✓</td><td>✓</td></tr>\n      <tr><td>حسابات فريق</td><td>—</td><td>✓</td></tr>\n    </tbody>\n  </table>\n</section>",
   "css": ".sec-compare-table{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}\n.sec-compare-table table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:280px}\n.sec-compare-table th{padding:10px 12px;font-size:11.5px;color:var(--muted);text-align:center;border-bottom:1px solid var(--line)}\n.sec-compare-table th:first-child,.sec-compare-table td:first-child{text-align:right}\n.sec-compare-table td{padding:9px 12px;text-align:center;border-bottom:1px solid var(--line)}\n.sec-compare-table tr:last-child td{border-bottom:0}\n.sec-compare-table td:nth-child(3){color:var(--accent);font-weight:600}"
+ },
+ {
+  "id": "tabs",
+  "ar": "تبويبات",
+  "en": "Tabs",
+  "cat": "محتوى",
+  "desc": "تبويبات بثلاث حالات ومؤشر تحت التبويب النشط، ومحتوى بيتغير مكانه.",
+  "html": "<section class=\"sec-tabs\">\n  <div class=\"bar\"><b class=\"on\">نظرة</b><b>الاستخدام</b><b>السعر</b></div>\n  <p>ده محتوى التبويب المختار. المؤشر تحت الكلمة بيوضح الاختيار من غير ألوان زيادة.</p>\n</section>",
+  "css": ".sec-tabs{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}\n.sec-tabs .bar{display:flex;gap:16px;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:10px}\n.sec-tabs .bar b{font-size:12.5px;color:var(--muted);position:relative;padding-bottom:6px;cursor:pointer}\n.sec-tabs .bar b.on{color:var(--text)}\n.sec-tabs .bar b.on::after{content:\"\";position:absolute;inset-inline:0;bottom:-9px;height:2px;background:var(--accent);border-radius:2px}\n.sec-tabs p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.7}"
+ },
+ {
+  "id": "modal-card",
+  "ar": "مودال",
+  "en": "Modal",
+  "cat": "محتوى",
+  "desc": "مودال بحجم صغير: عنوان، وصف، وزرين. الخلفية معتمة خلفه.",
+  "html": "<section class=\"sec-modal-card\">\n  <div class=\"box\"><b>تأكيد الحذف</b><p>هتحذف العنصر نهائي؟ مش هينفع ترجع بعده.</p><div class=\"row\"><a class=\"g\" href=\"#\">إلغاء</a><a class=\"d\" href=\"#\">احذف</a></div></div>\n</section>",
+  "css": ".sec-modal-card{background:rgba(8,12,20,.55);border-radius:14px;padding:20px;display:grid;place-items:center;min-height:170px}\n.sec-modal-card .box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;max-width:280px;width:100%}\n.sec-modal-card b{font-size:14px}\n.sec-modal-card p{font-size:12.5px;color:var(--muted);line-height:1.7;margin:6px 0 14px}\n.sec-modal-card .row{display:flex;gap:8px;justify-content:flex-end}\n.sec-modal-card a{font-size:12px;text-decoration:none;padding:7px 12px;border-radius:9px;border:1px solid var(--line);color:var(--text)}\n.sec-modal-card a.d{background:#DC2626;border-color:#DC2626;color:#fff}"
+ },
+ {
+  "id": "pricing-toggle",
+  "ar": "أسعار بمفتاح",
+  "en": "Pricing Toggle",
+  "cat": "أسعار",
+  "desc": "كروت أسعار بمفتاح شهري/سنوي فوقهم — شكل شائع في صفحات الاشتراك.",
+  "html": "<section class=\"sec-pricing-toggle\">\n  <div class=\"sw\"><b class=\"on\">شهري</b><b>سنوي −٢٠٪</b></div>\n  <div class=\"cards\">\n    <div><small>أساسي</small><b>٠</b><span>مجانًا للأبد</span></div>\n    <div class=\"best\"><small>احترافي</small><b>٤٩</b><span>الأكثر اختيارًا</span></div>\n  </div>\n</section>",
+  "css": ".sec-pricing-toggle{display:grid;gap:12px;text-align:center}\n.sec-pricing-toggle .sw{display:inline-flex;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px}\n.sec-pricing-toggle .sw b{font-size:11.5px;padding:5px 12px;border-radius:999px;color:var(--muted)}\n.sec-pricing-toggle .sw b.on{background:var(--accent);color:#fff}\n.sec-pricing-toggle .cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}\n.sec-pricing-toggle .cards div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}\n.sec-pricing-toggle .best{border-color:var(--accent)}\n.sec-pricing-toggle small{font-size:11px;color:var(--muted);display:block}\n.sec-pricing-toggle b{font-size:22px;display:block;margin:4px 0}\n.sec-pricing-toggle span{font-size:11.5px;color:var(--muted)}"
+ },
+ {
+  "id": "stepper",
+  "ar": "خطوات",
+  "en": "Stepper",
+  "cat": "محتوى",
+  "desc": "مؤشر خطوات بأربع مراحل، الخطوة الحالية ملوّنة واللي بعدها رمادية.",
+  "html": "<section class=\"sec-stepper\">\n  <div class=\"st done\"><i>١</i><span>الحساب</span></div>\n  <div class=\"st done\"><i>٢</i><span>البيانات</span></div>\n  <div class=\"st now\"><i>٣</i><span>الدفع</span></div>\n  <div class=\"st\"><i>٤</i><span>تأكيد</span></div>\n</section>",
+  "css": ".sec-stepper{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;position:relative}\n.sec-stepper::before{content:\"\";position:absolute;top:13px;inset-inline:12%;height:2px;background:var(--line)}\n.sec-stepper .st{display:grid;justify-items:center;gap:6px;position:relative}\n.sec-stepper i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:11.5px;font-style:normal;background:var(--surface);border:1px solid var(--line);color:var(--muted)}\n.sec-stepper .done i{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}\n.sec-stepper .now i{background:var(--accent);border-color:var(--accent);color:#fff}\n.sec-stepper span{font-size:11px;color:var(--muted)}\n.sec-stepper .now span{color:var(--text)}"
+ },
+ {
+  "id": "blog-cards",
+  "ar": "كروت مقالات",
+  "en": "Blog Cards",
+  "cat": "محتوى",
+  "desc": "تلات كروت مقالات بصورة وتصنيف وتاريخ وعنوان.",
+  "html": "<section class=\"sec-blog-cards\">\n  <article><i></i><small>تصميم · ٤ دقايق</small><b>إزاي تختار خط عربي</b></article>\n  <article><i></i><small>كود · ٦ دقايق</small><b>CSS Grid في ٥ أمثلة</b></article>\n  <article><i></i><small>أداء · ٣ دقايق</small><b>خفّف صفحتك للنص</b></article>\n</section>",
+  "css": ".sec-blog-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}\n.sec-blog-cards article{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}\n.sec-blog-cards i{display:block;height:72px;background:linear-gradient(140deg,var(--accent-soft),var(--line))}\n.sec-blog-cards small{display:block;font-size:10.5px;color:var(--muted);padding:8px 10px 0}\n.sec-blog-cards b{display:block;font-size:12.5px;padding:4px 10px 12px;line-height:1.5}\n@media (max-width:640px){.sec-blog-cards{grid-template-columns:1fr}}"
+ },
+ {
+  "id": "newsletter",
+  "ar": "اشتراك بريدي",
+  "en": "Newsletter",
+  "cat": "دعوة",
+  "desc": "شريط اشتراك بحقل بريد وزر، مع سطر يوضح إن مفيش سبام.",
+  "html": "<section class=\"sec-newsletter\">\n  <b>رسالة واحدة كل أسبوع</b>\n  <p>أفضل ما اتنشر في المكتبة، من غير سبام.</p>\n  <div class=\"f\"><input type=\"email\" placeholder=\"بريدك\"/><a href=\"#\">اشترك</a></div>\n</section>",
+  "css": ".sec-newsletter{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}\n.sec-newsletter b{font-size:14px}\n.sec-newsletter p{font-size:12px;color:var(--muted);margin:6px 0 12px}\n.sec-newsletter .f{display:flex;gap:6px;max-width:320px;margin:0 auto}\n.sec-newsletter input{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:8px 10px;color:var(--text);font:inherit;font-size:12.5px}\n.sec-newsletter a{background:var(--accent);color:#fff;text-decoration:none;font-size:12.5px;padding:8px 14px;border-radius:9px}"
+ },
+ {
+  "id": "accordion-list",
+  "ar": "قائمة أكورديون",
+  "en": "Accordion",
+  "cat": "محتوى",
+  "desc": "أكورديون متعدد الاستخدامات: سؤال، إجابة، وأيقونة تتغير بالفتح.",
+  "html": "<section class=\"sec-accordion-list\">\n  <details open><summary>إزاي أنسخ القسم؟<span>−</span></summary><p>اضغط زر HTML + CSS وهتلاقي الكود كامل في الحافظة.</p></details>\n  <details><summary>الكود بيشتغل مع تايلويند؟<span>+</span></summary><p>أيوه، لأنه CSS عادي.</p></details>\n</section>",
+  "css": ".sec-accordion-list{display:grid;gap:8px}\n.sec-accordion-list details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}\n.sec-accordion-list summary{display:flex;justify-content:space-between;gap:10px;cursor:pointer;font-size:12.5px;font-weight:600;list-style:none}\n.sec-accordion-list summary::-webkit-details-marker{display:none}\n.sec-accordion-list summary span{color:var(--accent)}\n.sec-accordion-list p{margin:8px 0 0;font-size:12px;color:var(--muted);line-height:1.7}"
+ },
+ {
+  "id": "order-summary",
+  "ar": "ملخص طلب",
+  "en": "Order Summary",
+  "cat": "جداول",
+  "desc": "ملخص طلب بسطور الإجمالي والشحن والخصم والزر النهائي.",
+  "html": "<section class=\"sec-order-summary\">\n  <b>ملخص الطلب</b>\n  <div class=\"r\"><span>٣ عناصر</span><span>٤٢٠ ج.م</span></div>\n  <div class=\"r\"><span>الشحن</span><span>٣٥ ج.م</span></div>\n  <div class=\"r\"><span>خصم</span><span class=\"off\">-٥٠ ج.م</span></div>\n  <div class=\"r tot\"><span>الإجمالي</span><span>٤٠٥ ج.م</span></div>\n  <a href=\"#\">إتمام الشراء</a>\n</section>",
+  "css": ".sec-order-summary{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:7px;max-width:320px}\n.sec-order-summary b{font-size:13.5px;margin-bottom:4px}\n.sec-order-summary .r{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted)}\n.sec-order-summary .off{color:#34D399}\n.sec-order-summary .tot{border-top:1px solid var(--line);padding-top:8px;margin-top:4px;color:var(--text);font-weight:700}\n.sec-order-summary a{margin-top:6px;text-align:center;background:var(--accent);color:#fff;text-decoration:none;font-size:12.5px;padding:9px;border-radius:9px}"
+ },
+ {
+  "id": "pricing-comparison-cards",
+  "ar": "مقارنة كروت",
+  "en": "Compare Cards",
+  "cat": "أسعار",
+  "desc": "كروت مقارنة أفقية بعلامات صح وخطوط لكل ميزة بين خطتين.",
+  "html": "<section class=\"sec-compare-cards\">\n  <div class=\"col\"><b>أساسي</b><ul><li>مشاريع ٣</li><li class=\"no\">دعم أولوية</li><li>تصدير PDF</li><li class=\"no\">فريق</li></ul></div>\n  <div class=\"col best\"><b>احترافي</b><ul><li>مشاريع غير محدودة</li><li>دعم أولوية</li><li>تصدير PDF</li><li>فريق</li></ul></div>\n</section>",
+  "css": ".sec-compare-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}\n.sec-compare-cards .col{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}\n.sec-compare-cards .best{border-color:var(--accent)}\n.sec-compare-cards b{font-size:13px}\n.sec-compare-cards ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:7px}\n.sec-compare-cards li{font-size:12px;color:var(--text);padding-inline-start:16px;position:relative}\n.sec-compare-cards li::before{content:\"✓\";position:absolute;inset-inline-start:0;color:#34D399;font-size:11px}\n.sec-compare-cards li.no{color:var(--muted)}\n.sec-compare-cards li.no::before{content:\"—\";color:var(--muted)}"
  }
 ]
