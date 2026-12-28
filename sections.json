@@ -709,5 +709,95 @@
   "desc": "فوتر بشعار ووصف سطر، وأيقونات تواصل دائرية، وسطر حقوق. بسيط وواضح.",
   "html": "<section class=\"sec-foot-soc\">\n  <div class=\"top\"><b>مكتبة الإمبراطور</b><p>أقسام وأكواد جاهزة للعربية.</p></div>\n  <div class=\"icons\"><a href=\"#\">ت</a><a href=\"#\">ف</a><a href=\"#\">ج</a><a href=\"#\">ي</a></div>\n  <p class=\"c\">© ٢٠٢٦ — كل الحقوق محفوظة.</p>\n</section>",
   "css": ".sec-foot-soc{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-foot-soc b{font-size:13.5px}\n.sec-foot-soc p{margin:5px 0 0;font-size:11.5px;color:var(--muted)}\n.sec-foot-soc .icons{display:flex;justify-content:center;gap:8px;margin-block:14px}\n.sec-foot-soc .icons a{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);border:1px solid var(--line-soft);color:var(--accent);text-decoration:none;font-size:11.5px}\n.sec-foot-soc .c{margin:0;padding-block-start:12px;border-block-start:1px solid var(--line-soft);font-size:10.5px}"
+ },
+ {
+  "id": "hero-mockup",
+  "ar": "هيرو بموك-أب",
+  "en": "Hero Mockup",
+  "cat": "هيرو",
+  "desc": "هيرو بعنوان وزر، وتحته موك-أب واجهة مبني بـdivs: شريط علوي، سايدبار، وكروت. من غير أي صورة.",
+  "html": "<section class=\"sec-mock\">\n  <h2>واجهة جاهزة تشبه منتجك</h2>\n  <p>موك-أب مبني بالكامل بـCSS، بيتغيّر لونه مع الثيم.</p>\n  <div class=\"app\">\n    <div class=\"bar\"><i></i><i></i><i></i></div>\n    <div class=\"body\"><aside></aside><main><span></span><span></span><span></span><span></span></main></div>\n  </div>\n</section>",
+  "css": ".sec-mock{padding:20px 16px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-mock h2{margin:0 0 6px;font-size:19px;line-height:1.35}\n.sec-mock p{margin:0 0 14px;font-size:12.5px;color:var(--muted)}\n.sec-mock .app{margin:0 auto;max-width:300px;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden;text-align:start}\n.sec-mock .bar{display:flex;gap:4px;padding:7px 9px;border-block-end:1px solid var(--line-soft);background:var(--surface-2)}\n.sec-mock .bar i{width:6px;height:6px;border-radius:50%;background:var(--muted);opacity:.5}\n.sec-mock .body{display:grid;grid-template-columns:52px 1fr;min-height:112px}\n.sec-mock aside{background:var(--surface-2);border-inline-end:1px solid var(--line-soft)}\n.sec-mock main{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px}\n.sec-mock main span{height:36px;border-radius:6px;background:var(--accent-soft);border:1px solid var(--line-soft)}\n.sec-mock main span:nth-child(2){background:var(--surface-2)}"
+ },
+ {
+  "id": "features-list",
+  "ar": "ميزات بقائمة",
+  "en": "Feature List",
+  "cat": "ميزات",
+  "desc": "خمس ميزات في قائمة صفوف: أيقونة مربعة صغيرة، عنوان ووصف سطر، وخط فاصل بين كل صف.",
+  "html": "<section class=\"sec-flist\">\n  <div class=\"r\"><span class=\"i\">١</span><div><b>سرعة</b><p>كود خفيف من غير مكتبات.</p></div></div>\n  <div class=\"r\"><span class=\"i\">٢</span><div><b>مرونة</b><p>بتغيّر المتغيّرات وخلاص.</p></div></div>\n  <div class=\"r\"><span class=\"i\">٣</span><div><b>عربي</b><p>مبني على RTL من الأول.</p></div></div>\n</section>",
+  "css": ".sec-flist{padding:6px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-flist .r{display:flex;gap:10px;align-items:flex-start;padding:12px 0;border-block-end:1px solid var(--line-soft)}\n.sec-flist .r:last-child{border-block-end:0}\n.sec-flist .i{flex:none;width:24px;height:24px;border-radius:7px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:11px}\n.sec-flist b{font-size:12.5px}\n.sec-flist p{margin:2px 0 0;font-size:11.5px;color:var(--muted);line-height:1.55}"
+ },
+ {
+  "id": "pricing-addons",
+  "ar": "إضافات بأسعار",
+  "en": "Add-ons",
+  "cat": "أسعار",
+  "desc": "قائمة إضافات بسعر جانب كل واحدة وزر إضافة صغير. مناسبة جنب الخطة الأساسية.",
+  "html": "<section class=\"sec-addons\">\n  <h3>إضافات</h3>\n  <div class=\"it\"><span>دومين مخصص</span><b>+٤٩</b><a href=\"#\">ضيف</a></div>\n  <div class=\"it\"><span>نسخ احتياطي يومي</span><b>+٢٩</b><a href=\"#\">ضيف</a></div>\n  <div class=\"it\"><span>دعم على واتساب</span><b>+٧٩</b><a href=\"#\">ضيف</a></div>\n</section>",
+  "css": ".sec-addons{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-addons h3{margin:0 0 10px;font-size:14px}\n.sec-addons .it{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:9px 0;border-block-end:1px solid var(--line-soft);font-size:12px}\n.sec-addons .it:last-child{border-block-end:0}\n.sec-addons b{color:var(--accent);font-size:12px}\n.sec-addons a{padding:5px 11px;border-radius:8px;border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:11px}"
+ },
+ {
+  "id": "testimonial-split",
+  "ar": "رأي بصورة",
+  "en": "Quote With Image",
+  "cat": "آراء",
+  "desc": "عمودين: مربع صورة كبير على جهة، واقتباس طويل مع اسم على الجهة التانية.",
+  "html": "<section class=\"sec-qsplit\">\n  <div class=\"ph\"></div>\n  <div class=\"q\"><span class=\"m\">”</span><p>الشغل بقى أسرع بكتير. الأقسام بتوفر عليّ أسابيع، والكود نضيف زي ما هو.</p><b>هدى ع.</b><small>مصممة واجهات</small></div>\n</section>",
+  "css": ".sec-qsplit{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-qsplit .ph{height:120px;border-radius:12px;background:linear-gradient(150deg,var(--accent-soft),var(--bg-2));border:1px solid var(--line-soft)}\n.sec-qsplit .q{position:relative;padding-inline-start:6px}\n.sec-qsplit .m{font-size:34px;line-height:.6;color:var(--accent);opacity:.4;display:block}\n.sec-qsplit p{margin:6px 0 10px;font-size:13px;line-height:1.7}\n.sec-qsplit b{display:block;font-size:12px}\n.sec-qsplit small{font-size:11px;color:var(--muted)}"
+ },
+ {
+  "id": "faq-groups",
+  "ar": "أسئلة بمجموعات",
+  "en": "FAQ Groups",
+  "cat": "أسئلة",
+  "desc": "أسئلة مقسّمة تحت عنوانين (الحساب والدفع)، كل مجموعة بعنوان صغير وأسئلة قابلة للفتح.",
+  "html": "<section class=\"sec-faqg\">\n  <div><b class=\"h\">الحساب</b>\n    <details open><summary>إزاي أغيّر بريدي؟</summary><p>من الإعدادات، بيانات الحساب.</p></details>\n    <details><summary>أقدر أمسح حسابي؟</summary><p>أيوه، من نفس الصفحة.</p></details>\n  </div>\n  <div><b class=\"h\">الدفع</b>\n    <details><summary>بتقبلوا إيه؟</summary><p>كارت و محفظة إلكترونية.</p></details>\n    <details><summary>في استرداد؟</summary><p>خلال ١٤ يوم.</p></details>\n  </div>\n</section>",
+  "css": ".sec-faqg{display:grid;gap:14px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-faqg .h{display:block;font-size:12px;color:var(--accent);margin-block-end:4px}\n.sec-faqg details{border-block-end:1px solid var(--line-soft);padding:8px 0}\n.sec-faqg summary{font-size:12px;font-weight:600;cursor:pointer;list-style:none}\n.sec-faqg summary::-webkit-details-marker{display:none}\n.sec-faqg summary::before{content:\"+\";color:var(--accent);margin-inline-end:6px}\n.sec-faqg details[open] summary::before{content:\"−\"}\n.sec-faqg details p{margin:5px 0 0;font-size:11.5px;color:var(--muted)}"
+ },
+ {
+  "id": "gallery-hover",
+  "ar": "معرض بتأثير",
+  "en": "Gallery Hover",
+  "cat": "معرض",
+  "desc": "شبكة ٣×٢ صور، كل واحدة بطبقة تظهر عند المرور فيها بعنوان صغير. تأثير CSS بس.",
+  "html": "<section class=\"sec-ghover\">\n  <figure><figcaption>هوية</figcaption></figure>\n  <figure><figcaption>موقع</figcaption></figure>\n  <figure><figcaption>تطبيق</figcaption></figure>\n  <figure><figcaption>لوجو</figcaption></figure>\n  <figure><figcaption>بوست</figcaption></figure>\n  <figure><figcaption>كارت</figcaption></figure>\n</section>",
+  "css": ".sec-ghover{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ghover figure{position:relative;margin:0;height:66px;border-radius:9px;background:linear-gradient(140deg,var(--surface-2),var(--accent-soft));border:1px solid var(--line-soft);overflow:hidden}\n.sec-ghover figcaption{position:absolute;inset:0;display:grid;place-items:center;font-size:10.5px;color:#fff;background:rgba(10,12,20,.62);opacity:0;transition:opacity .2s}\n.sec-ghover figure:hover figcaption{opacity:1}"
+ },
+ {
+  "id": "team-table",
+  "ar": "جدول فريق",
+  "en": "Team Table",
+  "cat": "فريق",
+  "desc": "جدول أعضاء بسيط: الاسم، الدور، والحالة، مع صفوف مفصولة بخطوط. مناسب لصفحة «عن الشركة».",
+  "html": "<section class=\"sec-tteam\">\n  <div class=\"h\"><span>الاسم</span><span>الدور</span><span>الحالة</span></div>\n  <div class=\"r\"><span>أحمد فتحي</span><span>تصميم</span><span class=\"on\">متاح</span></div>\n  <div class=\"r\"><span>سارة منير</span><span>تطوير</span><span class=\"on\">متاح</span></div>\n  <div class=\"r\"><span>عمر حسن</span><span>محتوى</span><span class=\"off\">مشغول</span></div>\n</section>",
+  "css": ".sec-tteam{padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-tteam .h,.sec-tteam .r{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:8px;padding:8px 0;font-size:11.5px;align-items:center}\n.sec-tteam .h{color:var(--muted);font-size:10.5px;border-block-end:1px solid var(--line)}\n.sec-tteam .r{border-block-end:1px solid var(--line-soft)}\n.sec-tteam .r:last-child{border-block-end:0}\n.sec-tteam .on{color:var(--ok)}\n.sec-tteam .off{color:var(--muted)}"
+ },
+ {
+  "id": "form-survey",
+  "ar": "استبيان",
+  "en": "Survey Form",
+  "cat": "فورم",
+  "desc": "فورم استبيان من سؤالين: خيارات راديو ومساحة ملاحظات، وزر إرسال. بيشتغل من غير جافاسكريبت.",
+  "html": "<section class=\"sec-survey\">\n  <h3>رأيك يهمنا</h3>\n  <p class=\"q\">إزاي عرفت المكتبة؟</p>\n  <label class=\"o\"><input type=\"radio\" name=\"src\" checked /> من تويتر</label>\n  <label class=\"o\"><input type=\"radio\" name=\"src\" /> من صاحب</label>\n  <label class=\"o\"><input type=\"radio\" name=\"src\" /> بحث جوجل</label>\n  <textarea rows=\"2\" placeholder=\"ملاحظات (اختياري)\"></textarea>\n  <button type=\"button\">ابعت</button>\n</section>",
+  "css": ".sec-survey{display:grid;gap:8px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-survey h3{margin:0;font-size:14px}\n.sec-survey .q{margin:2px 0 0;font-size:11.5px;color:var(--muted)}\n.sec-survey .o{display:flex;align-items:center;gap:7px;font-size:12px}\n.sec-survey .o input{appearance:none;-webkit-appearance:none;width:15px;height:15px;flex:none;border:1.5px solid var(--line);border-radius:50%;background:var(--bg);margin:0}\n.sec-survey .o input:checked{border-color:var(--accent);box-shadow:inset 0 0 0 3.5px var(--accent)}\n.sec-survey textarea{padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12px;resize:vertical}\n.sec-survey button{padding:9px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12.5px;cursor:pointer}"
+ },
+ {
+  "id": "content-toc",
+  "ar": "فهرس مقال",
+  "en": "Article TOC",
+  "cat": "محتوى",
+  "desc": "فهرس محتويات بمربعات أرقام، وتحته أول فقرة من المقال. مناسب لأول صفحة مقال طويل.",
+  "html": "<section class=\"sec-toc\">\n  <b class=\"t\">في المقال</b>\n  <ol><li>مقدمة</li><li>الأقسام الجاهزة</li><li>الأيقونات والألوان</li><li>النشر</li></ol>\n  <p>المكتبة اتبنت عشان تختصر الطريق: بتاخد القسم، بتحطّه، وبتنشر. كل حاجة بسيطة ومقروءة.</p>\n</section>",
+  "css": ".sec-toc{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-toc .t{font-size:12px;color:var(--accent);display:block;margin-block-end:8px}\n.sec-toc ol{list-style:none;counter-reset:t;margin:0 0 12px;padding:0;display:grid;gap:6px}\n.sec-toc li{counter-increment:t;display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)}\n.sec-toc li::before{content:counter(t, arabic-indic);flex:none;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:10.5px}\n.sec-toc p{margin:0;padding-block-start:12px;border-block-start:1px solid var(--line-soft);font-size:12px;line-height:1.7;color:var(--muted)}"
+ },
+ {
+  "id": "banner-promo",
+  "ar": "بانر عرض",
+  "en": "Promo Banner",
+  "cat": "دعوة",
+  "desc": "بانر عرض بكود خصم في صندوق منقّط وزر نسخ، وتحته سطر صلاحية. بيشد العين لآخر الصفحة.",
+  "html": "<section class=\"sec-promo\">\n  <div class=\"t\"><b>خصم ٢٥٪ على أول شهر</b><p>استخدم الكود قبل نهاية الأسبوع.</p></div>\n  <div class=\"c\"><code>EMPEROR25</code><button type=\"button\">انسخ</button></div>\n</section>",
+  "css": ".sec-promo{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:center;padding:16px 18px;border:1px dashed var(--accent);border-radius:14px;background:var(--accent-soft)}\n.sec-promo b{font-size:14px;color:var(--text)}\n.sec-promo p{margin:4px 0 0;font-size:11.5px;color:var(--muted)}\n.sec-promo .c{display:flex;gap:6px;align-items:center;justify-content:flex-end}\n.sec-promo code{padding:8px 12px;border-radius:9px;background:var(--surface);border:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--accent)}\n.sec-promo button{padding:8px 12px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:11.5px;cursor:pointer}"
  }
 ]
