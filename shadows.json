@@ -250,5 +250,77 @@
   "value": "1px 0 0 rgba(15,23,42,.08), 8px 0 24px -18px rgba(15,23,42,.25)",
   "css": ".shadow-sidebar{box-shadow:1px 0 0 rgba(15,23,42,.08), 8px 0 24px -18px rgba(15,23,42,.25)}",
   "desc": "خط + ظل خفيف على حرف السايدبار."
+ },
+ {
+  "id": "sh-xl-soft",
+  "ar": "كبير ناعم",
+  "en": "XL Soft",
+  "cat": "ناعم",
+  "value": "0 40px 80px -40px rgba(15,23,42,.45)",
+  "css": ".shadow-sh-xl-soft{box-shadow:0 40px 80px -40px rgba(15,23,42,.45)}",
+  "desc": "ظل ضخم جدًا للهيرو."
+ },
+ {
+  "id": "sh-tight",
+  "ar": "قريب",
+  "en": "Tight",
+  "cat": "ناعم",
+  "value": "0 2px 4px -1px rgba(15,23,42,.25)",
+  "css": ".shadow-sh-tight{box-shadow:0 2px 4px -1px rgba(15,23,42,.25)}",
+  "desc": "ظل قريب حاد — للعناصر الصغيرة."
+ },
+ {
+  "id": "sh-spread",
+  "ar": "واسع",
+  "en": "Spread",
+  "cat": "ناعم",
+  "value": "0 0 0 6px rgba(99,102,241,.12)",
+  "css": ".shadow-sh-spread{box-shadow:0 0 0 6px rgba(99,102,241,.12)}",
+  "desc": "حلقة واسعة بلون خفيف."
+ },
+ {
+  "id": "sh-3d",
+  "ar": "ثلاثي",
+  "en": "3D",
+  "cat": "طبقات",
+  "value": "0 1px 0 rgba(255,255,255,.4), 0 6px 14px -8px rgba(15,23,42,.35)",
+  "css": ".shadow-sh-3d{box-shadow:0 1px 0 rgba(255,255,255,.4), 0 6px 14px -8px rgba(15,23,42,.35)}",
+  "desc": "خط فاتح فوق وظل تحت — إحساس 3D."
+ },
+ {
+  "id": "sh-glow-blue",
+  "ar": "توهج أزرق",
+  "en": "Blue Glow",
+  "cat": "توهج",
+  "value": "0 8px 30px -8px rgba(37,99,235,.6)",
+  "css": ".shadow-sh-glow-blue{box-shadow:0 8px 30px -8px rgba(37,99,235,.6)}",
+  "desc": "توهج أزرق قوي — أزرار أساسية."
+ },
+ {
+  "id": "sh-glow-violet",
+  "ar": "توهج بنفسجي",
+  "en": "Violet Glow",
+  "cat": "توهج",
+  "value": "0 10px 34px -10px rgba(124,58,237,.65)",
+  "css": ".shadow-sh-glow-violet{box-shadow:0 10px 34px -10px rgba(124,58,237,.65)}",
+  "desc": "توهج بنفسجي — عناصر مميزة."
+ },
+ {
+  "id": "sh-inner-top",
+  "ar": "داخلي علوي",
+  "en": "Inner Top",
+  "cat": "داخلي",
+  "value": "inset 0 6px 12px -8px rgba(15,23,42,.45)",
+  "css": ".shadow-sh-inner-top{box-shadow:inset 0 6px 12px -8px rgba(15,23,42,.45)}",
+  "desc": "ظل داخلي من فوق — خانة غاطسة."
+ },
+ {
+  "id": "sh-press",
+  "ar": "ضغط",
+  "en": "Press",
+  "cat": "داخلي",
+  "value": "inset 0 2px 4px rgba(15,23,42,.3), inset 0 -1px 0 rgba(255,255,255,.25)",
+  "css": ".shadow-sh-press{box-shadow:inset 0 2px 4px rgba(15,23,42,.3), inset 0 -1px 0 rgba(255,255,255,.25)}",
+  "desc": "إحساس زرار مضغوط بعمق."
  }
 ]
