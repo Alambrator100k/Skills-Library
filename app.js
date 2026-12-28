@@ -831,30 +831,31 @@
         const firstNew = grid.children.length;
         t.disabled = true;
         t.textContent = 'بيحمّل…';
-        let guard = 0;
-        const step = () => {
+        let passes = 0;
+        while (passes < 4) {
           const list = listFor(type);
           const have = grid.children.length;
-          if (have < list.length && guard < 400) {
-            guard++;
-            const chunk = list.slice(have, have + 40);
-            grid.insertAdjacentHTML('beforeend', chunk.map(renderOne).join(''));
-            setTimeout(step, 16);
-            return;
+          if (have >= list.length) break;
+          const rest = list.slice(have);
+          let html = '';
+          for (let k = 0; k < rest.length; k++) {
+            try { html += renderOne(rest[k]); } catch (e) {}
           }
-          state.shown[type] = list.length;
-          if (type === 'anim') mountPreviews(grid);
-          const w = t.parentElement;
-          if (w) w.remove();
-          const target = grid.children[firstNew];
-          if (target) {
-            const y = target.getBoundingClientRect().top + window.scrollY - 76;
-            window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
-            target.classList.add('just-added');
-            setTimeout(() => target.classList.remove('just-added'), 1400);
-          }
-        };
-        step();
+          try { grid.insertAdjacentHTML('beforeend', html); } catch (e) {}
+          passes++;
+        }
+        state.shown[type] = listFor(type).length;
+        if (type === 'anim') mountPreviews(grid);
+        const left = listFor(type).length - grid.children.length;
+        if (left <= 0) { const w = t.parentElement; if (w) w.remove(); }
+        else { t.disabled = false; t.textContent = 'عرض المزيد (' + left + ')'; }
+        const target = grid.children[firstNew];
+        if (target) {
+          const y = target.getBoundingClientRect().top + window.scrollY - 76;
+          window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+          target.classList.add('just-added');
+          setTimeout(() => target.classList.remove('just-added'), 1400);
+        }
         return;
       }
     });
