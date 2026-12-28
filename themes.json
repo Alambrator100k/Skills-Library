@@ -1806,5 +1806,165 @@
   "accent2": "#F472B6",
   "font": "IBM Plex Sans Arabic",
   "radius": 18
+ },
+ {
+  "ar": "ليل ياقوتي",
+  "en": "Sapphire Night",
+  "mood": "داكن,فخم",
+  "bg": [
+   "#0A1226",
+   "#101B36"
+  ],
+  "surface": "#16233F",
+  "text": "#E8F0FF",
+  "muted": "#93A6C9",
+  "accent": "#2563EB",
+  "accent2": "#22D3EE",
+  "font": "IBM Plex Sans Arabic",
+  "radius": 14
+ },
+ {
+  "ar": "فستقي داكن",
+  "en": "Pistachio Dark",
+  "mood": "داكن,طبيعي",
+  "bg": [
+   "#101A0F",
+   "#172415"
+  ],
+  "surface": "#1E2F1B",
+  "text": "#ECF7E6",
+  "muted": "#9DB691",
+  "accent": "#4D7C0F",
+  "accent2": "#A3E635",
+  "font": "IBM Plex Sans Arabic",
+  "radius": 12
+ },
+ {
+  "ar": "مرجاني فاتح",
+  "en": "Coral Light",
+  "mood": "فاتح,حيوي",
+  "bg": [
+   "#FFF7F5",
+   "#FDEBE6"
+  ],
+  "surface": "#FFFFFF",
+  "text": "#2E1B16",
+  "muted": "#7C6159",
+  "accent": "#C2410C",
+  "accent2": "#0F766E",
+  "font": "IBM Plex Sans Arabic",
+  "radius": 14
+ },
+ {
+  "ar": "أردواز الليل",
+  "en": "Midnight Slate",
+  "mood": "داكن,رسمي",
+  "bg": [
+   "#0D1117",
+   "#131A24"
+  ],
+  "surface": "#1A2330",
+  "text": "#E6EDF3",
+  "muted": "#8B98A8",
+  "accent": "#3B82F6",
+  "accent2": "#94A3B8",
+  "font": "IBM Plex Sans Arabic",
+  "radius": 8
+ },
+ {
+  "ar": "زبدة",
+  "en": "Butter Light",
+  "mood": "فاتح,ناعم",
+  "bg": [
+   "#FFFDF4",
+   "#FDF6E0"
+  ],
+  "surface": "#FFFFFF",
+  "text": "#2A2412",
+  "muted": "#776A47",
+  "accent": "#A16207",
+  "accent2": "#0F766E",
+  "font": "serif",
+  "radius": 12
+ },
+ {
+  "ar": "وردي داكن",
+  "en": "Rose Dark",
+  "mood": "داكن,ناعم",
+  "bg": [
+   "#1B0E13",
+   "#26141B"
+  ],
+  "surface": "#331B24",
+  "text": "#FFE9F0",
+  "muted": "#C79BAB",
+  "accent": "#BE185D",
+  "accent2": "#F9A8D4",
+  "font": "IBM Plex Sans Arabic",
+  "radius": 18
+ },
+ {
+  "ar": "ورق تركواز",
+  "en": "Teal Paper",
+  "mood": "فاتح,بارد",
+  "bg": [
+   "#F4FBFA",
+   "#E8F5F3"
+  ],
+  "surface": "#FFFFFF",
+  "text": "#0D2724",
+  "muted": "#577A75",
+  "accent": "#0F766E",
+  "accent2": "#2563EB",
+  "font": "IBM Plex Sans Arabic",
+  "radius": 12
+ },
+ {
+  "ar": "ليل كهرماني",
+  "en": "Amber Night",
+  "mood": "داكن,دافئ",
+  "bg": [
+   "#171007",
+   "#22170B"
+  ],
+  "surface": "#2C1F0F",
+  "text": "#FFF0DA",
+  "muted": "#C4A47F",
+  "accent": "#B45309",
+  "accent2": "#FBBF24",
+  "font": "IBM Plex Sans Arabic",
+  "radius": 12
+ },
+ {
+  "ar": "ورق لافندر",
+  "en": "Lavender Paper",
+  "mood": "فاتح,هادئ",
+  "bg": [
+   "#FAF8FF",
+   "#F2EEFC"
+  ],
+  "surface": "#FFFFFF",
+  "text": "#211A33",
+  "muted": "#6B5F85",
+  "accent": "#6D28D9",
+  "accent2": "#0D9DDD",
+  "font": "IBM Plex Sans Arabic",
+  "radius": 16
+ },
+ {
+  "ar": "جرافيت فاتح",
+  "en": "Graphite Light",
+  "mood": "فاتح,محايد",
+  "bg": [
+   "#F8F9FA",
+   "#EFF1F3"
+  ],
+  "surface": "#FFFFFF",
+  "text": "#15181C",
+  "muted": "#5F666E",
+  "accent": "#1F2937",
+  "accent2": "#2563EB",
+  "font": "IBM Plex Sans Arabic",
+  "radius": 8
  }
 ]
