@@ -277,5 +277,77 @@
   "desc": "كروت مقارنة أفقية بعلامات صح وخطوط لكل ميزة بين خطتين.",
   "html": "<section class=\"sec-compare-cards\">\n  <div class=\"col\"><b>أساسي</b><ul><li>مشاريع ٣</li><li class=\"no\">دعم أولوية</li><li>تصدير PDF</li><li class=\"no\">فريق</li></ul></div>\n  <div class=\"col best\"><b>احترافي</b><ul><li>مشاريع غير محدودة</li><li>دعم أولوية</li><li>تصدير PDF</li><li>فريق</li></ul></div>\n</section>",
   "css": ".sec-compare-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}\n.sec-compare-cards .col{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}\n.sec-compare-cards .best{border-color:var(--accent)}\n.sec-compare-cards b{font-size:13px}\n.sec-compare-cards ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:7px}\n.sec-compare-cards li{font-size:12px;color:var(--text);padding-inline-start:16px;position:relative}\n.sec-compare-cards li::before{content:\"✓\";position:absolute;inset-inline-start:0;color:#34D399;font-size:11px}\n.sec-compare-cards li.no{color:var(--muted)}\n.sec-compare-cards li.no::before{content:\"—\";color:var(--muted)}"
+ },
+ {
+  "id": "feature-split",
+  "ar": "ميزة منقسمة",
+  "en": "Feature Split",
+  "cat": "ميزات",
+  "desc": "ميزة واحدة بتفصيل: نص على جنب وصورة توضيحية على الجنب التاني.",
+  "html": "<section class=\"sec-feature-split\">\n  <div><b>كل حاجة في مكانها</b><p>الوصف جنب الصورة، والزرار تحتيهم. بيرجع لعمود واحد على الموبايل.</p><a href=\"#\">اعرف أكتر</a></div>\n  <div class=\"art\"><span></span><span></span></div>\n</section>",
+  "css": ".sec-feature-split{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}\n.sec-feature-split b{font-size:16px;display:block;margin-bottom:6px}\n.sec-feature-split p{font-size:12.5px;color:var(--muted);line-height:1.7;margin:0 0 10px}\n.sec-feature-split a{font-size:12.5px;color:var(--accent);text-decoration:none}\n.sec-feature-split .art{display:grid;gap:8px}\n.sec-feature-split .art span{display:block;height:54px;border-radius:10px;background:linear-gradient(120deg,var(--accent-soft),transparent);border:1px solid var(--line)}\n@media (max-width:640px){.sec-feature-split{grid-template-columns:1fr}}"
+ },
+ {
+  "id": "banner-strip",
+  "ar": "شريط إعلان",
+  "en": "Banner Strip",
+  "cat": "دعوة",
+  "desc": "شريط رفيع أعلى الصفحة بإعلان وزرار إغلاق — للإعلانات المؤقتة.",
+  "html": "<section class=\"sec-banner-strip\">\n  <span>خصم ٢٠٪ على الاشتراك السنوي — العرض لآخر الشهر.</span>\n  <a href=\"#\">اشترك</a><b>×</b>\n</section>",
+  "css": ".sec-banner-strip{display:flex;align-items:center;gap:10px;background:var(--accent);color:#fff;border-radius:10px;padding:9px 12px;font-size:12px}\n.sec-banner-strip span{flex:1}\n.sec-banner-strip a{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;padding:4px 10px;border-radius:7px;font-size:11.5px}\n.sec-banner-strip b{opacity:.8;font-weight:400;cursor:pointer}"
+ },
+ {
+  "id": "testimonial-grid",
+  "ar": "آراء متعددة",
+  "en": "Testimonials Grid",
+  "cat": "آراء",
+  "desc": "تلات آراء عملاء في شبكة، كل واحد بحد نجوم واسم.",
+  "html": "<section class=\"sec-testimonial-grid\">\n  <div><em>★★★★★</em><p>«شغل نضيف وسريع.»</p><small>أحمد · القاهرة</small></div>\n  <div><em>★★★★★</em><p>«وفّر عليّ وقت كبير.»</p><small>سارة · الإسكندرية</small></div>\n  <div><em>★★★★☆</em><p>«سهل ومفهوم جدًا.»</p><small>كريم · المنصورة</small></div>\n</section>",
+  "css": ".sec-testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}\n.sec-testimonial-grid div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}\n.sec-testimonial-grid em{color:#F59E0B;font-style:normal;font-size:12px}\n.sec-testimonial-grid p{font-size:12.5px;line-height:1.7;margin:6px 0 8px}\n.sec-testimonial-grid small{font-size:11px;color:var(--muted)}\n@media (max-width:640px){.sec-testimonial-grid{grid-template-columns:1fr}}"
+ },
+ {
+  "id": "cookie-bar",
+  "ar": "شريط كوكيز",
+  "en": "Cookie Bar",
+  "cat": "محتوى",
+  "desc": "شريط موافقة الكوكيز بزرارين — جاهز للاستخدام زي ما هو.",
+  "html": "<section class=\"sec-cookie-bar\">\n  <p>بنستخدم كوكيز لتحسين التجربة. تقدر ترفض وتكمل عادي.</p>\n  <div><a class=\"p\" href=\"#\">موافق</a><a href=\"#\">رفض</a></div>\n</section>",
+  "css": ".sec-cookie-bar{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;flex-wrap:wrap}\n.sec-cookie-bar p{flex:1;margin:0;font-size:12px;color:var(--muted);line-height:1.6}\n.sec-cookie-bar a{font-size:12px;text-decoration:none;padding:6px 12px;border-radius:8px;border:1px solid var(--line);color:var(--text)}\n.sec-cookie-bar a.p{background:var(--accent);border-color:var(--accent);color:#fff}"
+ },
+ {
+  "id": "search-hero",
+  "ar": "بحث في الهيرو",
+  "en": "Search Hero",
+  "cat": "هيرو",
+  "desc": "هيرو بحث بحقل كبير وتصنيفات سريعة تحته.",
+  "html": "<section class=\"sec-search-hero\">\n  <b>دوّر على أي حاجة</b>\n  <div class=\"box\"><input type=\"text\" placeholder=\"اكتب كلمة…\"/><a href=\"#\">ابحث</a></div>\n  <div class=\"tags\"><span>أنيميشن</span><span>ثيمات</span><span>أيقونات</span></div>\n</section>",
+  "css": ".sec-search-hero{text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}\n.sec-search-hero b{font-size:17px;display:block;margin-bottom:12px}\n.sec-search-hero .box{display:flex;gap:6px;max-width:420px;margin:0 auto}\n.sec-search-hero input{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--text);font:inherit;font-size:13px}\n.sec-search-hero a{background:var(--accent);color:#fff;text-decoration:none;font-size:12.5px;padding:10px 16px;border-radius:10px}\n.sec-search-hero .tags{display:flex;gap:6px;justify-content:center;margin-top:10px;flex-wrap:wrap}\n.sec-search-hero .tags span{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px}"
+ },
+ {
+  "id": "product-card",
+  "ar": "كارت منتج",
+  "en": "Product Card",
+  "cat": "كارت",
+  "desc": "كارت منتج بصورة وسعر وتقييم وزر إضافة للسلة.",
+  "html": "<section class=\"sec-product-card\">\n  <div class=\"img\"></div>\n  <div class=\"body\"><b>سماعة لاسلكية</b><small>★★★★☆ (١٢٤)</small><span>٤٩٩ ج.م</span><a href=\"#\">أضف للسلة</a></div>\n</section>",
+  "css": ".sec-product-card{max-width:240px;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}\n.sec-product-card .img{height:120px;background:linear-gradient(140deg,var(--accent-soft),var(--line))}\n.sec-product-card .body{padding:12px;display:grid;gap:6px}\n.sec-product-card b{font-size:13.5px}\n.sec-product-card small{font-size:11px;color:#F59E0B}\n.sec-product-card span{font-size:15px;font-weight:700}\n.sec-product-card a{text-align:center;background:var(--accent);color:#fff;text-decoration:none;font-size:12.5px;padding:8px;border-radius:9px}"
+ },
+ {
+  "id": "split-login",
+  "ar": "دخول منقسم",
+  "en": "Split Login",
+  "cat": "فورم",
+  "desc": "صفحة دخول منقسمة: صورة/براند على جنب وفورم على الجنب التاني.",
+  "html": "<section class=\"sec-split-login\">\n  <div class=\"side\"><b>مكتبة الإمبراطور</b><span>أكواد جاهزة بتشتغل من أول نسخ.</span></div>\n  <div class=\"form\"><b>دخول</b><input type=\"email\" placeholder=\"البريد\"/><input type=\"password\" placeholder=\"كلمة السر\"/><a href=\"#\">دخول</a></div>\n</section>",
+  "css": ".sec-split-login{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:14px;overflow:hidden;min-height:190px}\n.sec-split-login .side{background:linear-gradient(150deg,var(--accent),#8B5CF6);color:#fff;padding:18px;display:grid;align-content:center;gap:8px}\n.sec-split-login .side b{font-size:15px}\n.sec-split-login .side span{font-size:12px;opacity:.9;line-height:1.6}\n.sec-split-login .form{background:var(--surface);padding:18px;display:grid;gap:8px;align-content:center}\n.sec-split-login .form b{font-size:14px;margin-bottom:4px}\n.sec-split-login input{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:8px 10px;color:var(--text);font:inherit;font-size:12.5px}\n.sec-split-login .form a{background:var(--accent);color:#fff;text-decoration:none;text-align:center;font-size:12.5px;padding:9px;border-radius:9px}\n@media (max-width:640px){.sec-split-login{grid-template-columns:1fr}}"
+ },
+ {
+  "id": "activity-timeline",
+  "ar": "سجل نشاط",
+  "en": "Activity Log",
+  "cat": "جداول",
+  "desc": "سجل نشاط بوقت ووصف لكل حدث — مناسب للوحات والإدارة.",
+  "html": "<section class=\"sec-activity-timeline\">\n  <div class=\"row\"><span>١٠:٤٢</span><p>تم إنشاء الطلب #1042</p></div>\n  <div class=\"row\"><span>١٠:٣٠</span><p>عميل جديد سجّل حساب</p></div>\n  <div class=\"row\"><span>٠٩:١٥</span><p>تم تأكيد الدفع</p></div>\n</section>",
+  "css": ".sec-activity-timeline{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:2px}\n.sec-activity-timeline .row{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line)}\n.sec-activity-timeline .row:last-child{border-bottom:0}\n.sec-activity-timeline span{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;min-width:44px}\n.sec-activity-timeline p{margin:0;font-size:12.5px}"
  }
 ]
