@@ -204,7 +204,7 @@
         <div class="anim-foot">
           <span class="tag">${esc(a.cat)}</span>
           <span class="tag">${a.dur}ms</span>
-          ${a.tags.filter(t => t !== a.cat).slice(0, 2).map(t => `<span class="tag">${esc(t)}</span>`).join('')}
+          ${(Array.isArray(a.tags) ? a.tags : String(a.tags || '').split(',')).map(t => t.trim()).filter(t => t && t !== a.cat).slice(0, 2).map(t => `<span class="tag">${esc(t)}</span>`).join('')}
           <span style="margin-inline-start:auto;display:flex;gap:4px">
             ${starBtn('anim', a.id)}
             <button class="btn sm ghost" data-act="code" data-id="${esc(a.id)}">
