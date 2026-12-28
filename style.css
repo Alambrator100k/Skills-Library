@@ -444,3 +444,5 @@ p{margin:0}
 
 /* تمييز العنصر الجديد بعد «عرض المزيد» */
 .just-added{box-shadow:0 0 0 2px var(--accent), 0 12px 26px -18px var(--accent);transition:box-shadow .3s}
+
+.load-warn{background:#7F1D1D;color:#FEE2E2;font-size:12.5px;padding:8px 12px;text-align:center}
