@@ -349,5 +349,95 @@
   "desc": "سجل نشاط بوقت ووصف لكل حدث — مناسب للوحات والإدارة.",
   "html": "<section class=\"sec-activity-timeline\">\n  <div class=\"row\"><span>١٠:٤٢</span><p>تم إنشاء الطلب #1042</p></div>\n  <div class=\"row\"><span>١٠:٣٠</span><p>عميل جديد سجّل حساب</p></div>\n  <div class=\"row\"><span>٠٩:١٥</span><p>تم تأكيد الدفع</p></div>\n</section>",
   "css": ".sec-activity-timeline{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:2px}\n.sec-activity-timeline .row{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line)}\n.sec-activity-timeline .row:last-child{border-bottom:0}\n.sec-activity-timeline span{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;min-width:44px}\n.sec-activity-timeline p{margin:0;font-size:12.5px}"
+ },
+ {
+  "id": "hero-center",
+  "ar": "هيرو بالوسط",
+  "en": "Centered Hero",
+  "cat": "هيرو",
+  "desc": "هيرو نصه في النص: شارة، عنوان كبير، وصف، وزرين تحت بعض.",
+  "html": "<section class=\"sec-hero-center\"><span class=\"pill\">نسخة ٢٠٢٦</span><h2>كل حاجة محتاجها في مكان واحد</h2><p>أقسام وأكواد جاهزة بتتنسخ وتشتغل على طول.</p><div class=\"row\"><a class=\"p\" href=\"#\">ابدأ</a><a href=\"#\">شوف الأمثلة</a></div></section>",
+  "css": ".sec-hero-center{text-align:center;padding:26px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-hero-center .pill{font-size:11px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}\n.sec-hero-center h2{font-size:23px;margin:10px 0 8px;line-height:1.3}\n.sec-hero-center p{color:var(--muted);font-size:13px;margin:0 0 14px}\n.sec-hero-center .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}\n.sec-hero-center a{font-size:12.5px;text-decoration:none;padding:8px 14px;border-radius:10px;border:1px solid var(--line);color:var(--text)}\n.sec-hero-center a.p{background:var(--accent);border-color:var(--accent);color:#fff}"
+ },
+ {
+  "id": "feature-icons-grid",
+  "ar": "ميزات بأيقونات",
+  "en": "Feature Icons",
+  "cat": "ميزات",
+  "desc": "ست ميزات صغيرة بشبكة، كل واحدة بأيقونة دائرية ملونة.",
+  "html": "<section class=\"sec-feature-icons\"><div><i>⚡</i><b>سريع</b></div><div><i>🎯</i><b>دقيق</b></div><div><i>🔒</i><b>آمن</b></div><div><i>📦</i><b>جاهز</b></div><div><i>🎨</i><b>قابل للتخصيص</b></div><div><i>♻️</i><b>خفيف</b></div></section>",
+  "css": ".sec-feature-icons{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}\n.sec-feature-icons div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;display:grid;gap:6px}\n.sec-feature-icons i{font-style:normal;width:30px;height:30px;margin:0 auto;display:grid;place-items:center;border-radius:9px;background:var(--accent-soft);font-size:14px}\n.sec-feature-icons b{font-size:12.5px}\n@media (max-width:520px){.sec-feature-icons{grid-template-columns:1fr 1fr}}"
+ },
+ {
+  "id": "testimonial-slider",
+  "ar": "آراء بنقط",
+  "en": "Testimonial Slider",
+  "cat": "آراء",
+  "desc": "رأي واحد كبير وتحته نقط للتنقل — شكل السلايدر من غير جافاسكريبت.",
+  "html": "<section class=\"sec-testimonial-slider\"><p>«استخدمت الأقسام في موقع عميل وخلصت في يوم واحد.»</p><small>منى · مصممة</small><div class=\"dots\"><b class=\"on\"></b><b></b><b></b></div></section>",
+  "css": ".sec-testimonial-slider{text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}\n.sec-testimonial-slider p{font-size:15px;line-height:1.8;margin:0 0 8px}\n.sec-testimonial-slider small{font-size:11.5px;color:var(--muted)}\n.sec-testimonial-slider .dots{display:flex;gap:5px;justify-content:center;margin-top:12px}\n.sec-testimonial-slider .dots b{width:6px;height:6px;border-radius:50%;background:var(--line)}\n.sec-testimonial-slider .dots b.on{background:var(--accent);width:16px;border-radius:3px}"
+ },
+ {
+  "id": "faq-two-col",
+  "ar": "أسئلة عمودين",
+  "en": "FAQ Two Column",
+  "cat": "أسئلة",
+  "desc": "عنوان على جنب وأسئلة على الجنب التاني — تخطيط أسئلة شائع.",
+  "html": "<section class=\"sec-faq-two-col\"><div><b>أسئلة شائعة</b><p>كل اللي بيتكرر علينا.</p></div><div class=\"q\"><details open><summary>بتشتغل على الموبايل؟</summary><p>أيوه، كل الأقسام بتترتب لعمود واحد.</p></details><details><summary>فيه دعم؟</summary><p>أيوه، على البريد.</p></details></div></section>",
+  "css": ".sec-faq-two-col{display:grid;grid-template-columns:.8fr 1.2fr;gap:14px;align-items:start}\n.sec-faq-two-col b{font-size:15px;display:block;margin-bottom:4px}\n.sec-faq-two-col p{margin:0;font-size:12px;color:var(--muted);line-height:1.6}\n.sec-faq-two-col .q{display:grid;gap:8px}\n.sec-faq-two-col details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}\n.sec-faq-two-col summary{cursor:pointer;font-size:12.5px;font-weight:600}\n.sec-faq-two-col details p{margin-top:6px}\n@media (max-width:640px){.sec-faq-two-col{grid-template-columns:1fr}}"
+ },
+ {
+  "id": "footer-cta",
+  "ar": "فوتر بدعوة",
+  "en": "Footer CTA",
+  "cat": "فوتر",
+  "desc": "فوتر ببوكس دعوة كبير فوقه، وتحتيه روابط وحقوق.",
+  "html": "<section class=\"sec-footer-cta\"><div class=\"box\"><b>ابدأ مجانًا</b><span>مفيش بطاقة مطلوبة.</span><a href=\"#\">اشترك</a></div><div class=\"links\"><span>© ٢٠٢٦</span><a href=\"#\">الخصوصية</a><a href=\"#\">الشروط</a></div></section>",
+  "css": ".sec-footer-cta{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}\n.sec-footer-cta .box{text-align:center;display:grid;gap:6px;padding:14px;border-radius:12px;background:var(--accent-soft);margin-bottom:12px}\n.sec-footer-cta b{font-size:14px}\n.sec-footer-cta span{font-size:11.5px;color:var(--muted)}\n.sec-footer-cta .box a{justify-self:center;margin-top:6px;background:var(--accent);color:#fff;text-decoration:none;font-size:12px;padding:7px 14px;border-radius:9px}\n.sec-footer-cta .links{display:flex;gap:12px;justify-content:center;font-size:11.5px;color:var(--muted);flex-wrap:wrap}\n.sec-footer-cta .links a{color:var(--muted);text-decoration:none}"
+ },
+ {
+  "id": "stats-mini",
+  "ar": "أرقام صغيرة",
+  "en": "Mini Stats",
+  "cat": "أرقام",
+  "desc": "ثلاث بطاقات أرقام صغيرة بأيقونة، مناسبة للسايدبار أو تحت الهيرو.",
+  "html": "<section class=\"sec-stats-mini\"><div><i>◉</i><b>٢٤</b><span>مشروع</span></div><div><i>✓</i><b>١٨</b><span>مكتمل</span></div><div><i>★</i><b>٤.٨</b><span>تقييم</span></div></section>",
+  "css": ".sec-stats-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}\n.sec-stats-mini div{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:10px;text-align:center}\n.sec-stats-mini i{font-style:normal;font-size:13px;color:var(--accent)}\n.sec-stats-mini b{display:block;font-size:16px;margin:2px 0}\n.sec-stats-mini span{font-size:10.5px;color:var(--muted)}"
+ },
+ {
+  "id": "contact-split",
+  "ar": "تواصل منقسم",
+  "en": "Contact Split",
+  "cat": "فورم",
+  "desc": "فورم تواصل على جنب وبيانات (عنوان، تليفون، بريد) على الجنب التاني.",
+  "html": "<section class=\"sec-contact-split\"><div class=\"form\"><b>كلمنا</b><input type=\"text\" placeholder=\"اسمك\"/><input type=\"email\" placeholder=\"بريدك\"/><textarea rows=\"2\" placeholder=\"رسالتك\"></textarea><a href=\"#\">إرسال</a></div><div class=\"info\"><div><small>العنوان</small><span>القاهرة، مصر</span></div><div><small>تليفون</small><span>+20 100 000 0000</span></div><div><small>بريد</small><span>hi@site.com</span></div></div></section>",
+  "css": ".sec-contact-split{display:grid;grid-template-columns:1.1fr .9fr;gap:12px}\n.sec-contact-split .form{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:8px}\n.sec-contact-split b{font-size:13.5px}\n.sec-contact-split input,.sec-contact-split textarea{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:8px 10px;color:var(--text);font:inherit;font-size:12px}\n.sec-contact-split a{background:var(--accent);color:#fff;text-decoration:none;text-align:center;font-size:12.5px;padding:8px;border-radius:9px}\n.sec-contact-split .info{display:grid;gap:8px;align-content:start}\n.sec-contact-split .info div{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:10px}\n.sec-contact-split small{display:block;font-size:10.5px;color:var(--muted)}\n.sec-contact-split span{font-size:12.5px}\n@media (max-width:640px){.sec-contact-split{grid-template-columns:1fr}}"
+ },
+ {
+  "id": "checkout-steps",
+  "ar": "خطوات الدفع",
+  "en": "Checkout Steps",
+  "cat": "فورم",
+  "desc": "ثلاث خطوات دفع بأرقام وحالة، والخطوة الحالية ملوّنة.",
+  "html": "<section class=\"sec-checkout-steps\"><div class=\"on\"><i>١</i><span>السلة</span></div><div class=\"on\"><i>٢</i><span>الدفع</span></div><div><i>٣</i><span>تأكيد</span></div></section>",
+  "css": ".sec-checkout-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}\n.sec-checkout-steps div{display:grid;justify-items:center;gap:5px}\n.sec-checkout-steps i{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-style:normal;background:var(--bg);border:1px solid var(--line);color:var(--muted)}\n.sec-checkout-steps .on i{background:var(--accent);border-color:var(--accent);color:#fff}\n.sec-checkout-steps span{font-size:11px;color:var(--muted)}\n.sec-checkout-steps .on span{color:var(--text)}"
+ },
+ {
+  "id": "product-grid",
+  "ar": "شبكة منتجات",
+  "en": "Product Grid",
+  "cat": "كارت",
+  "desc": "شبكة أربع كروت منتجات بسعر وزر — جاهزة لمتجر صغير.",
+  "html": "<section class=\"sec-product-grid\"><article><i></i><b>سماعة</b><span>٤٩٩ ج.م</span></article><article><i></i><b>ساعة</b><span>١٢٠٠ ج.م</span></article><article><i></i><b>شاحن</b><span>٢٥٠ ج.م</span></article><article><i></i><b>كابل</b><span>٩٩ ج.م</span></article></section>",
+  "css": ".sec-product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}\n.sec-product-grid article{background:var(--surface);border:1px solid var(--line);border-radius:11px;overflow:hidden;display:grid}\n.sec-product-grid i{display:block;height:64px;background:linear-gradient(140deg,var(--accent-soft),var(--line))}\n.sec-product-grid b{font-size:12px;padding:8px 9px 0}\n.sec-product-grid span{font-size:11.5px;color:var(--muted);padding:2px 9px 10px}\n@media (max-width:640px){.sec-product-grid{grid-template-columns:1fr 1fr}}"
+ },
+ {
+  "id": "blog-list",
+  "ar": "قائمة مقالات",
+  "en": "Blog List",
+  "cat": "محتوى",
+  "desc": "مقالات في صفوف: صورة صغيرة، عنوان، وتاريخ — أوضح من الكروت للمحتوى الكتير.",
+  "html": "<section class=\"sec-blog-list\"><article><i></i><div><b>إزاي تختار خط عربي</b><small>تصميم · ٤ دقايق</small></div></article><article><i></i><div><b>CSS Grid في ٥ أمثلة</b><small>كود · ٦ دقايق</small></div></article><article><i></i><div><b>خفّف صفحتك للنص</b><small>أداء · ٣ دقايق</small></div></article></section>",
+  "css": ".sec-blog-list{display:grid;gap:8px}\n.sec-blog-list article{display:flex;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:9px}\n.sec-blog-list i{width:52px;height:44px;border-radius:8px;background:linear-gradient(140deg,var(--accent-soft),var(--line));flex:none}\n.sec-blog-list b{font-size:12.5px;display:block}\n.sec-blog-list small{font-size:10.5px;color:var(--muted)}"
  }
 ]
