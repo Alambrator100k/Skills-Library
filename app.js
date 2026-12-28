@@ -878,7 +878,18 @@
 
     // أي ملفات محتوى إضافية بتتقرأ تلقائيًا: animations-2.json، animations-3.json ...
     const ANIM_FILES = ['animations.json', 'animations-2.json', 'animations-3.json', 'animations-4.json', 'animations-5.json', 'animations-6.json', 'animations-7.json', 'animations-8.json', 'animations-9.json', 'animations-10.json', 'animations-11.json', 'animations-12.json', 'animations-13.json', 'animations-14.json'];
-    const load = (url) => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
+    const LOAD_FAILS = [];
+    const load = async (url) => {
+      for (let attempt = 0; attempt < 3; attempt++) {
+        try {
+          const r = await fetch(url, attempt ? { cache: 'reload' } : undefined);
+          if (r.ok) return await r.json();
+        } catch (e) {}
+        await new Promise(res => setTimeout(res, 150 * (attempt + 1)));
+      }
+      LOAD_FAILS.push(url);
+      return [];
+    };
     const [animParts, pal, themes, prompts, skills, grads, shadows, icons, sections] = await Promise.all([
       Promise.all(ANIM_FILES.map(load)), load('palettes.json'), load('themes.json'),
       load('prompts.json'), load('skills.json'), load('gradients.json'), load('shadows.json'), load('icons.json'), load('sections.json')
@@ -888,6 +899,12 @@
     DATA.grads = grads || []; DATA.shadows = shadows || []; DATA.icons = icons || []; DATA.sections = sections || [];
 
     injectAnimCss();
+    if (LOAD_FAILS.length) {
+      const warn = document.createElement('div');
+      warn.className = 'load-warn';
+      warn.innerHTML = 'بعض ملفات المكتبة مبتحمّلش دلوقتي (' + LOAD_FAILS.length + ' ملف). اعمل تحديث للصفحة.';
+      document.body.insertBefore(warn, document.body.firstChild);
+    }
     state.route = parseHash();
     render();
     paintNav();
