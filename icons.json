@@ -1843,5 +1843,194 @@
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 11.5l-8.2 8.2a5 5 0 0 1-7-7l8.4-8.4a3.3 3.3 0 0 1 4.7 4.7l-8.2 8.2a1.7 1.7 0 0 1-2.4-2.4l7.6-7.6\"/></svg>",
   "desc": "مشبك ورق — مرفقات.",
   "color": "#6B7280"
+ },
+ {
+  "id": "hand",
+  "ar": "يد",
+  "en": "Hand",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 11V5.5a1.5 1.5 0 0 1 3 0V11\"/><path d=\"M12 11V4.5a1.5 1.5 0 0 1 3 0V11\"/><path d=\"M15 11V6.5a1.5 1.5 0 0 1 3 0V14a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6v-3a1.5 1.5 0 0 1 3 0v2\"/></svg>",
+  "desc": "يد — تفاعل ولمس.",
+  "color": "#A21CAF"
+ },
+ {
+  "id": "stack-layers",
+  "ar": "شرائح",
+  "en": "Stacked Layers",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"><path d=\"M12 2.5l9 4.6-9 4.6-9-4.6z\"/><path d=\"M3 12l9 4.6 9-4.6v2.4l-9 4.6-9-4.6z\"/><path d=\"M3 17l9 4.6 9-4.6v2.2l-9 4.6-9-4.6z\"/></svg>",
+  "desc": "شرائح متراكبة — مستويات.",
+  "color": "#0369A1"
+ },
+ {
+  "id": "text-align",
+  "ar": "محاذاة",
+  "en": "Text Align",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6h16\"/><path d=\"M4 10h10\"/><path d=\"M4 14h16\"/><path d=\"M4 18h8\"/></svg>",
+  "desc": "محاذاة نص — تنسيق.",
+  "color": "#4B5563"
+ },
+ {
+  "id": "magnet",
+  "ar": "مغناطيس",
+  "en": "Magnet",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 4v7a6 6 0 0 0 12 0V4\"/><path d=\"M6 8.5h4\"/><path d=\"M14 8.5h4\"/></svg>",
+  "desc": "مغناطيس — جذب واهتمام.",
+  "color": "#DC2626"
+ },
+ {
+  "id": "swap",
+  "ar": "تبديل أفقي",
+  "en": "Swap",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9h13l-3-3\"/><path d=\"M20 15H7l3 3\"/></svg>",
+  "desc": "تبديل — نقل بين حالتين.",
+  "color": "#7C3AED"
+ },
+ {
+  "id": "arrow-down-line",
+  "ar": "تنزيل",
+  "en": "Download Line",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v12\"/><path d=\"M7.5 11.5L12 16l4.5-4.5\"/><path d=\"M5 20h14\"/></svg>",
+  "desc": "سهم تنزيل — تحميل ملف.",
+  "color": "#0D9488"
+ },
+ {
+  "id": "history",
+  "ar": "سجل",
+  "en": "History",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8\"/><path d=\"M3.5 3.5V8H8\"/><path d=\"M12 8v4.2l3 1.8\"/></svg>",
+  "desc": "سجل — آخر النشاط.",
+  "color": "#B45309"
+ },
+ {
+  "id": "file-lock",
+  "ar": "ملف مقفول",
+  "en": "File Lock",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h7l4 4v14H7z\"/><path d=\"M14 3v4h4\"/><rect x=\"9.5\" y=\"13\" width=\"5\" height=\"4\" rx=\"1.2\"/><path d=\"M10.6 13v-1a1.4 1.4 0 0 1 2.8 0v1\"/></svg>",
+  "desc": "ملف مقفول — مستند محمي.",
+  "color": "#1E3A8A"
+ },
+ {
+  "id": "file-search",
+  "ar": "بحث ملف",
+  "en": "File Search",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h7l4 4v14H7z\"/><path d=\"M14 3v4h4\"/><circle cx=\"11.5\" cy=\"14\" r=\"2.6\"/><path d=\"M13.4 15.9l2 2\"/></svg>",
+  "desc": "ملف ببحث — بحث في مستند.",
+  "color": "#0F766E"
+ },
+ {
+  "id": "table",
+  "ar": "جدول",
+  "en": "Table",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4.5\" width=\"18\" height=\"15\" rx=\"2\"/><path d=\"M3 9.5h18\"/><path d=\"M9 9.5V19.5\"/><path d=\"M15 9.5V19.5\"/></svg>",
+  "desc": "جدول — بيانات منظمة.",
+  "color": "#475569"
+ },
+ {
+  "id": "pause-bars",
+  "ar": "إيقاف",
+  "en": "Pause Bars",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"><rect x=\"7\" y=\"5\" width=\"3.6\" height=\"14\" rx=\"1.2\"/><rect x=\"13.4\" y=\"5\" width=\"3.6\" height=\"14\" rx=\"1.2\"/></svg>",
+  "desc": "أعمدة إيقاف — ميديا.",
+  "color": "#334155"
+ },
+ {
+  "id": "sync",
+  "ar": "مزامنة",
+  "en": "Sync",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 3.5a8.5 8.5 0 0 1 7.4 4.3\"/><path d=\"M20.5 3.5v4.3h-4.3\"/><path d=\"M12 20.5a8.5 8.5 0 0 1-7.4-4.3\"/><path d=\"M3.5 20.5v-4.3h4.3\"/></svg>",
+  "desc": "مزامنة — تحديث مشترك.",
+  "color": "#0891B2"
+ },
+ {
+  "id": "verified",
+  "ar": "موثّق",
+  "en": "Verified",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"><path d=\"M12 2.6l2.4 1.8 3-.3 1 2.8 2.6 1.5-1 2.8 1 2.8-2.6 1.5-1 2.8-3-.3L12 21.4l-2.4-1.8-3 .3-1-2.8L3 15.6l1-2.8-1-2.8 2.6-1.5 1-2.8 3 .3z\"/><path d=\"M9 12.2l2.2 2.2 4-4.2\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "desc": "علامة موثّق — حساب مؤكد.",
+  "color": "#2563EB"
+ },
+ {
+  "id": "shield-x",
+  "ar": "درع مرفوض",
+  "en": "Shield X",
+  "cat": "أمان",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 4.5-3.3 7.8-8 9-4.7-1.2-8-4.5-8-9V6z\"/><path d=\"M9.5 9.5l5 5\"/><path d=\"M14.5 9.5l-5 5\"/></svg>",
+  "desc": "درع مرفوض — حظر.",
+  "color": "#9F1239"
+ },
+ {
+  "id": "lock-keyhole",
+  "ar": "قفل بمفتاح",
+  "en": "Lock Keyhole",
+  "cat": "أمان",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4.5\" y=\"10\" width=\"15\" height=\"10.5\" rx=\"2.5\"/><path d=\"M8 10V7.5a4 4 0 0 1 8 0V10\"/><circle cx=\"12\" cy=\"15\" r=\"1.6\"/><path d=\"M12 16.6V18\"/></svg>",
+  "desc": "قفل — كلمة سر.",
+  "color": "#0F766E"
+ },
+ {
+  "id": "hospital",
+  "ar": "مستشفى",
+  "en": "Hospital",
+  "cat": "صحة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"4.5\" width=\"16\" height=\"15.5\" rx=\"2.5\"/><path d=\"M12 8v8\"/><path d=\"M8 12h8\"/></svg>",
+  "desc": "مستشفى — رعاية.",
+  "color": "#DC2626"
+ },
+ {
+  "id": "syringe",
+  "ar": "سرنجة",
+  "en": "Syringe",
+  "cat": "صحة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4l6 6\"/><path d=\"M17.5 6.5L9 15l-4.5 1.5L6 12z\"/><path d=\"M8 13l3 3\"/><path d=\"M11 10l3 3\"/></svg>",
+  "desc": "سرنجة — تطعيم وعلاج.",
+  "color": "#0EA5E9"
+ },
+ {
+  "id": "cloud-lightning",
+  "ar": "سحابة برق",
+  "en": "Cloud Lightning",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 14h10a4 4 0 0 0 .4-8A6 6 0 0 0 6 5.5 4.3 4.3 0 0 0 7 14z\"/><path d=\"M12.5 15.5l-1.5 3h3l-1.5 3\"/></svg>",
+  "desc": "سحابة برق — عواصف.",
+  "color": "#CA8A04"
+ },
+ {
+  "id": "tornado",
+  "ar": "إعصار",
+  "en": "Tornado",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 5h16\"/><path d=\"M6.5 9h11\"/><path d=\"M9 13h6\"/><path d=\"M10.5 17h3\"/><path d=\"M12 20.5v.01\"/></svg>",
+  "desc": "إعصار — سرعة عالية.",
+  "color": "#475569"
+ },
+ {
+  "id": "fingerprint-scan",
+  "ar": "بصمة ماسح",
+  "en": "Fingerprint Scan",
+  "cat": "أمان",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8\"/><path d=\"M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8\"/><path d=\"M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16\"/><path d=\"M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16\"/><path d=\"M9.5 15.5a3 3 0 0 1 5-2.2\"/><path d=\"M12 11.5a5 5 0 0 0-3.5 1.4\"/><path d=\"M15.5 15.8v1\"/></svg>",
+  "desc": "بصمة بمسح — تحقق حيوي.",
+  "color": "#7E22CE"
+ },
+ {
+  "id": "sliders-h",
+  "ar": "شرائط أفقية",
+  "en": "Sliders H",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6h16\"/><circle cx=\"9\" cy=\"6\" r=\"2\"/><path d=\"M4 12h16\"/><circle cx=\"15\" cy=\"12\" r=\"2\"/><path d=\"M4 18h16\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/></svg>",
+  "desc": "شرائط أفقية — فلاتر.",
+  "color": "#C026D3"
  }
 ]
