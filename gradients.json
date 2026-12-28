@@ -601,5 +601,61 @@
   ],
   "css": ".grad-grad-conic-badge{background:conic-gradient(from 90deg, #12C2E9, #C471ED, #F64F59, #12C2E9)}",
   "desc": "تدرّج مخروطي للأيقونات والبادجات."
+ },
+ {
+  "id": "grad-ember",
+  "ar": "جمر",
+  "en": "Ember",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#3B0D0D",
+   "#B91C1C",
+   "#FB923C"
+  ],
+  "css": ".grad-ember{background:linear-gradient(135deg, #3B0D0D, #B91C1C, #FB923C)}",
+  "desc": "ناري غامق للهيرو الليلي."
+ },
+ {
+  "id": "grad-mint-paper",
+  "ar": "ورق نعناعي",
+  "en": "Mint Paper",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#F3FBF7",
+   "#DDF3E6",
+   "#C7E9D8"
+  ],
+  "css": ".grad-mint-paper{background:linear-gradient(135deg, #F3FBF7, #DDF3E6, #C7E9D8)}",
+  "desc": "فاتح هادي كخلفية أقسام."
+ },
+ {
+  "id": "grad-violet-steel",
+  "ar": "بنفسجي صلب",
+  "en": "Violet Steel",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#1E1B4B",
+   "#4C1D95",
+   "#7C3AED"
+  ],
+  "css": ".grad-violet-steel{background:linear-gradient(135deg, #1E1B4B, #4C1D95, #7C3AED)}",
+  "desc": "غامق فخم للأزرار الكبيرة."
+ },
+ {
+  "id": "grad-sunrise-soft",
+  "ar": "شروق ناعم",
+  "en": "Soft Sunrise",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#FFF1E6",
+   "#FFD9C0",
+   "#FFC1A6"
+  ],
+  "css": ".grad-sunrise-soft{background:linear-gradient(135deg, #FFF1E6, #FFD9C0, #FFC1A6)}",
+  "desc": "فاتح دافي لكروت الآراء."
  }
 ]
