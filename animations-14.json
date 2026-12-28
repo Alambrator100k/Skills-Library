@@ -9,7 +9,11 @@
   "ease": "ease-out",
   "css": "@keyframes kf_blur_scale_in{from{opacity:0;filter:blur(8px);transform:scale(.94)}to{opacity:1;filter:blur(0);transform:scale(1)}}\n.anim-blur-in-scale-soft{animation:kf_blur_scale_in 1500ms ease-out both}",
   "desc": "ضباب وتكبير بسيط مع بعض — دخول ناعم جدًا للكروت.",
-  "tags": "ظهور,ضباب,تكبير"
+  "tags": [
+   "ظهور",
+   "ضباب",
+   "تكبير"
+  ]
  },
  {
   "id": "slide-up-blur",
@@ -21,7 +25,11 @@
   "ease": "ease-out",
   "css": "@keyframes kf_up_blur{from{opacity:0;transform:translateY(18px);filter:blur(6px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}\n.anim-slide-up-blur{animation:kf_up_blur 1500ms ease-out both}",
   "desc": "الزرار بيطلع لفوق وبيوضح بالتدريج — دخول هادي.",
-  "tags": "ظهور,صعود,ضباب"
+  "tags": [
+   "ظهور",
+   "صعود",
+   "ضباب"
+  ]
  },
  {
   "id": "reveal-round-corner",
@@ -33,7 +41,11 @@
   "ease": "cubic-bezier(.4,0,.2,1)",
   "css": "@keyframes kf_round_corner{from{clip-path:inset(0 0 100% 100% round 24px)}to{clip-path:inset(0 0 0 0 round 12px)}}\n.anim-reveal-round-corner{animation:kf_round_corner 1500ms cubic-bezier(.4,0,.2,1) both}",
   "desc": "الكارت بيتكشف من الركن بزوايا دائرية — كشف فيه نعومة.",
-  "tags": "ظهور,زاوية,قناع"
+  "tags": [
+   "ظهور",
+   "زاوية",
+   "قناع"
+  ]
  },
  {
   "id": "elastic-pop-in",
@@ -45,7 +57,11 @@
   "ease": "cubic-bezier(.22,1.6,.36,1)",
   "css": "@keyframes kf_elastic_pop{0%{opacity:0;transform:scale(.7)}55%{transform:scale(1.06)}80%{transform:scale(.98)}100%{opacity:1;transform:scale(1)}}\n.anim-elastic-pop-in{animation:kf_elastic_pop 1700ms cubic-bezier(.22,1.6,.36,1) both}",
   "desc": "الكارت بيكبر ويترد مرتين قبل ما يستقر — إحساس مطاطي.",
-  "tags": "ظهور,مطاطي,تكبير"
+  "tags": [
+   "ظهور",
+   "مطاطي",
+   "تكبير"
+  ]
  },
  {
   "id": "fade-mask-top",
@@ -57,7 +73,11 @@
   "ease": "cubic-bezier(.4,0,.2,1)",
   "css": "@keyframes kf_mask_top{from{clip-path:inset(0 0 100% 0);opacity:.7}to{clip-path:inset(0 0 0 0);opacity:1}}\n.anim-fade-mask-top{animation:kf_mask_top 1500ms cubic-bezier(.4,0,.2,1) both}",
   "desc": "الصورة بتنزل من فوق بقناع — كشف رأسي نظيف.",
-  "tags": "ظهور,قناع,رأسي"
+  "tags": [
+   "ظهور",
+   "قناع",
+   "رأسي"
+  ]
  },
  {
   "id": "zoom-rotate-soft",
@@ -69,7 +89,11 @@
   "ease": "cubic-bezier(.2,.9,.2,1)",
   "css": "@keyframes kf_zoom_rot_soft{from{opacity:0;transform:scale(.88) rotate(-4deg)}to{opacity:1;transform:scale(1) rotate(0)}}\n.anim-zoom-rotate-soft{animation:kf_zoom_rot_soft 1600ms cubic-bezier(.2,.9,.2,1) both}",
   "desc": "دخول بتكبير مع لف ٤ درجات بس — حركة فيها حياة.",
-  "tags": "ظهور,تكبير,لف"
+  "tags": [
+   "ظهور",
+   "تكبير",
+   "لف"
+  ]
  },
  {
   "id": "reveal-h-bars",
@@ -81,7 +105,11 @@
   "ease": "cubic-bezier(.4,0,.2,1)",
   "css": "@keyframes kf_h_bars{from{clip-path:polygon(0 0,0 0,0 100%,0 100%,0 0,100% 0,100% 0,100% 100%,100% 100%)}to{clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 0,100% 0,100% 0,100% 100%,100% 100%)}}\n.anim-reveal-h-bars{animation:kf_h_bars 1600ms cubic-bezier(.4,0,.2,1) both}",
   "desc": "كشف على شكل شرايط أفقية بتتفتح — شكل جرافيكي.",
-  "tags": "ظهور,شرايط,قناع"
+  "tags": [
+   "ظهور",
+   "شرايط",
+   "قناع"
+  ]
  },
  {
   "id": "fade-in-stagger-cards",
@@ -93,7 +121,11 @@
   "ease": "ease-out",
   "css": "@keyframes kf_stagger_card{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}\n.sample.page.anim-fade-in-stagger-cards b{display:block;animation:kf_stagger_card 1800ms ease-out both}\n.sample.page.anim-fade-in-stagger-cards b:nth-child(2){animation-delay:120ms}\n.sample.page.anim-fade-in-stagger-cards b:nth-child(3){animation-delay:240ms}\n.sample.page.anim-fade-in-stagger-cards b:nth-child(4){animation-delay:360ms}",
   "desc": "كل سطح بيظهر بعد اللي قبله — تتابع واضح للقوائم.",
-  "tags": "ظهور,تتابع,قوائم"
+  "tags": [
+   "ظهور",
+   "تتابع",
+   "قوائم"
+  ]
  },
  {
   "id": "fade-out-scale-up",
@@ -105,7 +137,11 @@
   "ease": "ease-in",
   "css": "@keyframes kf_out_scale_up{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(1.12)}}\n.anim-fade-out-scale-up{animation:kf_out_scale_up 1500ms ease-in both}",
   "desc": "الكارت بيكبر شوية وهو بيختفي — خروج خفيف.",
-  "tags": "خروج,تكبير,تلاشي"
+  "tags": [
+   "خروج",
+   "تكبير",
+   "تلاشي"
+  ]
  },
  {
   "id": "slide-out-left",
@@ -117,7 +153,11 @@
   "ease": "cubic-bezier(.4,0,1,1)",
   "css": "@keyframes kf_out_left{from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(-50px)}}\n.anim-slide-out-left{animation:kf_out_left 1400ms cubic-bezier(.4,0,1,1) both}",
   "desc": "الزرار بيمشي ناحية الشمال ويختفي — عكس دخول الشمال.",
-  "tags": "خروج,شمال,انزلاق"
+  "tags": [
+   "خروج",
+   "شمال",
+   "انزلاق"
+  ]
  },
  {
   "id": "blur-out-up",
@@ -129,7 +169,11 @@
   "ease": "ease-in",
   "css": "@keyframes kf_blur_up_out{from{opacity:1;filter:blur(0);transform:translateY(0)}to{opacity:0;filter:blur(10px);transform:translateY(-24px)}}\n.anim-blur-out-up{animation:kf_blur_up_out 1400ms ease-in both}",
   "desc": "الصورة بتطلع لفوق وبتضبب لحد ما تختفي.",
-  "tags": "خروج,ضباب,فوق"
+  "tags": [
+   "خروج",
+   "ضباب",
+   "فوق"
+  ]
  },
  {
   "id": "clip-out-diagonal",
@@ -141,7 +185,11 @@
   "ease": "cubic-bezier(.4,0,.2,1)",
   "css": "@keyframes kf_out_diag{from{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}to{clip-path:polygon(100% 0,100% 0,100% 100%,100% 100%)}}\n.anim-clip-out-diagonal{animation:kf_out_diag 1400ms cubic-bezier(.4,0,.2,1) both}",
   "desc": "الكارت بيتشال بمسحة قطرية — عكس كشف المثلث.",
-  "tags": "خروج,قطري,قناع"
+  "tags": [
+   "خروج",
+   "قطري",
+   "قناع"
+  ]
  },
  {
   "id": "drop-fade",
@@ -153,7 +201,11 @@
   "ease": "ease-in",
   "css": "@keyframes kf_drop_fade{from{opacity:1;transform:translateY(0)}to{opacity:0;transform:translateY(28px)}}\n.anim-drop-fade{animation:kf_drop_fade 1400ms ease-in both}",
   "desc": "الكارت بينزل ويختفي — خروج بسيط ومفهوم.",
-  "tags": "خروج,سقوط,تلاشي"
+  "tags": [
+   "خروج",
+   "سقوط",
+   "تلاشي"
+  ]
  },
  {
   "id": "rotate-out-corner",
@@ -165,7 +217,11 @@
   "ease": "ease-in",
   "css": "@keyframes kf_rot_corner_out{from{opacity:1;transform:rotate(0) scale(1)}to{opacity:0;transform:rotate(-10deg) scale(.86)}}\n.anim-rotate-out-corner{transform-origin:top right;animation:kf_rot_corner_out 1500ms ease-in both}",
   "desc": "الكارت بيلف حوالين ركنه ويصغر — خروج بزاوية.",
-  "tags": "خروج,لف,ركن"
+  "tags": [
+   "خروج",
+   "لف",
+   "ركن"
+  ]
  },
  {
   "id": "text-highlight-swipe",
@@ -177,7 +233,11 @@
   "ease": "cubic-bezier(.4,0,.2,1)",
   "css": "@keyframes kf_hl_swipe{from{background-size:0% 42%}to{background-size:100% 42%}}\n.anim-text-highlight-swipe{background-image:linear-gradient(rgba(99,102,241,.45),rgba(99,102,241,.45));background-repeat:no-repeat;background-position:0 88%;background-size:100% 42%;animation:kf_hl_swipe 1700ms cubic-bezier(.4,0,.2,1) both}",
   "desc": "تظليل بيتسحب تحت النص زي قلم ماركر.",
-  "tags": "نص,تظليل,تمييز"
+  "tags": [
+   "نص",
+   "تظليل",
+   "تمييز"
+  ]
  },
  {
   "id": "text-drop-in",
@@ -189,7 +249,11 @@
   "ease": "cubic-bezier(.34,1.5,.5,1)",
   "css": "@keyframes kf_txt_drop{from{opacity:0;transform:translateY(-24px) scale(.9)}to{opacity:1;transform:translateY(0) scale(1)}}\n.sample.letters.anim-text-drop-in span{display:inline-block;animation:kf_txt_drop 1700ms cubic-bezier(.34,1.5,.5,1) both;animation-delay:calc(var(--i)*80ms)}",
   "desc": "كل حرف بينزل من فوق بترتيب — دخول حرفي واضح.",
-  "tags": "نص,حروف,تتابع"
+  "tags": [
+   "نص",
+   "حروف",
+   "تتابع"
+  ]
  },
  {
   "id": "text-wave-letters",
@@ -201,7 +265,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_letter_wave{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}\n.sample.letters.anim-text-wave-letters span{display:inline-block;animation:kf_letter_wave 2000ms ease-in-out infinite;animation-delay:calc(var(--i)*120ms)}",
   "desc": "الحروف بتعمل موجة متتابعة — حركة مستمرة هادية.",
-  "tags": "نص,موجة,حروف"
+  "tags": [
+   "نص",
+   "موجة",
+   "حروف"
+  ]
  },
  {
   "id": "text-typewriter",
@@ -213,7 +281,11 @@
   "ease": "steps(12,end)",
   "css": "@keyframes kf_typewriter{from{width:0}to{width:100%}}\n.anim-text-typewriter{display:inline-block;overflow:hidden;white-space:nowrap;border-inline-end:2px solid currentColor;animation:kf_typewriter 2200ms steps(12,end) infinite alternate}",
   "desc": "النص بيظهر حرف حرف زي الآلة الكاتبة بمؤشر.",
-  "tags": "نص,كتابة,مؤشر"
+  "tags": [
+   "نص",
+   "كتابة",
+   "مؤشر"
+  ]
  },
  {
   "id": "text-extrude-3d",
@@ -225,7 +297,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_extrude{0%,100%{text-shadow:1px 1px 0 rgba(99,102,241,.5),2px 2px 0 rgba(99,102,241,.35)}50%{text-shadow:2px 2px 0 rgba(99,102,241,.6),4px 4px 0 rgba(34,211,238,.35),6px 6px 0 rgba(244,114,182,.25)}}\n.anim-text-extrude-3d{animation:kf_extrude 2000ms ease-in-out infinite}",
   "desc": "ظلال متراكبة بتدّي إحساس نص مجسّم.",
-  "tags": "نص,3D,ظل"
+  "tags": [
+   "نص",
+   "3D",
+   "ظل"
+  ]
  },
  {
   "id": "text-underline-grow",
@@ -237,7 +313,11 @@
   "ease": "ease-out",
   "css": "@keyframes kf_underline_grow{0%,100%{border-bottom-width:1px;border-bottom-color:rgba(99,102,241,.35)}50%{border-bottom-width:4px;border-bottom-color:rgba(99,102,241,1)}}\n.anim-text-underline-grow{border-bottom:1px solid rgba(99,102,241,.35);animation:kf_underline_grow 1500ms ease-in-out infinite}",
   "desc": "خط تحت النص بيتخن ويرجع — تمييز حي من غير عناصر إضافية.",
-  "tags": "نص,خط,تمييز"
+  "tags": [
+   "نص",
+   "خط",
+   "تمييز"
+  ]
  },
  {
   "id": "text-split-flip",
@@ -249,7 +329,11 @@
   "ease": "cubic-bezier(.2,.9,.2,1)",
   "css": "@keyframes kf_split_flip{0%{transform:rotateX(0)}50%{transform:rotateX(90deg)}100%{transform:rotateX(0)}}\n.sample.letters.anim-text-split-flip span{display:inline-block;animation:kf_split_flip 1800ms cubic-bezier(.2,.9,.2,1) infinite;animation-delay:calc(var(--i)*90ms)}",
   "desc": "الحروف بتتقلب على محورها بالتتابع — حركة مميزة.",
-  "tags": "نص,قلب,حروف"
+  "tags": [
+   "نص",
+   "قلب",
+   "حروف"
+  ]
  },
  {
   "id": "text-neon-flicker",
@@ -261,7 +345,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_neon{0%,100%{text-shadow:0 0 4px rgba(34,211,238,.6),0 0 12px rgba(34,211,238,.4);opacity:1}45%{text-shadow:0 0 2px rgba(34,211,238,.3);opacity:.75}70%{text-shadow:0 0 10px rgba(34,211,238,.8);opacity:1}}\n.anim-text-neon-flicker{animation:kf_neon 1800ms ease-in-out infinite}",
   "desc": "وميض نيون خفيف على النص — للستايلات الليلية.",
-  "tags": "نص,نيون,وميض"
+  "tags": [
+   "نص",
+   "نيون",
+   "وميض"
+  ]
  },
  {
   "id": "btn-pulse-border",
@@ -273,7 +361,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_pulse_border{0%,100%{box-shadow:0 0 0 0 rgba(99,102,241,.5)}50%{box-shadow:0 0 0 4px rgba(99,102,241,0)}}\n.anim-btn-pulse-border{animation:kf_pulse_border 1600ms ease-in-out infinite}",
   "desc": "حلقة خفيفة بتطلع من حدود الزرار — تنبيه هادي.",
-  "tags": "واجهة,زر,إطار"
+  "tags": [
+   "واجهة",
+   "زر",
+   "إطار"
+  ]
  },
  {
   "id": "btn-icon-shift",
@@ -285,7 +377,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_icon_shift{0%,100%{transform:translateX(0)}50%{transform:translateX(-4px)}}\n.anim-btn-icon-shift{animation:kf_icon_shift 1400ms ease-in-out infinite}",
   "desc": "حركة ٤ بكسل للزرار — توحي إنه تفاعلي.",
-  "tags": "واجهة,زر,حركة"
+  "tags": [
+   "واجهة",
+   "زر",
+   "حركة"
+  ]
  },
  {
   "id": "toggle-glow",
@@ -297,7 +393,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_toggle_glow{0%,100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}50%{box-shadow:0 0 12px 2px rgba(52,211,153,.45)}}\n.anim-toggle-glow{animation:kf_toggle_glow 1800ms ease-in-out infinite}",
   "desc": "توهج أخضر حوالين المفتاح — حالة مفعّلة.",
-  "tags": "واجهة,تبديل,توهج"
+  "tags": [
+   "واجهة",
+   "تبديل",
+   "توهج"
+  ]
  },
  {
   "id": "progress-dot",
@@ -309,7 +409,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_progress_dot{0%{transform:translateX(0)}50%{transform:translateX(18px)}100%{transform:translateX(0)}}\n.anim-progress-dot{position:relative;animation:kf_progress_dot 1600ms ease-in-out infinite}\n.anim-progress-dot::after{content:\"\";position:absolute;inset-inline-end:6px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#6366F1}",
   "desc": "نقطة بتتحرك على مسار التقدم — مؤشر حي.",
-  "tags": "واجهة,تقدم,نقطة"
+  "tags": [
+   "واجهة",
+   "تقدم",
+   "نقطة"
+  ]
  },
  {
   "id": "badge-count-pop",
@@ -321,7 +425,11 @@
   "ease": "cubic-bezier(.34,1.6,.5,1)",
   "css": "@keyframes kf_count_pop{0%,100%{transform:scale(1)}45%{transform:scale(1.18)}}\n.anim-badge-count-pop{animation:kf_count_pop 1600ms cubic-bezier(.34,1.6,.5,1) infinite}",
   "desc": "عداد الإشعارات بيكبر شوية — لفت نظر خفيف.",
-  "tags": "واجهة,عداد,نبض"
+  "tags": [
+   "واجهة",
+   "عداد",
+   "نبض"
+  ]
  },
  {
   "id": "stepper-fill",
@@ -333,7 +441,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_step_fill{0%{background-size:0% 100%}60%{background-size:100% 100%}100%{background-size:100% 100%}}\n.anim-stepper-fill{background-image:linear-gradient(90deg,#6366F1,#6366F1);background-repeat:no-repeat;background-size:100% 100%;background-color:transparent;animation:kf_step_fill 1700ms ease-in-out infinite}",
   "desc": "الخطوة بتتملي لون من الشمال — يوضح التقدم.",
-  "tags": "واجهة,خطوات,تقدم"
+  "tags": [
+   "واجهة",
+   "خطوات",
+   "تقدم"
+  ]
  },
  {
   "id": "breadcrumb-slide",
@@ -345,7 +457,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_breadcrumb{0%,100%{transform:translateX(0);opacity:.85}50%{transform:translateX(-6px);opacity:1}}\n.anim-breadcrumb-slide{animation:kf_breadcrumb 1600ms ease-in-out infinite}",
   "desc": "مسار التنقل بيتزحف شوية — إشارة بصرية للاتجاه.",
-  "tags": "واجهة,مسار,حركة"
+  "tags": [
+   "واجهة",
+   "مسار",
+   "حركة"
+  ]
  },
  {
   "id": "fab-rotate",
@@ -357,7 +473,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_fab_rot{0%,100%{transform:rotate(0)}50%{transform:rotate(45deg)}}\n.anim-fab-rotate{border-radius:50%;animation:kf_fab_rot 1800ms ease-in-out infinite}",
   "desc": "الزر العائم بيلف ٤٥ درجة — يتحول من + لـ×.",
-  "tags": "واجهة,زر,لف"
+  "tags": [
+   "واجهة",
+   "زر",
+   "لف"
+  ]
  },
  {
   "id": "hover-lift-subtle",
@@ -369,7 +489,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_lift_subtle{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}\n.anim-hover-lift-subtle{animation:kf_lift_subtle 2600ms ease-in-out infinite}",
   "desc": "رفعة ٤ بكسل بس — حركة مستمرة غير مزعجة.",
-  "tags": "حركة مستمرة,رفعة,هادي"
+  "tags": [
+   "حركة مستمرة",
+   "رفعة",
+   "هادي"
+  ]
  },
  {
   "id": "rotate-wobble-slow",
@@ -381,7 +505,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_wobble_slow{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}\n.anim-rotate-wobble-slow{animation:kf_wobble_slow 3600ms ease-in-out infinite}",
   "desc": "تذبذب درجتين بس — إحساس طبيعي.",
-  "tags": "حركة مستمرة,تذبذب,بطيء"
+  "tags": [
+   "حركة مستمرة",
+   "تذبذب",
+   "بطيء"
+  ]
  },
  {
   "id": "scale-breathe-slow",
@@ -393,7 +521,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_breathe_slow{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}\n.anim-scale-breathe-slow{animation:kf_breathe_slow 3400ms ease-in-out infinite}",
   "desc": "تنفس ٣٪ في ٣ ثواني — أهدى نبض ممكن.",
-  "tags": "حركة مستمرة,تنفس,بطيء"
+  "tags": [
+   "حركة مستمرة",
+   "تنفس",
+   "بطيء"
+  ]
  },
  {
   "id": "translate-orbit-small",
@@ -405,7 +537,11 @@
   "ease": "linear",
   "css": "@keyframes kf_small_orbit{0%{transform:rotate(0) translateX(6px) rotate(0)}100%{transform:rotate(360deg) translateX(6px) rotate(-360deg)}}\n.anim-translate-orbit-small{animation:kf_small_orbit 4000ms linear infinite}",
   "desc": "دوران في مدار ٦ بكسل — حركة دقيقة.",
-  "tags": "حركة مستمرة,مدار,دوران"
+  "tags": [
+   "حركة مستمرة",
+   "مدار",
+   "دوران"
+  ]
  },
  {
   "id": "opacity-shimmer-slow",
@@ -417,7 +553,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_shimmer_slow{0%,100%{opacity:.75}50%{opacity:1}}\n.anim-opacity-shimmer-slow{animation:kf_shimmer_slow 3200ms ease-in-out infinite}",
   "desc": "شفافية بتروح وتيجي على الصورة — حركة خفيفة.",
-  "tags": "حركة مستمرة,شفافية,صورة"
+  "tags": [
+   "حركة مستمرة",
+   "شفافية",
+   "صورة"
+  ]
  },
  {
   "id": "skew-sway",
@@ -429,7 +569,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_skew_sway{0%,100%{transform:skewX(-3deg)}50%{transform:skewX(3deg)}}\n.anim-skew-sway{animation:kf_skew_sway 3000ms ease-in-out infinite}",
   "desc": "ميل أفقي بسيط — حركة خلفية للبانرات.",
-  "tags": "حركة مستمرة,ميل,بانر"
+  "tags": [
+   "حركة مستمرة",
+   "ميل",
+   "بانر"
+  ]
  },
  {
   "id": "bg-conic-rotate",
@@ -441,7 +585,11 @@
   "ease": "linear",
   "css": "@keyframes kf_conic_rot{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}\n.anim-bg-conic-rotate{background-image:conic-gradient(from 0deg,#6366F1,transparent 45%,#22D3EE);background-size:180% 180%;animation:kf_conic_rot 5000ms linear infinite}",
   "desc": "تدرّج مخروطي بيتحرك — خلفية هيرو.",
-  "tags": "خلفيات,مخروطي,حركة"
+  "tags": [
+   "خلفيات",
+   "مخروطي",
+   "حركة"
+  ]
  },
  {
   "id": "bg-dots-drift",
@@ -453,7 +601,11 @@
   "ease": "linear",
   "css": "@keyframes kf_dots_drift{from{background-position:0 0}to{background-position:24px 24px}}\n.anim-bg-dots-drift{background-image:radial-gradient(rgba(99,102,241,.35) 1.5px,transparent 1.5px);background-size:12px 12px;animation:kf_dots_drift 3600ms linear infinite}",
   "desc": "نقط بتزحف بقطر — خلفية تقنية هادية.",
-  "tags": "خلفيات,نقط,زحف"
+  "tags": [
+   "خلفيات",
+   "نقط",
+   "زحف"
+  ]
  },
  {
   "id": "bg-mesh-float",
@@ -465,7 +617,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_mesh_float{0%,100%{background-position:0% 0%}50%{background-position:60% 80%}}\n.anim-bg-mesh-float{background-image:radial-gradient(circle at 30% 30%,rgba(99,102,241,.4),transparent 55%),radial-gradient(circle at 70% 70%,rgba(34,211,238,.35),transparent 55%);background-size:200% 200%;animation:kf_mesh_float 5200ms ease-in-out infinite}",
   "desc": "طبقتين إشعاع بيتحركوا — خلفية غنية.",
-  "tags": "خلفيات,شبكي,طفو"
+  "tags": [
+   "خلفيات",
+   "شبكي",
+   "طفو"
+  ]
  },
  {
   "id": "bg-stripes-vertical",
@@ -477,7 +633,11 @@
   "ease": "linear",
   "css": "@keyframes kf_v_stripes{from{background-position:0 0}to{background-position:0 40px}}\n.anim-bg-stripes-vertical{background-image:repeating-linear-gradient(90deg,rgba(34,211,238,.22) 0 6px,transparent 6px 14px);animation:kf_v_stripes 3000ms linear infinite}",
   "desc": "شرايط رأسية بتتحرك لتحت — خلفية حركية.",
-  "tags": "خلفيات,شرايط,رأسي"
+  "tags": [
+   "خلفيات",
+   "شرايط",
+   "رأسي"
+  ]
  },
  {
   "id": "bg-radial-pulse",
@@ -489,7 +649,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_radial_pulse{0%,100%{background-size:120% 120%}50%{background-size:160% 160%}}\n.anim-bg-radial-pulse{background-image:radial-gradient(circle,rgba(99,102,241,.45),transparent 60%);animation:kf_radial_pulse 3200ms ease-in-out infinite}",
   "desc": "إشعاع بيكبر ويصغر — تركيز على المحتوى.",
-  "tags": "خلفيات,إشعاع,نبض"
+  "tags": [
+   "خلفيات",
+   "إشعاع",
+   "نبض"
+  ]
  },
  {
   "id": "bg-lines-horizontal",
@@ -501,7 +665,11 @@
   "ease": "linear",
   "css": "@keyframes kf_h_lines{from{background-position:0 0}to{background-position:40px 0}}\n.anim-bg-lines-horizontal{background-image:repeating-linear-gradient(0deg,rgba(99,102,241,.2) 0 2px,transparent 2px 12px);animation:kf_h_lines 2800ms linear infinite}",
   "desc": "خطوط أفقية بتزحف — خلفية جدولية بسيطة.",
-  "tags": "خلفيات,خطوط,أفقي"
+  "tags": [
+   "خلفيات",
+   "خطوط",
+   "أفقي"
+  ]
  },
  {
   "id": "loader-bars-fade",
@@ -513,7 +681,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_bars_fade{0%,100%{opacity:.3}50%{opacity:1}}\n.sample.gallery.anim-loader-bars-fade i{display:block;animation:kf_bars_fade 1400ms ease-in-out infinite;animation-delay:calc(var(--i)*160ms)}",
   "desc": "أعمدة بتظهر وتختفي بالتتابع — لودر هادي.",
-  "tags": "تحميل,أعمدة,شفافية"
+  "tags": [
+   "تحميل",
+   "أعمدة",
+   "شفافية"
+  ]
  },
  {
   "id": "loader-dot-ping",
@@ -525,7 +697,11 @@
   "ease": "ease-out",
   "css": "@keyframes kf_dot_ping{0%{transform:scale(.7);opacity:.6}50%{transform:scale(1.1);opacity:1}100%{transform:scale(.7);opacity:.6}}\n.anim-loader-dot-ping{border-radius:50%;animation:kf_dot_ping 1400ms ease-out infinite}",
   "desc": "نقطة بتكبر وتصغر — أبسط لودر ممكن.",
-  "tags": "تحميل,نقطة,نبض"
+  "tags": [
+   "تحميل",
+   "نقطة",
+   "نبض"
+  ]
  },
  {
   "id": "loader-dash-spin",
@@ -537,7 +713,11 @@
   "ease": "linear",
   "css": "@keyframes kf_dash_spin{0%{stroke-dashoffset:302;transform:rotate(0)}100%{stroke-dashoffset:40;transform:rotate(360deg)}}\n.sample.svg.anim-loader-dash-spin circle{animation:kf_dash_spin 1600ms linear infinite;transform-origin:center}",
   "desc": "قوس SVG بيلف ويتملي — لودر احترافي.",
-  "tags": "تحميل,SVG,دوران"
+  "tags": [
+   "تحميل",
+   "SVG",
+   "دوران"
+  ]
  },
  {
   "id": "loader-block-slide",
@@ -549,7 +729,11 @@
   "ease": "cubic-bezier(.4,0,.2,1)",
   "css": "@keyframes kf_block_slide{0%{transform:translateX(-40%)}100%{transform:translateX(40%)}}\n.anim-loader-block-slide{border-radius:6px;animation:kf_block_slide 1500ms cubic-bezier(.4,0,.2,1) infinite alternate}",
   "desc": "بلوك بيتحرك يمين وشمال — تحميل غير محدد.",
-  "tags": "تحميل,بلوك,انزلاق"
+  "tags": [
+   "تحميل",
+   "بلوك",
+   "انزلاق"
+  ]
  },
  {
   "id": "loader-pulse-dots",
@@ -561,7 +745,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_pulse_dots{0%,100%{transform:scale(.85);opacity:.7}50%{transform:scale(1.15);opacity:1}}\n.sample.gallery.anim-loader-pulse-dots i{display:block;border-radius:50%;animation:kf_pulse_dots 1600ms ease-in-out infinite;animation-delay:calc(var(--i)*140ms)}",
   "desc": "نقط بتنبض بالتتابع — لودر واضح.",
-  "tags": "تحميل,نقط,نبض"
+  "tags": [
+   "تحميل",
+   "نقط",
+   "نبض"
+  ]
  },
  {
   "id": "card-hover-shadow",
@@ -573,7 +761,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_hover_shadow{0%,100%{box-shadow:0 8px 18px -14px rgba(0,0,0,.45)}50%{box-shadow:0 24px 40px -22px rgba(0,0,0,.6)}}\n.anim-card-hover-shadow{animation:kf_hover_shadow 2400ms ease-in-out infinite}",
   "desc": "ظل الكارت بيكبر ويصغر — إحساس رفع.",
-  "tags": "كارت,ظل,تفاعل"
+  "tags": [
+   "كارت",
+   "ظل",
+   "تفاعل"
+  ]
  },
  {
   "id": "card-flip-shine",
@@ -585,7 +777,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_flip_shine{0%,100%{background-position:-100% 0}50%{background-position:200% 0}}\n.anim-card-flip-shine{background-image:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.4) 50%,transparent 60%);background-size:250% 100%;animation:kf_flip_shine 2800ms ease-in-out infinite}",
   "desc": "لمعة بتمر على وش الكارت — لمسة معدنية.",
-  "tags": "كارت,لمعة,متدرج"
+  "tags": [
+   "كارت",
+   "لمعة",
+   "متدرج"
+  ]
  },
  {
   "id": "card-border-glow",
@@ -597,7 +793,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_border_glow{0%,100%{box-shadow:0 0 0 1px rgba(99,102,241,.3)}50%{box-shadow:0 0 0 1px rgba(99,102,241,.9),0 0 18px rgba(99,102,241,.35)}}\n.anim-card-border-glow{animation:kf_border_glow 2600ms ease-in-out infinite}",
   "desc": "إطار متوهج حوالين الكارت — تمييز للعنصر المهم.",
-  "tags": "كارت,إطار,توهج"
+  "tags": [
+   "كارت",
+   "إطار",
+   "توهج"
+  ]
  },
  {
   "id": "card-lift-rotate",
@@ -609,7 +809,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_lift_rot{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-6px) rotate(-1.5deg)}}\n.anim-card-lift-rotate{animation:kf_lift_rot 2600ms ease-in-out infinite}",
   "desc": "الكارت بيترفع ويلف درجة ونص — حركة طبيعية.",
-  "tags": "كارت,رفعة,لف"
+  "tags": [
+   "كارت",
+   "رفعة",
+   "لف"
+  ]
  },
  {
   "id": "card-mask-wipe",
@@ -621,7 +825,11 @@
   "ease": "cubic-bezier(.4,0,.2,1)",
   "css": "@keyframes kf_mask_wipe{0%{clip-path:inset(0 100% 0 0)}45%,55%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 100%)}}\n.anim-card-mask-wipe{animation:kf_mask_wipe 2600ms cubic-bezier(.4,0,.2,1) infinite}",
   "desc": "الكارت بيتكشف ويتشال أفقياً — عرض متكرر.",
-  "tags": "كارت,قناع,كشف"
+  "tags": [
+   "كارت",
+   "قناع",
+   "كشف"
+  ]
  },
  {
   "id": "card-stack-slide-in",
@@ -633,7 +841,11 @@
   "ease": "ease-out",
   "css": "@keyframes kf_stack_slide{0%{transform:translateX(-10px);opacity:.6}50%{transform:translateX(0);opacity:1}100%{transform:translateX(-10px);opacity:.6}}\n.sample.page.anim-card-stack-slide-in b{display:block;animation:kf_stack_slide 2400ms ease-out infinite}\n.sample.page.anim-card-stack-slide-in b:nth-child(2){animation-delay:120ms}\n.sample.page.anim-card-stack-slide-in b:nth-child(3){animation-delay:240ms}\n.sample.page.anim-card-stack-slide-in b:nth-child(4){animation-delay:360ms}",
   "desc": "سطوح بتدخل من الشمال بالتتابع — حركة قوائم.",
-  "tags": "كارت,تتابع,انزلاق"
+  "tags": [
+   "كارت",
+   "تتابع",
+   "انزلاق"
+  ]
  },
  {
   "id": "morph-squircle-2",
@@ -645,7 +857,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_squircle{0%,100%{border-radius:30%}50%{border-radius:46%}}\n.anim-morph-squircle-2{animation:kf_squircle 3000ms ease-in-out infinite}",
   "desc": "نسبة الزوايا بتتحرك بين ٣٠ و٤٦٪ — شكل حديث.",
-  "tags": "مورفينج,زوايا,نسبة"
+  "tags": [
+   "مورفينج",
+   "زوايا",
+   "نسبة"
+  ]
  },
  {
   "id": "morph-arrow-shape",
@@ -657,7 +873,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_arrow_shape{0%,100%{clip-path:polygon(0 30%,55% 30%,55% 5%,100% 50%,55% 95%,55% 70%,0 70%)}50%{clip-path:polygon(0 35%,50% 35%,50% 20%,100% 50%,50% 80%,50% 65%,0 65%)}}\n.anim-morph-arrow-shape{animation:kf_arrow_shape 3000ms ease-in-out infinite}",
   "desc": "سهم بيتحول لنسخة أنحف ويرجع — مورف جرافيكي.",
-  "tags": "مورفينج,سهم,قناع"
+  "tags": [
+   "مورفينج",
+   "سهم",
+   "قناع"
+  ]
  },
  {
   "id": "morph-pill-arch",
@@ -669,7 +889,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_pill_arch{0%,100%{border-radius:999px}50%{border-radius:50% 50% 12px 12px}}\n.anim-morph-pill-arch{animation:kf_pill_arch 2800ms ease-in-out infinite}",
   "desc": "الزرار بيتحول من بيضاوي لقوس — تحول واضح.",
-  "tags": "مورفينج,قوس,شكل"
+  "tags": [
+   "مورفينج",
+   "قوس",
+   "شكل"
+  ]
  },
  {
   "id": "morph-blob-3",
@@ -681,7 +905,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_blob3{0%,100%{border-radius:70% 30% 50% 50%/40% 60% 40% 60%}50%{border-radius:35% 65% 40% 60%/60% 40% 65% 35%}}\n.anim-morph-blob-3{animation:kf_blob3 3600ms ease-in-out infinite}",
   "desc": "بلوب بشكلين متبادلين — عضوي وهادي.",
-  "tags": "مورفينج,بلوب,عضوي"
+  "tags": [
+   "مورفينج",
+   "بلوب",
+   "عضوي"
+  ]
  },
  {
   "id": "morph-ticket",
@@ -693,7 +921,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_ticket{0%,100%{clip-path:polygon(0 0,100% 0,100% 38%,92% 50%,100% 62%,100% 100%,0 100%,0 62%,8% 50%,0 38%)}50%{clip-path:polygon(0 0,100% 0,100% 42%,94% 50%,100% 58%,100% 100%,0 100%,0 58%,6% 50%,0 42%)}}\n.anim-morph-ticket{animation:kf_ticket 3000ms ease-in-out infinite}",
   "desc": "شكل تذكرة بحواف داخلية بتتنفس — للعروض.",
-  "tags": "مورفينج,تذكرة,قناع"
+  "tags": [
+   "مورفينج",
+   "تذكرة",
+   "قناع"
+  ]
  },
  {
   "id": "3d-rotate-x-loop",
@@ -705,7 +937,11 @@
   "ease": "linear",
   "css": "@keyframes kf_rot_x{from{transform:perspective(700px) rotateX(0)}to{transform:perspective(700px) rotateX(360deg)}}\n.anim-3d-rotate-x-loop{animation:kf_rot_x 3200ms linear infinite}",
   "desc": "دوران كامل على المحور الأفقي — عمق واضح.",
-  "tags": "3D,دوران,منظور"
+  "tags": [
+   "3D",
+   "دوران",
+   "منظور"
+  ]
  },
  {
   "id": "3d-tilt-3axis",
@@ -717,7 +953,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_tri_tilt{0%,100%{transform:perspective(800px) rotateX(6deg) rotateY(-6deg) rotateZ(0)}50%{transform:perspective(800px) rotateX(-6deg) rotateY(6deg) rotateZ(3deg)}}\n.anim-3d-tilt-3axis{animation:kf_tri_tilt 3000ms ease-in-out infinite}",
   "desc": "ميل على تلات محاور — إحساس ثلاثي الأبعاد كامل.",
-  "tags": "3D,ميل,محاور"
+  "tags": [
+   "3D",
+   "ميل",
+   "محاور"
+  ]
  },
  {
   "id": "3d-flip-x-loop",
@@ -729,7 +969,11 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_flip_x_loop{0%,100%{transform:perspective(800px) rotateX(0)}50%{transform:perspective(800px) rotateX(180deg)}}\n.anim-3d-flip-x-loop{animation:kf_flip_x_loop 2800ms ease-in-out infinite;backface-visibility:hidden}",
   "desc": "كارت بيتقلب على المحور الأفقي — للكروت اللي ليها وشين.",
-  "tags": "3D,قلب,كارت"
+  "tags": [
+   "3D",
+   "قلب",
+   "كارت"
+  ]
  },
  {
   "id": "3d-perspective-swap",
@@ -741,6 +985,10 @@
   "ease": "ease-in-out",
   "css": "@keyframes kf_persp_swap{0%,100%{transform:perspective(500px) translateZ(-30px)}50%{transform:perspective(500px) translateZ(30px)}}\n.anim-3d-perspective-swap{animation:kf_persp_swap 3200ms ease-in-out infinite}",
   "desc": "الكارت بيبعد ويقرب — إحساس سحب في العمق.",
-  "tags": "3D,عمق,منظور"
+  "tags": [
+   "3D",
+   "عمق",
+   "منظور"
+  ]
  }
 ]
