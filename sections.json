@@ -799,5 +799,95 @@
   "desc": "بانر عرض بكود خصم في صندوق منقّط وزر نسخ، وتحته سطر صلاحية. بيشد العين لآخر الصفحة.",
   "html": "<section class=\"sec-promo\">\n  <div class=\"t\"><b>خصم ٢٥٪ على أول شهر</b><p>استخدم الكود قبل نهاية الأسبوع.</p></div>\n  <div class=\"c\"><code>EMPEROR25</code><button type=\"button\">انسخ</button></div>\n</section>",
   "css": ".sec-promo{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:center;padding:16px 18px;border:1px dashed var(--accent);border-radius:14px;background:var(--accent-soft)}\n.sec-promo b{font-size:14px;color:var(--text)}\n.sec-promo p{margin:4px 0 0;font-size:11.5px;color:var(--muted)}\n.sec-promo .c{display:flex;gap:6px;align-items:center;justify-content:flex-end}\n.sec-promo code{padding:8px 12px;border-radius:9px;background:var(--surface);border:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--accent)}\n.sec-promo button{padding:8px 12px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:11.5px;cursor:pointer}"
+ },
+ {
+  "id": "hero-minimal",
+  "ar": "هيرو بسيط",
+  "en": "Minimal Hero",
+  "cat": "هيرو",
+  "desc": "هيرو نصي في الوسط: سطر صغير فوق، عنوان كبير، سطر وصف، وزر واحد. أقل شكل ممكن وأوضحه.",
+  "html": "<section class=\"sec-hmin\">\n  <span class=\"k\">مكتبة عربية</span>\n  <h2>كل حاجة تحتاجها لصفحتك</h2>\n  <p>أقسام وأيقونات وثيمات، جاهزة للنسخ.</p>\n  <a href=\"#\">اتفرج</a>\n</section>",
+  "css": ".sec-hmin{padding:34px 18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-hmin .k{font-size:10.5px;letter-spacing:.5px;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px}\n.sec-hmin h2{margin:12px 0 6px;font-size:26px;line-height:1.25;letter-spacing:-.3px}\n.sec-hmin p{margin:0 0 16px;font-size:13px;color:var(--muted)}\n.sec-hmin a{display:inline-block;padding:10px 20px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:13px}"
+ },
+ {
+  "id": "features-before-after",
+  "ar": "قبل وبعد",
+  "en": "Before After",
+  "cat": "ميزات",
+  "desc": "مقارنة عمودين: «قبل» بعلامات خطأ و«بعد» بعلامات صح، بعنوان لكل عمود. بتبيّن الفرق بسرعة.",
+  "html": "<section class=\"sec-ba\">\n  <div class=\"c before\"><b>قبل</b><ul><li>تنسخ كود من مواقع مختلفة</li><li>تصلّح الاتجاه بنفسك</li><li>تدوّر على أيقونات</li></ul></div>\n  <div class=\"c after\"><b>بعد</b><ul><li>كل حاجة في مكتبة واحدة</li><li>جاهز للعربي من الأول</li><li>أيقونات بلونها</li></ul></div>\n</section>",
+  "css": ".sec-ba{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ba .c{padding:14px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line-soft)}\n.sec-ba .after{border-color:var(--accent);background:var(--accent-soft)}\n.sec-ba b{font-size:12px;display:block;margin-block-end:8px}\n.sec-ba .before b{color:var(--muted)}\n.sec-ba .after b{color:var(--accent)}\n.sec-ba ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:11.5px;color:var(--muted)}\n.sec-ba .before li::before{content:\"×\";color:var(--warn);margin-inline-end:6px}\n.sec-ba .after li::before{content:\"✓\";color:var(--ok);margin-inline-end:6px}"
+ },
+ {
+  "id": "pricing-table",
+  "ar": "جدول أسعار",
+  "en": "Pricing Table",
+  "cat": "أسعار",
+  "desc": "جدول أسعار بثلاث أعمدة وصفوف مميزات: الصف الأول أسماء الخطط، وكل صف علامة صح أو شرطة.",
+  "html": "<section class=\"sec-ptable\">\n  <div class=\"h\"><span></span><span>أساسي</span><span>فريق</span></div>\n  <div class=\"r\"><span>مشاريع</span><span>١</span><span>غير محدود</span></div>\n  <div class=\"r\"><span>أعضاء</span><span>١</span><span>١٠</span></div>\n  <div class=\"r\"><span>تصدير كود</span><span>✓</span><span>✓</span></div>\n  <div class=\"r\"><span>دعم أولوية</span><span>—</span><span>✓</span></div>\n  <div class=\"f\"><span></span><span>٩٩</span><span>٢٤٩</span></div>\n</section>",
+  "css": ".sec-ptable{padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);font-size:11.5px}\n.sec-ptable .h,.sec-ptable .r,.sec-ptable .f{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:6px;padding:8px 4px;text-align:center}\n.sec-ptable .h{font-weight:600;border-block-end:1px solid var(--line);color:var(--muted)}\n.sec-ptable .h span:nth-child(3),.sec-ptable .r span:nth-child(3),.sec-ptable .f span:nth-child(3){color:var(--accent)}\n.sec-ptable .r{border-block-end:1px solid var(--line-soft);color:var(--muted)}\n.sec-ptable .r span:first-child{text-align:start;color:var(--text)}\n.sec-ptable .f{border-block-end:0;font-size:13px;font-weight:600}"
+ },
+ {
+  "id": "testimonial-wall",
+  "ar": "حيطة آراء",
+  "en": "Review Wall",
+  "cat": "آراء",
+  "desc": "أربع آراء قصيرة في شبكة مرنة بأحجام مختلفة، كل واحد بأفاتار واسم. بيدي إحساس بكمية الآراء.",
+  "html": "<section class=\"sec-wall\">\n  <article><p>أسرع طريقة عملت بيها صفحة.</p><span><i>م</i> محمود</span></article>\n  <article class=\"wide\"><p>الأقسام منظمة وسهلة، والكود نضيف جدًا. استخدمتها في ٣ مشاريع.</p><span><i>س</i> سارة</span></article>\n  <article><p>أيقونات كتير بألوان.</p><span><i>ع</i> عمر</span></article>\n  <article><p>مفيش مكتبات، وده أحسن حاجة.</p><span><i>ن</i> نور</span></article>\n</section>",
+  "css": ".sec-wall{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-wall article{padding:12px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface-2);display:grid;gap:8px;align-content:space-between}\n.sec-wall .wide{grid-column:1/-1;background:var(--accent-soft)}\n.sec-wall p{margin:0;font-size:11.5px;line-height:1.6}\n.sec-wall span{display:flex;align-items:center;gap:6px;font-size:10.5px;color:var(--muted)}\n.sec-wall i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-style:normal;font-size:9px}"
+ },
+ {
+  "id": "faq-short",
+  "ar": "أسئلة قصيرة",
+  "en": "Short FAQ",
+  "cat": "أسئلة",
+  "desc": "ستة أسئلة قصيرة في عمودين بعناوين بس، من غير إجابات مفتوحة. مناسبة للأسئلة السريعة في الفوتر.",
+  "html": "<section class=\"sec-shortfaq\">\n  <h3>أسئلة سريعة</h3>\n  <div class=\"g\"><a href=\"#\">إزاي أنسخ قسم؟</a><a href=\"#\">في نسخة مجانية؟</a><a href=\"#\">أقدر أعدّل الألوان؟</a><a href=\"#\">بيشتغل على الموبايل؟</a><a href=\"#\">في دعم عربي؟</a><a href=\"#\">أقدر أستخدمها تجاريًا؟</a></div>\n</section>",
+  "css": ".sec-shortfaq{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-shortfaq h3{margin:0 0 10px;font-size:14px}\n.sec-shortfaq .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:7px}\n.sec-shortfaq a{font-size:11.5px;color:var(--muted);text-decoration:none;padding:8px 10px;border:1px solid var(--line-soft);border-radius:9px;background:var(--surface-2)}\n.sec-shortfaq a::after{content:\"←\";float:left;color:var(--accent)}"
+ },
+ {
+  "id": "gallery-project",
+  "ar": "كارت مشروع",
+  "en": "Project Card",
+  "cat": "معرض",
+  "desc": "كارت مشروع: صورة كبيرة، تاج النوع، عنوان، ووصف سطرين مع رابط. مناسب لصفحة أعمال.",
+  "html": "<section class=\"sec-proj\">\n  <div class=\"cover\"></div>\n  <div class=\"b\"><span class=\"tag\">موقع</span><h3>متجر أزياء</h3><p>واجهة عربية كاملة بمعرض منتجات وسلة شراء.</p><a href=\"#\">شوف المشروع ←</a></div>\n</section>",
+  "css": ".sec-proj{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface)}\n.sec-proj .cover{height:112px;background:linear-gradient(140deg,var(--accent),var(--accent-2));opacity:.85}\n.sec-proj .b{padding:14px}\n.sec-proj .tag{font-size:10px;color:var(--accent);background:var(--accent-soft);padding:3px 8px;border-radius:999px}\n.sec-proj h3{margin:8px 0 5px;font-size:15px}\n.sec-proj p{margin:0 0 10px;font-size:11.5px;color:var(--muted);line-height:1.6}\n.sec-proj a{font-size:11.5px;color:var(--accent);text-decoration:none}"
+ },
+ {
+  "id": "team-avatars",
+  "ar": "أفاتارات فريق",
+  "en": "Avatar Row",
+  "cat": "فريق",
+  "desc": "صف أفاتارات متراكبة مع عدّاد «+١٢» وسطر يوضح عدد الأعضاء. خفيف وبيتحط في أي مكان.",
+  "html": "<section class=\"sec-avrow\">\n  <div class=\"avs\"><i>أ</i><i>س</i><i>ع</i><i>ن</i><span class=\"more\">+١٢</span></div>\n  <div class=\"t\"><b>١٦ عضو في الفريق</b><small>كلهم بيشتغلوا على المكتبة كل أسبوع.</small></div>\n</section>",
+  "css": ".sec-avrow{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-avrow .avs{display:flex;align-items:center}\n.sec-avrow i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-style:normal;font-size:11px;border:2px solid var(--surface);margin-inline-start:-8px}\n.sec-avrow i:first-child{margin-inline-start:0}\n.sec-avrow .more{font-size:10.5px;color:var(--muted);margin-inline-start:6px}\n.sec-avrow b{display:block;font-size:12.5px}\n.sec-avrow small{font-size:11px;color:var(--muted)}"
+ },
+ {
+  "id": "form-rating",
+  "ar": "تقييم بنجوم",
+  "en": "Rating Form",
+  "cat": "فورم",
+  "desc": "فورم تقييم بخمس نجوم قابلة للاختيار (radio مخفي) ومساحة ملاحظة وزر إرسال.",
+  "html": "<section class=\"sec-rating\">\n  <b>قيّم تجربتك</b>\n  <div class=\"stars\">\n    <input type=\"radio\" name=\"r\" id=\"r5\" checked /><label for=\"r5\">★</label>\n    <input type=\"radio\" name=\"r\" id=\"r4\" /><label for=\"r4\">★</label>\n    <input type=\"radio\" name=\"r\" id=\"r3\" /><label for=\"r3\">★</label>\n    <input type=\"radio\" name=\"r\" id=\"r2\" /><label for=\"r2\">★</label>\n    <input type=\"radio\" name=\"r\" id=\"r1\" /><label for=\"r1\">★</label>\n  </div>\n  <input class=\"note\" type=\"text\" placeholder=\"إيه اللي يعجّبك أكتر؟\" />\n  <button type=\"button\">ابعت التقييم</button>\n</section>",
+  "css": ".sec-rating{display:grid;gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-rating b{font-size:13px}\n.sec-rating .stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px}\n.sec-rating .stars input{display:none}\n.sec-rating .stars label{font-size:22px;line-height:1;color:var(--line);cursor:pointer;transition:color .15s}\n.sec-rating .stars input:checked ~ label,.sec-rating .stars label:hover,.sec-rating .stars label:hover ~ label{color:var(--warn)}\n.sec-rating .note{padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12px}\n.sec-rating button{padding:9px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12.5px;cursor:pointer}"
+ },
+ {
+  "id": "content-code",
+  "ar": "بلوك كود",
+  "en": "Code Block",
+  "cat": "محتوى",
+  "desc": "بلوك كود بعنوان ملف وزر نسخ، وبعض الأسطر ملوّنة كأنها محرر. مناسب للتوثيق.",
+  "html": "<section class=\"sec-code\">\n  <div class=\"top\"><span>style.css</span><button type=\"button\">انسخ</button></div>\n  <pre><code><span class=\"k\">.card</span> {\n  <span class=\"p\">background</span>: <span class=\"v\">var(--surface)</span>;\n  <span class=\"p\">border-radius</span>: <span class=\"v\">12px</span>;\n  <span class=\"p\">padding</span>: <span class=\"v\">16px</span>;\n}</code></pre>\n</section>",
+  "css": ".sec-code{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}\n.sec-code .top{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:var(--surface-2);border-block-end:1px solid var(--line)}\n.sec-code .top span{font-family:var(--mono);font-size:11px;color:var(--muted)}\n.sec-code button{border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-size:10.5px;padding:4px 9px;border-radius:7px;cursor:pointer}\n.sec-code pre{margin:0;padding:14px;direction:ltr;text-align:left;unicode-bidi:isolate;overflow-x:auto;font-family:var(--mono);font-size:11.5px;line-height:1.75;color:var(--text)}\n.sec-code .k{color:var(--accent)}\n.sec-code .p{color:var(--accent-2)}\n.sec-code .v{color:var(--ok)}"
+ },
+ {
+  "id": "nav-breadcrumb",
+  "ar": "مسار وتنقل",
+  "en": "Breadcrumb Header",
+  "cat": "تنقل",
+  "desc": "هيدر صفحة داخلية: مسار تنقل صغير فوق، عنوان الصفحة الكبير، وسطر وصف. مناسب لصفحات الداخل.",
+  "html": "<section class=\"sec-crumb\">\n  <nav><a href=\"#\">الرئيسية</a><span>›</span><a href=\"#\">المكتبة</a><span>›</span><b>الأقسام</b></nav>\n  <h2>أقسام جاهزة</h2>\n  <p>أقسام صفحة كاملة بمعاينة حية وكود جاهز للنسخ.</p>\n</section>",
+  "css": ".sec-crumb{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-crumb nav{display:flex;gap:6px;align-items:center;font-size:10.5px;color:var(--muted)}\n.sec-crumb nav a{color:var(--muted);text-decoration:none}\n.sec-crumb nav b{color:var(--accent)}\n.sec-crumb h2{margin:10px 0 4px;font-size:22px}\n.sec-crumb p{margin:0;font-size:12px;color:var(--muted)}"
  }
 ]
