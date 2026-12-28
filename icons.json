@@ -1303,5 +1303,185 @@
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.6\"/></svg>",
   "desc": "دبوس موقع — عنوان وخريطة.",
   "color": "#E11D48"
+ },
+ {
+  "id": "calendar-plus",
+  "ar": "تقويم إضافة",
+  "en": "Calendar Plus",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"2.5\"/><path d=\"M3.5 10h17\"/><path d=\"M8 3v3.5\"/><path d=\"M16 3v3.5\"/><path d=\"M12 13v5\"/><path d=\"M9.5 15.5h5\"/></svg>",
+  "desc": "تقويم بعلامة زائد — حجز موعد.",
+  "color": "#0F766E"
+ },
+ {
+  "id": "user-plus",
+  "ar": "مستخدم جديد",
+  "en": "User Plus",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"8\" r=\"3.5\"/><path d=\"M3.5 19.5c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5\"/><path d=\"M18 8v5\"/><path d=\"M15.5 10.5h5\"/></svg>",
+  "desc": "مستخدم جديد — إضافة عضو.",
+  "color": "#BE185D"
+ },
+ {
+  "id": "external-link",
+  "ar": "رابط خارجي",
+  "en": "External Link",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6\"/><path d=\"M20 4l-9 9\"/><path d=\"M18 14v5a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19V7.5A1.5 1.5 0 0 1 5 6h5\"/></svg>",
+  "desc": "رابط خارجي — فتح في تاب جديد.",
+  "color": "#7E22CE"
+ },
+ {
+  "id": "chevrons",
+  "ar": "سهمين",
+  "en": "Chevrons",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6l6 6-6 6\"/><path d=\"M14 6l6 6-6 6\"/></svg>",
+  "desc": "سهمين — تالي أو توسيع.",
+  "color": "#0369A1"
+ },
+ {
+  "id": "corner-return",
+  "ar": "رجوع",
+  "en": "Corner Return",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 5v6a3 3 0 0 1-3 3H5\"/><path d=\"M9 10l-4 4 4 4\"/></svg>",
+  "desc": "سهم رجوع — إلغاء أو تراجع.",
+  "color": "#A16207"
+ },
+ {
+  "id": "file-pdf",
+  "ar": "ملف PDF",
+  "en": "File PDF",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h7l4 4v14H7z\"/><path d=\"M14 3v4h4\"/><path d=\"M9.5 12h5\"/><path d=\"M9.5 15.5h5\"/><path d=\"M9.5 19h3\"/></svg>",
+  "desc": "ملف PDF — مستندات.",
+  "color": "#DC2626"
+ },
+ {
+  "id": "clipboard-list",
+  "ar": "لوح مهام",
+  "en": "Clipboard List",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5.5\" y=\"4.5\" width=\"13\" height=\"16\" rx=\"2.5\"/><path d=\"M9 4.5V3h6v1.5\"/><path d=\"M9 10h6\"/><path d=\"M9 14h6\"/><path d=\"M9 18h3\"/></svg>",
+  "desc": "لوح بمهام — قوائم عمل.",
+  "color": "#4D7C0F"
+ },
+ {
+  "id": "cloud-download",
+  "ar": "تنزيل سحابي",
+  "en": "Cloud Download",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17h10a4 4 0 0 0 .4-8A6 6 0 0 0 6 8.5 4.3 4.3 0 0 0 7 17z\"/><path d=\"M12 9v6\"/><path d=\"M9.5 12.5L12 15l2.5-2.5\"/></svg>",
+  "desc": "سحابة تنزيل — حفظ ملف.",
+  "color": "#0284C7"
+ },
+ {
+  "id": "info",
+  "ar": "معلومة",
+  "en": "Info",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 11v5.5\"/><circle cx=\"12\" cy=\"7.8\" r=\".9\" fill=\"currentColor\"/></svg>",
+  "desc": "علامة معلومات — توضيح.",
+  "color": "#2563EB"
+ },
+ {
+  "id": "x-circle",
+  "ar": "خطأ",
+  "en": "X Circle",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M9 9l6 6\"/><path d=\"M15 9l-6 6\"/></svg>",
+  "desc": "دايرة خطأ — فشل عملية.",
+  "color": "#B91C1C"
+ },
+ {
+  "id": "spinner-dots",
+  "ar": "نقط تحميل",
+  "en": "Dots Loading",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"><circle cx=\"5\" cy=\"12\" r=\"1.9\" opacity=\".45\"/><circle cx=\"12\" cy=\"12\" r=\"1.9\" opacity=\".75\"/><circle cx=\"19\" cy=\"12\" r=\"1.9\"/></svg>",
+  "desc": "ثلاث نقط — جاري التحميل.",
+  "color": "#475569"
+ },
+ {
+  "id": "shield-lock",
+  "ar": "درع بقفل",
+  "en": "Shield Lock",
+  "cat": "أمان",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 4.5-3.3 7.8-8 9-4.7-1.2-8-4.5-8-9V6z\"/><rect x=\"9\" y=\"10.5\" width=\"6\" height=\"5\" rx=\"1.4\"/><path d=\"M10.2 10.5V9a1.8 1.8 0 0 1 3.6 0v1.5\"/></svg>",
+  "desc": "درع بقفل — حماية متقدمة.",
+  "color": "#047857"
+ },
+ {
+  "id": "qr",
+  "ar": "كود QR",
+  "en": "QR Code",
+  "cat": "أمان",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"3.5\" width=\"6.5\" height=\"6.5\" rx=\"1.2\"/><rect x=\"14\" y=\"3.5\" width=\"6.5\" height=\"6.5\" rx=\"1.2\"/><rect x=\"3.5\" y=\"14\" width=\"6.5\" height=\"6.5\" rx=\"1.2\"/><path d=\"M14 14h2.5v2.5H14z\"/><path d=\"M18.5 14H21v3.5\"/><path d=\"M14 18.5h3\"/><path d=\"M19 20.5h2\"/></svg>",
+  "desc": "كود QR — مسح وربط.",
+  "color": "#4338CA"
+ },
+ {
+  "id": "bandage",
+  "ar": "لاصق جروح",
+  "en": "Bandage",
+  "cat": "صحة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2.6\" y=\"9\" width=\"18.8\" height=\"6\" rx=\"3\" transform=\"rotate(-35 12 12)\"/><circle cx=\"9.5\" cy=\"10.5\" r=\".8\" fill=\"currentColor\"/><circle cx=\"14.5\" cy=\"13.5\" r=\".8\" fill=\"currentColor\"/><path d=\"M11 10l2 4\"/></svg>",
+  "desc": "لاصق جروح — إسعافات.",
+  "color": "#DB2777"
+ },
+ {
+  "id": "brain",
+  "ar": "دماغ",
+  "en": "Brain",
+  "cat": "صحة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9.5 4.5A2.8 2.8 0 0 0 7 7.3 2.6 2.6 0 0 0 5.4 12a2.7 2.7 0 0 0 1.3 4.4A2.6 2.6 0 0 0 12 18V5.6a2.6 2.6 0 0 0-2.5-1.1z\"/><path d=\"M14.5 4.5A2.8 2.8 0 0 1 17 7.3 2.6 2.6 0 0 1 18.6 12a2.7 2.7 0 0 1-1.3 4.4A2.6 2.6 0 0 1 12 18\"/></svg>",
+  "desc": "دماغ — تفكير وتعلّم.",
+  "color": "#7C3AED"
+ },
+ {
+  "id": "sunrise",
+  "ar": "شروق",
+  "en": "Sunrise",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 18h16\"/><path d=\"M7.5 18a4.5 4.5 0 0 1 9 0\"/><path d=\"M12 6v3\"/><path d=\"M5.5 10.5l2 2\"/><path d=\"M18.5 10.5l-2 2\"/><path d=\"M3 21h18\"/></svg>",
+  "desc": "شروق — صباح وبداية.",
+  "color": "#F59E0B"
+ },
+ {
+  "id": "umbrella",
+  "ar": "شمسية",
+  "en": "Umbrella",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 12a8.5 8.5 0 0 1 17 0z\"/><path d=\"M12 12v6.5a2.5 2.5 0 0 0 5 0\"/></svg>",
+  "desc": "شمسية — حماية من المطر.",
+  "color": "#0D9488"
+ },
+ {
+  "id": "paint",
+  "ar": "دهان",
+  "en": "Paint",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 5.5h11a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H7a2 2 0 0 0-2 2v4\"/><path d=\"M5 18.5h4\"/><circle cx=\"8\" cy=\"5.5\" r=\"1.4\" fill=\"currentColor\"/></svg>",
+  "desc": "فرشاة دهان — تصميم وألوان.",
+  "color": "#C2410C"
+ },
+ {
+  "id": "blocks",
+  "ar": "مكوّنات",
+  "en": "Blocks",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"3.5\" width=\"7\" height=\"7\" rx=\"1.6\"/><rect x=\"13.5\" y=\"3.5\" width=\"7\" height=\"7\" rx=\"1.6\"/><rect x=\"8.5\" y=\"13.5\" width=\"7\" height=\"7\" rx=\"1.6\"/></svg>",
+  "desc": "مكوّنات — بناء وحدات.",
+  "color": "#0891B2"
+ },
+ {
+  "id": "layers",
+  "ar": "طبقات",
+  "en": "Layers",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3.5l8 4-8 4-8-4z\"/><path d=\"M4 12l8 4 8-4\"/><path d=\"M4 16.5l8 4 8-4\"/></svg>",
+  "desc": "طبقات — تنظيم وترتيب.",
+  "color": "#6D28D9"
  }
 ]
