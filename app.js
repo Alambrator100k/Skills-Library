@@ -821,27 +821,36 @@
       if (act === 'more') {
         const type = t.dataset.type;
         const list = listFor(type);
-        const prev = state.shown[type];
-        const next = Math.min(prev + CHUNK, list.length);
-        const slice = list.slice(prev, next);
-        state.shown[type] = next;
         const gridSel = { anim: '.anim-grid', prompts: '.prompt-grid', skills: '.skill-list' }[type];
         const renderOne = { anim: animCard, prompts: promptCard, skills: skillCard }[type];
         const grid = $(gridSel);
         if (!grid) return;
-        const firstIdx = grid.children.length;
-        grid.insertAdjacentHTML('beforeend', slice.map(renderOne).join(''));
-        if (type === 'anim') mountPreviews(grid);
-        const left = list.length - next;
-        if (left <= 0) { const w = t.parentElement; if (w) w.remove(); }
-        else t.textContent = `عرض المزيد (${left})`;
-        const target = grid.children[firstIdx];
-        if (target) {
-          const y = target.getBoundingClientRect().top + window.scrollY - 76;
-          window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
-          target.classList.add('just-added');
-          setTimeout(() => target.classList.remove('just-added'), 1400);
-        }
+        const start = grid.children.length;
+        const rest = list.slice(start);
+        t.disabled = true;
+        t.textContent = 'بيحمّل…';
+        let i = 0;
+        const step = () => {
+          const chunk = rest.slice(i, i + 40);
+          if (chunk.length) {
+            grid.insertAdjacentHTML('beforeend', chunk.map(renderOne).join(''));
+            i += chunk.length;
+            requestAnimationFrame(step);
+            return;
+          }
+          state.shown[type] = list.length;
+          if (type === 'anim') mountPreviews(grid);
+          const w = t.parentElement;
+          if (w) w.remove();
+          const target = grid.children[start];
+          if (target) {
+            const y = target.getBoundingClientRect().top + window.scrollY - 76;
+            window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+            target.classList.add('just-added');
+            setTimeout(() => target.classList.remove('just-added'), 1400);
+          }
+        };
+        step();
         return;
       }
     });
