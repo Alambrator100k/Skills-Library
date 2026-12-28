@@ -2032,5 +2032,185 @@
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6h16\"/><circle cx=\"9\" cy=\"6\" r=\"2\"/><path d=\"M4 12h16\"/><circle cx=\"15\" cy=\"12\" r=\"2\"/><path d=\"M4 18h16\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/></svg>",
   "desc": "شرائط أفقية — فلاتر.",
   "color": "#C026D3"
+ },
+ {
+  "id": "crop",
+  "ar": "قص",
+  "en": "Crop",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3v13a2 2 0 0 0 2 2h13\"/><path d=\"M18 21V8a2 2 0 0 0-2-2H3\"/></svg>",
+  "desc": "قص صورة — تعديل.",
+  "color": "#7C3AED"
+ },
+ {
+  "id": "rotate",
+  "ar": "تدوير",
+  "en": "Rotate",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8a8 8 0 0 1 13.5-2.5L20 8\"/><path d=\"M20 3.5V8h-4.5\"/><path d=\"M20 16a8 8 0 0 1-13.5 2.5L4 16\"/><path d=\"M4 20.5V16h4.5\"/></svg>",
+  "desc": "تدوير — تحويل.",
+  "color": "#0E7490"
+ },
+ {
+  "id": "palette",
+  "ar": "لوحة ألوان",
+  "en": "Palette",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3.5a8.5 8.5 0 1 0 0 17c1.4 0 2-.9 2-1.9 0-1.4-1.4-1.6-1.4-2.8 0-1 .8-1.8 1.9-1.8h1.9a4.6 4.6 0 0 0 4.6-4.6c0-3.3-3.7-5.9-9-5.9z\"/><circle cx=\"8\" cy=\"10\" r=\"1.1\" fill=\"currentColor\"/><circle cx=\"12\" cy=\"7.6\" r=\"1.1\" fill=\"currentColor\"/><circle cx=\"15.8\" cy=\"9.6\" r=\"1.1\" fill=\"currentColor\"/></svg>",
+  "desc": "لوحة ألوان — تصميم.",
+  "color": "#C026D3"
+ },
+ {
+  "id": "type",
+  "ar": "حرف",
+  "en": "Type",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 6.5V5h14v1.5\"/><path d=\"M12 5v14\"/><path d=\"M9 19h6\"/></svg>",
+  "desc": "حرف T — خطوط ونص.",
+  "color": "#334155"
+ },
+ {
+  "id": "chevron-up-down",
+  "ar": "فوق وتحت",
+  "en": "Up Down",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 9l4-4 4 4\"/><path d=\"M16 15l-4 4-4-4\"/></svg>",
+  "desc": "سهمين فوق وتحت — ترتيب.",
+  "color": "#0891B2"
+ },
+ {
+  "id": "arrow-corner",
+  "ar": "زاوية",
+  "en": "Corner Arrow",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6v9a3 3 0 0 0 3 3h13\"/><path d=\"M16 14l4 4-4 4\"/></svg>",
+  "desc": "سهم زاوية — انتقال.",
+  "color": "#B45309"
+ },
+ {
+  "id": "replay",
+  "ar": "إعادة",
+  "en": "Replay",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12a8 8 0 1 1 2.6 5.9\"/><path d=\"M4 20v-5h5\"/></svg>",
+  "desc": "إعادة — تكرار.",
+  "color": "#4338CA"
+ },
+ {
+  "id": "folder-plus",
+  "ar": "مجلد جديد",
+  "en": "Folder Plus",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 7V5.5A1.5 1.5 0 0 1 4.5 4H8l2 2.5h9.5A1.5 1.5 0 0 1 21 8v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 19z\"/><path d=\"M12 11v6\"/><path d=\"M9 14h6\"/></svg>",
+  "desc": "مجلد جديد — إنشاء.",
+  "color": "#0F766E"
+ },
+ {
+  "id": "file-text",
+  "ar": "مستند نصي",
+  "en": "File Text",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h7l4 4v14H7z\"/><path d=\"M14 3v4h4\"/><path d=\"M9.5 11h5\"/><path d=\"M9.5 14.5h5\"/><path d=\"M9.5 18h3\"/></svg>",
+  "desc": "مستند نصي — مقال.",
+  "color": "#475569"
+ },
+ {
+  "id": "minus-circle",
+  "ar": "ناقص",
+  "en": "Minus Circle",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M8 12h8\"/></svg>",
+  "desc": "دايرة ناقص — إزالة.",
+  "color": "#64748B"
+ },
+ {
+  "id": "plus-circle",
+  "ar": "زائد",
+  "en": "Plus Circle",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 8v8\"/><path d=\"M8 12h8\"/></svg>",
+  "desc": "دايرة زائد — إضافة.",
+  "color": "#15803D"
+ },
+ {
+  "id": "trending-down",
+  "ar": "انخفاض",
+  "en": "Trending Down",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 7l6 6 3.5-3 6.5 6.5\"/><path d=\"M20 12v5.5h-5.5\"/></svg>",
+  "desc": "اتجاه نازل — انخفاض.",
+  "color": "#B91C1C"
+ },
+ {
+  "id": "lock-check",
+  "ar": "قفل موثّق",
+  "en": "Lock Check",
+  "cat": "أمان",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4.5\" y=\"10\" width=\"15\" height=\"10.5\" rx=\"2.5\"/><path d=\"M8 10V7.5a4 4 0 0 1 8 0V10\"/><path d=\"M9.5 15l1.8 1.8 3.4-3.4\"/></svg>",
+  "desc": "قفل موثّق — وصول آمن.",
+  "color": "#047857"
+ },
+ {
+  "id": "scan-face",
+  "ar": "مسح وجه",
+  "en": "Face Scan",
+  "cat": "أمان",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8\"/><path d=\"M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8\"/><path d=\"M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16\"/><path d=\"M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16\"/><path d=\"M9 10v1\"/><path d=\"M15 10v1\"/><path d=\"M9.5 14.5c1.4 1.2 3.6 1.2 5 0\"/></svg>",
+  "desc": "مسح وجه — تحقق.",
+  "color": "#7E22CE"
+ },
+ {
+  "id": "ambulance",
+  "ar": "إسعاف",
+  "en": "Ambulance",
+  "cat": "صحة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2.5 16.5V9.5h9.5l3 3h6v4\"/><circle cx=\"7\" cy=\"17.5\" r=\"2\"/><circle cx=\"17\" cy=\"17.5\" r=\"2\"/><path d=\"M6 12h3\"/><path d=\"M7.5 10.5v3\"/></svg>",
+  "desc": "إسعاف — طوارئ.",
+  "color": "#DC2626"
+ },
+ {
+  "id": "heart-check",
+  "ar": "قلب سليم",
+  "en": "Heart Check",
+  "cat": "صحة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 20s-7-4.4-7-9.3A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 7 3.7C19 15.6 12 20 12 20z\"/><path d=\"M9 12.5l1.8 1.8 3.4-3.4\"/></svg>",
+  "desc": "قلب بصح — صحة جيدة.",
+  "color": "#DB2777"
+ },
+ {
+  "id": "cloud-moon",
+  "ar": "سحابة وقمر",
+  "en": "Cloud Moon",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 16h9a3.5 3.5 0 0 0 .3-7A5.5 5.5 0 0 0 6 11 3.6 3.6 0 0 0 7 16z\"/><path d=\"M18.5 4.5a4 4 0 0 0 0 5.5 4 4 0 1 1 0-5.5z\"/></svg>",
+  "desc": "سحابة وقمر — ليل غايم.",
+  "color": "#4338CA"
+ },
+ {
+  "id": "moon-fill",
+  "ar": "قمر مليان",
+  "en": "Moon",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"><path d=\"M20.5 14.5A8.8 8.8 0 0 1 9.5 3.5a9 9 0 1 0 11 11z\"/></svg>",
+  "desc": "قمر مليان — وضع ليلي.",
+  "color": "#1E293B"
+ },
+ {
+  "id": "compass-arrow",
+  "ar": "اتجاه",
+  "en": "Direction",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M15.2 8.8l-2 4.4-4.4 2 2-4.4z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+  "desc": "بوصلة بسهم — اتجاه.",
+  "color": "#0D9488"
+ },
+ {
+  "id": "gauge",
+  "ar": "عدّاد",
+  "en": "Gauge",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 17a8.5 8.5 0 1 1 16 0\"/><path d=\"M12 17l4-5\"/><circle cx=\"12\" cy=\"17\" r=\"1.4\" fill=\"currentColor\"/></svg>",
+  "desc": "عدّاد — أداء وسرعة.",
+  "color": "#A16207"
  }
 ]
