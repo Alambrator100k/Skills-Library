@@ -619,5 +619,95 @@
   "desc": "ثلاث كروت تواصل: بريد، تليفون، ومقر — كل واحد بأيقونة رمزية وسطر توضيحي. بتتحول لعمود واحد على الموبايل.",
   "html": "<section class=\"sec-contact3\">\n  <article><span class=\"ic\">@</span><b>البريد</b><small>hello@example.com</small></article>\n  <article><span class=\"ic\">☏</span><b>التليفون</b><small dir=\"ltr\">+20 100 000 0000</small></article>\n  <article><span class=\"ic\">⌖</span><b>المقر</b><small>القاهرة، مصر</small></article>\n</section>",
   "css": ".sec-contact3{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-contact3 article{display:grid;justify-items:center;gap:4px;padding:16px 10px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface-2);text-align:center}\n.sec-contact3 .ic{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--accent-soft);color:var(--accent);font-size:15px;margin-block-end:4px}\n.sec-contact3 b{font-size:12.5px}\n.sec-contact3 small{font-size:11px;color:var(--muted);word-break:break-word}"
+ },
+ {
+  "id": "hero-form",
+  "ar": "هيرو بفورم",
+  "en": "Hero With Form",
+  "cat": "هيرو",
+  "desc": "هيرو منقسم: عنوان ووصف ونقط مزايا على جهة، وكارت اشتراك سريع بحقل بريد وزر على الجهة التانية.",
+  "html": "<section class=\"sec-hero-form\">\n  <div class=\"txt\"><h2>ابدأ مجانًا النهاردة</h2><p>من غير بطاقة ولا إعدادات. جرّب المكتبة كاملة.</p>\n    <ul><li>مشروع واحد مجانًا</li><li>تحديثات كل أسبوع</li></ul></div>\n  <form class=\"box\"><b>جرّب ببريدك</b><input type=\"email\" placeholder=\"name@mail.com\" /><button type=\"button\">ابدأ</button><small>مفيش رسايل سبام.</small></form>\n</section>",
+  "css": ".sec-hero-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;align-items:center;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-hero-form h2{margin:0 0 6px;font-size:21px;line-height:1.35}\n.sec-hero-form p{margin:0 0 10px;font-size:12.5px;color:var(--muted)}\n.sec-hero-form ul{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:12px;color:var(--muted)}\n.sec-hero-form li::before{content:\"✓\";color:var(--ok);margin-inline-end:6px}\n.sec-hero-form .box{display:grid;gap:8px;padding:14px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface-2)}\n.sec-hero-form .box b{font-size:12.5px}\n.sec-hero-form input{padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12.5px}\n.sec-hero-form button{padding:9px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12.5px;cursor:pointer}\n.sec-hero-form small{font-size:10.5px;color:var(--muted);text-align:center}"
+ },
+ {
+  "id": "features-bento",
+  "ar": "شبكة بينتو",
+  "en": "Bento Grid",
+  "cat": "ميزات",
+  "desc": "شبكة ميزات بأحجام مختلفة: كارت كبير في الأول وتلاتة صغيرين حواليه. شكل حديث من غير تعقيد.",
+  "html": "<section class=\"sec-bento\">\n  <article class=\"big\"><span class=\"ic\"></span><b>كل حاجة في مكان</b><p>أقسام وأيقونات وثيمات في مكتبة واحدة بتفلتر وتدوّر.</p></article>\n  <article><span class=\"ic a\"></span><b>نسخ بضغطة</b></article>\n  <article><span class=\"ic b\"></span><b>كود نضيف</b></article>\n  <article><span class=\"ic c\"></span><b>عربي أول</b></article>\n</section>",
+  "css": ".sec-bento{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-bento article{padding:14px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface-2);display:grid;gap:6px}\n.sec-bento .big{grid-column:1/-1;background:linear-gradient(135deg,var(--accent-soft),var(--surface-2))}\n.sec-bento .ic{width:26px;height:26px;border-radius:8px;background:var(--accent)}\n.sec-bento .ic.a{background:var(--accent-2)}\n.sec-bento .ic.b{border-radius:50%;background:var(--ok)}\n.sec-bento .ic.c{border-radius:8px 2px 8px 2px;background:var(--warn)}\n.sec-bento b{font-size:13px}\n.sec-bento p{margin:0;font-size:12px;color:var(--muted);line-height:1.6}"
+ },
+ {
+  "id": "pricing-banner",
+  "ar": "شريط سعر",
+  "en": "Pricing Banner",
+  "cat": "أسعار",
+  "desc": "شريط سعر أفقي: السعر على جهة والمميزات والزر على الجهة التانية. بيوصل السعر من غير بطاقة كبيرة.",
+  "html": "<section class=\"sec-price-band\">\n  <div class=\"pr\"><b>٢٤٩</b><span>جنيه / شهر</span></div>\n  <ul><li>مشاريع غير محدودة</li><li>دعم أولوية</li><li>مشاركة فريق</li></ul>\n  <a href=\"#\">اشترك</a>\n</section>",
+  "css": ".sec-price-band{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-price-band .pr{display:grid;line-height:1.1}\n.sec-price-band .pr b{font-size:26px}\n.sec-price-band .pr span{font-size:11px;color:var(--muted)}\n.sec-price-band ul{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:11.5px;color:var(--muted)}\n.sec-price-band li::before{content:\"·\";color:var(--accent);margin-inline-end:6px}\n.sec-price-band a{padding:9px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:12.5px;white-space:nowrap}\n@media(max-width:400px){.sec-price-band{grid-template-columns:1fr;justify-items:center;text-align:center}}"
+ },
+ {
+  "id": "testimonial-mini",
+  "ar": "آراء قصيرة",
+  "en": "Mini Reviews",
+  "cat": "آراء",
+  "desc": "ثلاث آراء قصيرة في كروت، كل واحد بأفاتار حرفي واسم ونجوم. مناسبة للصفحات الطويلة.",
+  "html": "<section class=\"sec-mini-rev\">\n  <article><div class=\"stars\">★★★★★</div><p>أسرع مكتبة استخدمتها.</p><span class=\"who\"><i>م</i> محمود</span></article>\n  <article><div class=\"stars\">★★★★★</div><p>الكود نضيف جدًا.</p><span class=\"who\"><i>س</i> سارة</span></article>\n  <article><div class=\"stars\">★★★★☆</div><p>ناقصني حاجات صغيرة وخلاص.</p><span class=\"who\"><i>ع</i> عمر</span></article>\n</section>",
+  "css": ".sec-mini-rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-mini-rev article{padding:12px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface-2);display:grid;gap:6px}\n.sec-mini-rev .stars{color:var(--warn);font-size:11px;letter-spacing:1px}\n.sec-mini-rev p{margin:0;font-size:12px;line-height:1.55;color:var(--text)}\n.sec-mini-rev .who{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted)}\n.sec-mini-rev i{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-style:normal;font-size:10px}"
+ },
+ {
+  "id": "faq-contact",
+  "ar": "أسئلة وتواصل",
+  "en": "FAQ With Contact",
+  "cat": "أسئلة",
+  "desc": "عمودين: أسئلة شائعة على جهة، وكارت تواصل صغير على الجهة التانية. بيقفل الصفحة بسؤال وطريق للكلام.",
+  "html": "<section class=\"sec-faq-c\">\n  <div class=\"qs\"><h3>أسئلة سريعة</h3>\n    <details open><summary>في نسخة مجانية؟</summary><p>أيوه، مشروع واحد.</p></details>\n    <details><summary>أقدر أستخدمها تجاريًا؟</summary><p>أيوه من غير قيود.</p></details>\n  </div>\n  <aside><b>محتاج مساعدة؟</b><p>ابعتلنا وإحنا بنرد في يوم عمل.</p><a href=\"#\">كلّمنا</a></aside>\n</section>",
+  "css": ".sec-faq-c{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-faq-c h3{margin:0 0 8px;font-size:14px}\n.sec-faq-c details{border-block-end:1px solid var(--line-soft);padding:8px 0}\n.sec-faq-c summary{font-size:12px;font-weight:600;cursor:pointer;list-style:none}\n.sec-faq-c summary::-webkit-details-marker{display:none}\n.sec-faq-c summary::before{content:\"+\";color:var(--accent);margin-inline-end:6px}\n.sec-faq-c details[open] summary::before{content:\"−\"}\n.sec-faq-c details p{margin:5px 0 0;font-size:11.5px;color:var(--muted)}\n.sec-faq-c aside{padding:14px;border-radius:12px;background:var(--accent-soft);display:grid;gap:6px;align-content:start}\n.sec-faq-c aside b{font-size:12.5px;color:var(--accent)}\n.sec-faq-c aside p{margin:0;font-size:11.5px;color:var(--muted);line-height:1.55}\n.sec-faq-c aside a{justify-self:start;padding:7px 13px;border-radius:9px;background:var(--accent);color:#fff;text-decoration:none;font-size:11.5px}"
+ },
+ {
+  "id": "gallery-strip",
+  "ar": "شريط صور",
+  "en": "Photo Strip",
+  "cat": "معرض",
+  "desc": "شريط صور أفقي بأربع صور بأرقام، بيتسحب على الموبايل. مناسب لمعرض أعمال سريع.",
+  "html": "<section class=\"sec-strip\">\n  <div class=\"s\"><span>١</span></div><div class=\"s\"><span>٢</span></div><div class=\"s\"><span>٣</span></div><div class=\"s\"><span>٤</span></div>\n</section>",
+  "css": ".sec-strip{display:flex;gap:8px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow-x:auto}\n.sec-strip .s{flex:0 0 96px;height:72px;border-radius:10px;background:linear-gradient(140deg,var(--accent-soft),var(--bg-2));border:1px solid var(--line-soft);display:grid;place-items:end center;padding-block-end:6px}\n.sec-strip .s span{font-size:10.5px;color:var(--muted)}"
+ },
+ {
+  "id": "team-lead",
+  "ar": "قائد الفريق",
+  "en": "Team Lead",
+  "cat": "فريق",
+  "desc": "عضو رئيسي كبير بصورة دائرية ونبذة، وتحته ثلاث أعضاء صغيرين في سطر.",
+  "html": "<section class=\"sec-lead\">\n  <div class=\"main\"><span class=\"av\">أ</span><div><b>أحمد فتحي</b><small>مؤسس · تصميم المنتج</small><p>بيشتغل على المكتبة من ٢٠٢٣.</p></div></div>\n  <div class=\"row\"><span class=\"p\"><i>س</i> سارة</span><span class=\"p\"><i>ع</i> عمر</span><span class=\"p\"><i>ن</i> نور</span></div>\n</section>",
+  "css": ".sec-lead{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-lead .main{display:flex;gap:12px;align-items:center;padding-block-end:12px;border-block-end:1px solid var(--line-soft)}\n.sec-lead .av{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-size:16px}\n.sec-lead b{font-size:13.5px;display:block}\n.sec-lead small{font-size:11px;color:var(--muted)}\n.sec-lead p{margin:5px 0 0;font-size:11.5px;color:var(--muted)}\n.sec-lead .row{display:flex;gap:8px;flex-wrap:wrap;margin-block-start:12px}\n.sec-lead .p{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--muted);padding:5px 10px;border:1px solid var(--line-soft);border-radius:999px;background:var(--surface-2)}\n.sec-lead .p i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-style:normal;font-size:9.5px}"
+ },
+ {
+  "id": "form-signup",
+  "ar": "كارت تسجيل",
+  "en": "Signup Card",
+  "cat": "فورم",
+  "desc": "كارت تسجيل بحقول الاسم والبريد وكلمة السر، وخانة موافقة، وزر واحد عريض.",
+  "html": "<section class=\"sec-signup\">\n  <h3>اعمل حساب</h3>\n  <label>الاسم<input type=\"text\" placeholder=\"اسمك\" /></label>\n  <label>البريد<input type=\"email\" placeholder=\"name@mail.com\" /></label>\n  <label>كلمة السر<input type=\"password\" placeholder=\"••••••••\" /></label>\n  <label class=\"chk\"><input type=\"checkbox\" /> موافق على الشروط</label>\n  <button type=\"button\">إنشاء الحساب</button>\n</section>",
+  "css": ".sec-signup{display:grid;gap:10px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-signup h3{margin:0 0 2px;font-size:16px}\n.sec-signup label{display:grid;gap:5px;font-size:11.5px;color:var(--muted)}\n.sec-signup input{padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12.5px}\n.sec-signup .chk{display:flex;align-items:center;gap:7px;font-size:11.5px}\n.sec-signup .chk input{appearance:none;-webkit-appearance:none;flex:none;width:16px;height:16px;padding:0;border:1.5px solid var(--line);border-radius:4px;background:var(--bg);display:grid;place-items:center;cursor:pointer}\n.sec-signup .chk input:checked{background:var(--accent);border-color:var(--accent)}\n.sec-signup .chk input:checked::after{content:\"✓\";color:#fff;font-size:11px;line-height:1}\n.sec-signup button{padding:11px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-size:13px;cursor:pointer}"
+ },
+ {
+  "id": "content-steps",
+  "ar": "خطوات مرقّمة",
+  "en": "Numbered Steps",
+  "cat": "محتوى",
+  "desc": "ثلاث خطوات كبيرة بأرقام دائرية وعناوين ووصف قصير، مفصولة بخطوط. مناسبة لشرح طريقة الشغل.",
+  "html": "<section class=\"sec-numsteps\">\n  <div class=\"s\"><span class=\"n\">١</span><div><b>اختار القسم</b><p>فلتر بالمحتاج وافتح المعاينة.</p></div></div>\n  <div class=\"s\"><span class=\"n\">٢</span><div><b>انسخ الكود</b><p>HTML وCSS في مكان واحد.</p></div></div>\n  <div class=\"s\"><span class=\"n\">٣</span><div><b>حطّه ونشر</b><p>بيشتغل على طول من غير مكتبات.</p></div></div>\n</section>",
+  "css": ".sec-numsteps{display:grid;gap:12px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-numsteps .s{display:flex;gap:10px;align-items:flex-start;padding-block-end:12px;border-block-end:1px solid var(--line-soft)}\n.sec-numsteps .s:last-child{border-block-end:0;padding-block-end:0}\n.sec-numsteps .n{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:11.5px}\n.sec-numsteps b{font-size:13px;display:block}\n.sec-numsteps p{margin:3px 0 0;font-size:11.5px;color:var(--muted);line-height:1.55}"
+ },
+ {
+  "id": "footer-social",
+  "ar": "فوتر اجتماعي",
+  "en": "Footer Social",
+  "cat": "فوتر",
+  "desc": "فوتر بشعار ووصف سطر، وأيقونات تواصل دائرية، وسطر حقوق. بسيط وواضح.",
+  "html": "<section class=\"sec-foot-soc\">\n  <div class=\"top\"><b>مكتبة الإمبراطور</b><p>أقسام وأكواد جاهزة للعربية.</p></div>\n  <div class=\"icons\"><a href=\"#\">ت</a><a href=\"#\">ف</a><a href=\"#\">ج</a><a href=\"#\">ي</a></div>\n  <p class=\"c\">© ٢٠٢٦ — كل الحقوق محفوظة.</p>\n</section>",
+  "css": ".sec-foot-soc{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-foot-soc b{font-size:13.5px}\n.sec-foot-soc p{margin:5px 0 0;font-size:11.5px;color:var(--muted)}\n.sec-foot-soc .icons{display:flex;justify-content:center;gap:8px;margin-block:14px}\n.sec-foot-soc .icons a{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);border:1px solid var(--line-soft);color:var(--accent);text-decoration:none;font-size:11.5px}\n.sec-foot-soc .c{margin:0;padding-block-start:12px;border-block-start:1px solid var(--line-soft);font-size:10.5px}"
  }
 ]
