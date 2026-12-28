@@ -261,7 +261,7 @@
         <a class="qcard" href="#/themes"><svg class="ico"><use href="#i-theme"/></svg><b>الثيمات</b><span>${DATA.themes.length} ثيم كامل بخلفية وسطح ونص ولون إجراء، ومعاينة حية لكل واحد.</span></a>
         <a class="qcard" href="#/grads"><svg class="ico"><use href="#i-palette"/></svg><b>التدرجات</b><span>${DATA.grads.length} تدرّج CSS جاهز: خطي ودائري ومخروطي وشبكي، بمعاينة حية وكود للنسخ.</span></a>
         <a class="qcard" href="#/shadows"><svg class="ico"><use href="#i-theme"/></svg><b>الظلال</b><span>${DATA.shadows.length} ظل box-shadow جاهز: ناعم، حاد، طبقات، توهج وداخلي — بمعاينة حية.</span></a>
-        <a class="qcard" href="#/icons"><svg class="ico"><use href="#i-star"/></svg><b>الأيقونات</b><span>${DATA.icons.length} أيقونة SVG بخط واحد، بتاخد لون النص، وكودها جاهز للنسخ.</span></a>
+        <a class="qcard" href="#/icons"><svg class="ico"><use href="#i-star"/></svg><b>الأيقونات</b><span>${DATA.icons.length} أيقونة SVG بأشكال وألوان مختلفة، وكودها جاهز للنسخ.</span></a>
         <a class="qcard" href="#/sections"><svg class="ico"><use href="#i-code"/></svg><b>أقسام جاهزة</b><span>${DATA.sections.length} قسم صفحة كامل (هيرو، أسعار، آراء، فوتر…) بمعاينة حية وكود HTML+CSS.</span></a>
         <a class="qcard" href="#/prompts"><svg class="ico"><use href="#i-prompt"/></svg><b>البرومبتات</b><span>${DATA.prompts.length} برومبت مقسّمين على ١٠ مجالات: تصميم، كود، فيديو، أمان، وغيرهم.</span></a>
         <a class="qcard" href="#/skills"><svg class="ico"><use href="#i-skill"/></svg><b>المهارات</b><span>${DATA.skills.length} مهارة من جيت هاب، فيهم ${DATA.skills.filter(s => s.featured).length} مميزة، وأمر تثبيت جاهز لكل واحدة.</span></a>
@@ -343,7 +343,7 @@
     const f = state.filters.icons;
     const list = f.cat === 'الكل' ? DATA.icons : DATA.icons.filter(g => g.cat === f.cat);
     return `<div class="section-head">
-        <div><h2>الأيقونات</h2><p>${DATA.icons.length} أيقونة SVG بخط واحد (stroke)، بتاخد لون النص اللي حواليها، وكودها جاهز للنسخ. من غير أي مكتبة.</p></div>
+        <div><h2>الأيقونات</h2><p>${DATA.icons.length} أيقونة SVG بأشكال مختلفة — خط واحد وأشكال مليانة — وكل واحدة بلونها، وكودها جاهز للنسخ. من غير أي مكتبة.</p></div>
         <a class="btn sm" href="#/shadows">شوف الظلال</a>
       </div>
       <div class="chips">${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="icons:cat:${esc(c)}">${esc(c)}</button>`).join('')}</div>
@@ -791,7 +791,7 @@
       }
       if (act === 'copy-icon') {
         const g = DATA.icons.find(x => x.id === t.dataset.id);
-        if (g) copy(g.svg, 'الأيقونة');
+        if (g) copy(g.color ? g.svg.replace(/currentColor/g, g.color) : g.svg, 'الأيقونة');
         return;
       }
       if (act === 'copy-shadow') {
