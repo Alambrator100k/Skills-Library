@@ -676,6 +676,10 @@
     window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   }
 
+  window.__dbg = () => ({ data: DATA.anim.length, list: listFor('anim').length,
+    feat: state.filters.anim.featured, cat: state.filters.anim.cat, shown: state.shown.anim,
+    cards: document.querySelectorAll('.anim-card').length });
+
   function listFor(type) {
     if (type === 'anim') {
       const f = state.filters.anim;
