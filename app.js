@@ -820,29 +820,29 @@
       }
       if (act === 'more') {
         const type = t.dataset.type;
-        const list = listFor(type);
         const gridSel = { anim: '.anim-grid', prompts: '.prompt-grid', skills: '.skill-list' }[type];
         const renderOne = { anim: animCard, prompts: promptCard, skills: skillCard }[type];
         const grid = $(gridSel);
         if (!grid) return;
-        const start = grid.children.length;
-        const rest = list.slice(start);
+        const firstNew = grid.children.length;
         t.disabled = true;
         t.textContent = 'بيحمّل…';
-        let i = 0;
+        let guard = 0;
         const step = () => {
-          const chunk = rest.slice(i, i + 40);
-          if (chunk.length) {
+          const list = listFor(type);
+          const have = grid.children.length;
+          if (have < list.length && guard < 400) {
+            guard++;
+            const chunk = list.slice(have, have + 40);
             grid.insertAdjacentHTML('beforeend', chunk.map(renderOne).join(''));
-            i += chunk.length;
-            requestAnimationFrame(step);
+            setTimeout(step, 16);
             return;
           }
           state.shown[type] = list.length;
           if (type === 'anim') mountPreviews(grid);
           const w = t.parentElement;
           if (w) w.remove();
-          const target = grid.children[start];
+          const target = grid.children[firstNew];
           if (target) {
             const y = target.getBoundingClientRect().top + window.scrollY - 76;
             window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
@@ -890,8 +890,16 @@
       LOAD_FAILS.push(url);
       return [];
     };
+    const loadMany = async (urls, group) => {
+      const out = [];
+      for (let i = 0; i < urls.length; i += group) {
+        const part = await Promise.all(urls.slice(i, i + group).map(load));
+        part.forEach(p => out.push(...p));
+      }
+      return out;
+    };
     const [animParts, pal, themes, prompts, skills, grads, shadows, icons, sections] = await Promise.all([
-      Promise.all(ANIM_FILES.map(load)), load('palettes.json'), load('themes.json'),
+      loadMany(ANIM_FILES, 3), load('palettes.json'), load('themes.json'),
       load('prompts.json'), load('skills.json'), load('gradients.json'), load('shadows.json'), load('icons.json'), load('sections.json')
     ]);
     DATA.anim = animParts.flat();
