@@ -348,7 +348,7 @@
       </div>
       <div class="chips">${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="icons:cat:${esc(c)}">${esc(c)}</button>`).join('')}</div>
       <div class="icon-grid">${list.map(g => `<article class="icon-card">
-        <div class="icon-preview">${g.svg}</div>
+        <div class="icon-preview"${g.color ? ` style="color:${esc(g.color)}"` : ''}>${g.svg}</div>
         <div class="icon-body">
           <b>${esc(g.ar)}</b><small>${esc(g.en)}</small>
           <p>${esc(g.desc)}</p>
@@ -573,7 +573,7 @@
       sec('ثيمات', 'themes', byType.theme, t => `<article class="theme"><div class="theme-preview" style="background:${esc(t.bg[0])};color:${esc(t.text)}"><div class="tp-title">${esc(t.ar)}</div><div class="tp-sub" style="color:${esc(t.muted)}">${esc(t.mood)}</div><div class="tp-btn" style="background:${esc(t.accent)};color:#fff">إجراء</div></div><div class="theme-body"><b>${esc(t.ar)}</b></div></article>`) +
       sec('تدرجات', 'grads', byType.grad, g => `<article class="grad-card"><div class="grad-preview grad-${esc(g.id)}"></div><div class="grad-body"><b>${esc(g.ar)}</b><p>${esc(g.desc)}</p></div></article>`) +
       sec('ظلال', 'shadows', byType.shadow, g => `<article class="grad-card"><div class="sh-preview"><span class="sh-box shadow-${esc(g.id)}"></span></div><div class="grad-body"><b>${esc(g.ar)}</b><p>${esc(g.desc)}</p></div></article>`) +
-      sec('أيقونات', 'icons', byType.icon, g => `<article class="icon-card"><div class="icon-preview">${g.svg}</div><div class="icon-body"><b>${esc(g.ar)}</b><small>${esc(g.en)}</small></div></article>`) +
+      sec('أيقونات', 'icons', byType.icon, g => `<article class="icon-card"><div class="icon-preview"${g.color ? ` style="color:${esc(g.color)}"` : ''}>${g.svg}</div><div class="icon-body"><b>${esc(g.ar)}</b><small>${esc(g.en)}</small></div></article>`) +
       sec('أقسام', 'sections', byType.section, g => `<article class="sec-card"><div class="sec-preview">${g.html}</div><div class="sec-body"><b>${esc(g.ar)}</b><small>${esc(g.en)}</small></div></article>`) +
       sec('برومبتات', 'prompts', byType.prompt, p => `<article class="prompt"><div class="prompt-top"><b>${esc(p.title)}</b><span class="cat">${esc(p.cat)}</span></div><p class="clamp">${esc(p.body)}</p><div class="prompt-foot"><button class="btn sm primary" data-act="copy-prompt" data-id="${esc(p.title)}">انسخ</button></div></article>`) +
       sec('مهارات', 'skills', byType.skill, s => `<article class="skill"><div class="skill-top"><span class="skill-name">${esc(s.repoPath || s.repo)}</span><span class="cat">${esc(s.cat)}</span></div><p>${esc(s.desc || '')}</p><div class="skill-foot"><code class="install">${esc(s.install)}</code><a class="btn sm primary" href="${esc(s.url)}" target="_blank" rel="noopener">افتح</a></div></article>`);
@@ -675,10 +675,6 @@
     main.scrollTop = 0;
     window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   }
-
-  window.__dbg = () => ({ data: DATA.anim.length, list: listFor('anim').length,
-    feat: state.filters.anim.featured, cat: state.filters.anim.cat, shown: state.shown.anim,
-    cards: document.querySelectorAll('.anim-card').length });
 
   function listFor(type) {
     if (type === 'anim') {
