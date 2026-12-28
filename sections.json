@@ -889,5 +889,95 @@
   "desc": "هيدر صفحة داخلية: مسار تنقل صغير فوق، عنوان الصفحة الكبير، وسطر وصف. مناسب لصفحات الداخل.",
   "html": "<section class=\"sec-crumb\">\n  <nav><a href=\"#\">الرئيسية</a><span>›</span><a href=\"#\">المكتبة</a><span>›</span><b>الأقسام</b></nav>\n  <h2>أقسام جاهزة</h2>\n  <p>أقسام صفحة كاملة بمعاينة حية وكود جاهز للنسخ.</p>\n</section>",
   "css": ".sec-crumb{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-crumb nav{display:flex;gap:6px;align-items:center;font-size:10.5px;color:var(--muted)}\n.sec-crumb nav a{color:var(--muted);text-decoration:none}\n.sec-crumb nav b{color:var(--accent)}\n.sec-crumb h2{margin:10px 0 4px;font-size:22px}\n.sec-crumb p{margin:0;font-size:12px;color:var(--muted)}"
+ },
+ {
+  "id": "hero-video",
+  "ar": "هيرو بفيديو",
+  "en": "Hero With Video",
+  "cat": "هيرو",
+  "desc": "هيرو بعنوان وزر، وتحته صندوق فيديو بزر تشغيل في النص. الصندوق مبني بـCSS وبيشتغل مع أي صورة تتحط جوّه.",
+  "html": "<section class=\"sec-hvideo\">\n  <h2>شوف المكتبة وهي شغالة</h2>\n  <p>دقيقتين يوضحوا كل قسم وإزاي تنسخه.</p>\n  <div class=\"frame\"><span class=\"play\"></span><small>٢:١٤</small></div>\n</section>",
+  "css": ".sec-hvideo{padding:20px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-hvideo h2{margin:0 0 6px;font-size:20px}\n.sec-hvideo p{margin:0 0 14px;font-size:12.5px;color:var(--muted)}\n.sec-hvideo .frame{position:relative;height:132px;border-radius:12px;background:linear-gradient(140deg,var(--accent),var(--accent-2));display:grid;place-items:center;overflow:hidden}\n.sec-hvideo .play{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.92);position:relative}\n.sec-hvideo .play::after{content:\"\";position:absolute;inset:0;margin:auto;width:0;height:0;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #16181f;transform:translateX(2px)}\n.sec-hvideo small{position:absolute;inset-block-end:8px;inset-inline-end:10px;font-size:10px;color:#fff;background:rgba(0,0,0,.45);padding:2px 7px;border-radius:6px}"
+ },
+ {
+  "id": "features-tabs",
+  "ar": "ميزات بتبويبات",
+  "en": "Feature Tabs",
+  "cat": "ميزات",
+  "desc": "تبويبات أفقية (بدون جافاسكريبت) تحت كل تبويب وصف قصير. التبويب الأول مفتوح افتراضيًا.",
+  "html": "<section class=\"sec-ftabs\">\n  <div class=\"tabs\"><b class=\"on\">تصميم</b><b>كود</b><b>سرعة</b></div>\n  <p>كل قسم بلونه وخطه، وبتغيّر الثيم كله من متغيّر واحد.</p>\n  <ul><li>ألوان متناسقة</li><li>خطوط عربية واضحة</li></ul>\n</section>",
+  "css": ".sec-ftabs{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ftabs .tabs{display:flex;gap:6px;margin-block-end:12px;border-block-end:1px solid var(--line);padding-block-end:8px}\n.sec-ftabs .tabs b{font-size:11.5px;color:var(--muted);padding:5px 10px;border-radius:8px;cursor:pointer}\n.sec-ftabs .tabs b.on{color:var(--accent);background:var(--accent-soft)}\n.sec-ftabs p{margin:0 0 10px;font-size:12px;line-height:1.65;color:var(--muted)}\n.sec-ftabs ul{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:11.5px;color:var(--muted)}\n.sec-ftabs li::before{content:\"·\";color:var(--accent);margin-inline-end:6px}"
+ },
+ {
+  "id": "pricing-featured",
+  "ar": "كارت مميز",
+  "en": "Featured Plan",
+  "cat": "أسعار",
+  "desc": "كارت سعر بإطار ملوّن وقائمة مميزات أطول وشريط «الأفضل قيمة» فوقه. بيبرز الخطة اللي عايزها.",
+  "html": "<section class=\"sec-pfeat\">\n  <div class=\"card\">\n    <span class=\"badge\">الأفضل قيمة</span>\n    <h3>فريق</h3>\n    <p class=\"p\"><b>٢٤٩</b> جنيه / شهر</p>\n    <ul><li>مشاريع غير محدودة</li><li>١٠ أعضاء</li><li>دعم أولوية</li><li>تصدير كود</li><li>تقارير استخدام</li></ul>\n    <a href=\"#\">اختار الخطة</a>\n  </div>\n</section>",
+  "css": ".sec-pfeat{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;place-items:center}\n.sec-pfeat .card{position:relative;width:100%;max-width:260px;padding:18px;border:1.5px solid var(--accent);border-radius:14px;background:var(--surface-2);text-align:center}\n.sec-pfeat .badge{position:absolute;inset-block-start:-11px;inset-inline-start:50%;transform:translateX(50%);background:var(--accent);color:#fff;font-size:10.5px;padding:3px 10px;border-radius:999px;white-space:nowrap}\n.sec-pfeat h3{margin:6px 0 2px;font-size:15px}\n.sec-pfeat .p{margin:0 0 12px;font-size:11.5px;color:var(--muted)}\n.sec-pfeat .p b{font-size:26px;color:var(--text)}\n.sec-pfeat ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:6px;font-size:11.5px;color:var(--muted);text-align:start}\n.sec-pfeat li::before{content:\"✓\";color:var(--ok);margin-inline-end:6px}\n.sec-pfeat a{display:block;padding:10px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:12.5px}"
+ },
+ {
+  "id": "testimonial-case",
+  "ar": "دراسة حالة",
+  "en": "Case Study",
+  "cat": "آراء",
+  "desc": "دراسة حالة مختصرة: نتيجة رقمية كبيرة على جهة، واقتباس مع اسم الشركة على الجهة التانية.",
+  "html": "<section class=\"sec-case\">\n  <div class=\"n\"><b>−٦٥٪</b><small>وقت بناء الصفحة</small></div>\n  <div class=\"q\"><p>«اختصرنا أسبوعين من الشغل في يومين. الفريق بقى يبني واجهات بدل ما يكتب CSS من الصفر.»</p><span><i>م</i> مداد — فريق المنتج</span></div>\n</section>",
+  "css": ".sec-case{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-case .n{text-align:center;padding:14px;border-radius:12px;background:var(--accent-soft)}\n.sec-case .n b{display:block;font-size:26px;color:var(--accent)}\n.sec-case .n small{font-size:10.5px;color:var(--muted)}\n.sec-case p{margin:0 0 8px;font-size:12px;line-height:1.7}\n.sec-case span{display:flex;align-items:center;gap:6px;font-size:10.5px;color:var(--muted)}\n.sec-case i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-style:normal;font-size:9px}"
+ },
+ {
+  "id": "faq-image",
+  "ar": "أسئلة بصورة",
+  "en": "FAQ With Image",
+  "cat": "أسئلة",
+  "desc": "أسئلة على جهة ومربع صورة على الجهة التانية. بيكسر رتابة الأسئلة الطويلة.",
+  "html": "<section class=\"sec-faqimg\">\n  <div class=\"qs\"><h3>أسئلة قبل ما تبدأ</h3>\n    <details open><summary>محتاج خبرة؟</summary><p>لأ، تنسخ وتحط.</p></details>\n    <details><summary>بيشتغل مع فريمورك؟</summary><p>أيوه، HTML وCSS عادي.</p></details>\n    <details><summary>في تحديثات؟</summary><p>كل أسبوع.</p></details>\n  </div>\n  <div class=\"ph\"></div>\n</section>",
+  "css": ".sec-faqimg{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-faqimg h3{margin:0 0 8px;font-size:13.5px}\n.sec-faqimg details{border-block-end:1px solid var(--line-soft);padding:8px 0}\n.sec-faqimg summary{font-size:11.5px;font-weight:600;cursor:pointer;list-style:none}\n.sec-faqimg summary::-webkit-details-marker{display:none}\n.sec-faqimg summary::before{content:\"+\";color:var(--accent);margin-inline-end:6px}\n.sec-faqimg details[open] summary::before{content:\"−\"}\n.sec-faqimg details p{margin:5px 0 0;font-size:11px;color:var(--muted)}\n.sec-faqimg .ph{min-height:120px;border-radius:12px;background:linear-gradient(150deg,var(--surface-2),var(--accent-soft));border:1px solid var(--line-soft)}"
+ },
+ {
+  "id": "gallery-cards",
+  "ar": "كروت صور",
+  "en": "Photo Cards",
+  "cat": "معرض",
+  "desc": "ثلاث كروت صور بعنوان وتاج صغير تحت كل صورة. الشكل الأنضف لمعرض أعمال صغير.",
+  "html": "<section class=\"sec-gcards\">\n  <article><div class=\"im\"></div><b>هوية بصرية</b><small>براندنج</small></article>\n  <article><div class=\"im a\"></div><b>واجهة تطبيق</b><small>منتج</small></article>\n  <article><div class=\"im b\"></div><b>صفحة هبوط</b><small>ويب</small></article>\n</section>",
+  "css": ".sec-gcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-gcards article{border:1px solid var(--line-soft);border-radius:11px;overflow:hidden;background:var(--surface-2);padding-block-end:8px}\n.sec-gcards .im{height:66px;background:linear-gradient(140deg,var(--accent),var(--accent-2));opacity:.9}\n.sec-gcards .im.a{background:linear-gradient(140deg,var(--ok),var(--accent));}\n.sec-gcards .im.b{background:linear-gradient(140deg,var(--warn),var(--accent-2));}\n.sec-gcards b{display:block;font-size:11.5px;padding:7px 9px 1px}\n.sec-gcards small{font-size:10px;color:var(--muted);padding-inline:9px}"
+ },
+ {
+  "id": "team-social",
+  "ar": "عضو بتواصل",
+  "en": "Member Social",
+  "cat": "فريق",
+  "desc": "كارت عضو بصورة دائرية، اسم ومسمى، وسطر أيقونات تواصل صغيرة تحته.",
+  "html": "<section class=\"sec-msoc\">\n  <span class=\"av\">س</span>\n  <b>سارة منير</b>\n  <small>مطوّرة واجهات</small>\n  <div class=\"s\"><a href=\"#\">ت</a><a href=\"#\">ج</a><a href=\"#\">ل</a></div>\n</section>",
+  "css": ".sec-msoc{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center;display:grid;justify-items:center;gap:4px}\n.sec-msoc .av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:16px;margin-block-end:4px}\n.sec-msoc b{font-size:13px}\n.sec-msoc small{font-size:11px;color:var(--muted)}\n.sec-msoc .s{display:flex;gap:6px;margin-block-start:10px}\n.sec-msoc .s a{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);border:1px solid var(--line-soft);color:var(--muted);text-decoration:none;font-size:10.5px}"
+ },
+ {
+  "id": "form-inline-sub",
+  "ar": "اشتراك بسطر",
+  "en": "Inline Subscribe",
+  "cat": "فورم",
+  "desc": "سطر اشتراك أفقي: عنوان قصير على اليمين وحقل وزر على الشمال، في صندوق واحد.",
+  "html": "<section class=\"sec-isub\">\n  <div class=\"t\"><b>نشرة أسبوعية</b><small>قسم جديد كل أسبوع في بريدك.</small></div>\n  <form><input type=\"email\" placeholder=\"بريدك الإلكتروني\" /><button type=\"button\">اشترك</button></form>\n</section>",
+  "css": ".sec-isub{display:grid;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-isub .t b{font-size:12.5px;display:block}\n.sec-isub .t small{font-size:11px;color:var(--muted)}\n.sec-isub form{display:flex;gap:6px}\n.sec-isub input{flex:1;min-width:0;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12px}\n.sec-isub button{padding:9px 14px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap}\n@media(min-width:560px){.sec-isub{grid-template-columns:1fr 1.1fr;align-items:center}}"
+ },
+ {
+  "id": "content-numbered",
+  "ar": "قائمة مرقّمة",
+  "en": "Numbered List",
+  "cat": "محتوى",
+  "desc": "قائمة مرقّمة بأرقام كبيرة باهتة على الجنب، وعنوان وسطر شرح لكل بند. مناسبة للمقالات.",
+  "html": "<section class=\"sec-nlist\">\n  <ol>\n    <li><span>١</span><div><b>اختار القسم</b><p>ابدأ من اللي محتاجه فعلًا.</p></div></li>\n    <li><span>٢</span><div><b>عدّل المتغيّرات</b><p>لون وخط ومسافات.</p></div></li>\n    <li><span>٣</span><div><b>انسخ ونشر</b><p>الكود جاهز في مكان واحد.</p></div></li>\n  </ol>\n</section>",
+  "css": ".sec-nlist{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-nlist ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:n}\n.sec-nlist li{display:flex;gap:10px;align-items:flex-start}\n.sec-nlist span{flex:none;font-size:20px;line-height:1;color:var(--accent);opacity:.35;font-weight:700}\n.sec-nlist b{font-size:12.5px;display:block}\n.sec-nlist p{margin:2px 0 0;font-size:11.5px;color:var(--muted);line-height:1.6}"
+ },
+ {
+  "id": "nav-tabs-page",
+  "ar": "تبويبات صفحة",
+  "en": "Page Tabs",
+  "cat": "تنقل",
+  "desc": "تبويبات صفحة أفقية (نظرة عامة، تفاصيل، آراء) بخط سفلي للتبويب النشط، وتحتها سطر محتوى.",
+  "html": "<section class=\"sec-ptabs\">\n  <div class=\"t\"><b class=\"on\">نظرة عامة</b><b>التفاصيل</b><b>الآراء</b></div>\n  <p>نظرة سريعة على المكتبة: أقسام وأيقونات وثيمات، كلهم بمعاينة حية وكود.</p>\n</section>",
+  "css": ".sec-ptabs{padding:0 16px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ptabs .t{display:flex;gap:14px;border-block-end:1px solid var(--line);margin-block-end:12px}\n.sec-ptabs .t b{font-size:12px;color:var(--muted);padding:12px 0;position:relative;cursor:pointer}\n.sec-ptabs .t b.on{color:var(--text)}\n.sec-ptabs .t b.on::after{content:\"\";position:absolute;inset-block-end:-1px;inset-inline:0;height:2px;background:var(--accent)}\n.sec-ptabs p{margin:0;font-size:11.5px;color:var(--muted);line-height:1.65}"
  }
 ]
