@@ -492,5 +492,114 @@
   ],
   "css": ".grad-mesh-warm{background:radial-gradient(circle at 20% 20%, #FDCB82 0%, transparent 60%), radial-gradient(circle at 80% 30%, #F8A5A0 0%, transparent 55%), radial-gradient(circle at 50% 90%, #E77F9E 0%, transparent 60%), #E77F9E}",
   "desc": "ثلاث درجات دافئة مدموجة — إحساس مرسوم بالإيد."
+ },
+ {
+  "id": "grad-aurora-2",
+  "ar": "شفق ثاني",
+  "en": "Aurora Two",
+  "cat": "شبكي",
+  "kind": "mesh",
+  "stops": [
+   "#00C9A7",
+   "#845EC2",
+   "#2C73D2"
+  ],
+  "css": ".grad-grad-aurora-2{background:radial-gradient(circle at 20%% 20%%, #00C9A7 0%%, transparent 60%%), radial-gradient(circle at 80%% 30%%, #845EC2 0%%, transparent 55%%), radial-gradient(circle at 50%% 90%%, #2C73D2 0%%, transparent 60%%), #2C73D2}",
+  "desc": "مزيج شفق أخضر وبنفسجي — خلفية هيرو."
+ },
+ {
+  "id": "grad-candy",
+  "ar": "كاندي",
+  "en": "Candy",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#FF9A9E",
+   "#FAD0C4",
+   "#FBC2EB"
+  ],
+  "css": ".grad-grad-candy{background:linear-gradient(120deg, #FF9A9E, #FAD0C4, #FBC2EB)}",
+  "desc": "وردي ناعم ثلاثي — واجهات مرحة."
+ },
+ {
+  "id": "grad-deep-sea",
+  "ar": "بحر غامق",
+  "en": "Deep Sea",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#0F2027",
+   "#2C5364",
+   "#00B4DB"
+  ],
+  "css": ".grad-grad-deep-sea{background:linear-gradient(160deg, #0F2027, #2C5364, #00B4DB)}",
+  "desc": "كحلي لتركواز — خلفية داكنة."
+ },
+ {
+  "id": "grad-lime-pop",
+  "ar": "ليموني",
+  "en": "Lime Pop",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#A8E063",
+   "#56AB2F"
+  ],
+  "css": ".grad-grad-lime-pop{background:linear-gradient(90deg, #A8E063, #56AB2F)}",
+  "desc": "أخضر ليموني مشبع — طاقة."
+ },
+ {
+  "id": "grad-peach-sky",
+  "ar": "خوخ وسما",
+  "en": "Peach Sky",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#FFD3A5",
+   "#FD6585"
+  ],
+  "css": ".grad-grad-peach-sky{background:linear-gradient(120deg, #FFD3A5, #FD6585)}",
+  "desc": "خوخي لوردي — دافئ."
+ },
+ {
+  "id": "grad-steel",
+  "ar": "فولاذي",
+  "en": "Steel",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#485563",
+   "#29323C"
+  ],
+  "css": ".grad-grad-steel{background:linear-gradient(180deg, #485563, #29323C)}",
+  "desc": "رمادي معدني — محايد."
+ },
+ {
+  "id": "grad-sunset-ring",
+  "ar": "حلقة غروب",
+  "en": "Sunset Ring",
+  "cat": "دائري",
+  "kind": "radial",
+  "stops": [
+   "#FF512F",
+   "#F09819"
+  ],
+  "css": ".grad-grad-sunset-ring{background:radial-gradient(circle at 50% 100%, #FF512F, #F09819)}",
+  "desc": "غروب من تحت — إحساس أفق."
+ },
+ {
+  "id": "grad-conic-badge",
+  "ar": "بادج مخروطي",
+  "en": "Conic Badge",
+  "cat": "مخروطي",
+  "kind": "conic",
+  "stops": [
+   "#12C2E9",
+   "#C471ED",
+   "#F64F59",
+   "#12C2E9"
+  ],
+  "css": ".grad-grad-conic-badge{background:conic-gradient(from 90deg, #12C2E9, #C471ED, #F64F59, #12C2E9)}",
+  "desc": "تدرّج مخروطي للأيقونات والبادجات."
  }
 ]
