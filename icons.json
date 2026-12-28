@@ -1483,5 +1483,185 @@
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3.5l8 4-8 4-8-4z\"/><path d=\"M4 12l8 4 8-4\"/><path d=\"M4 16.5l8 4 8-4\"/></svg>",
   "desc": "طبقات — تنظيم وترتيب.",
   "color": "#6D28D9"
+ },
+ {
+  "id": "sparkle",
+  "ar": "بريق",
+  "en": "Sparkle",
+  "cat": "أشكال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"><path d=\"M12 2.8l1.7 5.1 5.1 1.7-5.1 1.7L12 16.4l-1.7-5.1L5.2 9.6l5.1-1.7z\"/><path d=\"M18.4 15.2l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z\"/></svg>",
+  "desc": "بريق — مميز وجديد.",
+  "color": "#F0ABFC"
+ },
+ {
+  "id": "diamond-fill",
+  "ar": "معين مليان",
+  "en": "Diamond Fill",
+  "cat": "أشكال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"><path d=\"M12 2.2l9.8 9.8L12 21.8 2.2 12z\"/></svg>",
+  "desc": "معين مليان — شارة فخمة.",
+  "color": "#5B21B6"
+ },
+ {
+  "id": "squiggle",
+  "ar": "خط متعرّج",
+  "en": "Squiggle",
+  "cat": "أشكال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 15c2.5-6 4.5 6 7 0s4.5 6 7 0 2.5-2 4-4\"/></svg>",
+  "desc": "خط متعرّج — تزيين.",
+  "color": "#0E7490"
+ },
+ {
+  "id": "triangle-fill",
+  "ar": "مثلث",
+  "en": "Triangle",
+  "cat": "أشكال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"><path d=\"M12 3.5l9.5 17H2.5z\"/></svg>",
+  "desc": "مثلث مليان — تحذير أو ترتيب.",
+  "color": "#B91C1C"
+ },
+ {
+  "id": "percent",
+  "ar": "نسبة",
+  "en": "Percent",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6.5 6.5h.01\"/><path d=\"M17.5 17.5h.01\"/><path d=\"M19 5L5 19\"/></svg>",
+  "desc": "نسبة مئوية — خصومات.",
+  "color": "#DB2777"
+ },
+ {
+  "id": "hand-coins",
+  "ar": "دعم مالي",
+  "en": "Hand Coins",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"8.5\" cy=\"7\" r=\"2.6\"/><path d=\"M4 20c0-2.8 2-4.6 4.5-4.6S13 17.2 13 20\"/><ellipse cx=\"17\" cy=\"9\" rx=\"3.6\" ry=\"2.6\"/><path d=\"M13.4 9v3.4c0 1.4 1.6 2.6 3.6 2.6s3.6-1.2 3.6-2.6V9\"/></svg>",
+  "desc": "دعم مالي — تبرعات وإيراد.",
+  "color": "#A16207"
+ },
+ {
+  "id": "network",
+  "ar": "شبكة أجهزة",
+  "en": "Network",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"5\" rx=\"1.4\"/><rect x=\"2.5\" y=\"16\" width=\"6\" height=\"5\" rx=\"1.4\"/><rect x=\"15.5\" y=\"16\" width=\"6\" height=\"5\" rx=\"1.4\"/><path d=\"M12 8v4\"/><path d=\"M5.5 16v-2.5h13V16\"/></svg>",
+  "desc": "شبكة أجهزة — بنية تحتية.",
+  "color": "#0284C7"
+ },
+ {
+  "id": "package",
+  "ar": "شحنة",
+  "en": "Package",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 4.2v9.6L12 21l-8-4.2V7.2z\"/><path d=\"M4 7.2l8 4.3 8-4.3\"/><path d=\"M12 11.5V21\"/></svg>",
+  "desc": "شحنة — طلبات وتوصيل.",
+  "color": "#C2410C"
+ },
+ {
+  "id": "stack-paper",
+  "ar": "مستندات",
+  "en": "Documents",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"8\" y=\"3\" width=\"12\" height=\"15\" rx=\"2\"/><path d=\"M16 18H6a2 2 0 0 1-2-2V7\"/></svg>",
+  "desc": "مستندات متراكمة — أرشيف.",
+  "color": "#475569"
+ },
+ {
+  "id": "thumbs-up",
+  "ar": "إعجاب",
+  "en": "Thumbs Up",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 20V10.5l4-6.5a2 2 0 0 1 3 2.4L13 10h4.5a2 2 0 0 1 2 2.4l-1.2 6A2 2 0 0 1 16.3 20z\"/><path d=\"M7 10.5H4v9.5h3\"/></svg>",
+  "desc": "إعجاب — موافقة وتقييم.",
+  "color": "#0369A1"
+ },
+ {
+  "id": "thumbs-down",
+  "ar": "عدم إعجاب",
+  "en": "Thumbs Down",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 4v9.5l-4 6.5a2 2 0 0 1-3-2.4L11 14H6.5a2 2 0 0 1-2-2.4l1.2-6A2 2 0 0 1 7.7 4z\"/><path d=\"M17 13.5h3V4h-3\"/></svg>",
+  "desc": "عدم إعجاب — رفض.",
+  "color": "#7F1D1D"
+ },
+ {
+  "id": "hourglass",
+  "ar": "ساعة رملية",
+  "en": "Hourglass",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h10\"/><path d=\"M7 21h10\"/><path d=\"M7.5 3v3.5L12 11l4.5-4.5V3\"/><path d=\"M7.5 21v-3.5L12 13l4.5 4.5V21\"/></svg>",
+  "desc": "ساعة رملية — وقت متبقي.",
+  "color": "#B45309"
+ },
+ {
+  "id": "scan",
+  "ar": "مسح",
+  "en": "Scan",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8\"/><path d=\"M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8\"/><path d=\"M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16\"/><path d=\"M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16\"/><path d=\"M4 12h16\"/></svg>",
+  "desc": "مسح — فحص مستند.",
+  "color": "#0D9488"
+ },
+ {
+  "id": "battery",
+  "ar": "بطارية",
+  "en": "Battery",
+  "cat": "حالة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2.5\" y=\"8\" width=\"16\" height=\"8\" rx=\"2\"/><path d=\"M21 11v2\"/><path d=\"M5.5 10.5h7v3h-7z\" fill=\"currentColor\"/></svg>",
+  "desc": "بطارية — طاقة وشحن.",
+  "color": "#65A30D"
+ },
+ {
+  "id": "globe",
+  "ar": "كرة أرضية",
+  "en": "Globe",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M3.5 12h17\"/><path d=\"M12 3.5c2.5 2.4 2.5 14.2 0 17\"/><path d=\"M12 3.5c-2.5 2.4-2.5 14.2 0 17\"/></svg>",
+  "desc": "كرة أرضية — لغة وعالم.",
+  "color": "#2563EB"
+ },
+ {
+  "id": "cash-note",
+  "ar": "كاش",
+  "en": "Cash",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2.5\" y=\"6.5\" width=\"19\" height=\"11\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/><path d=\"M6 9.5v.01\"/><path d=\"M18 14.5v.01\"/></svg>",
+  "desc": "ورقة كاش — مبلغ نقدي.",
+  "color": "#047857"
+ },
+ {
+  "id": "chart-bars",
+  "ar": "أعمدة بيانية",
+  "en": "Bar Chart",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20V12\"/><path d=\"M10 20V6\"/><path d=\"M16 20v-5\"/><path d=\"M22 20H2\"/></svg>",
+  "desc": "أعمدة بيانية — مقارنة.",
+  "color": "#1E40AF"
+ },
+ {
+  "id": "terminal-prompt",
+  "ar": "برومبت طرفية",
+  "en": "Prompt",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 7l4 4-4 4\"/><path d=\"M10 17h8\"/></svg>",
+  "desc": "سطر أوامر — برومبت سريع.",
+  "color": "#0F172A"
+ },
+ {
+  "id": "shield-alert",
+  "ar": "درع تحذير",
+  "en": "Shield Alert",
+  "cat": "أمان",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 4.5-3.3 7.8-8 9-4.7-1.2-8-4.5-8-9V6z\"/><path d=\"M12 8v4.5\"/><circle cx=\"12\" cy=\"15.6\" r=\".9\" fill=\"currentColor\"/></svg>",
+  "desc": "درع بتحذير — خطر أمني.",
+  "color": "#B45309"
+ },
+ {
+  "id": "gift",
+  "ar": "هدية",
+  "en": "Gift",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"4\" rx=\"1.2\"/><path d=\"M4.5 12v8.5h15V12\"/><path d=\"M12 8v12.5\"/><path d=\"M12 8S10.5 3.5 8 3.5A2.2 2.2 0 0 0 8 8z\"/><path d=\"M12 8s1.5-4.5 4-4.5A2.2 2.2 0 0 1 16 8z\"/></svg>",
+  "desc": "هدية — مكافأة وعرض.",
+  "color": "#DB2777"
  }
 ]
