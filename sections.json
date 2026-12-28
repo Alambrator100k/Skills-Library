@@ -960,7 +960,7 @@
   "cat": "فورم",
   "desc": "سطر اشتراك أفقي: عنوان قصير على اليمين وحقل وزر على الشمال، في صندوق واحد.",
   "html": "<section class=\"sec-isub\">\n  <div class=\"t\"><b>نشرة أسبوعية</b><small>قسم جديد كل أسبوع في بريدك.</small></div>\n  <form><input type=\"email\" placeholder=\"بريدك الإلكتروني\" /><button type=\"button\">اشترك</button></form>\n</section>",
-  "css": ".sec-isub{display:grid;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-isub .t b{font-size:12.5px;display:block}\n.sec-isub .t small{font-size:11px;color:var(--muted)}\n.sec-isub form{display:flex;gap:6px;flex-wrap:wrap}\n.sec-isub input{flex:1 1 110px;min-width:0;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12px}\n.sec-isub button{padding:9px 14px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap}\n@media(min-width:560px){.sec-isub{grid-template-columns:1fr 1.1fr;align-items:center}}"
+  "css": ".sec-isub{display:grid;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-isub .t b{font-size:12.5px;display:block}\n.sec-isub .t small{font-size:11px;color:var(--muted)}\n.sec-isub form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}\n.sec-isub input{min-width:0;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12px}\n.sec-isub button{padding:9px 14px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap}\n@media(min-width:560px){.sec-isub{grid-template-columns:1fr 1.1fr;align-items:center}}"
  },
  {
   "id": "content-numbered",
@@ -979,5 +979,95 @@
   "desc": "تبويبات صفحة أفقية (نظرة عامة، تفاصيل، آراء) بخط سفلي للتبويب النشط، وتحتها سطر محتوى.",
   "html": "<section class=\"sec-ptabs\">\n  <div class=\"t\"><b class=\"on\">نظرة عامة</b><b>التفاصيل</b><b>الآراء</b></div>\n  <p>نظرة سريعة على المكتبة: أقسام وأيقونات وثيمات، كلهم بمعاينة حية وكود.</p>\n</section>",
   "css": ".sec-ptabs{padding:0 16px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ptabs .t{display:flex;gap:14px;border-block-end:1px solid var(--line);margin-block-end:12px}\n.sec-ptabs .t b{font-size:12px;color:var(--muted);padding:12px 0;position:relative;cursor:pointer}\n.sec-ptabs .t b.on{color:var(--text)}\n.sec-ptabs .t b.on::after{content:\"\";position:absolute;inset-block-end:-1px;inset-inline:0;height:2px;background:var(--accent)}\n.sec-ptabs p{margin:0;font-size:11.5px;color:var(--muted);line-height:1.65}"
+ },
+ {
+  "id": "pricing-mini",
+  "ar": "أسعار مصغّرة",
+  "en": "Mini Plans",
+  "cat": "أسعار",
+  "desc": "ثلاث كروت سعر صغيرة جنب بعض: اسم الخطة، السعر، وزر. من غير قوائم مميزات.",
+  "html": "<section class=\"sec-pmini\">\n  <article><b>أساسي</b><span>٩٩</span><a href=\"#\">اختار</a></article>\n  <article class=\"on\"><b>فريق</b><span>٢٤٩</span><a href=\"#\">اختار</a></article>\n  <article><b>مؤسسة</b><span>٧٤٩</span><a href=\"#\">كلّمنا</a></article>\n</section>",
+  "css": ".sec-pmini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-pmini article{display:grid;gap:6px;justify-items:center;padding:12px 8px;border:1px solid var(--line-soft);border-radius:11px;background:var(--surface-2);text-align:center}\n.sec-pmini article.on{border-color:var(--accent);background:var(--accent-soft)}\n.sec-pmini b{font-size:11.5px;color:var(--muted)}\n.sec-pmini span{font-size:18px;font-weight:700}\n.sec-pmini a{font-size:10.5px;padding:5px 10px;border-radius:7px;background:var(--accent);color:#fff;text-decoration:none}"
+ },
+ {
+  "id": "features-grid6",
+  "ar": "ست ميزات",
+  "en": "Six Features",
+  "cat": "ميزات",
+  "desc": "شبكة ست ميزات صغيرة: مربع لون صغير وعنوان وسطر. أكتر كثافة من غير زحمة.",
+  "html": "<section class=\"sec-f6\">\n  <div><i></i><b>أقسام</b><small>صفحات كاملة</small></div>\n  <div><i class=\"a\"></i><b>أيقونات</b><small>بلونها</small></div>\n  <div><i class=\"b\"></i><b>ثيمات</b><small>جاهزة</small></div>\n  <div><i class=\"c\"></i><b>تدرجات</b><small>CSS</small></div>\n  <div><i class=\"d\"></i><b>ظلال</b><small>ناعم وحاد</small></div>\n  <div><i class=\"e\"></i><b>أنيميشن</b><small>جاهزة</small></div>\n</section>",
+  "css": ".sec-f6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-f6 div{padding:10px;border-radius:10px;background:var(--surface-2);border:1px solid var(--line-soft);display:grid;gap:3px}\n.sec-f6 i{width:18px;height:18px;border-radius:6px;background:var(--accent);display:block;margin-block-end:4px}\n.sec-f6 i.a{background:var(--accent-2);border-radius:50%}\n.sec-f6 i.b{background:var(--ok)}\n.sec-f6 i.c{background:var(--warn);border-radius:3px}\n.sec-f6 i.d{background:var(--muted)}\n.sec-f6 i.e{background:var(--accent);border-radius:2px 8px 2px 8px}\n.sec-f6 b{font-size:11.5px}\n.sec-f6 small{font-size:10px;color:var(--muted)}"
+ },
+ {
+  "id": "testimonial-badge",
+  "ar": "رأي بشعار",
+  "en": "Quote Badge",
+  "cat": "آراء",
+  "desc": "اقتباس قصير في صندوق بشعار نصي صغير فوقه، ونجوم وتاريخ تحت. مناسب للتقييمات الموثقة.",
+  "html": "<section class=\"sec-qbadge\">\n  <span class=\"logo\">مداد</span>\n  <p>«أحسن مكتبة عربية جربتها السنة دي.»</p>\n  <div class=\"m\"><span class=\"stars\">★★★★★</span><small>ديسمبر ٢٠٢٦</small></div>\n</section>",
+  "css": ".sec-qbadge{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:8px}\n.sec-qbadge .logo{font-size:10.5px;color:var(--muted);border:1px solid var(--line-soft);border-radius:7px;padding:3px 9px;justify-self:start;background:var(--surface-2)}\n.sec-qbadge p{margin:0;font-size:13px;line-height:1.7}\n.sec-qbadge .m{display:flex;justify-content:space-between;align-items:center}\n.sec-qbadge .stars{color:var(--warn);font-size:11px;letter-spacing:1px}\n.sec-qbadge small{font-size:10.5px;color:var(--muted)}"
+ },
+ {
+  "id": "faq-columns3",
+  "ar": "أسئلة بثلاث أعمدة",
+  "en": "FAQ Columns",
+  "cat": "أسئلة",
+  "desc": "ثلاث مجموعات أسئلة جنب بعض في أعمدة، كل عمود بعنوان وثلاثة أسئلة قصيرة.",
+  "html": "<section class=\"sec-f3col\">\n  <div><b>البداية</b><a href=\"#\">إزاي أبدأ؟</a><a href=\"#\">محتاج حساب؟</a><a href=\"#\">في نسخة مجانية؟</a></div>\n  <div><b>الاستخدام</b><a href=\"#\">أنسخ إزاي؟</a><a href=\"#\">أعدّل الألوان؟</a><a href=\"#\">بيشتغل موبايل؟</a></div>\n  <div><b>الحساب</b><a href=\"#\">ألغي إزاي؟</a><a href=\"#\">في استرداد؟</a><a href=\"#\">أغيّر بريدي؟</a></div>\n</section>",
+  "css": ".sec-f3col{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-f3col b{display:block;font-size:11px;color:var(--accent);margin-block-end:6px}\n.sec-f3col a{display:block;font-size:11px;color:var(--muted);text-decoration:none;padding-block:4px;border-block-end:1px solid var(--line-soft)}\n.sec-f3col a:last-child{border-block-end:0}"
+ },
+ {
+  "id": "gallery-slider",
+  "ar": "سلايدر صور",
+  "en": "Image Slider",
+  "cat": "معرض",
+  "desc": "سلايدر بصورة كبيرة ونقاط تحت وبسهمين. الشكل جاهز وأي JS بسيط بيوصّله.",
+  "html": "<section class=\"sec-slider\">\n  <div class=\"big\"><span class=\"tag\">١ من ٤</span></div>\n  <div class=\"bar\"><span class=\"dot on\"></span><span class=\"dot\"></span><span class=\"dot\"></span><span class=\"dot\"></span></div>\n</section>",
+  "css": ".sec-slider{padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-slider .big{position:relative;height:124px;border-radius:11px;background:linear-gradient(140deg,var(--accent-soft),var(--surface-2));border:1px solid var(--line-soft)}\n.sec-slider .tag{position:absolute;inset-block-end:8px;inset-inline-start:8px;font-size:10px;color:var(--muted);background:var(--surface);padding:2px 8px;border-radius:6px;border:1px solid var(--line-soft)}\n.sec-slider .bar{display:flex;justify-content:center;gap:5px;margin-block-start:10px}\n.sec-slider .dot{width:6px;height:6px;border-radius:50%;background:var(--line)}\n.sec-slider .dot.on{background:var(--accent);width:16px;border-radius:3px}"
+ },
+ {
+  "id": "team-hiring",
+  "ar": "بنشتغل",
+  "en": "We Are Hiring",
+  "cat": "فريق",
+  "desc": "كارت وظيفة شاغرة: عنوان الدور، نوع الشغل، ومكان، وزر تقديم. من غير ما تفتح صفحة كاملة.",
+  "html": "<section class=\"sec-hiring\">\n  <div class=\"h\"><span class=\"pill\">وظيفة شاغرة</span><b>مطوّر واجهات</b><small>عن بعد · دوام كامل</small></div>\n  <a href=\"#\">قدّم دلوقتي</a>\n</section>",
+  "css": ".sec-hiring{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-hiring .pill{display:inline-block;font-size:10px;color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent);padding:3px 8px;border-radius:999px;margin-block-end:6px}\n.sec-hiring b{display:block;font-size:13.5px}\n.sec-hiring small{font-size:11px;color:var(--muted)}\n.sec-hiring a{padding:9px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:12px;white-space:nowrap}"
+ },
+ {
+  "id": "form-otp",
+  "ar": "كود تحقق",
+  "en": "OTP Form",
+  "cat": "فورم",
+  "desc": "أربع خانات كود تحقق بأرقام كبيرة في الوسط، وسطر إعادة إرسال وزر تأكيد.",
+  "html": "<section class=\"sec-otp\">\n  <b>أدخل كود التحقق</b>\n  <p>بعتناه على <span dir=\"ltr\">****@mail.com</span></p>\n  <div class=\"cells\"><input maxlength=\"1\" value=\"٤\" /><input maxlength=\"1\" value=\"٨\" /><input maxlength=\"1\" value=\"٢\" /><input maxlength=\"1\" /></div>\n  <div class=\"f\"><a href=\"#\">إعادة إرسال</a><button type=\"button\">تأكيد</button></div>\n</section>",
+  "css": ".sec-otp{display:grid;gap:8px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-otp b{font-size:13px}\n.sec-otp p{margin:0;font-size:11px;color:var(--muted)}\n.sec-otp .cells{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-block:6px}\n.sec-otp input{width:100%;min-width:0;padding:10px 0;text-align:center;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text);font:inherit;font-size:16px}\n.sec-otp .f{display:flex;align-items:center;justify-content:space-between;gap:8px}\n.sec-otp .f a{font-size:11px;color:var(--muted);text-decoration:none}\n.sec-otp button{padding:9px 16px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12px;cursor:pointer}"
+ },
+ {
+  "id": "content-note",
+  "ar": "صندوق ملاحظة",
+  "en": "Note Box",
+  "cat": "محتوى",
+  "desc": "صندوق ملاحظة بحد جانبي ملوّن وأيقونة علامة تعجب، وسطر عنوان ووصف. للتلميحات داخل المقال.",
+  "html": "<section class=\"sec-note\">\n  <span class=\"ic\">!</span>\n  <div><b>ملاحظة</b><p>الأقسام بتشتغل من غير أي مكتبة، بس محتاجة المتغيّرات في :root.</p></div>\n</section>",
+  "css": ".sec-note{display:flex;gap:10px;padding:14px 16px;border:1px solid var(--line);border-inline-start:3px solid var(--accent);border-radius:12px;background:var(--accent-soft)}\n.sec-note .ic{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-size:12px;font-weight:700}\n.sec-note b{font-size:12.5px;display:block}\n.sec-note p{margin:3px 0 0;font-size:11.5px;color:var(--muted);line-height:1.6}"
+ },
+ {
+  "id": "nav-mobile-bar",
+  "ar": "شريط سفلي",
+  "en": "Mobile Tab Bar",
+  "cat": "تنقل",
+  "desc": "شريط تنقل سفلي بخمسة أزرار بأيقونات نصية، والزر النشط ملوّن. مناسب لتطبيق ويب.",
+  "html": "<section class=\"sec-mbar\">\n  <div class=\"wrap\">\n    <a class=\"on\"><span>⌂</span>الرئيسية</a><a><span>◇</span>الأقسام</a><a><span>☆</span>المفضلة</a><a><span>⌕</span>بحث</a><a><span>◔</span>حسابي</a>\n  </div>\n</section>",
+  "css": ".sec-mbar{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-mbar .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:8px 4px;border:1px solid var(--line-soft);border-radius:14px;background:var(--surface-2)}\n.sec-mbar a{display:grid;justify-items:center;gap:3px;font-size:9.5px;color:var(--muted);text-decoration:none;padding:4px 0}\n.sec-mbar a.on{color:var(--accent)}\n.sec-mbar span{font-size:15px;line-height:1}"
+ },
+ {
+  "id": "footer-legal",
+  "ar": "فوتر قانوني",
+  "en": "Legal Footer",
+  "cat": "فوتر",
+  "desc": "فوتر قانوني صغير: اسم المكتبة، ثلاثة روابط (الخصوصية، الشروط، الترخيص)، وسطر حقوق.",
+  "html": "<section class=\"sec-flegal\">\n  <b>مكتبة الإمبراطور</b>\n  <nav><a href=\"#\">الخصوصية</a><a href=\"#\">الشروط</a><a href=\"#\">الترخيص</a></nav>\n  <p>© ٢٠٢٦ — محتوى مجاني للاستخدام الشخصي والتجاري.</p>\n</section>",
+  "css": ".sec-flegal{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center;display:grid;gap:8px}\n.sec-flegal b{font-size:12.5px}\n.sec-flegal nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}\n.sec-flegal a{font-size:11px;color:var(--muted);text-decoration:none}\n.sec-flegal p{margin:0;padding-block-start:10px;border-block-start:1px solid var(--line-soft);font-size:10.5px;color:var(--muted)}"
  }
 ]
