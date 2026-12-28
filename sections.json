@@ -439,5 +439,95 @@
   "desc": "مقالات في صفوف: صورة صغيرة، عنوان، وتاريخ — أوضح من الكروت للمحتوى الكتير.",
   "html": "<section class=\"sec-blog-list\"><article><i></i><div><b>إزاي تختار خط عربي</b><small>تصميم · ٤ دقايق</small></div></article><article><i></i><div><b>CSS Grid في ٥ أمثلة</b><small>كود · ٦ دقايق</small></div></article><article><i></i><div><b>خفّف صفحتك للنص</b><small>أداء · ٣ دقايق</small></div></article></section>",
   "css": ".sec-blog-list{display:grid;gap:8px}\n.sec-blog-list article{display:flex;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:9px}\n.sec-blog-list i{width:52px;height:44px;border-radius:8px;background:linear-gradient(140deg,var(--accent-soft),var(--line));flex:none}\n.sec-blog-list b{font-size:12.5px;display:block}\n.sec-blog-list small{font-size:10.5px;color:var(--muted)}"
+ },
+ {
+  "id": "pricing-duo",
+  "ar": "سعرين جنب بعض",
+  "en": "Pricing Duo",
+  "cat": "أسعار",
+  "desc": "بطاقتين سعر جنب بعض: خطة فردية وخطة فريق، والتانية متعلّمة «الأكثر طلبًا» بشريط علوي. بتنزل تحت بعض على الموبايل.",
+  "html": "<section class=\"sec-pricing-duo\">\n  <div class=\"plan\">\n    <h3>فردي</h3>\n    <p class=\"price\"><b>٩٩</b> جنيه / شهر</p>\n    <ul><li>مشروع واحد</li><li>دعم بالبريد</li><li>تصدير كود</li></ul>\n    <a class=\"btn-line\" href=\"#\">اختار فردي</a>\n  </div>\n  <div class=\"plan top\">\n    <span class=\"ribbon\">الأكثر طلبًا</span>\n    <h3>فريق</h3>\n    <p class=\"price\"><b>٢٤٩</b> جنيه / شهر</p>\n    <ul><li>مشاريع غير محدودة</li><li>دعم أولوية</li><li>مشاركة أعضاء</li></ul>\n    <a class=\"btn-solid\" href=\"#\">اختار فريق</a>\n  </div>\n</section>",
+  "css": ".sec-pricing-duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-pricing-duo .plan{position:relative;padding:16px;border:1px solid var(--line-soft);border-radius:14px;background:var(--surface-2)}\n.sec-pricing-duo .plan.top{border-color:var(--accent);box-shadow:var(--shadow)}\n.sec-pricing-duo h3{margin:0 0 6px;font-size:15px}\n.sec-pricing-duo .price{margin:0 0 10px;color:var(--muted);font-size:12px}\n.sec-pricing-duo .price b{font-size:26px;color:var(--text)}\n.sec-pricing-duo ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:6px;font-size:13px;color:var(--muted)}\n.sec-pricing-duo li::before{content:\"✓\";color:var(--ok);margin-inline-end:6px}\n.sec-pricing-duo a{display:block;text-align:center;padding:9px;border-radius:10px;font-size:13px;text-decoration:none}\n.sec-pricing-duo .btn-line{border:1px solid var(--line);color:var(--text)}\n.sec-pricing-duo .btn-solid{background:var(--accent);color:#fff}\n.sec-pricing-duo .ribbon{position:absolute;inset-block-start:-1px;inset-inline-start:12px;transform:translateY(-50%);background:var(--accent);color:#fff;font-size:11px;padding:3px 8px;border-radius:999px}"
+ },
+ {
+  "id": "feature-zigzag",
+  "ar": "ميزات متبادلة",
+  "en": "Feature Zigzag",
+  "cat": "ميزات",
+  "desc": "ثلاث ميزات بالتبادل: مرة النص على اليمين ومرة على الشمال، وكل واحدة بمربع رسم بسيط. بيدي إيقاع بصري أحسن من شبكة كروت.",
+  "html": "<section class=\"sec-zig\">\n  <div class=\"row\"><div class=\"art\"></div><div class=\"txt\"><h3>تنسيق فوري</h3><p>كل قسم جاهز بلونه وخطه، بتغيّر المتغيّر وخلاص.</p></div></div>\n  <div class=\"row flip\"><div class=\"art alt\"></div><div class=\"txt\"><h3>كود نضيف</h3><p>HTML وCSS بس، مفيش مكتبات ولا سكربتات زيادة.</p></div></div>\n  <div class=\"row\"><div class=\"art alt2\"></div><div class=\"txt\"><h3>موبايل أول</h3><p>الشبكة بتتحول لعمود واحد تلقائيًا على الشاشات الصغيرة.</p></div></div>\n</section>",
+  "css": ".sec-zig{display:grid;gap:12px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-zig .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;align-items:center}\n.sec-zig .flip{direction:ltr}\n.sec-zig .flip .txt{direction:rtl}\n.sec-zig .art{height:86px;border-radius:12px;background:var(--accent-soft);position:relative;overflow:hidden}\n.sec-zig .art::before{content:\"\";position:absolute;inset:14px;border-radius:8px;border:2px dashed var(--accent);opacity:.5}\n.sec-zig .art.alt{background:var(--bg-2)}\n.sec-zig .art.alt::before{border-style:solid;opacity:.35}\n.sec-zig .art.alt2{background:var(--surface-2)}\n.sec-zig h3{margin:0 0 4px;font-size:15px}\n.sec-zig p{margin:0;font-size:13px;color:var(--muted);line-height:1.6}"
+ },
+ {
+  "id": "testimonial-quote",
+  "ar": "اقتباس كبير",
+  "en": "Big Quote",
+  "cat": "آراء",
+  "desc": "رأي واحد بحجم كبير: علامة اقتباس، نص بحجم متوسط، وصورة دائرية مع الاسم والمسمى. مناسب للتحت الهيرو.",
+  "html": "<section class=\"sec-quote\">\n  <span class=\"mark\">”</span>\n  <p>وفّرت عليّ أسبوع شغل. أخدت الأقسام زي ما هي وربطتها بالباك إند، والصفحة طلعت جاهزة في يوم واحد.</p>\n  <div class=\"who\"><span class=\"av\">م</span><span><b>محمود س.</b><small>مطور واجهات</small></span></div>\n</section>",
+  "css": ".sec-quote{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--surface);position:relative}\n.sec-quote .mark{position:absolute;inset-block-start:6px;inset-inline-start:14px;font-size:44px;line-height:1;color:var(--accent);opacity:.35}\n.sec-quote p{margin:10px 0 14px;font-size:15px;line-height:1.75;color:var(--text)}\n.sec-quote .who{display:flex;align-items:center;gap:10px}\n.sec-quote .av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-size:13px}\n.sec-quote b{display:block;font-size:13px}\n.sec-quote small{color:var(--muted);font-size:11px}"
+ },
+ {
+  "id": "hero-stats",
+  "ar": "هيرو بأرقام",
+  "en": "Hero With Stats",
+  "cat": "هيرو",
+  "desc": "هيرو مصغّر بعنوان ووصف وزر، وتحته شريط بثلاثة أرقام مفصولة بخطوط. بيوصل الثقة من أول شاشة.",
+  "html": "<section class=\"sec-hero-stats\">\n  <h2>أقسام جاهزة بتشتغل من أول نسخ</h2>\n  <p>٥٩ قسم صفحة كامل، كل واحد بمعاينة حية وكوده.</p>\n  <a class=\"go\" href=\"#\">اتفرج على الأقسام</a>\n  <div class=\"nums\"><span><b>٥٩</b><small>قسم</small></span><span><b>١٤٥</b><small>أيقونة</small></span><span><b>١٠٠٪</b><small>CSS خالص</small></span></div>\n</section>",
+  "css": ".sec-hero-stats{padding:22px 18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-hero-stats h2{margin:0 0 6px;font-size:20px;line-height:1.35}\n.sec-hero-stats p{margin:0 0 14px;font-size:13px;color:var(--muted)}\n.sec-hero-stats .go{display:inline-block;padding:9px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:13px}\n.sec-hero-stats .nums{display:grid;grid-template-columns:repeat(3,1fr);margin-block-start:18px;border-block-start:1px solid var(--line-soft);padding-block-start:12px}\n.sec-hero-stats .nums span{display:grid;gap:2px}\n.sec-hero-stats .nums span+span{border-inline-start:1px solid var(--line-soft)}\n.sec-hero-stats .nums b{font-size:18px;color:var(--accent)}\n.sec-hero-stats .nums small{font-size:11px;color:var(--muted)}"
+ },
+ {
+  "id": "gallery-masonry",
+  "ar": "معرض ماسونري",
+  "en": "Masonry Gallery",
+  "cat": "معرض",
+  "desc": "شبكة صور غير منتظمة الارتفاع بأعمدة مرنة، بتدي شكل معرض حقيقي من غير جافاسكريبت.",
+  "html": "<section class=\"sec-masonry\">\n  <div class=\"g tall\"></div><div class=\"g\"></div><div class=\"g short\"></div>\n  <div class=\"g short\"></div><div class=\"g tall\"></div><div class=\"g\"></div>\n</section>",
+  "css": ".sec-masonry{columns:2;column-gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-masonry .g{break-inside:avoid;margin-block-end:10px;border-radius:12px;background:linear-gradient(135deg,var(--accent-soft),var(--surface-2));border:1px solid var(--line-soft);height:96px}\n.sec-masonry .g.tall{height:140px}\n.sec-masonry .g.short{height:70px}\n@media(min-width:640px){.sec-masonry{columns:3}}"
+ },
+ {
+  "id": "form-two-step",
+  "ar": "فورم خطوتين",
+  "en": "Two Step Form",
+  "cat": "فورم",
+  "desc": "فورم بحساب خطوتين: مؤشر فوق، بيانات أساسية في الخطوة الأولى، وزر «التالي» بيوضح الشكل قبل الإرسال.",
+  "html": "<section class=\"sec-steps-form\">\n  <ol class=\"steps\"><li class=\"on\">بياناتك</li><li>التفاصيل</li><li>تأكيد</li></ol>\n  <div class=\"fields\">\n    <label>الاسم الكامل<input type=\"text\" placeholder=\"اكتب اسمك\" /></label>\n    <label>البريد الإلكتروني<input type=\"email\" placeholder=\"name@mail.com\" /></label>\n  </div>\n  <div class=\"foot\"><span>خطوة ١ من ٣</span><button type=\"button\">التالي</button></div>\n</section>",
+  "css": ".sec-steps-form{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-steps-form .steps{display:flex;gap:6px;list-style:none;margin:0 0 16px;padding:0;font-size:11px;color:var(--muted)}\n.sec-steps-form .steps li{flex:1;text-align:center;padding:6px 4px;border-radius:999px;border:1px solid var(--line-soft)}\n.sec-steps-form .steps li.on{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}\n.sec-steps-form .fields{display:grid;gap:10px}\n.sec-steps-form label{display:grid;gap:5px;font-size:12px;color:var(--muted)}\n.sec-steps-form input{padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:13px}\n.sec-steps-form input:focus{outline:2px solid var(--accent);outline-offset:1px}\n.sec-steps-form .foot{display:flex;align-items:center;justify-content:space-between;margin-block-start:14px;font-size:11px;color:var(--muted)}\n.sec-steps-form button{padding:9px 16px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-size:13px;cursor:pointer}"
+ },
+ {
+  "id": "team-cards-4",
+  "ar": "أربع كروت فريق",
+  "en": "Team Four",
+  "cat": "فريق",
+  "desc": "أربعة أعضاء في شبكة مرنة، كل واحد بصورة دائرية حرفية واسم ومسمى وأيقونة تواصل.",
+  "html": "<section class=\"sec-team4\">\n  <article><span class=\"av\">أ</span><b>أحمد ف.</b><small>تصميم</small></article>\n  <article><span class=\"av\">س</span><b>سارة م.</b><small>تطوير</small></article>\n  <article><span class=\"av\">ع</span><b>عمر ح.</b><small>محتوى</small></article>\n  <article><span class=\"av\">ن</span><b>نور ع.</b><small>دعم</small></article>\n</section>",
+  "css": ".sec-team4{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-team4 article{display:grid;justify-items:center;gap:4px;padding:14px 8px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface-2);text-align:center}\n.sec-team4 .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:14px;margin-block-end:4px}\n.sec-team4 b{font-size:13px}\n.sec-team4 small{font-size:11px;color:var(--muted)}"
+ },
+ {
+  "id": "faq-search",
+  "ar": "أسئلة ببحث",
+  "en": "FAQ With Search",
+  "cat": "أسئلة",
+  "desc": "عنوان أسئلة شائعة مع حقل بحث فوق قائمة أسئلة قابلة للفتح بـdetails، من غير أي جافاسكريبت.",
+  "html": "<section class=\"sec-faq-search\">\n  <h3>الأسئلة الشائعة</h3>\n  <div class=\"find\"><span>⌕</span><input type=\"search\" placeholder=\"دوّر على سؤالك\" /></div>\n  <details open><summary>بتشتغل من غير مكتبات؟</summary><p>أيوه، HTML وCSS بس.</p></details>\n  <details><summary>أقدر أعدّل الألوان؟</summary><p>غيّر متغيّرات الـCSS في الجذر.</p></details>\n  <details><summary>في دعم للعربي؟</summary><p>كل الأقسام مبنية على اتجاه RTL.</p></details>\n</section>",
+  "css": ".sec-faq-search{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-faq-search h3{margin:0 0 10px;font-size:16px}\n.sec-faq-search .find{display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);margin-block-end:12px}\n.sec-faq-search .find span{color:var(--muted)}\n.sec-faq-search input{border:0;background:none;color:var(--text);font:inherit;font-size:13px;width:100%}\n.sec-faq-search input:focus{outline:none}\n.sec-faq-search details{border-block-end:1px solid var(--line-soft);padding:10px 0}\n.sec-faq-search summary{cursor:pointer;font-size:13px;font-weight:600;list-style:none}\n.sec-faq-search summary::-webkit-details-marker{display:none}\n.sec-faq-search summary::before{content:\"+\";color:var(--accent);margin-inline-end:8px}\n.sec-faq-search details[open] summary::before{content:\"−\"}\n.sec-faq-search p{margin:6px 0 0;font-size:12px;color:var(--muted);line-height:1.6}"
+ },
+ {
+  "id": "cta-split-dark",
+  "ar": "دعوة منقسمة",
+  "en": "Split CTA",
+  "cat": "دعوة",
+  "desc": "شريط دعوة بخلفية داكنة: نص وزرين على جهة، ومربع بسيط بالشعار أو رسم على الجهة التانية.",
+  "html": "<section class=\"sec-cta-split\">\n  <div class=\"txt\"><h3>جاهز تبدأ؟</h3><p>انسخ القسم اللي يعجبك وحطه في مشروعك في دقيقة.</p>\n    <div class=\"row\"><a class=\"a1\" href=\"#\">ابدأ دلوقتي</a><a class=\"a2\" href=\"#\">شوف الكود</a></div>\n  </div>\n  <div class=\"art\"><span></span></div>\n</section>",
+  "css": ".sec-cta-split{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;align-items:center;padding:20px;border-radius:16px;background:var(--bg-2);border:1px solid var(--line)}\n.sec-cta-split h3{margin:0 0 6px;font-size:18px;color:var(--text)}\n.sec-cta-split p{margin:0 0 12px;font-size:13px;color:var(--muted);line-height:1.6}\n.sec-cta-split .row{display:flex;gap:8px;flex-wrap:wrap}\n.sec-cta-split a{padding:8px 14px;border-radius:10px;font-size:12px;text-decoration:none}\n.sec-cta-split .a1{background:var(--accent);color:#fff}\n.sec-cta-split .a2{border:1px solid var(--line);color:var(--text)}\n.sec-cta-split .art{height:92px;border-radius:12px;background:radial-gradient(circle at 30% 30%,var(--accent-soft),transparent 70%),var(--surface-2);display:grid;place-items:center}\n.sec-cta-split .art span{width:42px;height:42px;border-radius:12px;background:var(--accent);opacity:.85}"
+ },
+ {
+  "id": "footer-newsletter",
+  "ar": "فوتر بأربع أعمدة",
+  "en": "Footer Newsletter",
+  "cat": "فوتر",
+  "desc": "فوتر كامل: أربع أعمدة روابط، فورم اشتراك بالبريد، وسطر حقوق في الآخر.",
+  "html": "<section class=\"sec-foot-news\">\n  <div class=\"cols\">\n    <div class=\"brand\"><b>مكتبة الإمبراطور</b><p>أقسام وأكواد جاهزة للعربية.</p></div>\n    <div><b>المكتبة</b><a href=\"#\">الأقسام</a><a href=\"#\">الأيقونات</a><a href=\"#\">الثيمات</a></div>\n    <div><b>المصادر</b><a href=\"#\">الأنيميشن</a><a href=\"#\">التدرجات</a><a href=\"#\">الظلال</a></div>\n    <div class=\"sub\"><b>نشرة أسبوعية</b><form><input type=\"email\" placeholder=\"بريدك\" /><button type=\"button\">اشترك</button></form></div>\n  </div>\n  <p class=\"copy\">© ٢٠٢٦ مكتبة الإمبراطور — كل الحقوق محفوظة.</p>\n</section>",
+  "css": ".sec-foot-news{padding:20px 18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-foot-news .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:14px}\n.sec-foot-news b{display:block;font-size:13px;margin-block-end:6px}\n.sec-foot-news a{display:block;font-size:12px;color:var(--muted);text-decoration:none;padding-block:3px}\n.sec-foot-news .brand p{margin:0;font-size:12px;color:var(--muted);line-height:1.6}\n.sec-foot-news form{display:flex;gap:6px;margin-block-start:4px}\n.sec-foot-news input{flex:1;min-width:0;padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12px}\n.sec-foot-news button{padding:8px 12px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12px;cursor:pointer}\n.sec-foot-news .copy{margin:16px 0 0;padding-block-start:12px;border-block-start:1px solid var(--line-soft);font-size:11px;color:var(--muted);text-align:center}"
  }
 ]
