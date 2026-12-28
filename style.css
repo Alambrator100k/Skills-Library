@@ -294,7 +294,7 @@ p{margin:0}
 /* ── icons ── */
 .icon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
 .icon-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
-.icon-preview{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.icon-preview{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb, currentColor 14%, transparent);color:var(--accent)}
 .icon-preview svg{width:26px;height:26px}
 .icon-body{display:flex;flex-direction:column;gap:2px}
 .icon-body b{font-size:13.5px}
