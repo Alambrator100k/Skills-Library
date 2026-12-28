@@ -1069,5 +1069,95 @@
   "desc": "فوتر قانوني صغير: اسم المكتبة، ثلاثة روابط (الخصوصية، الشروط، الترخيص)، وسطر حقوق.",
   "html": "<section class=\"sec-flegal\">\n  <b>مكتبة الإمبراطور</b>\n  <nav><a href=\"#\">الخصوصية</a><a href=\"#\">الشروط</a><a href=\"#\">الترخيص</a></nav>\n  <p>© ٢٠٢٦ — محتوى مجاني للاستخدام الشخصي والتجاري.</p>\n</section>",
   "css": ".sec-flegal{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center;display:grid;gap:8px}\n.sec-flegal b{font-size:12.5px}\n.sec-flegal nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}\n.sec-flegal a{font-size:11px;color:var(--muted);text-decoration:none}\n.sec-flegal p{margin:0;padding-block-start:10px;border-block-start:1px solid var(--line-soft);font-size:10.5px;color:var(--muted)}"
+ },
+ {
+  "id": "hero-badge",
+  "ar": "هيرو بشارة",
+  "en": "Badge Hero",
+  "cat": "هيرو",
+  "desc": "هيرو بشارة صغيرة فوق، عنوان بخط عريض، وسطر وصف، وزرين جنب بعض، وخط فاصل تحت.",
+  "html": "<section class=\"sec-hbadge\">\n  <span class=\"b\">نسخة ٢٠٢٦</span>\n  <h2>ابنِ واجهتك من مكوّنات جاهزة</h2>\n  <p>انسخ القسم، عدّل النص، وانشر.</p>\n  <div class=\"r\"><a class=\"a1\" href=\"#\">ابدأ</a><a class=\"a2\" href=\"#\">شوف الأمثلة</a></div>\n  <hr />\n</section>",
+  "css": ".sec-hbadge{padding:26px 18px 18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-hbadge .b{font-size:10.5px;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px}\n.sec-hbadge h2{margin:12px 0 6px;font-size:22px;line-height:1.3}\n.sec-hbadge p{margin:0 0 14px;font-size:12.5px;color:var(--muted)}\n.sec-hbadge .r{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}\n.sec-hbadge a{padding:9px 16px;border-radius:10px;text-decoration:none;font-size:12.5px}\n.sec-hbadge .a1{background:var(--accent);color:#fff}\n.sec-hbadge .a2{border:1px solid var(--line);color:var(--text)}\n.sec-hbadge hr{border:0;border-block-start:1px solid var(--line-soft);margin:18px 0 0}"
+ },
+ {
+  "id": "features-compare-cards",
+  "ar": "كروت مع وبدون",
+  "en": "With And Without",
+  "cat": "ميزات",
+  "desc": "كروت مقارنة: كارت «مع المكتبة» أخضر وكارت «من غيرها» رمادي، كل واحد بثلاث نقط.",
+  "html": "<section class=\"sec-ww\">\n  <article class=\"yes\"><b>مع المكتبة</b><ul><li>تنسخ وتحط</li><li>عربي جاهز</li><li>مفيش مكتبات</li></ul></article>\n  <article class=\"no\"><b>من غيرها</b><ul><li>تبني من الصفر</li><li>تصلّح الاتجاه</li><li>تدوّر على كود</li></ul></article>\n</section>",
+  "css": ".sec-ww{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ww article{padding:14px;border-radius:12px;border:1px solid var(--line-soft);background:var(--surface-2)}\n.sec-ww .yes{border-color:color-mix(in srgb,var(--ok) 45%,transparent);background:color-mix(in srgb,var(--ok) 8%,var(--surface-2))}\n.sec-ww b{font-size:12px;display:block;margin-block-end:8px}\n.sec-ww .yes b{color:var(--ok)}\n.sec-ww .no b{color:var(--muted)}\n.sec-ww ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:11.5px;color:var(--muted)}\n.sec-ww .yes li::before{content:\"✓\";color:var(--ok);margin-inline-end:6px}\n.sec-ww .no li::before{content:\"—\";color:var(--muted);margin-inline-end:6px}"
+ },
+ {
+  "id": "pricing-switch",
+  "ar": "مفتاح شهري وسنوي",
+  "en": "Billing Switch",
+  "cat": "أسعار",
+  "desc": "مفتاح اختيار بين شهري وسنوي فوق السعر، مع شارة «وفّر ٢٠٪». الشكل جاهز وأي JS بيربطه.",
+  "html": "<section class=\"sec-pswitch\">\n  <div class=\"sw\"><b class=\"on\">شهري</b><b>سنوي</b><span>وفّر ٢٠٪</span></div>\n  <p class=\"pr\"><b>٢٤٩</b> جنيه <small>/ شهر</small></p>\n  <a href=\"#\">اشترك</a>\n</section>",
+  "css": ".sec-pswitch{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center;display:grid;gap:10px;justify-items:center}\n.sec-pswitch .sw{display:flex;align-items:center;gap:4px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--surface-2)}\n.sec-pswitch .sw b{font-size:11px;padding:5px 12px;border-radius:999px;color:var(--muted)}\n.sec-pswitch .sw b.on{background:var(--accent);color:#fff}\n.sec-pswitch .sw span{font-size:9.5px;color:var(--ok);padding-inline-end:8px}\n.sec-pswitch .pr{margin:0;font-size:12px;color:var(--muted)}\n.sec-pswitch .pr b{font-size:28px;color:var(--text)}\n.sec-pswitch a{padding:10px 22px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:12.5px}"
+ },
+ {
+  "id": "testimonial-quad",
+  "ar": "أربع آراء",
+  "en": "Quad Reviews",
+  "cat": "آراء",
+  "desc": "أربع آراء في شبكة ٢×٢، كل واحد بأفاتار كبير فوق ونص قصير واسم.",
+  "html": "<section class=\"sec-quad\">\n  <article><span class=\"av\">م</span><p>سهلة وسريعة.</p><b>محمود</b></article>\n  <article><span class=\"av\">س</span><p>الكود نضيف.</p><b>سارة</b></article>\n  <article><span class=\"av\">ع</span><p>الأيقونات كتير.</p><b>عمر</b></article>\n  <article><span class=\"av\">ن</span><p>هستخدمها تاني.</p><b>نور</b></article>\n</section>",
+  "css": ".sec-quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-quad article{display:grid;justify-items:center;gap:5px;padding:14px 10px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface-2);text-align:center}\n.sec-quad .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:12px}\n.sec-quad p{margin:2px 0 0;font-size:11.5px;color:var(--muted);line-height:1.5}\n.sec-quad b{font-size:11px}"
+ },
+ {
+  "id": "faq-numbered",
+  "ar": "أسئلة مرقّمة",
+  "en": "Numbered FAQ",
+  "cat": "أسئلة",
+  "desc": "أسئلة مرقّمة بأرقام في مربعات، كل سؤال قابل للفتح، والأرقام بتسهّل الإشارة لأي سؤال.",
+  "html": "<section class=\"sec-fnum\">\n  <details open><summary><span>١</span>إزاي أنسخ قسم؟</summary><p>افتح القسم واضغط HTML + CSS.</p></details>\n  <details><summary><span>٢</span>أقدر أعدّل الألوان؟</summary><p>غيّر متغيّرات :root.</p></details>\n  <details><summary><span>٣</span>بيشتغل على الموبايل؟</summary><p>أيوه، الشبكات بتتحول لعمود.</p></details>\n</section>",
+  "css": ".sec-fnum{padding:8px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fnum details{border-block-end:1px solid var(--line-soft);padding:10px 0}\n.sec-fnum details:last-child{border-block-end:0}\n.sec-fnum summary{display:flex;gap:8px;align-items:center;font-size:12px;font-weight:600;cursor:pointer;list-style:none}\n.sec-fnum summary::-webkit-details-marker{display:none}\n.sec-fnum summary span{flex:none;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:10.5px}\n.sec-fnum details p{margin:6px 0 0 28px;font-size:11.5px;color:var(--muted)}"
+ },
+ {
+  "id": "gallery-mosaic",
+  "ar": "موزاييك",
+  "en": "Mosaic",
+  "cat": "معرض",
+  "desc": "خمس صور في موزاييك: واحدة كبيرة على الشمال وأربع صغيرة على اليمين في شبكة.",
+  "html": "<section class=\"sec-mosaic\">\n  <div class=\"big\"></div>\n  <div class=\"grid\"><i></i><i class=\"a\"></i><i class=\"b\"></i><i class=\"c\"></i></div>\n</section>",
+  "css": ".sec-mosaic{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-mosaic .big{border-radius:10px;background:linear-gradient(150deg,var(--accent),var(--accent-2));opacity:.85;min-height:120px}\n.sec-mosaic .grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n.sec-mosaic i{display:block;border-radius:8px;background:var(--surface-2);border:1px solid var(--line-soft);min-height:56px}\n.sec-mosaic i.a{background:linear-gradient(140deg,var(--accent-soft),var(--surface-2))}\n.sec-mosaic i.b{background:linear-gradient(140deg,color-mix(in srgb,var(--ok) 25%,transparent),var(--surface-2))}\n.sec-mosaic i.c{background:linear-gradient(140deg,color-mix(in srgb,var(--warn) 25%,transparent),var(--surface-2))}"
+ },
+ {
+  "id": "team-grid6",
+  "ar": "ستة أعضاء",
+  "en": "Team Six",
+  "cat": "فريق",
+  "desc": "شبكة ستة أعضاء بصور دائرية وأسماء صغيرة، في تخطيط ٣×٢ مضغوط.",
+  "html": "<section class=\"sec-t6\">\n  <div><span>أ</span><small>أحمد</small></div>\n  <div><span>س</span><small>سارة</small></div>\n  <div><span>ع</span><small>عمر</small></div>\n  <div><span>ن</span><small>نور</small></div>\n  <div><span>م</span><small>مصطفى</small></div>\n  <div><span>ه</span><small>هدى</small></div>\n</section>",
+  "css": ".sec-t6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-t6 div{display:grid;justify-items:center;gap:4px}\n.sec-t6 span{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:11px}\n.sec-t6 small{font-size:10px;color:var(--muted)}"
+ },
+ {
+  "id": "form-login-mini",
+  "ar": "دخول مصغّر",
+  "en": "Mini Login",
+  "cat": "فورم",
+  "desc": "فورم دخول مضغوط: حقلين وزر وسطر «نسيت كلمة السر». مناسب للمودال أو السايدبار.",
+  "html": "<section class=\"sec-lmini\">\n  <b>تسجيل الدخول</b>\n  <input type=\"email\" placeholder=\"البريد\" />\n  <input type=\"password\" placeholder=\"كلمة السر\" />\n  <button type=\"button\">دخول</button>\n  <a href=\"#\">نسيت كلمة السر؟</a>\n</section>",
+  "css": ".sec-lmini{display:grid;gap:8px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-lmini b{font-size:12.5px;margin-block-end:2px}\n.sec-lmini input{padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12px}\n.sec-lmini button{padding:9px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12.5px;cursor:pointer}\n.sec-lmini a{font-size:10.5px;color:var(--muted);text-decoration:none;text-align:center}"
+ },
+ {
+  "id": "content-tip",
+  "ar": "نصيحة",
+  "en": "Tip Block",
+  "cat": "محتوى",
+  "desc": "بلوك نصيحة بحد علوي ملوّن وعنوان صغير وسطرين نص. أخف من صندوق التحذير.",
+  "html": "<section class=\"sec-tip\">\n  <b>نصيحة سريعة</b>\n  <p>ابدأ بقسم واحد وعدّل متغيّرين بس: اللون والخط. هتلاقي الشكل اتغيّر خالص.</p>\n</section>",
+  "css": ".sec-tip{padding:14px 16px;border:1px solid var(--line);border-block-start:3px solid var(--ok);border-radius:12px;background:var(--surface)}\n.sec-tip b{font-size:12px;color:var(--ok)}\n.sec-tip p{margin:5px 0 0;font-size:11.5px;color:var(--muted);line-height:1.65}"
+ },
+ {
+  "id": "nav-sidebar",
+  "ar": "سايدبار تنقل",
+  "en": "Sidebar Nav",
+  "cat": "تنقل",
+  "desc": "سايدبار تنقل بعنوان صغير وخمس روابط، والعنصر النشط بخلفية ملوّنة وخط جانبي.",
+  "html": "<section class=\"sec-side\">\n  <b class=\"t\">المكتبة</b>\n  <a class=\"on\" href=\"#\">الرئيسية</a>\n  <a href=\"#\">الأقسام</a>\n  <a href=\"#\">الأيقونات</a>\n  <a href=\"#\">الثيمات</a>\n  <a href=\"#\">المصادر</a>\n</section>",
+  "css": ".sec-side{display:grid;gap:2px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);align-content:start}\n.sec-side .t{font-size:10.5px;color:var(--muted);padding:4px 8px 8px}\n.sec-side a{font-size:12px;color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;border-inline-start:2px solid transparent}\n.sec-side a.on{background:var(--accent-soft);color:var(--accent);border-inline-start-color:var(--accent)}"
  }
 ]
