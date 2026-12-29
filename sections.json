@@ -3139,5 +3139,95 @@
   "desc": "سطر عملاء بلوجوهات نصية صغيرة وفاصل بينهم.",
   "html": "<section class=\"sec-cls\">\n  <small>بيستخدموها</small>\n  <div class=\"rw\"><span>نُور</span><span>مدار</span><span>سِتة</span><span>كيان</span></div>\n</section>",
   "css": ".sec-cls{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:8px;justify-items:center}\n.sec-cls small{font-size:7px;color:var(--muted)}\n.sec-cls .rw{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 12px}\n.sec-cls span{font-size:9px;letter-spacing:.4px;opacity:.75;white-space:nowrap}"
+ },
+ {
+  "id": "nav-breadcrumb-mini",
+  "ar": "مسار تنقل صغير",
+  "en": "Mini Breadcrumb",
+  "cat": "تنقل",
+  "desc": "مسار تنقل بخط صغير وفاصل بين المستويات.",
+  "html": "<section class=\"sec-nbm\">\n  <a href=\"#\">الرئيسية</a><i>/</i><a href=\"#\">المكتبة</a><i>/</i><b>أقسام</b>\n</section>",
+  "css": ".sec-nbm{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:5px;padding:9px 11px;border:1px solid var(--line);border-radius:11px;background:var(--surface);flex-wrap:wrap}\n.sec-nbm a{text-decoration:none;font-size:8px;color:var(--muted);white-space:nowrap}\n.sec-nbm i{font-style:normal;font-size:8px;color:var(--muted);opacity:.6}\n.sec-nbm b{font-size:8px;white-space:nowrap}"
+ },
+ {
+  "id": "cta-inline-link",
+  "ar": "دعوة بسطر ورابط",
+  "en": "Inline Link CTA",
+  "cat": "دعوة",
+  "desc": "سطر دعوة ورابط مسطر جنبه، من غير زرار.",
+  "html": "<section class=\"sec-cil\">\n  <span>عندك سؤال عن الكود؟</span>\n  <a href=\"#\">كلّمنا</a>\n</section>",
+  "css": ".sec-cil{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 13px;border:1px solid var(--line);border-radius:13px;background:var(--surface);flex-wrap:wrap}\n.sec-cil span{font-size:9px;min-width:0}\n.sec-cil a{font-size:8px;color:var(--accent);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}"
+ },
+ {
+  "id": "cta-box-icon",
+  "ar": "دعوة بأيقونة",
+  "en": "Icon CTA Box",
+  "cat": "دعوة",
+  "desc": "صندوق دعوة بأيقونة على الشمال ونص وزرار تحت.",
+  "html": "<section class=\"sec-cbi\">\n  <i>↗</i>\n  <div><b>ابدأ في دقيقة</b><small>انسخ أول قسم وشوفه شغال.</small></div>\n  <a href=\"#\">يلا</a>\n</section>",
+  "css": ".sec-cbi{box-sizing:border-box;width:100%;display:grid;grid-template-columns:auto 1fr;gap:6px 9px;align-items:center;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-cbi i{width:24px;height:24px;border-radius:8px;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:11px}\n.sec-cbi div{display:grid;gap:1px;min-width:0}\n.sec-cbi b{font-size:9px}\n.sec-cbi small{font-size:7px;color:var(--muted)}\n.sec-cbi a{grid-column:1/-1;text-decoration:none;text-align:center;font-size:8px;padding:7px;border-radius:9px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "table-compare-two",
+  "ar": "جدول مقارنة عمودين",
+  "en": "Two Column Compare",
+  "cat": "جداول",
+  "desc": "جدول مقارنة بين خيارين بعلامات صح وخط.",
+  "html": "<section class=\"sec-tct\">\n  <table>\n    <thead><tr><th></th><th>مجاني</th><th>مدفوع</th></tr></thead>\n    <tbody>\n      <tr><td>نسخ الكود</td><td>✓</td><td>✓</td></tr>\n      <tr><td>تحديثات</td><td>—</td><td>✓</td></tr>\n    </tbody>\n  </table>\n</section>",
+  "css": ".sec-tct{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}\n.sec-tct table{width:100%;border-collapse:collapse;table-layout:fixed}\n.sec-tct th{font-size:8px;color:var(--muted);font-weight:500;padding-bottom:6px;text-align:center}\n.sec-tct th:first-child{text-align:right;width:44%}\n.sec-tct td{font-size:8px;padding:6px 0;border-top:1px solid var(--line);text-align:center;white-space:nowrap}\n.sec-tct td:first-child{text-align:right;color:var(--muted)}"
+ },
+ {
+  "id": "table-zebra-note",
+  "ar": "جدول بسطر ملاحظة",
+  "en": "Table With Footnote",
+  "cat": "جداول",
+  "desc": "جدول صفوفه متبادلة اللون وسطر ملاحظة صغير تحت.",
+  "html": "<section class=\"sec-tzn\">\n  <table>\n    <tbody>\n      <tr><td>تصميم</td><td>٤ ساعات</td></tr>\n      <tr><td>برمجة</td><td>٦ ساعات</td></tr>\n      <tr><td>مراجعة</td><td>ساعة</td></tr>\n    </tbody>\n  </table>\n  <small>الأوقات تقديرية وممكن تتغير.</small>\n</section>",
+  "css": ".sec-tzn{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}\n.sec-tzn table{width:100%;border-collapse:collapse;table-layout:fixed}\n.sec-tzn td{font-size:8px;padding:6px 8px;white-space:nowrap}\n.sec-tzn td:last-child{text-align:left;color:var(--muted);width:38%}\n.sec-tzn tbody tr:nth-child(odd){background:var(--surface-2)}\n.sec-tzn small{display:block;margin-top:7px;font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "dashboard-ring-row",
+  "ar": "لوحة حلقات تقدم",
+  "en": "Progress Rings Row",
+  "cat": "لوحات",
+  "desc": "ثلاث حلقات تقدم دائرية بنسبة في النص.",
+  "html": "<section class=\"sec-drr\">\n  <div><i style=\"--p:72\"><b>٧٢٪</b></i><small>سرعة</small></div>\n  <div><i style=\"--p:48\"><b>٤٨٪</b></i><small>حجم</small></div>\n  <div><i style=\"--p:91\"><b>٩١٪</b></i><small>جودة</small></div>\n</section>",
+  "css": ".sec-drr{box-sizing:border-box;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-drr>div{display:grid;gap:5px;justify-items:center;min-width:0}\n.sec-drr i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-style:normal;background:conic-gradient(var(--accent) calc(var(--p)*1%), var(--surface-2) 0);position:relative}\n.sec-drr i b{position:relative;width:28px;height:28px;border-radius:50%;background:var(--surface);display:grid;place-items:center;font-size:7px;white-space:nowrap}\n.sec-drr small{font-size:7px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "dashboard-bar-mini",
+  "ar": "لوحة أعمدة صغيرة",
+  "en": "Mini Bar Chart",
+  "cat": "لوحات",
+  "desc": "أعمدة أسبوعية قصيرة بأسماء الأيام تحتها.",
+  "html": "<section class=\"sec-dbm\">\n  <div class=\"ch\"><i style=\"height:38%\"></i><i style=\"height:64%\"></i><i style=\"height:47%\"></i><i style=\"height:82%\"></i><i style=\"height:58%\"></i></div>\n  <div class=\"lb\"><span>س</span><span>ح</span><span>ن</span><span>ث</span><span>ر</span></div>\n</section>",
+  "css": ".sec-dbm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-dbm .ch{display:flex;align-items:flex-end;gap:7px;height:56px}\n.sec-dbm .ch i{flex:1 1 0;min-width:0;background:var(--accent);border-radius:5px 5px 2px 2px;display:block;opacity:.85}\n.sec-dbm .lb{display:flex;gap:7px;margin-top:5px}\n.sec-dbm .lb span{flex:1 1 0;min-width:0;text-align:center;font-size:7px;color:var(--muted)}"
+ },
+ {
+  "id": "card-quote-mini",
+  "ar": "كارت اقتباس صغير",
+  "en": "Mini Quote Card",
+  "cat": "كارت",
+  "desc": "كارت باقتباس قصير واسم صاحبه تحت.",
+  "html": "<section class=\"sec-cqm\">\n  <p>أسرع مكتبة استخدمتها.</p>\n  <div><b>سارة م.</b><small>مصممة</small></div>\n</section>",
+  "css": ".sec-cqm{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:9px}\n.sec-cqm p{margin:0;font-size:9px;line-height:1.7}\n.sec-cqm div{display:grid;gap:1px;min-width:0}\n.sec-cqm b{font-size:8px}\n.sec-cqm small{font-size:7px;color:var(--muted)}"
+ },
+ {
+  "id": "card-price-mini",
+  "ar": "كارت سعر صغير",
+  "en": "Mini Price Card",
+  "cat": "كارت",
+  "desc": "كارت سعر بحجم صغير وسطر مدة وزر بإطار.",
+  "html": "<section class=\"sec-cpm\">\n  <small>شهري</small>\n  <b>٩٩ <em>ج.م</em></b>\n  <a href=\"#\">اختار</a>\n</section>",
+  "css": ".sec-cpm{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:6px;justify-items:start}\n.sec-cpm small{font-size:7px;color:var(--muted)}\n.sec-cpm b{font-size:18px;line-height:1.2;white-space:nowrap}\n.sec-cpm b em{font-style:normal;font-size:8px;color:var(--muted);font-weight:400}\n.sec-cpm a{margin-top:2px;text-decoration:none;font-size:8px;padding:6px 16px;border-radius:9px;border:1px solid var(--line);color:inherit;white-space:nowrap}"
+ },
+ {
+  "id": "nav-icon-links",
+  "ar": "تنقل بأيقونات صغيرة",
+  "en": "Icon Links Nav",
+  "cat": "تنقل",
+  "desc": "صف روابط كل واحد بأيقونة صغيرة وفاصل بينهم.",
+  "html": "<section class=\"sec-nil\">\n  <a href=\"#\"><i>◆</i>البداية</a>\n  <a href=\"#\"><i>◆</i>الأقسام</a>\n  <a href=\"#\"><i>◆</i>الأيقونات</a>\n</section>",
+  "css": ".sec-nil{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:4px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}\n.sec-nil a{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:4px;text-decoration:none;font-size:8px;padding:5px 2px;border-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-nil i{font-style:normal;font-size:7px;color:var(--accent);flex:none}"
  }
 ]
