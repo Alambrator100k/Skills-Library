@@ -2059,5 +2059,95 @@
   "desc": "فوتر بزرّين لتحميل التطبيق (آيفون وأندرويد) وسطر صغير تحته.",
   "html": "<section class=\"sec-fda\">\n  <div class=\"tx\"><b>خد المكتبة معاك</b><small>نفس العناصر على الموبايل</small></div>\n  <div class=\"bt\"><a href=\"#\">آيفون</a><a href=\"#\">أندرويد</a></div>\n</section>",
   "css": ".sec-fda{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-fda .tx{min-width:0}\n.sec-fda b{font-size:11px;display:block}\n.sec-fda small{font-size:9px;color:var(--muted);display:block}\n.sec-fda .bt{display:flex;gap:6px;flex-wrap:wrap}\n.sec-fda .bt a{font-size:9px;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:5px 10px;background:var(--bg);white-space:nowrap}"
+ },
+ {
+  "id": "hero-compact-bar",
+  "ar": "هيرو شريط مضغوط",
+  "en": "Compact Hero Bar",
+  "cat": "هيرو",
+  "desc": "هيرو على شكل شريط: عنوان قصير على اليمين وزر على الشمال وسطر تحته.",
+  "html": "<section class=\"sec-hcbar\">\n  <div><b>جاهز تبدأ؟</b><small>افتح أي قسم وانسخه في دقيقة.</small></div>\n  <a href=\"#\">افتح المكتبة</a>\n</section>",
+  "css": ".sec-hcbar{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,var(--surface),var(--surface-2))}\n.sec-hcbar>div{min-width:0}\n.sec-hcbar b{font-size:12px;display:block}\n.sec-hcbar small{font-size:9px;color:var(--muted);display:block;line-height:1.5}\n.sec-hcbar a{flex:0 0 auto;font-size:10px;text-decoration:none;background:var(--accent);color:#fff;border-radius:9px;padding:7px 12px;white-space:nowrap}"
+ },
+ {
+  "id": "features-outline-tiles",
+  "ar": "ميزات ببلاطات محددة",
+  "en": "Outline Tiles",
+  "cat": "ميزات",
+  "desc": "أربع ميزات في بلاطات بإطار رقيق ورقم صغير في كل بلاطة.",
+  "html": "<section class=\"sec-fot\">\n  <div><small>٠١</small><b>معاينة</b></div>\n  <div><small>٠٢</small><b>نسخ</b></div>\n  <div><small>٠٣</small><b>تخصيص</b></div>\n  <div><small>٠٤</small><b>نشر</b></div>\n</section>",
+  "css": ".sec-fot{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fot>div{border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);min-width:0}\n.sec-fot small{font-size:8px;color:var(--accent);display:block;margin-bottom:4px;letter-spacing:1px}\n.sec-fot b{font-size:11px}"
+ },
+ {
+  "id": "pricing-two-lines",
+  "ar": "سعرين بسطرين",
+  "en": "Two Line Pricing",
+  "cat": "أسعار",
+  "desc": "سعرين جنب بعض: شهري وسنوي، السنوي بشارة توفير فوقه.",
+  "html": "<section class=\"sec-ptl\">\n  <div><small>شهري</small><b>٤٩٠</b><i>ج.م</i></div>\n  <div class=\"an\"><span>وفر ٢٠٪</span><small>سنوي</small><b>٤٧٠٠</b><i>ج.م</i></div>\n</section>",
+  "css": ".sec-ptl{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ptl>div{position:relative;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);display:grid;gap:2px;min-width:0}\n.sec-ptl .an{border-color:var(--accent)}\n.sec-ptl .an span{position:absolute;top:-8px;inset-inline-start:8px;font-size:8px;background:var(--accent);color:#fff;border-radius:99px;padding:1px 6px}\n.sec-ptl small{font-size:9px;color:var(--muted)}\n.sec-ptl b{font-size:17px;line-height:1.3}\n.sec-ptl i{font-style:normal;font-size:8px;color:var(--muted)}"
+ },
+ {
+  "id": "stats-trend-line",
+  "ar": "أرقام بخط اتجاه",
+  "en": "Trend Line Stats",
+  "cat": "أرقام",
+  "desc": "كارت بخط اتجاه بسيط مرسوم بـ CSS وتحته رقم كبير ونسبة تغيّر.",
+  "html": "<section class=\"sec-stl\">\n  <div class=\"ln\"></div>\n  <div class=\"tx\"><b>٨٩٠٠</b><small>زيارة هذا الشهر</small><i>+١٢٪</i></div>\n</section>",
+  "css": ".sec-stl{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-stl .ln{height:44px;border-radius:8px;background:linear-gradient(180deg,transparent,var(--surface-2));position:relative;overflow:hidden}\n.sec-stl .ln::after{content:\"\";position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--accent));clip-path:polygon(0 80%,18% 62%,34% 70%,52% 40%,70% 52%,86% 22%,100% 12%,100% 100%,0 100%);opacity:.55}\n.sec-stl .tx{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;min-width:0}\n.sec-stl b{font-size:18px}\n.sec-stl small{font-size:9px;color:var(--muted)}\n.sec-stl i{margin-inline-start:auto;font-style:normal;font-size:9px;color:#22c55e}"
+ },
+ {
+  "id": "testimonial-small-quote",
+  "ar": "اقتباس صغير",
+  "en": "Small Quote",
+  "cat": "آراء",
+  "desc": "اقتباس صغير في كارت بحجم مضغوط مع اسم ونجوم صغيرة.",
+  "html": "<section class=\"sec-tsq\">\n  <p>«أسرع طريقة جرّبتها لتجهيز صفحة كاملة.»</p>\n  <div class=\"by\"><b>هشام ن.</b><span>★★★★★</span></div>\n</section>",
+  "css": ".sec-tsq{box-sizing:border-box;width:100%;display:grid;gap:6px;padding:13px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-tsq p{margin:0;font-size:11px;line-height:1.8}\n.sec-tsq .by{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}\n.sec-tsq b{font-size:9px;color:var(--muted);font-weight:400}\n.sec-tsq span{font-size:9px;color:var(--warn);letter-spacing:1px;white-space:nowrap}"
+ },
+ {
+  "id": "faq-answer-card",
+  "ar": "سؤال بجواب في كارت",
+  "en": "Answer Card",
+  "cat": "أسئلة",
+  "desc": "سؤال واحد بارز بجوابه في كارت مع زر تواصل لو محتاج تفاصيل.",
+  "html": "<section class=\"sec-fac2\">\n  <small>سؤال متكرر</small>\n  <b>إزاي أستخدم قسم في مشروعي؟</b>\n  <p>انسخ HTML وCSS وحطهم في صفحتك، والمتغيّرات بتاخد ألوان موقعك تلقائي.</p>\n  <a href=\"#\">محتاج تفاصيل أكتر</a>\n</section>",
+  "css": ".sec-fac2{box-sizing:border-box;width:100%;display:grid;gap:6px;padding:15px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fac2 small{font-size:8px;color:var(--accent);letter-spacing:.5px}\n.sec-fac2 b{font-size:12px;line-height:1.6}\n.sec-fac2 p{margin:0;font-size:10px;color:var(--muted);line-height:1.8}\n.sec-fac2 a{justify-self:start;margin-top:2px;font-size:9px;text-decoration:none;color:var(--accent);border:1px solid var(--line);border-radius:99px;padding:4px 10px}"
+ },
+ {
+  "id": "gallery-cards-caption",
+  "ar": "معرض كروت بوصف",
+  "en": "Captioned Gallery Cards",
+  "cat": "معرض",
+  "desc": "كارتين معرض بمساحة صورة ووصف قصير تحتها وسهم صغير.",
+  "html": "<section class=\"sec-gcc\">\n  <article><div class=\"im\"></div><div class=\"cp\"><b>هوية متجر</b><small>تصميم</small></div></article>\n  <article><div class=\"im\"></div><div class=\"cp\"><b>لوحة تحكم</b><small>كود</small></div></article>\n</section>",
+  "css": ".sec-gcc{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-gcc article{border:1px solid var(--line);border-radius:11px;overflow:hidden;background:var(--bg);min-width:0}\n.sec-gcc .im{position:relative;height:0;padding-bottom:70%;background:repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 7px,transparent 7px 14px),linear-gradient(135deg,var(--surface-2),var(--line))}\n.sec-gcc .im::after{content:\"\";position:absolute;inset:0;margin:auto;width:18px;height:18px;border:1.5px solid var(--muted);border-radius:4px;opacity:.5;background:linear-gradient(135deg,transparent 45%,var(--muted) 45% 55%,transparent 55%)}\n.sec-gcc .cp{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:7px 8px;min-width:0}\n.sec-gcc b{font-size:9px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.sec-gcc small{font-size:8px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "team-roles-strip",
+  "ar": "شريط وظائف مفتوحة",
+  "en": "Open Roles Strip",
+  "cat": "فريق",
+  "desc": "شريط وظيفتين مفتوحتين كل واحدة بمسمى ونوع دوام وزر تقديم.",
+  "html": "<section class=\"sec-trs\">\n  <div><div><b>مهندس واجهات</b><small>عن بُعد · دوام كامل</small></div><a href=\"#\">قدّم</a></div>\n  <div><div><b>كاتب محتوى</b><small>عن بُعد · جزئي</small></div><a href=\"#\">قدّم</a></div>\n</section>",
+  "css": ".sec-trs{box-sizing:border-box;width:100%;display:grid;gap:7px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-trs>div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-width:0}\n.sec-trs>div>div{min-width:0}\n.sec-trs b{font-size:10px;display:block}\n.sec-trs small{font-size:8px;color:var(--muted);display:block}\n.sec-trs a{flex:0 0 auto;font-size:9px;text-decoration:none;color:var(--accent);border:1px solid var(--line);border-radius:99px;padding:4px 10px;white-space:nowrap}"
+ },
+ {
+  "id": "form-message-box",
+  "ar": "فورم رسالة",
+  "en": "Message Form",
+  "cat": "فورم",
+  "desc": "فورم رسالة قصيرة: اسم وإيميل جانب بعض ومساحة نص وزر إرسال.",
+  "html": "<section class=\"sec-fmb\">\n  <b>ابعتلنا رسالة</b>\n  <div class=\"rw\"><input placeholder=\"الاسم\" /><input placeholder=\"الإيميل\" dir=\"ltr\" /></div>\n  <textarea rows=\"3\" placeholder=\"اكتب رسالتك\"></textarea>\n  <button type=\"button\">إرسال</button>\n</section>",
+  "css": ".sec-fmb{box-sizing:border-box;width:100%;display:grid;gap:7px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fmb>b{font-size:12px}\n.sec-fmb .rw{display:grid;grid-template-columns:1fr 1fr;gap:6px;min-width:0}\n.sec-fmb input,.sec-fmb textarea{width:100%;box-sizing:border-box;min-width:0;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text);padding:8px;font:inherit;font-size:10px;resize:vertical}\n.sec-fmb button{border:0;border-radius:9px;background:var(--accent);color:#fff;padding:9px;font:inherit;font-size:11px;cursor:pointer}"
+ },
+ {
+  "id": "footer-sitemap-mini",
+  "ar": "فوتر بخريطة صغيرة",
+  "en": "Mini Sitemap Footer",
+  "cat": "فوتر",
+  "desc": "فوتر بخريطة موقع مصغّرة في أربع مجموعات وسطر حقوق تحتهم.",
+  "html": "<section class=\"sec-fsm\">\n  <div class=\"mp\"><div><b>مكتبة</b><a href=\"#\">أقسام</a></div><div><b>ألوان</b><a href=\"#\">ثيمات</a></div><div><b>أيقونات</b><a href=\"#\">SVG</a></div><div><b>مهارات</b><a href=\"#\">قوائم</a></div></div>\n  <small>© ٢٠٢٦ — كل الحقوق محفوظة</small>\n</section>",
+  "css": ".sec-fsm{box-sizing:border-box;width:100%;display:grid;gap:10px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fsm .mp{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;min-width:0}\n.sec-fsm .mp div{display:grid;gap:4px;min-width:0}\n.sec-fsm b{font-size:9px}\n.sec-fsm a{font-size:8px;color:var(--muted);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.sec-fsm small{font-size:8px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}"
  }
 ]
