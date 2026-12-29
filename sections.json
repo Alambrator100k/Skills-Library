@@ -3229,5 +3229,95 @@
   "desc": "صف روابط كل واحد بأيقونة صغيرة وفاصل بينهم.",
   "html": "<section class=\"sec-nil\">\n  <a href=\"#\"><i>◆</i>البداية</a>\n  <a href=\"#\"><i>◆</i>الأقسام</a>\n  <a href=\"#\"><i>◆</i>الأيقونات</a>\n</section>",
   "css": ".sec-nil{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:4px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}\n.sec-nil a{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:4px;text-decoration:none;font-size:8px;padding:5px 2px;border-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-nil i{font-style:normal;font-size:7px;color:var(--accent);flex:none}"
+ },
+ {
+  "id": "content-two-col-text",
+  "ar": "نص في عمودين",
+  "en": "Two Column Text",
+  "cat": "محتوى",
+  "desc": "فقرة مقسومة على عمودين بعنوان فوقها.",
+  "html": "<section class=\"sec-ctc\">\n  <b>عن المكتبة</b>\n  <div class=\"cols\">\n    <p>كل قسم مكتوب HTML وCSS مستقل، من غير مكتبات ولا اعتماديات خارجية.</p>\n    <p>المعاينة نفس الكود اللي بيتنسخ، فمفيش فرق بين اللي شايفه واللي بتاخده.</p>\n  </div>\n</section>",
+  "css": ".sec-ctc{box-sizing:border-box;width:100%;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:8px}\n.sec-ctc b{font-size:10px}\n.sec-ctc .cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}\n.sec-ctc p{margin:0;font-size:8px;line-height:1.7;color:var(--muted)}"
+ },
+ {
+  "id": "content-icon-rows",
+  "ar": "صفوف بأيقونة ونص",
+  "en": "Icon Text Rows",
+  "cat": "محتوى",
+  "desc": "ثلاث صفوف، كل صف أيقونة صغيرة وسطرين نص.",
+  "html": "<section class=\"sec-cir\">\n  <div><i>◆</i><b>خفيف</b><small>من غير صور ولا خطوط خارجية.</small></div>\n  <div><i>◆</i><b>منظم</b><small>كل حاجة في ملف لوحدها.</small></div>\n  <div><i>◆</i><b>سريع</b><small>بيتحمّل على مراحل.</small></div>\n</section>",
+  "css": ".sec-cir{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:9px}\n.sec-cir>div{display:grid;grid-template-columns:auto 1fr;gap:1px 8px;align-items:center;min-width:0}\n.sec-cir i{grid-row:1/3;font-style:normal;font-size:9px;color:var(--accent);flex:none}\n.sec-cir b{font-size:9px}\n.sec-cir small{font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "content-note-box",
+  "ar": "صندوق ملاحظة",
+  "en": "Note Box",
+  "cat": "محتوى",
+  "desc": "صندوق ملاحظة بحد جانبي ملون وخلفية خفيفة.",
+  "html": "<section class=\"sec-cnb\">\n  <b>ملاحظة</b>\n  <p>الكود بيشتغل زي ما هو، بس غيّر أسماء الكلاسات لو هتستخدمه في مشروع فيه نفس الأسماء.</p>\n</section>",
+  "css": ".sec-cnb{box-sizing:border-box;width:100%;padding:12px 13px;border:1px solid var(--line);border-inline-start:3px solid var(--accent);border-radius:12px;background:var(--surface-2);display:grid;gap:4px}\n.sec-cnb b{font-size:9px;color:var(--accent)}\n.sec-cnb p{margin:0;font-size:8px;line-height:1.7;color:var(--muted)}"
+ },
+ {
+  "id": "stats-inline-pills",
+  "ar": "أرقام في حبات",
+  "en": "Stat Pills",
+  "cat": "أرقام",
+  "desc": "أربع حبات صغيرة كل واحدة رقم وسطر تحته.",
+  "html": "<section class=\"sec-sip\">\n  <div><b>٩٩٪</b><small>وقت تشغيل</small></div>\n  <div><b>٢٤</b><small>ساعة</small></div>\n  <div><b>٣</b><small>دول</small></div>\n  <div><b>٧</b><small>لغات</small></div>\n</section>",
+  "css": ".sec-sip{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-sip>div{min-width:0;padding:9px 8px;border:1px solid var(--line);border-radius:12px;background:var(--surface);text-align:center}\n.sec-sip b{display:block;font-size:12px;white-space:nowrap;line-height:1.3}\n.sec-sip small{display:block;font-size:7px;color:var(--muted);margin-top:2px}"
+ },
+ {
+  "id": "stats-two-rows",
+  "ar": "رقمين بسطر شرح",
+  "en": "Two Stats Rows",
+  "cat": "أرقام",
+  "desc": "رقمين كبيرين، كل واحد بسطر شرح تحته وفاصل بينهم.",
+  "html": "<section class=\"sec-str\">\n  <div><b>١٤٠</b><small>سطر كود في القسم</small></div>\n  <div><b>٤٠</b><small>ملف مرتب في المجلد</small></div>\n</section>",
+  "css": ".sec-str{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:10px}\n.sec-str>div{display:flex;align-items:baseline;gap:8px;min-width:0}\n.sec-str>div+div{padding-top:10px;border-top:1px solid var(--line)}\n.sec-str b{font-size:17px;white-space:nowrap;line-height:1.2;flex:none}\n.sec-str small{font-size:8px;color:var(--muted);min-width:0;line-height:1.5}"
+ },
+ {
+  "id": "table-two-col-totals",
+  "ar": "جدول بإجمالي",
+  "en": "Table With Totals",
+  "cat": "جداول",
+  "desc": "جدول عمودين وسطر إجمالي مفصول بخط.",
+  "html": "<section class=\"sec-ttt\">\n  <table>\n    <tbody>\n      <tr><td>تصميم</td><td>١٢٠٠</td></tr>\n      <tr><td>برمجة</td><td>٢٤٠٠</td></tr>\n    </tbody>\n    <tfoot><tr><td>الإجمالي</td><td>٣٦٠٠</td></tr></tfoot>\n  </table>\n</section>",
+  "css": ".sec-ttt{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}\n.sec-ttt table{width:100%;border-collapse:collapse;table-layout:fixed}\n.sec-ttt td{font-size:9px;padding:6px 0;white-space:nowrap}\n.sec-ttt td:last-child{text-align:left;width:38%}\n.sec-ttt tbody td{border-top:1px solid var(--line)}\n.sec-ttt tfoot td{border-top:1.5px solid var(--line);font-weight:700;padding-top:8px}"
+ },
+ {
+  "id": "table-numbered-rows",
+  "ar": "جدول مرقم الصفوف",
+  "en": "Numbered Rows Table",
+  "cat": "جداول",
+  "desc": "قائمة مرقمة بخط فاصل بين كل صف والتاني.",
+  "html": "<section class=\"sec-tnr\">\n  <ol>\n    <li><span>تحميل الملف</span><em>٢ ثانية</em></li>\n    <li><span>نسخ الكود</span><em>١ ثانية</em></li>\n    <li><span>اللصق والتشغيل</span><em>فوري</em></li>\n  </ol>\n</section>",
+  "css": ".sec-tnr{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-tnr ol{list-style:none;margin:0;padding:0;counter-reset:n;display:grid;gap:0}\n.sec-tnr li{display:flex;align-items:center;gap:8px;padding:7px 0;font-size:8px;min-width:0}\n.sec-tnr li+li{border-top:1px solid var(--line)}\n.sec-tnr li::before{counter-increment:n;content:counter(n);width:16px;height:16px;border-radius:50%;background:var(--surface-2);color:var(--muted);display:grid;place-items:center;font-size:7px;flex:none}\n.sec-tnr span{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.sec-tnr em{font-style:normal;font-size:7px;color:var(--muted);white-space:nowrap;flex:none}"
+ },
+ {
+  "id": "nav-back-link",
+  "ar": "رابط رجوع",
+  "en": "Back Link",
+  "cat": "تنقل",
+  "desc": "سطر رجوع بسهم صغير وسطر عنوان جنبه.",
+  "html": "<section class=\"sec-nbl\">\n  <a href=\"#\">← رجوع للمكتبة</a>\n  <b>تفاصيل القسم</b>\n</section>",
+  "css": ".sec-nbl{box-sizing:border-box;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}\n.sec-nbl a{text-decoration:none;font-size:8px;color:var(--muted);white-space:nowrap}\n.sec-nbl b{font-size:9px;min-width:0}"
+ },
+ {
+  "id": "card-media-caption",
+  "ar": "كارت بصورة وكابشن",
+  "en": "Media Card With Caption",
+  "cat": "كارت",
+  "desc": "كارت بمستطيل صورة وهمي بكابشن تحته وسطر وصف.",
+  "html": "<section class=\"sec-cmc\">\n  <div class=\"ph\"><span>صورة القسم</span></div>\n  <b>معاينة على الموبايل</b>\n  <small>نفس الشكل من ٣٢٠ بكسل وطالع.</small>\n</section>",
+  "css": ".sec-cmc{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:7px}\n.sec-cmc .ph{height:86px;border-radius:11px;border:1px dashed var(--line);background-image:repeating-linear-gradient(135deg, var(--surface-2) 0 8px, transparent 8px 16px);display:grid;place-items:center}\n.sec-cmc .ph span{font-size:7px;color:var(--muted);background:var(--surface);padding:3px 8px;border-radius:20px;border:1px solid var(--line);white-space:nowrap}\n.sec-cmc b{font-size:9px}\n.sec-cmc small{font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "clients-count-line",
+  "ar": "سطر عدد العملاء",
+  "en": "Client Count Line",
+  "cat": "عملاء",
+  "desc": "سطر واحد بعدد العملاء وفاصل ونص صغير.",
+  "html": "<section class=\"sec-ccl\">\n  <b>٢٠+</b>\n  <small>فريق بيستخدم المكتبة كل يوم</small>\n</section>",
+  "css": ".sec-ccl{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:flex;align-items:center;gap:10px;flex-wrap:wrap}\n.sec-ccl b{font-size:18px;white-space:nowrap;line-height:1.2;flex:none}\n.sec-ccl small{font-size:8px;color:var(--muted);min-width:0;line-height:1.5}"
  }
 ]
