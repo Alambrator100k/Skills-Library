@@ -6846,5 +6846,165 @@
   "cat": "بحر",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 14h20l-10 6z\"/><path d=\"M12 14V6\"/><path d=\"M12 6l6 8H6z\"/></svg>",
   "color": "#5B21B6"
+ },
+ {
+  "id": "magnifier-2",
+  "ar": "عدسة مكبرة",
+  "en": "Magnifier",
+  "cat": "أدوات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.5 15.5L21 21\"/></svg>",
+  "color": "#0EA5A4"
+ },
+ {
+  "id": "clipboard-check",
+  "ar": "لوح مراجعة",
+  "en": "Clipboard Check",
+  "cat": "مكتب",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M9 4V3h6v1\"/><path d=\"M9 12l2 2 4-4\"/></svg>",
+  "color": "#0F172A"
+ },
+ {
+  "id": "folder-open-2",
+  "ar": "فولدر مفتوح",
+  "en": "Open Folder",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8V6h6l2 2h8v2\"/><path d=\"M3 8h18l-2 11H5z\"/></svg>",
+  "color": "#10B981"
+ },
+ {
+  "id": "file-zip",
+  "ar": "ملف مضغوط",
+  "en": "Zip File",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h8l4 4v14H6z\"/><path d=\"M14 3v4h4\"/><path d=\"M10 8h2M10 11h2M10 14h2M10 17h2\"/></svg>",
+  "color": "#1E293B"
+ },
+ {
+  "id": "send-2",
+  "ar": "إرسال",
+  "en": "Send",
+  "cat": "تواصل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 3L3 10l7 3 3 7z\"/><path d=\"M10 13l5-5\"/></svg>",
+  "color": "#1E3A8A"
+ },
+ {
+  "id": "at-sign-2",
+  "ar": "آت",
+  "en": "At Sign",
+  "cat": "تواصل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M15.5 12v2a2.5 2.5 0 0 0 5 0v-2a8.5 8.5 0 1 0-3.5 6.9\"/></svg>",
+  "color": "#1E40AF"
+ },
+ {
+  "id": "qr-code",
+  "ar": "كود QR",
+  "en": "QR Code",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><path d=\"M14 14h3v3h-3zM20 14h1v1h-1zM14 20h1v1h-1zM18 18h3v3h-3z\"/></svg>",
+  "color": "#1F2937"
+ },
+ {
+  "id": "terminal-2",
+  "ar": "طرفية",
+  "en": "Terminal",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/><path d=\"M6 9l3 3-3 3\"/><path d=\"M12 15h6\"/></svg>",
+  "color": "#22D3EE"
+ },
+ {
+  "id": "git-branch-2",
+  "ar": "فرع جيت",
+  "en": "Git Branch",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"6\" cy=\"19\" r=\"2\"/><circle cx=\"18\" cy=\"9\" r=\"2\"/><path d=\"M6 7v10\"/><path d=\"M18 11c0 4-4 6-8 6\"/></svg>",
+  "color": "#34D399"
+ },
+ {
+  "id": "wifi-router",
+  "ar": "واي فاي",
+  "en": "Wi-Fi",
+  "cat": "شبكة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9a12 12 0 0 1 16 0\"/><path d=\"M7 12a8 8 0 0 1 10 0\"/><path d=\"M10 15a4 4 0 0 1 4 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/></svg>",
+  "color": "#38BDF8"
+ },
+ {
+  "id": "database-2",
+  "ar": "قاعدة بيانات",
+  "en": "Database",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"3\"/><path d=\"M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6\"/><path d=\"M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6\"/></svg>",
+  "color": "#3B82F6"
+ },
+ {
+  "id": "chart-line-2",
+  "ar": "رسم بياني",
+  "en": "Line Chart",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 20h18\"/><path d=\"M3 16l5-6 4 4 4-7 5 5\"/></svg>",
+  "color": "#4B5563"
+ },
+ {
+  "id": "laptop-2",
+  "ar": "لابتوب",
+  "en": "Laptop",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"5\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M2 18h20l-2-3H4z\"/></svg>",
+  "color": "#4F46E5"
+ },
+ {
+  "id": "monitor-2",
+  "ar": "شاشة",
+  "en": "Monitor",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M9 20h6M12 16v4\"/></svg>",
+  "color": "#5B21B6"
+ },
+ {
+  "id": "headphones-2",
+  "ar": "هيدفون",
+  "en": "Headphones",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 15v-3a8 8 0 0 1 16 0v3\"/><rect x=\"2\" y=\"14\" width=\"4\" height=\"6\" rx=\"2\"/><rect x=\"18\" y=\"14\" width=\"4\" height=\"6\" rx=\"2\"/></svg>",
+  "color": "#6B7280"
+ },
+ {
+  "id": "camera-2",
+  "ar": "كاميرا",
+  "en": "Camera",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8h4l2-3h6l2 3h4v11H3z\"/><circle cx=\"12\" cy=\"13\" r=\"3.5\"/></svg>",
+  "color": "#6D28D9"
+ },
+ {
+  "id": "speaker-2",
+  "ar": "سماعة",
+  "en": "Speaker",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\"/><circle cx=\"12\" cy=\"15\" r=\"3\"/><circle cx=\"12\" cy=\"7\" r=\"1.5\"/></svg>",
+  "color": "#78716C"
+ },
+ {
+  "id": "plug-2",
+  "ar": "فيشة",
+  "en": "Plug",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3v5M15 3v5\"/><path d=\"M6 8h12v3a6 6 0 0 1-12 0z\"/><path d=\"M12 17v4\"/></svg>",
+  "color": "#7F1D1D"
+ },
+ {
+  "id": "usb",
+  "ar": "فلاشة USB",
+  "en": "USB Drive",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"8\" y=\"9\" width=\"8\" height=\"12\" rx=\"2\"/><path d=\"M10 9V4h4v5\"/><path d=\"M12 13v4\"/></svg>",
+  "color": "#84CC16"
+ },
+ {
+  "id": "robot",
+  "ar": "روبوت",
+  "en": "Robot",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"8\" width=\"14\" height=\"11\" rx=\"3\"/><circle cx=\"9.5\" cy=\"13\" r=\"1.2\"/><circle cx=\"14.5\" cy=\"13\" r=\"1.2\"/><path d=\"M10 16h4M12 8V5M9 5h6\"/></svg>",
+  "color": "#93C5FD"
  }
 ]
