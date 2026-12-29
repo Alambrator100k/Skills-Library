@@ -1609,5 +1609,95 @@
   "desc": "تبويبات بشكل حبوب، النشط منها بلون الإجراء، مع سطر صغير على الشمال.",
   "html": "<section class=\"sec-npt\">\n  <div class=\"tb\"><b>نظرة عامة</b><span>الملفات</span><span>الإعدادات</span><span>السجل</span></div>\n  <small>٣ تبويبات إضافية</small>\n</section>",
   "css": ".sec-npt{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-npt .tb{display:flex;gap:5px;flex-wrap:wrap;min-width:0}\n.sec-npt .tb>*{font-size:10px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}\n.sec-npt .tb b{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}\n.sec-npt small{font-size:9px;color:var(--muted)}"
+ },
+ {
+  "id": "hero-video-bg",
+  "ar": "هيرو بخلفية فيديو",
+  "en": "Video Hero",
+  "cat": "هيرو",
+  "desc": "هيرو بخلفية فيديو وطبقة تعتيم، عنوان وزر في النص، وشريط صغير تحت.",
+  "html": "<section class=\"sec-hvb\">\n  <div class=\"bg\"></div><div class=\"sh\"></div>\n  <div class=\"in\"><span class=\"pl\">▶</span><b>شوف المكتبة وهي شغالة</b><p>كل عنصر قدامك بمعاينة حقيقية قبل ما تنسخه.</p><a href=\"#\">ابدأ الآن</a></div>\n</section>",
+  "css": ".sec-hvb{box-sizing:border-box;width:100%;position:relative;overflow:hidden;border-radius:16px;border:1px solid var(--line);min-height:190px;display:grid;place-items:center;text-align:center}\n.sec-hvb .bg{position:absolute;inset:0;background:linear-gradient(135deg,#1f2937,#111827 60%,#312e81)}\n.sec-hvb .sh{position:absolute;inset:0;background:rgba(0,0,0,.45)}\n.sec-hvb .in{position:relative;display:grid;gap:6px;padding:18px 14px;justify-items:center;min-width:0}\n.sec-hvb .pl{width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.5);display:grid;place-items:center;color:#fff;font-size:11px}\n.sec-hvb b{color:#fff;font-size:15px}\n.sec-hvb p{margin:0;color:rgba(255,255,255,.75);font-size:11px;line-height:1.7}\n.sec-hvb a{margin-top:4px;font-size:11px;text-decoration:none;background:var(--accent);color:#fff;border-radius:9px;padding:7px 14px}"
+ },
+ {
+  "id": "features-tabs-panel",
+  "ar": "ميزات بتبويبات",
+  "en": "Tabbed Features",
+  "cat": "ميزات",
+  "desc": "ميزات بتبويبات فوق ولوحة محتوى تحتها، التبويب النشط بخط سفلي.",
+  "html": "<section class=\"sec-ftp\">\n  <div class=\"tb\"><b>المعاينة</b><span>الكود</span><span>النسخ</span></div>\n  <div class=\"pn\"><b>شوف قبل ما تاخد</b><p>كل عنصر بيتشغّل في نفس الصفحة، مفيش صور بديلة.</p></div>\n</section>",
+  "css": ".sec-ftp{box-sizing:border-box;width:100%;display:grid;gap:0;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ftp .tb{display:flex;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px;flex-wrap:wrap;min-width:0}\n.sec-ftp .tb>*{font-size:11px;color:var(--muted);white-space:nowrap}\n.sec-ftp .tb b{color:var(--text);position:relative}\n.sec-ftp .tb b::after{content:\"\";position:absolute;inset-inline:0;bottom:-9px;height:2px;background:var(--accent);border-radius:2px}\n.sec-ftp .pn{display:grid;gap:4px;padding-top:12px;min-width:0}\n.sec-ftp .pn b{font-size:12px}\n.sec-ftp .pn p{margin:0;font-size:11px;color:var(--muted);line-height:1.7}"
+ },
+ {
+  "id": "pricing-per-seat",
+  "ar": "سعر للفرد",
+  "en": "Per Seat Pricing",
+  "cat": "أسعار",
+  "desc": "كارت سعر «للفرد» بحاسبة أفراد صغيرة (+/−) والإجمالي تحته.",
+  "html": "<section class=\"sec-pps\">\n  <div class=\"hd\"><b>فريق</b><span>للفرد / شهر</span></div>\n  <div class=\"pr\"><strong>٩٩</strong><small>ج.م</small></div>\n  <div class=\"qty\"><button type=\"button\">−</button><b>٣</b><button type=\"button\">+</button><span>أفراد</span></div>\n  <div class=\"tot\">الإجمالي: ٢٩٧ ج.م</div>\n</section>",
+  "css": ".sec-pps{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-pps .hd{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:var(--muted);gap:6px}\n.sec-pps .hd b{font-size:12px;color:var(--text)}\n.sec-pps .pr{display:flex;align-items:baseline;gap:4px}\n.sec-pps .pr strong{font-size:26px;line-height:1}\n.sec-pps .pr small{font-size:10px;color:var(--muted)}\n.sec-pps .qty{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:5px 8px;background:var(--bg);min-width:0}\n.sec-pps .qty button{width:22px;height:22px;flex:0 0 22px;border:1px solid var(--line);border-radius:6px;background:var(--surface-2);color:var(--text);font:inherit;font-size:13px;cursor:pointer}\n.sec-pps .qty b{font-size:12px}\n.sec-pps .qty span{font-size:10px;color:var(--muted)}\n.sec-pps .tot{font-size:10px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}"
+ },
+ {
+  "id": "stats-kpi-grid",
+  "ar": "شبكة مؤشرات",
+  "en": "KPI Grid",
+  "cat": "أرقام",
+  "desc": "أربع كروت مؤشرات في شبكة، كل كارت فيه رقم وسهم تغيّر صغير.",
+  "html": "<section class=\"sec-kpi\">\n  <div><small>مبيعات</small><b>١٢٤٠</b><i class=\"up\">▲ ٨٪</i></div>\n  <div><small>زوار</small><b>٨٩٠٠</b><i class=\"up\">▲ ٣٪</i></div>\n  <div><small>مرتجعات</small><b>١٢</b><i class=\"dn\">▼ ٢٪</i></div>\n  <div><small>تذاكر</small><b>٤٦</b><i class=\"dn\">▼ ٥٪</i></div>\n</section>",
+  "css": ".sec-kpi{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-kpi>div{border:1px solid var(--line);border-radius:11px;padding:9px;background:var(--bg);display:grid;gap:2px;min-width:0}\n.sec-kpi small{font-size:9px;color:var(--muted)}\n.sec-kpi b{font-size:16px;line-height:1.2}\n.sec-kpi i{font-style:normal;font-size:9px}\n.sec-kpi .up{color:#22c55e}.sec-kpi .dn{color:#ef4444}"
+ },
+ {
+  "id": "testimonial-logo-quote",
+  "ar": "رأي بشعار",
+  "en": "Logo Quote",
+  "cat": "آراء",
+  "desc": "رأي كبير مع شعار عميل صغير فوقه وسطر اسم تحته.",
+  "html": "<section class=\"sec-tlq\">\n  <div class=\"lg\"><i></i>شركة النور</div>\n  <p>وفّروا علينا أسابيع شغل، والفريق بقى يسلّم أسرع.</p>\n  <div class=\"by\">— هالة كمال، مديرة تسويق</div>\n</section>",
+  "css": ".sec-tlq{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-tlq .lg{display:flex;align-items:center;gap:6px;font-size:10px;color:var(--muted)}\n.sec-tlq .lg i{width:16px;height:16px;flex:0 0 16px;border-radius:5px;background:var(--accent)}\n.sec-tlq p{margin:0;font-size:13px;line-height:1.9}\n.sec-tlq .by{font-size:10px;color:var(--muted)}"
+ },
+ {
+  "id": "faq-categorized",
+  "ar": "أسئلة بتصنيفات",
+  "en": "Categorized FAQ",
+  "cat": "أسئلة",
+  "desc": "أسئلة مقسّمة بتصنيف صغير فوق كل مجموعة.",
+  "html": "<section class=\"sec-fqc\">\n  <div class=\"g\"><small>الدفع</small><div><b>بتقبلوا فيزا؟</b><p>أيوه، فيزا وماستركارد ومحافظ الموبايل.</p></div></div>\n  <div class=\"g\"><small>الشحن</small><div><b>بتشحنوا لكل المحافظات؟</b><p>لكل المحافظات خلال ٢-٤ أيام.</p></div></div>\n</section>",
+  "css": ".sec-fqc{box-sizing:border-box;width:100%;display:grid;gap:10px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fqc .g{display:grid;gap:6px;min-width:0}\n.sec-fqc .g>small{font-size:9px;color:var(--accent);letter-spacing:.5px}\n.sec-fqc .g>div{padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-width:0}\n.sec-fqc b{font-size:11px;display:block}\n.sec-fqc p{margin:3px 0 0;font-size:10px;color:var(--muted);line-height:1.7}"
+ },
+ {
+  "id": "gallery-portrait-row",
+  "ar": "معرض طولي",
+  "en": "Portrait Row",
+  "cat": "معرض",
+  "desc": "ثلاث بلاطات طولية جانب بعض بتدرجات مختلفة، مناسبة لأعمال التصميم.",
+  "html": "<section class=\"sec-gpr\">\n  <div class=\"r\"><i></i><i></i><i></i></div>\n  <small>٣ أعمال مختارة من المعرض</small>\n</section>",
+  "css": ".sec-gpr{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-gpr .r{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;min-width:0;align-items:start}\n.sec-gpr .r i{display:block;width:100%;height:auto;aspect-ratio:3/4;border-radius:10px;background:linear-gradient(160deg,var(--surface-2),var(--line))}\n.sec-gpr .r i:nth-child(2){background:linear-gradient(160deg,var(--accent),var(--surface-2))}\n.sec-gpr small{font-size:10px;color:var(--muted);text-align:center}"
+ },
+ {
+  "id": "form-login-split",
+  "ar": "دخول بعمودين",
+  "en": "Split Login",
+  "cat": "فورم",
+  "desc": "فورم دخول بعمودين: إيميل وباسورد جانب بعض، وزر دخول بعرض كامل.",
+  "html": "<section class=\"sec-fls\">\n  <b>تسجيل الدخول</b>\n  <div class=\"fw\"><input type=\"email\" placeholder=\"الإيميل\" dir=\"ltr\" /><input type=\"password\" placeholder=\"الباسورد\" dir=\"ltr\" /></div>\n  <label><input type=\"checkbox\" /> افتكرني</label>\n  <button type=\"button\">دخول</button>\n</section>",
+  "css": ".sec-fls{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fls>b{font-size:13px}\n.sec-fls .fw{display:grid;grid-template-columns:1fr 1fr;gap:6px;min-width:0}\n.sec-fls input[type=email],.sec-fls input[type=password]{width:100%;box-sizing:border-box;min-width:0;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text);padding:8px;font:inherit;font-size:10px}\n.sec-fls label{display:flex;align-items:center;gap:5px;font-size:10px;color:var(--muted)}\n.sec-fls label input{accent-color:var(--accent)}\n.sec-fls button{border:0;border-radius:9px;background:var(--accent);color:#fff;padding:9px;font:inherit;font-size:11px;cursor:pointer}"
+ },
+ {
+  "id": "content-changelog",
+  "ar": "سجل تغييرات",
+  "en": "Changelog",
+  "cat": "محتوى",
+  "desc": "سجل تغييرات بثلاث إصدارات، كل واحدة بتاريخ ووسم نوع.",
+  "html": "<section class=\"sec-chl\">\n  <div><b>١.٤</b><span>٢٩ ديسمبر</span><i>إضافة</i><p>٢٠ أيقونة جديدة و١٠ أقسام.</p></div>\n  <div><b>١.٣</b><span>٢٢ ديسمبر</span><i>إصلاح</i><p>تحسين العرض على الموبايل.</p></div>\n  <div><b>١.٢</b><span>١٥ ديسمبر</span><i>إضافة</i><p>قسم الظلال والتدرجات.</p></div>\n</section>",
+  "css": ".sec-chl{box-sizing:border-box;width:100%;display:grid;gap:0;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-chl>div{display:grid;grid-template-columns:auto auto 1fr;gap:2px 8px;padding:9px 0;border-bottom:1px solid var(--line);min-width:0}\n.sec-chl>div:last-child{border:0;padding-bottom:0}\n.sec-chl b{font-size:11px}\n.sec-chl span{font-size:9px;color:var(--muted);align-self:center}\n.sec-chl i{font-style:normal;font-size:9px;color:var(--accent);border:1px solid var(--line);border-radius:5px;padding:0 5px;justify-self:end;align-self:center;grid-column:2}\n.sec-chl p{margin:2px 0 0;grid-column:1/-1;font-size:10px;color:var(--muted);line-height:1.7}"
+ },
+ {
+  "id": "nav-mega-menu",
+  "ar": "قائمة ضخمة",
+  "en": "Mega Menu",
+  "cat": "تنقل",
+  "desc": "قائمة منسدلة بثلاثة أعمدة روابط وعنوان لكل عمود.",
+  "html": "<section class=\"sec-mgm\">\n  <div class=\"bar\"><b>المنتجات</b><span>الحلول</span><span>الأسعار</span></div>\n  <div class=\"mm\">\n    <div><b>الأساسيات</b><a href=\"#\">البداية</a><a href=\"#\">الإعداد</a></div>\n    <div><b>الفرق</b><a href=\"#\">الأعضاء</a><a href=\"#\">الصلاحيات</a></div>\n    <div><b>المتقدّم</b><a href=\"#\">API</a><a href=\"#\">الويب هوك</a></div>\n  </div>\n</section>",
+  "css": ".sec-mgm{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-mgm .bar{display:flex;gap:10px;font-size:11px;flex-wrap:wrap;min-width:0}\n.sec-mgm .bar b{color:var(--accent)}\n.sec-mgm .bar span{color:var(--muted)}\n.sec-mgm .mm{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-width:0}\n.sec-mgm .mm div{display:grid;gap:4px;min-width:0}\n.sec-mgm .mm b{font-size:10px}\n.sec-mgm .mm a{font-size:9px;color:var(--muted);text-decoration:none}"
  }
 ]
