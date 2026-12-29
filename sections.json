@@ -2869,5 +2869,95 @@
   "desc": "فوتر بسطر روابط فوق وخط وسطر حقوق تحت.",
   "html": "<section class=\"sec-f2rb\">\n  <nav><a href=\"#\">أقسام</a><a href=\"#\">أيقونات</a><a href=\"#\">برومبتات</a></nav>\n  <div><span>© ٢٠٢٦ المكتبة</span><span>اتعمل بعناية</span></div>\n</section>",
   "css": ".sec-f2rb{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:12px 13px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-f2rb nav{display:flex;gap:11px;flex-wrap:wrap}\n.sec-f2rb nav a{font-size:8px;color:var(--text);text-decoration:none;white-space:nowrap}\n.sec-f2rb>div{display:flex;justify-content:space-between;gap:8px;padding-top:7px;border-top:1px solid var(--line)}\n.sec-f2rb>div span{font-size:7px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "hero-soft-bg",
+  "ar": "هيرو بخلفية ناعمة",
+  "en": "Soft Background Hero",
+  "cat": "هيرو",
+  "desc": "هيرو بخلفية متدرجة خفيفة وعنوان وسطر وزر.",
+  "html": "<section class=\"sec-hsb2\">\n  <b>مكوّنات شكلها مظبوط</b>\n  <small>من غير صور ولا خطوط خارجية.</small>\n  <a href=\"#\">اتفرج على الأقسام</a>\n</section>",
+  "css": ".sec-hsb2{box-sizing:border-box;width:100%;display:grid;gap:8px;justify-items:center;text-align:center;padding:22px 15px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,var(--surface-2),var(--surface) 60%)}\n.sec-hsb2 b{font-size:15px;line-height:1.7}\n.sec-hsb2 small{font-size:9px;color:var(--muted)}\n.sec-hsb2 a{text-decoration:none;font-size:9px;padding:7px 15px;border-radius:9px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "features-three-badges-row",
+  "ar": "ميزات بثلاث شارات",
+  "en": "Three Badges Row",
+  "cat": "ميزات",
+  "desc": "ثلاث شارات ميزات صغيرة في سطر واحد.",
+  "html": "<section class=\"sec-ftb\">\n  <span>بدون مكتبات</span><span>كود نضيف</span><span>يدعم RTL</span>\n</section>",
+  "css": ".sec-ftb{box-sizing:border-box;width:100%;display:flex;gap:6px;flex-wrap:wrap;justify-content:center;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ftb span{font-size:8px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:4px 11px;white-space:nowrap}"
+ },
+ {
+  "id": "pricing-two-cards-note",
+  "ar": "سعرين بملاحظة تحت",
+  "en": "Two Prices With Note",
+  "cat": "أسعار",
+  "desc": "سعرين جانب بعض وسطر ملاحظة صغير تحتهم.",
+  "html": "<section class=\"sec-p2n\">\n  <div class=\"rw\"><div><b class=\"num\">١٩٩</b><small>شهري</small></div><div class=\"hi\"><b class=\"num\">١٨٩٠</b><small>سنوي</small></div></div>\n  <p>الأسعار بالجنيه، والدفع السنوي بيوفر شهرين.</p>\n</section>",
+  "css": ".sec-p2n{box-sizing:border-box;width:100%;display:grid;gap:7px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-p2n .rw{display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-p2n .rw>div{display:grid;gap:2px;padding:9px;border:1px solid var(--line);border-radius:10px;background:var(--bg);text-align:center;min-width:0}\n.sec-p2n .rw>div.hi{border-color:var(--accent)}\n.sec-p2n b{font-size:16px;white-space:nowrap;display:inline-block}\n.sec-p2n small{font-size:7px;color:var(--muted)}\n.sec-p2n p{margin:0;font-size:8px;color:var(--muted);line-height:1.6;text-align:center}"
+ },
+ {
+  "id": "stats-mini-strip",
+  "ar": "شريط أرقام صغير",
+  "en": "Mini Stats Strip",
+  "cat": "أرقام",
+  "desc": "أربع أرقام صغيرة في شريط واحد مفصولة بخطوط.",
+  "html": "<section class=\"sec-sms\">\n  <div><b class=\"num\">٣٢</b><small>قسم</small></div><div><b class=\"num\">٨</b><small>ألوان</small></div><div><b class=\"num\">٤</b><small>خطوط</small></div><div><b class=\"num\">٢</b><small>ثيمات</small></div>\n</section>",
+  "css": ".sec-sms{box-sizing:border-box;width:100%;display:grid;grid-template-columns:repeat(4,1fr);padding:11px 6px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-sms>div{display:grid;gap:2px;justify-items:center;min-width:0}\n.sec-sms>div+div{border-inline-start:1px solid var(--line)}\n.sec-sms b{font-size:12px;white-space:nowrap;display:inline-block}\n.sec-sms small{font-size:7px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "testimonial-quote-mark-inline",
+  "ar": "رأي بعلامة اقتباس",
+  "en": "Quote Mark Inline",
+  "cat": "آراء",
+  "desc": "علامة اقتباس كبيرة على الطرف ونص الرأي جانبها.",
+  "html": "<section class=\"sec-tqm\">\n  <span class=\"mk\">”</span>\n  <div><p>تجربة نظيفة من أول ضغطة.</p><small>— رامي، مصمم</small></div>\n</section>",
+  "css": ".sec-tqm{box-sizing:border-box;width:100%;display:flex;gap:8px;align-items:flex-start;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-tqm .mk{font-size:26px;line-height:1;color:var(--accent);opacity:.55;flex:none;margin-top:-4px}\n.sec-tqm div{display:grid;gap:4px;min-width:0}\n.sec-tqm p{margin:0;font-size:10px;line-height:1.8}\n.sec-tqm small{font-size:8px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "faq-two-columns-short",
+  "ar": "أسئلة قصيرة في عمودين",
+  "en": "Short FAQ Two Columns",
+  "cat": "أسئلة",
+  "desc": "أربع أسئلة قصيرة في عمودين بجواب سطر واحد.",
+  "html": "<section class=\"sec-ftcs\">\n  <div><b>فيه دعم؟</b><small>رد خلال يوم.</small></div>\n  <div><b>الترخيص؟</b><small>استخدام شخصي وتجاري.</small></div>\n  <div><b>تحديثات؟</b><small>دفعات يومية.</small></div>\n  <div><b>نسخة إنجليزي؟</b><small>الأسماء موجودة.</small></div>\n</section>",
+  "css": ".sec-ftcs{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ftcs>div{display:grid;gap:2px;padding:9px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-width:0}\n.sec-ftcs b{font-size:9px}\n.sec-ftcs small{font-size:8px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "gallery-strip-captions",
+  "ar": "شريط صور بوصف",
+  "en": "Gallery Strip Captions",
+  "cat": "معرض",
+  "desc": "أربع صور صغيرة في شريط وتحتها سطر وصف واحد.",
+  "html": "<section class=\"sec-gsc\">\n  <div class=\"im\"><i></i><i></i><i></i><i></i></div>\n  <small>أربع لقطات من نفس الواجهة</small>\n</section>",
+  "css": ".sec-gsc{box-sizing:border-box;width:100%;display:grid;gap:7px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-gsc .im{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;min-width:0}\n.sec-gsc .im i{display:block;height:48px;border-radius:7px;border:1px solid var(--line);background:repeating-linear-gradient(135deg,var(--surface-2) 0 6px,var(--bg) 6px 12px)}\n.sec-gsc small{font-size:8px;color:var(--muted);text-align:center}"
+ },
+ {
+  "id": "team-compact-table",
+  "ar": "جدول فريق مضغوط",
+  "en": "Compact Team Table",
+  "cat": "فريق",
+  "desc": "جدول صغير: اسم، دور، وحالة بشارة.",
+  "html": "<section class=\"sec-tct2\">\n  <div class=\"hd\"><span>الاسم</span><span>الدور</span><span>الحالة</span></div>\n  <div><span>أميرة</span><span>تصميم</span><span class=\"on\">متاح</span></div>\n  <div><span>باسل</span><span>كود</span><span>مشغول</span></div>\n</section>",
+  "css": ".sec-tct2{box-sizing:border-box;width:100%;display:grid;gap:4px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-tct2>div{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;align-items:center;font-size:8px;padding:6px 7px;border-radius:8px;min-width:0}\n.sec-tct2>div.hd{color:var(--muted);font-size:7px;background:var(--bg)}\n.sec-tct2>div span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tct2>div span.on{color:var(--accent);border:1px solid var(--accent);border-radius:20px;padding:1px 7px}"
+ },
+ {
+  "id": "form-select-row",
+  "ar": "اختيار من قائمة",
+  "en": "Select Row Form",
+  "cat": "فورم",
+  "desc": "عنوان صغير وقائمة اختيار وزر تحتهم.",
+  "html": "<section class=\"sec-fsr2\">\n  <b>اختار نوع الحساب</b>\n  <select><option>شخصي</option><option>شركة</option><option>تعليمي</option></select>\n  <button type=\"button\">كمّل</button>\n</section>",
+  "css": ".sec-fsr2{box-sizing:border-box;width:100%;display:grid;gap:7px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fsr2 b{font-size:10px}\n.sec-fsr2 select{width:100%;box-sizing:border-box;font:inherit;font-size:10px;padding:8px 9px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text)}\n.sec-fsr2 button{font:inherit;font-size:10px;padding:8px;border:0;border-radius:9px;background:var(--accent);color:#fff;cursor:pointer}"
+ },
+ {
+  "id": "footer-mini-copyright",
+  "ar": "فوتر حقوق صغير",
+  "en": "Mini Copyright Footer",
+  "cat": "فوتر",
+  "desc": "فوتر بسطر حقوق في النص وسطر روابط تحت.",
+  "html": "<section class=\"sec-fmc\">\n  <b>© ٢٠٢٦ مكتبة الإمبراطور</b>\n  <nav><a href=\"#\">الأسئلة</a><a href=\"#\">الخصوصية</a><a href=\"#\">تواصل</a></nav>\n</section>",
+  "css": ".sec-fmc{box-sizing:border-box;width:100%;display:grid;gap:6px;justify-items:center;text-align:center;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-fmc b{font-size:8px;color:var(--muted);white-space:nowrap}\n.sec-fmc nav{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}\n.sec-fmc nav a{font-size:8px;color:var(--accent);text-decoration:none;white-space:nowrap}"
  }
 ]
