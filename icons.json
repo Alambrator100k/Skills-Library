@@ -3670,5 +3670,185 @@
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l4 7H8z\"/><path d=\"M6 13l4 7H2z\"/><path d=\"M18 13l4 7h-8z\"/></svg>",
   "desc": "شبكة مثلثات — نمط.",
   "color": "#A3E635"
+ },
+ {
+  "id": "treadmill",
+  "ar": "مشاية",
+  "en": "Treadmill",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 18h14l4-12\"/><path d=\"M7 18v3\"/><path d=\"M17 21h4\"/><path d=\"M6 12l9 2\"/></svg>",
+  "desc": "مشاية — تمرين جري.",
+  "color": "#EF4444"
+ },
+ {
+  "id": "yoga",
+  "ar": "يوجا",
+  "en": "Yoga",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 8v5\"/><path d=\"M12 13l-5 5\"/><path d=\"M12 13l5 5\"/><path d=\"M7 10l5 2 5-2\"/></svg>",
+  "desc": "يوجا — استرخاء.",
+  "color": "#8B5CF6"
+ },
+ {
+  "id": "trophy",
+  "ar": "كأس",
+  "en": "Trophy",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 4h8v5a4 4 0 0 1-8 0z\"/><path d=\"M8 5H5v2a3 3 0 0 0 3 3\"/><path d=\"M16 5h3v2a3 3 0 0 1-3 3\"/><path d=\"M12 13v4\"/><path d=\"M9 21h6l-1-4h-4z\"/></svg>",
+  "desc": "كأس — فوز.",
+  "color": "#EAB308"
+ },
+ {
+  "id": "whistle",
+  "ar": "صافرة",
+  "en": "Whistle",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12a4 4 0 0 1 4-4h9l4-3v9H7\"/><circle cx=\"7\" cy=\"12\" r=\"3\"/></svg>",
+  "desc": "صافرة — تحكيم.",
+  "color": "#64748B"
+ },
+ {
+  "id": "scoreboard",
+  "ar": "لوحة نتائج",
+  "en": "Scoreboard",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M9 9v4\"/><path d=\"M15 9v4\"/><path d=\"M12 17v4\"/><path d=\"M8 21h8\"/></svg>",
+  "desc": "لوحة نتائج — مباراة.",
+  "color": "#0EA5E9"
+ },
+ {
+  "id": "medal",
+  "ar": "ميدالية",
+  "en": "Medal",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"15\" r=\"5\"/><path d=\"M9 3l3 5 3-5\"/><path d=\"M8 3h8\"/><path d=\"M12 13v4\"/></svg>",
+  "desc": "ميدالية — إنجاز.",
+  "color": "#F59E0B"
+ },
+ {
+  "id": "goal-net",
+  "ar": "شبكة هدف",
+  "en": "Goal Net",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14\"/><path d=\"M8 4v16\"/><path d=\"M12 4v16\"/><path d=\"M16 4v16\"/></svg>",
+  "desc": "شبكة هدف — كورة.",
+  "color": "#16A34A"
+ },
+ {
+  "id": "swim",
+  "ar": "سباحة",
+  "en": "Swim",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"8\" r=\"2\"/><path d=\"M4 15c2-2 4-2 6 0s4 2 6 0 4-2 4 0\"/><path d=\"M9 10l6-2\"/></svg>",
+  "desc": "سباحة — مياه.",
+  "color": "#0EA5A4"
+ },
+ {
+  "id": "run",
+  "ar": "جري",
+  "en": "Run",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"14\" cy=\"5\" r=\"2\"/><path d=\"M12 9l-3 4 3 2-2 5\"/><path d=\"M12 9l4 2 2 4\"/><path d=\"M9 13H5\"/></svg>",
+  "desc": "جري — لياقة.",
+  "color": "#DC2626"
+ },
+ {
+  "id": "org-chart",
+  "ar": "هيكل تنظيمي",
+  "en": "Org Chart",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"4\" rx=\"1\"/><rect x=\"3\" y=\"17\" width=\"6\" height=\"4\" rx=\"1\"/><rect x=\"15\" y=\"17\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"M12 7v5\"/><path d=\"M6 17v-3h12v3\"/></svg>",
+  "desc": "هيكل تنظيمي — إدارة.",
+  "color": "#334155"
+ },
+ {
+  "id": "meeting",
+  "ar": "اجتماع",
+  "en": "Meeting",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3\"/><path d=\"M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2\"/><rect x=\"16\" y=\"9\" width=\"5\" height=\"6\" rx=\"1\"/><path d=\"M21 11l-3 1\"/></svg>",
+  "desc": "اجتماع — فريق.",
+  "color": "#7C3AED"
+ },
+ {
+  "id": "chip-memory",
+  "ar": "ذاكرة",
+  "en": "Memory Chip",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3\"/></svg>",
+  "desc": "ذاكرة — معالج.",
+  "color": "#0891B2"
+ },
+ {
+  "id": "cable",
+  "ar": "كابل",
+  "en": "Cable",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8a4 4 0 0 1 8 0v8a4 4 0 0 0 8 0V8\"/><path d=\"M2 8h4\"/><path d=\"M18 8h4\"/></svg>",
+  "desc": "كابل — توصيل.",
+  "color": "#475569"
+ },
+ {
+  "id": "plug-off",
+  "ar": "قابس مفصول",
+  "en": "Plug Off",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3v5\"/><path d=\"M15 3v5\"/><path d=\"M7 8h10v3a5 5 0 0 1-5 5\"/><path d=\"M12 16v5\"/><path d=\"M4 4l16 16\"/></svg>",
+  "desc": "قابس مفصول — انقطاع.",
+  "color": "#B91C1C"
+ },
+ {
+  "id": "file-csv",
+  "ar": "ملف بيانات",
+  "en": "CSV File",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h8l4 4v14H6z\"/><path d=\"M14 3v4h4\"/><path d=\"M9 13h6\"/><path d=\"M9 16h4\"/></svg>",
+  "desc": "ملف بيانات — جدول.",
+  "color": "#16A34A"
+ },
+ {
+  "id": "file-audio",
+  "ar": "ملف صوت",
+  "en": "Audio File",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h8l4 4v14H6z\"/><path d=\"M14 3v4h4\"/><path d=\"M10 17v-4l4-1v4\"/></svg>",
+  "desc": "ملف صوت — تسجيل.",
+  "color": "#DB2777"
+ },
+ {
+  "id": "file-video",
+  "ar": "ملف فيديو",
+  "en": "Video File",
+  "cat": "ملفات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h8l4 4v14H6z\"/><path d=\"M14 3v4h4\"/><path d=\"M11 12l4 2-4 2z\"/></svg>",
+  "desc": "ملف فيديو — مقطع.",
+  "color": "#6366F1"
+ },
+ {
+  "id": "tag-plus",
+  "ar": "وسم بإضافة",
+  "en": "Tag Plus",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12V4h8l9 9-8 8z\"/><path d=\"M7 8h.01\"/><path d=\"M17 17v4\"/><path d=\"M15 19h4\"/></svg>",
+  "desc": "وسم بإضافة — تصنيف.",
+  "color": "#D946EF"
+ },
+ {
+  "id": "layers-off",
+  "ar": "طبقات مخفية",
+  "en": "Layers Off",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 13l9 5 9-5\"/><path d=\"M4 4l16 16\"/></svg>",
+  "desc": "طبقات مخفية — إخفاء.",
+  "color": "#94A3B8"
+ },
+ {
+  "id": "note-plus",
+  "ar": "ملاحظة جديدة",
+  "en": "Note Plus",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"3\" width=\"12\" height=\"18\" rx=\"2\"/><path d=\"M8 8h4\"/><path d=\"M8 12h4\"/><path d=\"M18 15v6\"/><path d=\"M15 18h6\"/></svg>",
+  "desc": "ملاحظة جديدة — إضافة.",
+  "color": "#F97316"
  }
 ]
