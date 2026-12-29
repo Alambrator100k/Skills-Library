@@ -3499,5 +3499,95 @@
   "desc": "فورم إنشاء حساب بحقل اسم وبريد وزر وسطر شرط صغير.",
   "html": "<section class=\"sec-fsc\">\n  <b>اعمل حساب</b>\n  <input type=\"text\" placeholder=\"الاسم\" />\n  <input type=\"email\" dir=\"ltr\" placeholder=\"name@mail.com\" />\n  <button type=\"button\">إنشاء</button>\n  <small>بالضغط على إنشاء أنت موافق على الشروط.</small>\n</section>",
   "css": ".sec-fsc{box-sizing:border-box;width:100%;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:7px}\n.sec-fsc b{font-size:10px;margin-bottom:1px}\n.sec-fsc input{width:100%;box-sizing:border-box;font:inherit;font-size:8px;padding:7px 9px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);color:inherit}\n.sec-fsc button{font:inherit;font-size:8px;padding:8px;border:0;border-radius:9px;background:var(--accent);color:#fff;cursor:pointer}\n.sec-fsc small{font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "steps-check-list",
+  "ar": "خطوات بعلامات صح",
+  "en": "Steps Check List",
+  "cat": "خطوات",
+  "desc": "خطوات مكتملة بعلامات صح وخلفية خفيفة.",
+  "html": "<section class=\"sec-scl\">\n  <div><i>✓</i><span>جهّز الملف</span></div>\n  <div><i>✓</i><span>افتح المعاينة</span></div>\n  <div class=\"now\"><i>•</i><span>انسخ الكود</span></div>\n</section>",
+  "css": ".sec-scl{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:6px}\n.sec-scl>div{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:9px;min-width:0}\n.sec-scl>div.now{background:var(--surface-2)}\n.sec-scl i{width:16px;height:16px;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:7px;flex:none}\n.sec-scl .now i{background:var(--accent);color:#fff}\n.sec-scl span{font-size:8px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "clients-grid-four",
+  "ar": "شبكة عملاء أربعة",
+  "en": "Four Client Logos",
+  "cat": "عملاء",
+  "desc": "أربع خانات لوجوهات نصية في شبكة ٢×٢.",
+  "html": "<section class=\"sec-cl4\">\n  <div>نُور</div><div>مدار</div><div>كيان</div><div>سِتة</div>\n</section>",
+  "css": ".sec-cl4{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-cl4>div{min-width:0;padding:10px 6px;border:1px solid var(--line);border-radius:11px;background:var(--surface);display:grid;place-items:center;font-size:9px;letter-spacing:.4px;opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "clients-quote-small",
+  "ar": "اقتباس عميل",
+  "en": "Client Quote",
+  "cat": "عملاء",
+  "desc": "سطر اقتباس من عميل بعلامة تنصيص كبيرة.",
+  "html": "<section class=\"sec-cqs\">\n  <i>”</i>\n  <p>أول مرة نلاقي كل حاجة في مكان واحد.</p>\n  <small>— فريق كيان</small>\n</section>",
+  "css": ".sec-cqs{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:3px}\n.sec-cqs i{font-style:normal;font-size:18px;line-height:.8;color:var(--accent)}\n.sec-cqs p{margin:0;font-size:9px;line-height:1.6}\n.sec-cqs small{font-size:7px;color:var(--muted)}"
+ },
+ {
+  "id": "nav-topbar-mini",
+  "ar": "شريط علوي",
+  "en": "Mini Topbar",
+  "cat": "تنقل",
+  "desc": "شريط علوي بلوجو صغير وروابط على الطرف.",
+  "html": "<section class=\"sec-ntb\">\n  <b>المكتبة</b>\n  <nav><a href=\"#\">أقسام</a><a href=\"#\">أيقونات</a><a href=\"#\">عن</a></nav>\n</section>",
+  "css": ".sec-ntb{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}\n.sec-ntb b{font-size:9px;white-space:nowrap;flex:none}\n.sec-ntb nav{display:flex;gap:8px;min-width:0;overflow:hidden}\n.sec-ntb a{text-decoration:none;font-size:8px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "nav-dots-pager",
+  "ar": "نقاط تنقل",
+  "en": "Dots Pager",
+  "cat": "تنقل",
+  "desc": "سطر نقاط لصفحات، واحدة مفعّلة بلون الإجراء.",
+  "html": "<section class=\"sec-ndp\">\n  <i class=\"on\"></i><i></i><i></i><i></i>\n</section>",
+  "css": ".sec-ndp{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}\n.sec-ndp i{width:6px;height:6px;border-radius:50%;background:var(--surface-2);display:block;flex:none}\n.sec-ndp i.on{background:var(--accent);width:16px;border-radius:20px}"
+ },
+ {
+  "id": "cta-band-full",
+  "ar": "شريط دعوة عريض",
+  "en": "Wide CTA Band",
+  "cat": "دعوة",
+  "desc": "شريط عريض بنص على اليمين وزر على الشمال.",
+  "html": "<section class=\"sec-cbf\">\n  <div><b>كل الأقسام مفتوحة</b><small>من غير تسجيل ولا اشتراك.</small></div>\n  <a href=\"#\">ابدأ</a>\n</section>",
+  "css": ".sec-cbf{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:9px;padding:12px 13px;border:1px solid var(--line);border-radius:14px;background:var(--surface-2)}\n.sec-cbf>div{display:grid;gap:2px;min-width:0}\n.sec-cbf b{font-size:9px}\n.sec-cbf small{font-size:7px;color:var(--muted)}\n.sec-cbf a{flex:none;text-decoration:none;font-size:8px;padding:7px 14px;border-radius:9px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "cta-pill-inline",
+  "ar": "دعوة بحبة",
+  "en": "Inline Pill CTA",
+  "cat": "دعوة",
+  "desc": "نص قصير وحبة صغيرة جنبه في نفس السطر.",
+  "html": "<section class=\"sec-cpi\">\n  <span>جرّب قسم واحد وشوف الفرق</span>\n  <a href=\"#\">جرّب</a>\n</section>",
+  "css": ".sec-cpi{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 11px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}\n.sec-cpi span{font-size:8px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.sec-cpi a{flex:none;text-decoration:none;font-size:8px;padding:5px 13px;border-radius:20px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "content-qa-inline",
+  "ar": "سؤال وجواب مضمن",
+  "en": "Inline Q&A",
+  "cat": "محتوى",
+  "desc": "سؤال بخط عريض وجوابه تحته مباشرة في نفس الصندوق.",
+  "html": "<section class=\"sec-cqa\">\n  <div><b>ينفع أعدّل الكود؟</b><p>أيوه، هو كودك بعد النسخ، عدّل براحتك.</p></div>\n  <div><b>فيه تحديثات؟</b><p>الملفات بتتحدّث، وانت بتاخد النسخة اللي تحبها.</p></div>\n</section>",
+  "css": ".sec-cqa{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:9px}\n.sec-cqa>div{display:grid;gap:2px;min-width:0}\n.sec-cqa>div+div{padding-top:9px;border-top:1px solid var(--line)}\n.sec-cqa b{font-size:9px}\n.sec-cqa p{margin:0;font-size:8px;color:var(--muted);line-height:1.6}"
+ },
+ {
+  "id": "content-timeline-mini",
+  "ar": "خط زمني صغير",
+  "en": "Mini Timeline",
+  "cat": "محتوى",
+  "desc": "خط زمني رأسي بنقط وسنوات ونص قصير.",
+  "html": "<section class=\"sec-ctl\">\n  <div><i></i><b>٢٠٢٤</b><small>أول نسخة من المكتبة.</small></div>\n  <div><i></i><b>٢٠٢٥</b><small>زيادة الأيقونات والتدرجات.</small></div>\n  <div><i></i><b>٢٠٢٦</b><small>معاينة حية لكل عنصر.</small></div>\n</section>",
+  "css": ".sec-ctl{box-sizing:border-box;width:100%;padding:12px 12px 12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:10px}\n.sec-ctl>div{display:grid;grid-template-columns:auto 1fr;gap:1px 8px;align-items:center;min-width:0;position:relative}\n.sec-ctl i{grid-row:1/3;width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none;position:relative}\n.sec-ctl b{font-size:8px;white-space:nowrap}\n.sec-ctl small{font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "steps-inline-arrows",
+  "ar": "خطوات بأسهم",
+  "en": "Steps With Arrows",
+  "cat": "خطوات",
+  "desc": "ثلاث خطوات في سطر بأسماء قصيرة وأسهم بينهم.",
+  "html": "<section class=\"sec-sia\">\n  <span>تصميم</span><i>→</i><span>كود</span><i>→</i><span>نشر</span>\n</section>",
+  "css": ".sec-sia{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;padding:11px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-sia span{font-size:8px;padding:4px 10px;border-radius:20px;background:var(--surface-2);white-space:nowrap}\n.sec-sia i{font-style:normal;font-size:9px;color:var(--muted)}"
  }
 ]
