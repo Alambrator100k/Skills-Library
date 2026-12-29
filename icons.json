@@ -5390,5 +5390,165 @@
   "cat": "أجهزة",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"2\"/><path d=\"M10 3v4\"/><path d=\"M14 3v4\"/><path d=\"M10 17v4\"/><path d=\"M14 17v4\"/><path d=\"M3 10h4\"/><path d=\"M3 14h4\"/><path d=\"M17 10h4\"/><path d=\"M17 14h4\"/></svg>",
   "color": "#BE185D"
+ },
+ {
+  "id": "cake-slice",
+  "ar": "قطعة تورتة",
+  "en": "Cake Slice",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20h16\"/><path d=\"M5 20v-6l7-4 7 4v6\"/><path d=\"M5 14h14\"/><path d=\"M12 10V7\"/><path d=\"M12 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2\"/></svg>",
+  "color": "#C2410C"
+ },
+ {
+  "id": "coffee-cup-2",
+  "ar": "كوب قهوة",
+  "en": "Coffee Cup",
+  "cat": "مشروب",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h11v6a5 5 0 0 1-11 0z\"/><path d=\"M16 10h2a2 2 0 0 1 0 4h-2\"/><path d=\"M4 21h13\"/></svg>",
+  "color": "#15803D"
+ },
+ {
+  "id": "ice-cream",
+  "ar": "آيس كريم",
+  "en": "Ice Cream",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 10h8l-4 11z\"/><circle cx=\"12\" cy=\"7\" r=\"3.2\"/><path d=\"M9 12h6\"/></svg>",
+  "color": "#7C3AED"
+ },
+ {
+  "id": "pizza-slice",
+  "ar": "شريحة بيتزا",
+  "en": "Pizza Slice",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 16-16 0z\"/><circle cx=\"12\" cy=\"10\" r=\"1\"/><circle cx=\"10\" cy=\"14\" r=\"1\"/><circle cx=\"14\" cy=\"14\" r=\"1\"/></svg>",
+  "color": "#B45309"
+ },
+ {
+  "id": "salad-bowl",
+  "ar": "سلطة",
+  "en": "Salad Bowl",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11h18a9 9 0 0 1-18 0z\"/><path d=\"M8 8c1-2 3-2 4 0\"/><path d=\"M13 8c1-2 3-2 4 0\"/></svg>",
+  "color": "#BE185D"
+ },
+ {
+  "id": "bread-loaf",
+  "ar": "عيش",
+  "en": "Bread",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z\"/><path d=\"M9 8v4\"/><path d=\"M13 8v4\"/></svg>",
+  "color": "#0891B2"
+ },
+ {
+  "id": "cheese-wedge",
+  "ar": "جبنة",
+  "en": "Cheese",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16l9-9 9 9z\"/><circle cx=\"9\" cy=\"14\" r=\"1\"/><circle cx=\"14\" cy=\"13\" r=\"1\"/></svg>",
+  "color": "#4D7C0F"
+ },
+ {
+  "id": "juice-glass",
+  "ar": "كوب عصير",
+  "en": "Juice Glass",
+  "cat": "مشروب",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 4h10l-1 15H8z\"/><path d=\"M7.5 10h9\"/><path d=\"M13 4l3-2\"/></svg>",
+  "color": "#9333EA"
+ },
+ {
+  "id": "teapot-2",
+  "ar": "براد شاي",
+  "en": "Teapot",
+  "cat": "مشروب",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12a5 5 0 0 1 10 0v5H5z\"/><path d=\"M15 13h2a2 2 0 0 1 0 4h-2\"/><path d=\"M10 7V5\"/><path d=\"M4 19h12\"/></svg>",
+  "color": "#EA580C"
+ },
+ {
+  "id": "soda-can",
+  "ar": "كانز",
+  "en": "Soda Can",
+  "cat": "مشروب",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"3\" width=\"10\" height=\"18\" rx=\"3\"/><path d=\"M7 7h10\"/><path d=\"M7 17h10\"/></svg>",
+  "color": "#0F766E"
+ },
+ {
+  "id": "honey-jar",
+  "ar": "برطمان عسل",
+  "en": "Honey Jar",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 8h10v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z\"/><path d=\"M9 8V5h6v3\"/><path d=\"M10 13h4\"/></svg>",
+  "color": "#A21CAF"
+ },
+ {
+  "id": "salt-shaker",
+  "ar": "ملاحة",
+  "en": "Salt Shaker",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 9h8v10a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2z\"/><path d=\"M9 9V6h6v3\"/><path d=\"M11 4h.01\"/><path d=\"M13 4h.01\"/></svg>",
+  "color": "#1D4ED8"
+ },
+ {
+  "id": "frying-pan",
+  "ar": "طاسة",
+  "en": "Frying Pan",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"13\" r=\"6\"/><path d=\"M15 12l6-3\"/><path d=\"M6 10c2-1 4-1 6 0\"/></svg>",
+  "color": "#65A30D"
+ },
+ {
+  "id": "plate-fork",
+  "ar": "طبق وشوكة",
+  "en": "Plate And Fork",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"13\" r=\"6\"/><path d=\"M19 4v9\"/><path d=\"M17 4v4\"/><path d=\"M21 4v4\"/></svg>",
+  "color": "#DB2777"
+ },
+ {
+  "id": "chopsticks",
+  "ar": "عيدان أكل",
+  "en": "Chopsticks",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20l14-16\"/><path d=\"M8 21l12-15\"/></svg>",
+  "color": "#0369A1"
+ },
+ {
+  "id": "lunchbox",
+  "ar": "لانش بوكس",
+  "en": "Lunchbox",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"9\" width=\"16\" height=\"11\" rx=\"2\"/><path d=\"M4 13h16\"/><path d=\"M9 9V6h6v3\"/></svg>",
+  "color": "#9F1239"
+ },
+ {
+  "id": "picnic-basket",
+  "ar": "سلة نزهة",
+  "en": "Picnic Basket",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 11h16v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z\"/><path d=\"M8 11a4 4 0 0 1 8 0\"/><path d=\"M4 15h16\"/></svg>",
+  "color": "#4338CA"
+ },
+ {
+  "id": "food-truck",
+  "ar": "عربة أكل",
+  "en": "Food Truck",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16V8h10l4 4h4v4\"/><circle cx=\"8\" cy=\"18\" r=\"2\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/><path d=\"M3 16h2\"/><path d=\"M10 16h5\"/></svg>",
+  "color": "#047857"
+ },
+ {
+  "id": "milk-carton",
+  "ar": "كرتونة لبن",
+  "en": "Milk Carton",
+  "cat": "مشروب",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 9l3-5h4l3 5v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z\"/><path d=\"M10 4v5\"/><path d=\"M7 12h10\"/></svg>",
+  "color": "#B91C1C"
+ },
+ {
+  "id": "donut",
+  "ar": "دونات",
+  "en": "Donut",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M8 8l1 1\"/><path d=\"M15 15l1 1\"/></svg>",
+  "color": "#A16207"
  }
 ]
