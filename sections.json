@@ -3679,5 +3679,95 @@
   "desc": "أربع أسئلة موزعة على عمودين بسطر جواب صغير.",
   "html": "<section class=\"sec-ftc2\">\n  <div><b>مجاني؟</b><small>أيوه بالكامل.</small></div>\n  <div><b>محتاج حساب؟</b><small>لأ، افتح وانسخ.</small></div>\n  <div><b>ينفع تجاري؟</b><small>أيوه.</small></div>\n  <div><b>فيه دعم؟</b><small>على البريد.</small></div>\n</section>",
   "css": ".sec-ftc2{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-ftc2>div{min-width:0;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:grid;gap:2px}\n.sec-ftc2 b{font-size:8px}\n.sec-ftc2 small{font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "table-avatar-rows",
+  "ar": "جدول بأفاتارات",
+  "en": "Table With Avatars",
+  "cat": "جداول",
+  "desc": "جدول أعضاء بأفاتار دائري واسم ودور.",
+  "html": "<section class=\"sec-tar\">\n  <div class=\"r\"><i>م</i><b>منى سالم</b><small>تصميم</small></div>\n  <div class=\"r\"><i>ع</i><b>عمر فتحي</b><small>كود</small></div>\n  <div class=\"r\"><i>س</i><b>سلمى يوسف</b><small>محتوى</small></div>\n</section>",
+  "css": ".sec-tar{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-tar .r{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;padding:6px 0;min-width:0}\n.sec-tar .r+.r{border-top:1px solid var(--line)}\n.sec-tar i{width:20px;height:20px;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:8px;flex:none}\n.sec-tar b{font-size:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}\n.sec-tar small{font-size:7px;color:var(--muted);white-space:nowrap;flex:none}"
+ },
+ {
+  "id": "table-scroll-rows",
+  "ar": "جدول صفوفه كتير",
+  "en": "Scrollable Rows Table",
+  "cat": "جداول",
+  "desc": "جدول بارتفاع محدود وصفوف زيادة بتظهر بالسكرول.",
+  "html": "<section class=\"sec-tsr\">\n  <div class=\"hd\"><b>سجل التحديثات</b><small>اسكرول</small></div>\n  <div class=\"body\">\n    <div><span>أقسام</span><em>+١٠</em></div>\n    <div><span>أيقونات</span><em>+٢٠</em></div>\n    <div><span>تدرجات</span><em>+٤</em></div>\n    <div><span>ظلال</span><em>+٠</em></div>\n    <div><span>ثيمات</span><em>+٠</em></div>\n  </div>\n</section>",
+  "css": ".sec-tsr{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-tsr .hd{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:6px}\n.sec-tsr .hd b{font-size:9px}\n.sec-tsr .hd small{font-size:7px;color:var(--muted)}\n.sec-tsr .body{max-height:96px;overflow-y:auto;display:grid;gap:0}\n.sec-tsr .body>div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px solid var(--line);font-size:8px;min-width:0}\n.sec-tsr span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.sec-tsr em{font-style:normal;font-size:7px;color:var(--accent);white-space:nowrap;flex:none}"
+ },
+ {
+  "id": "dashboard-activity-feed",
+  "ar": "لوحة تحديثات",
+  "en": "Activity Feed Dashboard",
+  "cat": "لوحات",
+  "desc": "لوحة بخط تحديثات ونقط ملونة على الشمال.",
+  "html": "<section class=\"sec-daf\">\n  <div class=\"it\"><i></i><div><b>اتضاف قسم جديد</b><small>قبل ٥ دقايق</small></div></div>\n  <div class=\"it\"><i></i><div><b>اتعدلت أيقونة</b><small>قبل ساعة</small></div></div>\n  <div class=\"it\"><i></i><div><b>نشر نسخة</b><small>امبارح</small></div></div>\n</section>",
+  "css": ".sec-daf{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:9px}\n.sec-daf .it{display:flex;gap:8px;align-items:flex-start;min-width:0}\n.sec-daf i{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none;margin-top:4px}\n.sec-daf .it>div{display:grid;gap:1px;min-width:0}\n.sec-daf b{font-size:8px;line-height:1.4}\n.sec-daf small{font-size:7px;color:var(--muted)}"
+ },
+ {
+  "id": "dashboard-metric-pair",
+  "ar": "لوحة مؤشرين",
+  "en": "Two Metric Dashboard",
+  "cat": "لوحات",
+  "desc": "مؤشرين كبيرين بسهم صاعد ونسبة جنب كل واحد.",
+  "html": "<section class=\"sec-dmp\">\n  <div><small>زيارات</small><b>٨٬٤٠٠</b><em>↑ ١٢٪</em></div>\n  <div><small>طلبات</small><b>٢١٦</b><em>↑ ٤٪</em></div>\n</section>",
+  "css": ".sec-dmp{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.sec-dmp>div{min-width:0;padding:11px 9px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:2px}\n.sec-dmp small{font-size:7px;color:var(--muted)}\n.sec-dmp b{font-size:13px;white-space:nowrap;line-height:1.3}\n.sec-dmp em{font-style:normal;font-size:7px;color:#16a34a;white-space:nowrap}"
+ },
+ {
+  "id": "card-number-badge",
+  "ar": "كارت برقم",
+  "en": "Card With Number",
+  "cat": "كارت",
+  "desc": "كارت برقم كبير في الأول وعنوان وسطر وصف.",
+  "html": "<section class=\"sec-cnb2\">\n  <b class=\"n\">١</b>\n  <b class=\"t\">ابدأ بالهيرو</b>\n  <small>أول حاجة بتتشاف في الصفحة.</small>\n</section>",
+  "css": ".sec-cnb2{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:3px}\n.sec-cnb2 .n{font-size:20px;line-height:1;color:var(--accent);white-space:nowrap}\n.sec-cnb2 .t{font-size:9px;margin-top:3px}\n.sec-cnb2 small{font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "card-horizontal-thumb",
+  "ar": "كارت أفقي بصورة",
+  "en": "Horizontal Card With Thumb",
+  "cat": "كارت",
+  "desc": "كارت أفقي بصورة وهمية صغيرة على اليمين ونص على الشمال.",
+  "html": "<section class=\"sec-cht\">\n  <span class=\"ph\"></span>\n  <div><b>قسم أسئلة بسيط</b><small>سؤال وجواب في صندوق واحد.</small></div>\n</section>",
+  "css": ".sec-cht{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-cht .ph{width:52px;height:52px;border-radius:10px;flex:none;border:1px dashed var(--line);background-image:repeating-linear-gradient(135deg, var(--surface-2) 0 7px, transparent 7px 14px)}\n.sec-cht>div{display:grid;gap:2px;min-width:0}\n.sec-cht b{font-size:9px;line-height:1.4}\n.sec-cht small{font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "clients-avatar-row",
+  "ar": "عملاء بأفاتارات",
+  "en": "Client Avatars Row",
+  "cat": "عملاء",
+  "desc": "صف أفاتارات متراكبة وسطر عدد العملاء.",
+  "html": "<section class=\"sec-car\">\n  <div class=\"av\"><i>م</i><i>ع</i><i>س</i><i>+</i></div>\n  <small>٢٠ فريق بيستخدموا المكتبة</small>\n</section>",
+  "css": ".sec-car{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);flex-wrap:wrap}\n.sec-car .av{display:flex;flex:none}\n.sec-car i{width:22px;height:22px;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:8px;border:2px solid var(--surface);margin-inline-start:-6px}\n.sec-car i:first-child{margin-inline-start:0}\n.sec-car small{font-size:8px;color:var(--muted);min-width:0;line-height:1.5}"
+ },
+ {
+  "id": "steps-dots-line",
+  "ar": "خطوات بنقاط",
+  "en": "Steps Dots Line",
+  "cat": "خطوات",
+  "desc": "أربع نقاط على خط أفقي بأسماء صغيرة تحت كل نقطة.",
+  "html": "<section class=\"sec-sdl\">\n  <div class=\"ln\"></div>\n  <div class=\"pts\">\n    <div class=\"on\"><i></i><small>اختار</small></div>\n    <div class=\"on\"><i></i><small>انسخ</small></div>\n    <div><i></i><small>الصق</small></div>\n    <div><i></i><small>انشر</small></div>\n  </div>\n</section>",
+  "css": ".sec-sdl{box-sizing:border-box;width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);position:relative}\n.sec-sdl .ln{position:absolute;top:17px;left:18px;right:18px;height:1px;background:var(--line)}\n.sec-sdl .pts{display:flex;justify-content:space-between;gap:4px;position:relative}\n.sec-sdl .pts>div{display:grid;gap:5px;justify-items:center;min-width:0;flex:1 1 0}\n.sec-sdl i{width:8px;height:8px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line);display:block}\n.sec-sdl .on i{background:var(--accent);border-color:var(--accent)}\n.sec-sdl small{font-size:7px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "nav-tabs-underline",
+  "ar": "تبويبات بخط",
+  "en": "Underline Tabs",
+  "cat": "تنقل",
+  "desc": "تبويبات بخط تحت المختار بدل الخلفية.",
+  "html": "<section class=\"sec-ntu\">\n  <a class=\"on\" href=\"#\">أقسام</a>\n  <a href=\"#\">أيقونات</a>\n  <a href=\"#\">ألوان</a>\n</section>",
+  "css": ".sec-ntu{box-sizing:border-box;width:100%;display:flex;gap:12px;padding:0 12px;border-bottom:1px solid var(--line);background:var(--surface);overflow:hidden}\n.sec-ntu a{text-decoration:none;font-size:8px;color:var(--muted);padding:9px 0;white-space:nowrap;border-bottom:2px solid transparent;flex:none}\n.sec-ntu a.on{color:inherit;border-bottom-color:var(--accent)}"
+ },
+ {
+  "id": "nav-side-rail",
+  "ar": "شريط جانبي",
+  "en": "Side Rail Nav",
+  "cat": "تنقل",
+  "desc": "شريط جانبي ضيق بأيقونات صغيرة وعناوين تحتهم.",
+  "html": "<section class=\"sec-nsr\">\n  <a class=\"on\" href=\"#\"><i>◆</i><small>الكل</small></a>\n  <a href=\"#\"><i>◆</i><small>أقسام</small></a>\n  <a href=\"#\"><i>◆</i><small>أيقونات</small></a>\n</section>",
+  "css": ".sec-nsr{box-sizing:border-box;width:100%;display:flex;justify-content:space-around;gap:4px;padding:8px 6px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-nsr a{flex:1 1 0;min-width:0;text-decoration:none;display:grid;gap:3px;justify-items:center;padding:5px 2px;border-radius:9px;color:var(--muted)}\n.sec-nsr a.on{background:var(--surface-2);color:var(--accent)}\n.sec-nsr i{font-style:normal;font-size:9px;line-height:1}\n.sec-nsr small{font-size:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}"
  }
 ]
