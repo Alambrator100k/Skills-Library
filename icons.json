@@ -4570,5 +4570,185 @@
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 15L15 3l6 6L9 21z\"/><path d=\"M7 11l2 2\"/><path d=\"M10 8l2 2\"/><path d=\"M13 5l2 2\"/></svg>",
   "desc": "مسطرة — قياس وتنسيق.",
   "color": "#0D9488"
+ },
+ {
+  "id": "scissors",
+  "ar": "مقص",
+  "en": "Scissors",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"6\" cy=\"18\" r=\"2.5\"/><path d=\"M8 8l12 10\"/><path d=\"M8 16L20 6\"/></svg>",
+  "desc": "مقص — قص وتعديل.",
+  "color": "#64748B"
+ },
+ {
+  "id": "hammer",
+  "ar": "شاكوش",
+  "en": "Hammer",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 3l7 7-3 3-7-7z\"/><path d=\"M11 8l-8 8 5 5 8-8\"/></svg>",
+  "desc": "شاكوش — إصلاح.",
+  "color": "#B45309"
+ },
+ {
+  "id": "wrench",
+  "ar": "مفتاح ربط",
+  "en": "Wrench",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 3a5 5 0 0 0-4.6 7L3 17.4V21h3.6l7.4-7.4A5 5 0 0 0 21 9l-3 3-3-3 3-3a5 5 0 0 0-3-3z\"/></svg>",
+  "desc": "مفتاح ربط — صيانة.",
+  "color": "#475569"
+ },
+ {
+  "id": "screwdriver",
+  "ar": "مفك",
+  "en": "Screwdriver",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20l3-1 1-3\"/><path d=\"M8 16l7-7\"/><path d=\"M15 9l3-3 2 2-3 3z\"/><path d=\"M6 18l-2 2\"/></svg>",
+  "desc": "مفك — تركيب.",
+  "color": "#F59E0B"
+ },
+ {
+  "id": "brush",
+  "ar": "فرشاة",
+  "en": "Brush",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20c2 0 3-1 3-3s-1-3-3-3-2 1-2 3 0 3 2 3z\"/><path d=\"M7 17L20 4l-2-2L5 15\"/></svg>",
+  "desc": "فرشاة — دهان.",
+  "color": "#D946EF"
+ },
+ {
+  "id": "compass-draw",
+  "ar": "فرجار",
+  "en": "Compass Draw",
+  "cat": "أشكال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3v4\"/><path d=\"M12 7L6 21\"/><path d=\"M12 7l6 14\"/><circle cx=\"12\" cy=\"5\" r=\"2\"/></svg>",
+  "desc": "فرجار — رسم هندسي.",
+  "color": "#0891B2"
+ },
+ {
+  "id": "flashlight",
+  "ar": "كشاف",
+  "en": "Flashlight",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h10l-2 6v12H9V9z\"/><path d=\"M9 9h6\"/><path d=\"M12 13v3\"/></svg>",
+  "desc": "كشاف — إضاءة يد.",
+  "color": "#EAB308"
+ },
+ {
+  "id": "socket",
+  "ar": "مقبس",
+  "en": "Socket",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"4\"/><circle cx=\"9.5\" cy=\"12\" r=\"1.5\"/><circle cx=\"14.5\" cy=\"12\" r=\"1.5\"/></svg>",
+  "desc": "مقبس — كهربا.",
+  "color": "#0EA5E9"
+ },
+ {
+  "id": "fan",
+  "ar": "مروحة",
+  "en": "Fan",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M12 10c0-3 1-5 3-5s2 3-1 5\"/><path d=\"M14 12c3 0 5 1 5 3s-3 2-5-1\"/><path d=\"M12 14c0 3-1 5-3 5s-2-3 1-5\"/></svg>",
+  "desc": "مروحة — تهوية.",
+  "color": "#14B8A6"
+ },
+ {
+  "id": "air-vent",
+  "ar": "فتحة هواء",
+  "en": "Air Vent",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M7 9h10\"/><path d=\"M7 12h10\"/><path d=\"M7 15h6\"/></svg>",
+  "desc": "فتحة هواء — تكييف.",
+  "color": "#94A3B8"
+ },
+ {
+  "id": "thermometer-low",
+  "ar": "حرارة منخفضة",
+  "en": "Low Temp",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z\"/><path d=\"M12 9v6\"/><path d=\"M17 6h4\"/><path d=\"M17 9h3\"/></svg>",
+  "desc": "حرارة منخفضة — برد.",
+  "color": "#38BDF8"
+ },
+ {
+  "id": "weight",
+  "ar": "وزن",
+  "en": "Weight",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 18h16l-2-8H6z\"/><path d=\"M9 10V8a3 3 0 0 1 6 0v2\"/></svg>",
+  "desc": "وزن — أثقال.",
+  "color": "#334155"
+ },
+ {
+  "id": "scale",
+  "ar": "ميزان",
+  "en": "Scale",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v16\"/><path d=\"M6 20h12\"/><path d=\"M4 9h16\"/><path d=\"M4 9l-2 5h4z\"/><path d=\"M20 9l-2 5h4z\"/></svg>",
+  "desc": "ميزان — عدالة وقياس.",
+  "color": "#7C3AED"
+ },
+ {
+  "id": "horseshoe",
+  "ar": "حدوة",
+  "en": "Horseshoe",
+  "cat": "أشكال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 21V11a5 5 0 0 1 10 0v10\"/><path d=\"M7 17h3\"/><path d=\"M14 17h3\"/></svg>",
+  "desc": "حدوة — حظ.",
+  "color": "#CA8A04"
+ },
+ {
+  "id": "anchor",
+  "ar": "مرساة",
+  "en": "Anchor",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v14\"/><path d=\"M8 11H4a8 8 0 0 0 16 0h-4\"/></svg>",
+  "desc": "مرساة — ثبات.",
+  "color": "#0F766E"
+ },
+ {
+  "id": "ship",
+  "ar": "سفينة",
+  "en": "Ship",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 15l2 6h14l2-6z\"/><path d=\"M6 15V9h12v6\"/><path d=\"M12 9V4\"/><path d=\"M12 4h4l-1 3\"/></svg>",
+  "desc": "سفينة — شحن بحري.",
+  "color": "#0284C7"
+ },
+ {
+  "id": "plane-takeoff",
+  "ar": "إقلاع",
+  "en": "Takeoff",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 18h18\"/><path d=\"M4 14l16-6-2-3-5 2-6-4-2 1 3 5-4 1z\"/></svg>",
+  "desc": "إقلاع — سفر.",
+  "color": "#2563EB"
+ },
+ {
+  "id": "plane-landing",
+  "ar": "هبوط",
+  "en": "Landing",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 19h18\"/><path d=\"M4 9l16 5 1-3-6-2-3-6-2 1 1 6-5-1z\"/></svg>",
+  "desc": "هبوط — وصول.",
+  "color": "#0EA5E9"
+ },
+ {
+  "id": "train",
+  "ar": "قطر",
+  "en": "Train",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"3\" width=\"14\" height=\"13\" rx=\"3\"/><path d=\"M5 10h14\"/><path d=\"M9 16l-2 4\"/><path d=\"M15 16l2 4\"/><path d=\"M9 7h6\"/></svg>",
+  "desc": "قطر — مواصلات.",
+  "color": "#DC2626"
+ },
+ {
+  "id": "bus",
+  "ar": "أتوبيس",
+  "en": "Bus",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"13\" rx=\"2\"/><path d=\"M4 11h16\"/><path d=\"M7 17v3\"/><path d=\"M17 17v3\"/><path d=\"M8 8h8\"/></svg>",
+  "desc": "أتوبيس — نقل عام.",
+  "color": "#F97316"
  }
 ]
