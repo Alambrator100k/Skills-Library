@@ -3769,5 +3769,95 @@
   "desc": "شريط جانبي ضيق بأيقونات صغيرة وعناوين تحتهم.",
   "html": "<section class=\"sec-nsr\">\n  <a class=\"on\" href=\"#\"><i>◆</i><small>الكل</small></a>\n  <a href=\"#\"><i>◆</i><small>أقسام</small></a>\n  <a href=\"#\"><i>◆</i><small>أيقونات</small></a>\n</section>",
   "css": ".sec-nsr{box-sizing:border-box;width:100%;display:flex;justify-content:space-around;gap:4px;padding:8px 6px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-nsr a{flex:1 1 0;min-width:0;text-decoration:none;display:grid;gap:3px;justify-items:center;padding:5px 2px;border-radius:9px;color:var(--muted)}\n.sec-nsr a.on{background:var(--surface-2);color:var(--accent)}\n.sec-nsr i{font-style:normal;font-size:9px;line-height:1}\n.sec-nsr small{font-size:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}"
+ },
+ {
+  "id": "card-list-three",
+  "ar": "كارت بقائمة",
+  "en": "Card With List",
+  "cat": "كارت",
+  "desc": "كارت بعنوان وقائمة ثلاثة سطور بنقط.",
+  "html": "<section class=\"sec-clt\">\n  <b>القسم فيه</b>\n  <ul><li>عنوان وسطر وصف</li><li>زرار واحد</li><li>خلفية متغيرة</li></ul>\n</section>",
+  "css": ".sec-clt{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:7px}\n.sec-clt b{font-size:9px}\n.sec-clt ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}\n.sec-clt li{position:relative;padding-inline-start:11px;font-size:8px;color:var(--muted);line-height:1.5}\n.sec-clt li::before{content:\"\";position:absolute;inset-inline-start:0;top:6px;width:4px;height:4px;border-radius:50%;background:var(--accent)}"
+ },
+ {
+  "id": "card-image-top-text",
+  "ar": "كارت بصورة فوق",
+  "en": "Image Top Card",
+  "cat": "كارت",
+  "desc": "كارت بمستطيل صورة وهمي فوق وعنوان وسطر تحته.",
+  "html": "<section class=\"sec-cit2\">\n  <span class=\"ph\"><em>معاينة</em></span>\n  <b>كارت بسيط</b>\n  <small>صورة وعنوان وسطر، من غير تعقيد.</small>\n</section>",
+  "css": ".sec-cit2{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:6px}\n.sec-cit2 .ph{display:grid;place-items:center;height:76px;border-radius:10px;border:1px dashed var(--line);background-image:repeating-linear-gradient(135deg, var(--surface-2) 0 7px, transparent 7px 14px)}\n.sec-cit2 .ph em{font-style:normal;font-size:7px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:2px 8px;white-space:nowrap}\n.sec-cit2 b{font-size:9px}\n.sec-cit2 small{font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "card-action-row",
+  "ar": "كارت بسطر وزر",
+  "en": "Card Action Row",
+  "cat": "كارت",
+  "desc": "كارت بنص على اليمين وزر صغير على الطرف في سطر واحد.",
+  "html": "<section class=\"sec-car2\">\n  <div><b>جرّب قسم الأسئلة</b><small>سؤال وجواب في صندوق واحد.</small></div>\n  <a href=\"#\">افتح</a>\n</section>",
+  "css": ".sec-car2{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:9px;padding:11px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}\n.sec-car2>div{display:grid;gap:2px;min-width:0}\n.sec-car2 b{font-size:9px;line-height:1.4}\n.sec-car2 small{font-size:7px;color:var(--muted);line-height:1.5}\n.sec-car2 a{flex:none;text-decoration:none;font-size:8px;padding:6px 12px;border-radius:8px;background:var(--surface-2);color:inherit;white-space:nowrap}"
+ },
+ {
+  "id": "dashboard-mini-calendar",
+  "ar": "لوحة تقويم صغير",
+  "en": "Mini Calendar Dashboard",
+  "cat": "لوحات",
+  "desc": "تقويم شهر صغير بشبكة أيام ويوم محدد بلون الإجراء.",
+  "html": "<section class=\"sec-dmc\">\n  <div class=\"hd\"><b>ديسمبر</b><small>٢٠٢٦</small></div>\n  <div class=\"g\"><span>ح</span><span>ن</span><span>ث</span><span>ر</span><span>خ</span><span>ج</span><span>س</span>\n    <i>١</i><i>٢</i><i>٣</i><i>٤</i><i class=\"on\">٥</i><i>٦</i><i>٧</i></div>\n</section>",
+  "css": ".sec-dmc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-dmc .hd{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:7px}\n.sec-dmc .hd b{font-size:9px}\n.sec-dmc .hd small{font-size:7px;color:var(--muted)}\n.sec-dmc .g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;justify-items:center}\n.sec-dmc .g span{font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-dmc .g i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:7px;background:var(--surface-2);white-space:nowrap}\n.sec-dmc .g i.on{background:var(--accent);color:#fff}"
+ },
+ {
+  "id": "dashboard-legend-bars",
+  "ar": "لوحة أعمدة بمفتاح",
+  "en": "Bars With Legend",
+  "cat": "لوحات",
+  "desc": "أعمدة أفقية بأسماء ونسب ومفتاح لونين فوق.",
+  "html": "<section class=\"sec-dlb\">\n  <div class=\"lg\"><span><i></i>مكتمل</span><span><i class=\"b\"></i>متأخر</span></div>\n  <div class=\"it\"><small>تصميم</small><i><s style=\"width:78%\"></s></i></div>\n  <div class=\"it\"><small>كود</small><i><s class=\"b\" style=\"width:46%\"></s></i></div>\n</section>",
+  "css": ".sec-dlb{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:8px}\n.sec-dlb .lg{display:flex;gap:12px;flex-wrap:wrap}\n.sec-dlb .lg span{display:flex;align-items:center;gap:4px;font-size:7px;color:var(--muted);white-space:nowrap}\n.sec-dlb .lg i{width:6px;height:6px;border-radius:2px;background:var(--accent);display:block}\n.sec-dlb .lg i.b{background:var(--muted);opacity:.6}\n.sec-dlb .it{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:8px;min-width:0}\n.sec-dlb small{font-size:7px;white-space:nowrap;color:var(--muted)}\n.sec-dlb .it>i{display:block;height:6px;border-radius:20px;background:var(--surface-2);overflow:hidden}\n.sec-dlb s{display:block;height:100%;background:var(--accent);border-radius:20px;text-decoration:none}\n.sec-dlb s.b{background:var(--muted);opacity:.6}"
+ },
+ {
+  "id": "table-status-counts",
+  "ar": "جدول بعدادات",
+  "en": "Counts Table",
+  "cat": "جداول",
+  "desc": "جدول ثلاث حالات وعداد رقمي في عمود.",
+  "html": "<section class=\"sec-tsc\">\n  <div><span>مكتمل</span><em>١٧</em></div>\n  <div><span>قيد التنفيذ</span><em>٦</em></div>\n  <div><span>متأخر</span><em>٢</em></div>\n</section>",
+  "css": ".sec-tsc{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-tsc>div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0;min-width:0}\n.sec-tsc>div+div{border-top:1px solid var(--line)}\n.sec-tsc span{font-size:8px;color:var(--muted);min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tsc em{font-style:normal;font-size:9px;padding:2px 8px;border-radius:20px;background:var(--surface-2);white-space:nowrap;flex:none}"
+ },
+ {
+  "id": "table-mini-schedule",
+  "ar": "جدول مواعيد",
+  "en": "Mini Schedule Table",
+  "cat": "جداول",
+  "desc": "جدول مواعيد بوقت على الطرف وعنوان في النص.",
+  "html": "<section class=\"sec-tms\">\n  <div><em>٩:٠٠</em><b>مراجعة الكود</b></div>\n  <div><em>١١:٣٠</em><b>اجتماع الفريق</b></div>\n  <div><em>٣:٠٠</em><b>نشر النسخة</b></div>\n</section>",
+  "css": ".sec-tms{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-tms>div{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:center;padding:6px 0;min-width:0}\n.sec-tms>div+div{border-top:1px solid var(--line)}\n.sec-tms em{font-style:normal;font-size:7px;color:var(--accent);background:var(--surface-2);border-radius:6px;padding:2px 6px;white-space:nowrap;flex:none}\n.sec-tms b{font-size:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}"
+ },
+ {
+  "id": "clients-two-quotes",
+  "ar": "اقتباسين عملاء",
+  "en": "Two Client Quotes",
+  "cat": "عملاء",
+  "desc": "اقتباسين قصيرين في عمودين باسم الفريق تحت كل واحد.",
+  "html": "<section class=\"sec-ctq\">\n  <div><p>“سهّل علينا الشغل.”</p><small>فريق نُور</small></div>\n  <div><p>“كل حاجة جاهزة.”</p><small>فريق مدار</small></div>\n</section>",
+  "css": ".sec-ctq{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.sec-ctq>div{min-width:0;padding:11px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-ctq p{margin:0;font-size:8px;line-height:1.6}\n.sec-ctq small{font-size:7px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "footer-mini-links-row",
+  "ar": "فوتر بروابط أفقية",
+  "en": "Footer Links Row",
+  "cat": "فوتر",
+  "desc": "فوتر بسطر روابط أفقي ونقطة بين كل رابط والتاني.",
+  "html": "<section class=\"sec-fml\">\n  <a href=\"#\">عن المكتبة</a><i>·</i><a href=\"#\">الشروط</a><i>·</i><a href=\"#\">تواصل</a>\n</section>",
+  "css": ".sec-fml{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;padding:10px 12px;border-top:1px solid var(--line);background:var(--surface)}\n.sec-fml a{text-decoration:none;font-size:8px;color:var(--muted);white-space:nowrap}\n.sec-fml i{font-style:normal;font-size:8px;color:var(--line)}"
+ },
+ {
+  "id": "stats-triple-inline",
+  "ar": "ثلاثة أرقام بسطر",
+  "en": "Triple Stats Inline",
+  "cat": "أرقام",
+  "desc": "ثلاثة أرقام صغيرة في سطر واحد بفواصل بينهم.",
+  "html": "<section class=\"sec-sti\">\n  <div><b>١٢٠</b><small>سطر</small></div>\n  <i></i>\n  <div><b>٣</b><small>ملفات</small></div>\n  <i></i>\n  <div><b>٤</b><small>ألوان</small></div>\n</section>",
+  "css": ".sec-sti{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-sti>div{display:grid;gap:2px;justify-items:center;min-width:0;flex:1 1 0}\n.sec-sti b{font-size:12px;white-space:nowrap;line-height:1.3}\n.sec-sti small{font-size:7px;color:var(--muted);white-space:nowrap}\n.sec-sti i{width:1px;height:22px;background:var(--line);flex:none}"
  }
 ]
