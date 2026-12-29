@@ -657,5 +657,61 @@
   ],
   "css": ".grad-sunrise-soft{background:linear-gradient(135deg, #FFF1E6, #FFD9C0, #FFC1A6)}",
   "desc": "فاتح دافي لكروت الآراء."
+ },
+ {
+  "id": "grad-ink-teal",
+  "ar": "حبر فيروزي",
+  "en": "Ink Teal",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#0B1220",
+   "#123B45",
+   "#0F766E"
+  ],
+  "css": ".grad-ink-teal{background:linear-gradient(120deg, #0B1220, #123B45, #0F766E)}",
+  "desc": "غامق هادي لهيدر لوحة تحكم."
+ },
+ {
+  "id": "grad-ember-warm",
+  "ar": "جمر دافي",
+  "en": "Warm Ember",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#7C2D12",
+   "#EA580C",
+   "#FBBF24"
+  ],
+  "css": ".grad-ember-warm{background:linear-gradient(160deg, #7C2D12, #EA580C, #FBBF24)}",
+  "desc": "برتقالي قوي لأزرار الدعوة."
+ },
+ {
+  "id": "grad-royal-dusk",
+  "ar": "غروب ملكي",
+  "en": "Royal Dusk",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#312E81",
+   "#6D28D9",
+   "#DB2777"
+  ],
+  "css": ".grad-royal-dusk{background:linear-gradient(135deg, #312E81, #6D28D9, #DB2777)}",
+  "desc": "بنفسجي وردي لخلفية قسم آراء."
+ },
+ {
+  "id": "grad-mint-fog",
+  "ar": "نعناع ضبابي",
+  "en": "Mint Fog",
+  "cat": "خطي",
+  "kind": "linear",
+  "stops": [
+   "#ECFDF5",
+   "#D1FAE5",
+   "#A7F3D0"
+  ],
+  "css": ".grad-mint-fog{background:linear-gradient(180deg, #ECFDF5, #D1FAE5, #A7F3D0)}",
+  "desc": "أخضر فاتح لكروت النجاح."
  }
 ]
