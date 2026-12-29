@@ -2779,5 +2779,95 @@
   "desc": "فوتر بسيط بروابط اجتماعية نصية على الطرف.",
   "html": "<section class=\"sec-fst2\">\n  <b>المكتبة</b>\n  <nav><a href=\"#\">إكس</a><a href=\"#\">إنستجرام</a><a href=\"#\">جيت هب</a></nav>\n</section>",
   "css": ".sec-fst2{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap;padding:11px 13px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-fst2 b{font-size:9px;white-space:nowrap}\n.sec-fst2 nav{display:flex;gap:9px;flex-wrap:wrap}\n.sec-fst2 nav a{font-size:8px;color:var(--muted);text-decoration:none;white-space:nowrap}\n.sec-fst2 nav a:hover{color:var(--accent)}"
+ },
+ {
+  "id": "hero-pill-buttons",
+  "ar": "هيرو بأزرار كبسولة",
+  "en": "Hero Pill Buttons",
+  "cat": "هيرو",
+  "desc": "عنوان وسطر وصف وزرين على شكل كبسولة.",
+  "html": "<section class=\"sec-hpb\">\n  <b>ابدأ بمكوّن جاهز</b>\n  <small>كل حاجة معمولة بالعربي، ومن غير أي مكتبات.</small>\n  <div class=\"hpb-row\"><a href=\"#\">اتفرج</a><a class=\"hpb-ghost\" href=\"#\">المميزات</a></div>\n</section>",
+  "css": ".sec-hpb{box-sizing:border-box;width:100%;display:grid;gap:9px;justify-items:center;text-align:center;padding:22px 15px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}\n.sec-hpb b{font-size:15px;line-height:1.7}\n.sec-hpb small{font-size:9px;color:var(--muted);line-height:1.7}\n.sec-hpb .hpb-row{display:flex;gap:7px;flex-wrap:wrap;justify-content:center}\n.sec-hpb a{text-decoration:none;font-size:9px;padding:7px 16px;border-radius:30px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-hpb a.hpb-ghost{background:transparent;color:var(--text);border:1px solid var(--line)}"
+ },
+ {
+  "id": "features-icon-right-rows",
+  "ar": "ميزات بأيقونة على الشمال",
+  "en": "Icon Right Rows",
+  "cat": "ميزات",
+  "desc": "ثلاثة صفوف ميزات، الأيقونة على الشمال والنص على اليمين.",
+  "html": "<section class=\"sec-firr\">\n  <div><b>نسخ فوري</b><small>HTML وCSS جاهزين.</small><i>◈</i></div>\n  <div><b>معاينة حقيقية</b><small>تشوف قبل ما تنسخ.</small><i>◈</i></div>\n</section>",
+  "css": ".sec-firr{box-sizing:border-box;width:100%;display:grid;gap:6px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-firr>div{display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-items:center;padding:8px 9px;border-radius:10px;background:var(--bg);border:1px solid var(--line);min-width:0}\n.sec-firr b{font-size:9px}\n.sec-firr small{grid-column:1/2;font-size:8px;color:var(--muted);line-height:1.5}\n.sec-firr i{grid-row:1/3;grid-column:2/3;width:24px;height:24px;border-radius:8px;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:11px;flex:none}"
+ },
+ {
+  "id": "pricing-two-tiers-mini",
+  "ar": "باقتين صغيرتين",
+  "en": "Two Mini Tiers",
+  "cat": "أسعار",
+  "desc": "باقتين جانب بعض بسعر قصير وثلاث ميزات تحت كل سعر.",
+  "html": "<section class=\"sec-ptm2\">\n  <div><b>شهري</b><span class=\"ptm-num\">١٤٩</span><small>إلغاء في أي وقت</small></div>\n  <div class=\"ptm-hi\"><b>سنوي</b><span class=\"ptm-num\">١٤٩٠</span><small>شهرين مجانًا</small></div>\n</section>",
+  "css": ".sec-ptm2{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ptm2>div{display:grid;gap:4px;padding:11px 9px;border:1px solid var(--line);border-radius:11px;background:var(--bg);min-width:0}\n.sec-ptm2>div.ptm-hi{border-color:var(--accent)}\n.sec-ptm2 b{font-size:8px;color:var(--muted)}\n.sec-ptm2 .ptm-num{font-size:16px;font-weight:700;white-space:nowrap;display:inline-block}\n.sec-ptm2 small{font-size:7px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "stats-bars-vertical-pair",
+  "ar": "عمودين مقارنة",
+  "en": "Two Bar Compare",
+  "cat": "أرقام",
+  "desc": "مقارنة شهرين بعمودين طويلين ورقم تحت كل عمود.",
+  "html": "<section class=\"sec-sbvp\">\n  <div class=\"sbvp-bs\"><i style=\"height:62%\"></i><i style=\"height:88%\"></i></div>\n  <div class=\"sbvp-lb\"><span>شهر ١١<br /><b class=\"num\">٦٢٠</b></span><span>شهر ١٢<br /><b class=\"num\">٨٨٠</b></span></div>\n</section>",
+  "css": ".sec-sbvp{box-sizing:border-box;width:100%;display:grid;gap:7px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-sbvp .sbvp-bs{display:grid;grid-template-columns:1fr 1fr;align-items:end;height:74px}\n.sec-sbvp .sbvp-bs i{display:block;width:52px;justify-self:center;border-radius:6px 6px 0 0;background:var(--accent);opacity:.85}\n.sec-sbvp .sbvp-bs i:last-child{opacity:1}\n.sec-sbvp .sbvp-lb{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-size:7px;color:var(--muted);line-height:1.6}\n.sec-sbvp .sbvp-lb b{font-size:9px;color:var(--text);white-space:nowrap;display:inline-block}"
+ },
+ {
+  "id": "testimonial-quote-stats",
+  "ar": "اقتباس مع أرقام",
+  "en": "Quote With Stats",
+  "cat": "اراء",
+  "desc": "اقتباس قصير وتحته سطرين أرقام صغيرة.",
+  "html": "<section class=\"sec-tqs\">\n  <p>«السرعة في التنفيذ اتغيرت خالص.»</p>\n  <div class=\"tqs-n\"><span>وقت أقل <b class=\"num\">٤٠٪</b></span><span>تسليم أسرع <b class=\"num\">٢×</b></span></div>\n  <small>— فريق مدى</small>\n</section>",
+  "css": ".sec-tqs{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:15px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-tqs p{margin:0;font-size:10px;line-height:1.8}\n.sec-tqs .tqs-n{display:flex;gap:6px;flex-wrap:wrap}\n.sec-tqs .tqs-n span{font-size:7px;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:5px 8px;white-space:nowrap}\n.sec-tqs .tqs-n b{color:var(--accent);font-size:9px;white-space:nowrap;display:inline-block}\n.sec-tqs small{font-size:8px;color:var(--muted)}"
+ },
+ {
+  "id": "faq-tabs-simple",
+  "ar": "أسئلة بتبويبات",
+  "en": "FAQ Tabs Simple",
+  "cat": "أسئلة",
+  "desc": "تبويبين فوق وسؤال وجواب تحته.",
+  "html": "<section class=\"sec-fts2\">\n  <div class=\"fts-tabs\"><span class=\"on\">عام</span><span>الدفع</span></div>\n  <p><b>بيشتغل على أي فريمورك؟</b><small>أيوه، HTML وCSS بس.</small></p>\n</section>",
+  "css": ".sec-fts2{box-sizing:border-box;width:100%;display:grid;gap:9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fts2 .fts-tabs{display:flex;gap:5px}\n.sec-fts2 .fts-tabs span{font-size:8px;padding:4px 11px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--muted);white-space:nowrap}\n.sec-fts2 .fts-tabs span.on{background:var(--accent);border-color:var(--accent);color:#fff}\n.sec-fts2 p{margin:0;display:grid;gap:3px}\n.sec-fts2 b{font-size:10px}\n.sec-fts2 small{font-size:8px;color:var(--muted);line-height:1.6}"
+ },
+ {
+  "id": "gallery-two-tone",
+  "ar": "صورتين بدرجتين",
+  "en": "Two Tone Gallery",
+  "cat": "معرض",
+  "desc": "صورتين، واحدة غامقة وواحدة فاتحة، بوصف صغير فوق كل واحدة.",
+  "html": "<section class=\"sec-g2t\">\n  <figure><span>قبل</span></figure>\n  <figure class=\"g2t-l\"><span>بعد</span></figure>\n</section>",
+  "css": ".sec-g2t{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-g2t figure{margin:0;position:relative;height:74px;border-radius:10px;border:1px solid var(--line);background:repeating-linear-gradient(135deg,var(--surface-2) 0 8px,var(--bg) 8px 16px);overflow:hidden}\n.sec-g2t figure.g2t-l{background:repeating-linear-gradient(135deg,var(--bg) 0 8px,var(--surface-2) 8px 16px)}\n.sec-g2t figure span{position:absolute;top:5px;inset-inline-start:6px;font-size:7px;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:2px 7px}"
+ },
+ {
+  "id": "team-card-badges",
+  "ar": "فريق بشارات دور",
+  "en": "Team Role Badges",
+  "cat": "فريق",
+  "desc": "كروت أعضاء بشارة دور ملوّنة أعلى الاسم.",
+  "html": "<section class=\"sec-tcb2\">\n  <div><span>تصميم</span><b>ميار</b><small>واجهات</small></div>\n  <div><span>كود</span><b>حسن</b><small>فرونت</small></div>\n</section>",
+  "css": ".sec-tcb2{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-tcb2>div{display:grid;gap:4px;justify-items:start;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-width:0}\n.sec-tcb2 span{font-size:7px;color:var(--accent);background:var(--surface-2);border-radius:20px;padding:2px 8px;white-space:nowrap}\n.sec-tcb2 b{font-size:9px;white-space:nowrap}\n.sec-tcb2 small{font-size:7px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "form-comment-inline",
+  "ar": "تعليق بسطر",
+  "en": "Inline Comment Form",
+  "cat": "فورم",
+  "desc": "حقل تعليق وزر إرسال جانب بعض.",
+  "html": "<section class=\"sec-fci2\">\n  <input type=\"text\" placeholder=\"اكتب تعليق…\" />\n  <button type=\"button\">أرسل</button>\n</section>",
+  "css": ".sec-fci2{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr auto;gap:6px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fci2 input{width:100%;min-width:0;box-sizing:border-box;font:inherit;font-size:10px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text)}\n.sec-fci2 button{font:inherit;font-size:10px;padding:8px 14px;border:0;border-radius:9px;background:var(--accent);color:#fff;cursor:pointer;white-space:nowrap}"
+ },
+ {
+  "id": "footer-two-rows-bordered",
+  "ar": "فوتر بسطرين متباعدين",
+  "en": "Footer Two Rows Bordered",
+  "cat": "فوتر",
+  "desc": "فوتر بسطر روابط فوق وخط وسطر حقوق تحت.",
+  "html": "<section class=\"sec-f2rb\">\n  <nav><a href=\"#\">أقسام</a><a href=\"#\">أيقونات</a><a href=\"#\">برومبتات</a></nav>\n  <div><span>© ٢٠٢٦ المكتبة</span><span>اتعمل بعناية</span></div>\n</section>",
+  "css": ".sec-f2rb{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:12px 13px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-f2rb nav{display:flex;gap:11px;flex-wrap:wrap}\n.sec-f2rb nav a{font-size:8px;color:var(--text);text-decoration:none;white-space:nowrap}\n.sec-f2rb>div{display:flex;justify-content:space-between;gap:8px;padding-top:7px;border-top:1px solid var(--line)}\n.sec-f2rb>div span{font-size:7px;color:var(--muted);white-space:nowrap}"
  }
 ]
