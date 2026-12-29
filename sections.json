@@ -1249,5 +1249,95 @@
   "desc": "شريط إعلان رفيع فوق الهيدر بنص قصير وزر إغلاق صغير، بخلفية ملوّنة.",
   "html": "<section class=\"sec-ann\">\n  <div class=\"bar\"><span>خصم ٢٥٪ على أول شهر — الكود EMPEROR25</span><a href=\"#\">×</a></div>\n</section>",
   "css": ".sec-ann{padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ann .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;border-radius:9px;background:var(--accent-soft)}\n.sec-ann span{font-size:11px;color:var(--accent)}\n.sec-ann a{font-size:13px;color:var(--accent);text-decoration:none;line-height:1}"
+ },
+ {
+  "id": "hero-product",
+  "ar": "هيرو منتج",
+  "en": "Product Hero",
+  "cat": "هيرو",
+  "desc": "هيرو منتج: اسم المنتج، سطر قيمة، أربع مواصفات سريعة في صف، وزر شراء.",
+  "html": "<section class=\"sec-hprod\">\n  <span class=\"k\">مكتبة أكواد</span>\n  <h2>مكتبة الإمبراطور</h2>\n  <p>كل مكوّنات الصفحة في مكان واحد، بمعاينة حية وكود جاهز.</p>\n  <div class=\"sp\"><span>أقسام كاملة</span><span>أيقونات بلونها</span><span>صفر مكتبات</span><span>RTL كامل</span></div>\n  <a class=\"buy\" href=\"#\">اشترِ الآن</a>\n</section>",
+  "css": ".sec-hprod{padding:24px 18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-hprod .k{font-size:10px;letter-spacing:.5px;color:var(--muted);border:1px solid var(--line-soft);border-radius:999px;padding:3px 10px}\n.sec-hprod h2{margin:12px 0 6px;font-size:23px}\n.sec-hprod p{margin:0 0 12px;font-size:12.5px;color:var(--muted);line-height:1.6}\n.sec-hprod .sp{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-block-end:14px}\n.sec-hprod .sp span{font-size:10px;color:var(--muted);background:var(--surface-2);border:1px solid var(--line-soft);border-radius:7px;padding:4px 8px}\n.sec-hprod .buy{display:inline-block;padding:10px 24px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:13px}"
+ },
+ {
+  "id": "features-numbered-cards",
+  "ar": "كروت بأرقام",
+  "en": "Numbered Cards",
+  "cat": "ميزات",
+  "desc": "ثلاث كروت ميزات برقم كبير باهت في الركن، وعنوان وسطر شرح. شكل مرتب وواضح.",
+  "html": "<section class=\"sec-fnumcards\">\n  <article><span>١</span><b>مكوّنات جاهزة</b><p>تنسخ وتحط، من غير تعديل.</p></article>\n  <article><span>٢</span><b>معاينة حية</b><p>تشوف الشكل قبل ما تاخده.</p></article>\n  <article><span>٣</span><b>كود نظيف</b><p>HTML وCSS بس.</p></article>\n</section>",
+  "css": ".sec-fnumcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fnumcards article{position:relative;padding:14px;border:1px solid var(--line-soft);border-radius:11px;background:var(--surface-2);overflow:hidden}\n.sec-fnumcards span{position:absolute;inset-block-start:6px;inset-inline-end:10px;font-size:26px;font-weight:700;color:var(--accent);opacity:.12}\n.sec-fnumcards b{display:block;font-size:12px;margin-block-end:4px}\n.sec-fnumcards p{margin:0;font-size:11px;color:var(--muted);line-height:1.55}"
+ },
+ {
+  "id": "pricing-comparison-list",
+  "ar": "مقارنة خطتين",
+  "en": "Two Plan Rows",
+  "cat": "أسعار",
+  "desc": "مقارنة صفوف بين خطتين: اسم الميزة في النص والقيمتين على الجنبين، والخطة الأغلى ملوّنة.",
+  "html": "<section class=\"sec-prows\">\n  <div class=\"h\"><span>الميزة</span><b>أساسي</b><b class=\"on\">فريق</b></div>\n  <div class=\"r\"><span>مشاريع</span><span>١</span><span class=\"on\">∞</span></div>\n  <div class=\"r\"><span>أعضاء</span><span>١</span><span class=\"on\">١٠</span></div>\n  <div class=\"r\"><span>دعم</span><span>بريد</span><span class=\"on\">أولوية</span></div>\n  <div class=\"f\"><span></span><b>٩٩</b><b class=\"on\">٢٤٩</b></div>\n</section>",
+  "css": ".sec-prows{padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);font-size:11.5px}\n.sec-prows .h,.sec-prows .r,.sec-prows .f{display:grid;grid-template-columns:1.3fr .8fr .8fr;gap:6px;padding:8px 0;text-align:center;align-items:center}\n.sec-prows .h{color:var(--muted);font-size:10.5px;border-block-end:1px solid var(--line)}\n.sec-prows .h span{text-align:start}\n.sec-prows .r{border-block-end:1px solid var(--line-soft);color:var(--muted)}\n.sec-prows .r span:first-child{text-align:start;color:var(--text)}\n.sec-prows .on{color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}\n.sec-prows .f{border-block-end:0;font-size:13px}"
+ },
+ {
+  "id": "testimonial-big-mark",
+  "ar": "اقتباس بعلامة",
+  "en": "Big Mark Quote",
+  "cat": "آراء",
+  "desc": "اقتباس بعلامة تنصيص كبيرة جدًا في الأول، ونص بحجم كبير، واسم صغير تحته.",
+  "html": "<section class=\"sec-bigmark\">\n  <span class=\"m\">”</span>\n  <p>أحسن حاجة حصلت لمشروعي: بدأت أنشر صفحات كاملة في يوم واحد.</p>\n  <b>مصطفى ع.</b>\n</section>",
+  "css": ".sec-bigmark{padding:20px 18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-bigmark .m{font-size:56px;line-height:.6;color:var(--accent);opacity:.3;display:block;margin-block-end:8px}\n.sec-bigmark p{margin:0 0 12px;font-size:15px;line-height:1.7}\n.sec-bigmark b{font-size:11.5px;color:var(--muted)}"
+ },
+ {
+  "id": "content-checklist",
+  "ar": "تشيك ليست",
+  "en": "Checklist",
+  "cat": "محتوى",
+  "desc": "تشيك ليست بمربعات مرسومة (من غير إدخال) وعناصر مشطوبة اختياريًا. للقوائم داخل المقال.",
+  "html": "<section class=\"sec-chk\">\n  <b>قبل ما تنشر</b>\n  <ul>\n    <li class=\"done\">رتّبت العناوين</li>\n    <li class=\"done\">جرّبت على الموبايل</li>\n    <li>ضفت وصف للصفحة</li>\n    <li>راجعت الروابط</li>\n  </ul>\n</section>",
+  "css": ".sec-chk{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-chk b{font-size:12.5px;display:block;margin-block-end:8px}\n.sec-chk ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:11.5px;color:var(--text)}\n.sec-chk li{display:flex;align-items:center;gap:8px}\n.sec-chk li::before{content:\"\";flex:none;width:15px;height:15px;border-radius:4px;border:1.5px solid var(--line);background:var(--bg)}\n.sec-chk li.done{color:var(--muted)}\n.sec-chk li.done::before{content:\"✓\";border-color:var(--accent);background:var(--accent);color:#fff;font-size:10px;display:grid;place-items:center}"
+ },
+ {
+  "id": "gallery-duo",
+  "ar": "صورتين",
+  "en": "Image Duo",
+  "cat": "معرض",
+  "desc": "صورتين كبيرتين جنب بعض بارتفاع واحد، وتسمية صغيرة تحت كل واحدة.",
+  "html": "<section class=\"sec-duo\">\n  <figure><div class=\"im\"></div><figcaption>قبل</figcaption></figure>\n  <figure><div class=\"im alt\"></div><figcaption>بعد</figcaption></figure>\n</section>",
+  "css": ".sec-duo{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-duo figure{margin:0;display:grid;gap:6px}\n.sec-duo .im{height:104px;border-radius:10px;background:linear-gradient(140deg,var(--surface-2),var(--line-soft));border:1px solid var(--line-soft)}\n.sec-duo .im.alt{background:linear-gradient(140deg,var(--accent),var(--accent-2));opacity:.85}\n.sec-duo figcaption{font-size:10.5px;color:var(--muted);text-align:center}"
+ },
+ {
+  "id": "team-founder",
+  "ar": "المؤسس",
+  "en": "Founder Card",
+  "cat": "فريق",
+  "desc": "كارت مؤسس: صورة دائرية كبيرة، اسم ودور، فقرة نبذة، وتوقيع صغير.",
+  "html": "<section class=\"sec-founder\">\n  <span class=\"av\">أ</span>\n  <b>أحمد فتحي</b>\n  <small>مؤسس المكتبة</small>\n  <p>بدأت المكتبة بمجموعة أقسام كنت بستخدمها في شغلي، وبقت مرجع عربي كامل.</p>\n</section>",
+  "css": ".sec-founder{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center;display:grid;justify-items:center;gap:4px}\n.sec-founder .av{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,var(--accent),var(--accent-2));color:#fff;font-size:19px;margin-block-end:6px}\n.sec-founder b{font-size:13.5px}\n.sec-founder small{font-size:11px;color:var(--muted)}\n.sec-founder p{margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7;max-width:260px}"
+ },
+ {
+  "id": "form-contact-mini",
+  "ar": "تواصل مصغّر",
+  "en": "Mini Contact",
+  "cat": "فورم",
+  "desc": "فورم تواصل بثلاث حقول (اسم، بريد، رسالة) وزر إرسال، في كارت واحد مضغوط.",
+  "html": "<section class=\"sec-cmini\">\n  <b>كلّمنا</b>\n  <input type=\"text\" placeholder=\"اسمك\" />\n  <input type=\"email\" placeholder=\"بريدك\" />\n  <textarea rows=\"3\" placeholder=\"رسالتك\"></textarea>\n  <button type=\"button\">إرسال</button>\n</section>",
+  "css": ".sec-cmini{display:grid;gap:8px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-cmini b{font-size:12.5px}\n.sec-cmini input,.sec-cmini textarea{padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12px;resize:vertical}\n.sec-cmini button{padding:10px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12.5px;cursor:pointer}"
+ },
+ {
+  "id": "content-compare-table",
+  "ar": "جدول مقارنة",
+  "en": "Compare Table",
+  "cat": "محتوى",
+  "desc": "جدول مقارنة ثلاثة أعمدة بعلامات صح وخطوط، وصف عنوان أول، وسطر ختامي بالسعر.",
+  "html": "<section class=\"sec-ctable\">\n  <div class=\"h\"><span></span><b>مجاني</b><b>مدفوع</b></div>\n  <div class=\"r\"><span>أقسام</span><b>٥</b><b>الكل</b></div>\n  <div class=\"r\"><span>أيقونات</span><b>٢٠</b><b>الكل</b></div>\n  <div class=\"r\"><span>تصدير</span><b class=\"no\">—</b><b class=\"yes\">✓</b></div>\n  <div class=\"r\"><span>دعم</span><b class=\"no\">—</b><b class=\"yes\">✓</b></div>\n</section>",
+  "css": ".sec-ctable{padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);font-size:11.5px}\n.sec-ctable .h,.sec-ctable .r{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:8px 0;align-items:center;text-align:center}\n.sec-ctable .h{color:var(--muted);font-size:10.5px;border-block-end:1px solid var(--line)}\n.sec-ctable .r{border-block-end:1px solid var(--line-soft)}\n.sec-ctable .r:last-child{border-block-end:0}\n.sec-ctable span{text-align:start;color:var(--muted)}\n.sec-ctable b{font-weight:600}\n.sec-ctable .yes{color:var(--ok)}\n.sec-ctable .no{color:var(--muted)}"
+ },
+ {
+  "id": "nav-progress",
+  "ar": "شريط تقدم",
+  "en": "Reading Progress",
+  "cat": "تنقل",
+  "desc": "شريط تقدم قراءة رفيع في الأعلى بنسبة مكتوبة، وشريط ملون بيوضح الموضع. بسيط وبيتحط ثابت.",
+  "html": "<section class=\"sec-prog\">\n  <div class=\"lbl\"><span>مقدمة الدليل</span><small>٤٥٪</small></div>\n  <div class=\"track\"><i style=\"width:45%\"></i></div>\n</section>",
+  "css": ".sec-prog{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-prog .lbl{display:flex;justify-content:space-between;align-items:center;margin-block-end:8px;font-size:11px}\n.sec-prog .lbl small{color:var(--accent)}\n.sec-prog .track{height:6px;border-radius:3px;background:var(--surface-2);overflow:hidden}\n.sec-prog .track i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}"
  }
 ]
