@@ -7326,5 +7326,165 @@
   "cat": "أشكال",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a3 3 0 0 0 3-3 9 9 0 0 0-8-11z\"/><circle cx=\"8\" cy=\"9\" r=\"1.2\"/><circle cx=\"12\" cy=\"7\" r=\"1.2\"/><circle cx=\"16\" cy=\"9\" r=\"1.2\"/></svg>",
   "color": "#EC4899"
+ },
+ {
+  "id": "plant-pot",
+  "ar": "أصيص",
+  "en": "Plant Pot",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 12h12l-1 8H7z\"/><path d=\"M12 12V7\"/><path d=\"M12 9c0-2 1-4 4-4 0 2-2 4-4 4z\"/><path d=\"M12 11c0-2-1-4-4-4 0 2 2 4 4 4z\"/></svg>",
+  "color": "#F0ABFC"
+ },
+ {
+  "id": "picture-frame",
+  "ar": "برواز",
+  "en": "Picture Frame",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><rect x=\"7\" y=\"6\" width=\"10\" height=\"12\" rx=\"1\"/><path d=\"M7 15l3-3 2 2 2-2 3 3\"/></svg>",
+  "color": "#F43F5E"
+ },
+ {
+  "id": "toothbrush",
+  "ar": "فرشاة أسنان",
+  "en": "Toothbrush",
+  "cat": "صحة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20l10-10\"/><rect x=\"12\" y=\"4\" width=\"8\" height=\"4\" rx=\"1\" transform=\"rotate(45 16 6)\"/><path d=\"M6 18l-2 2\"/></svg>",
+  "color": "#F472B6"
+ },
+ {
+  "id": "syringe-2",
+  "ar": "سرنجة",
+  "en": "Syringe",
+  "cat": "صحة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4l6 6\"/><path d=\"M11 7l6 6-6 6-6-6z\"/><path d=\"M9 9l6 6\"/><path d=\"M5 19l2-2\"/></svg>",
+  "color": "#FACC15"
+ },
+ {
+  "id": "dumbbell-3",
+  "ar": "أثقال",
+  "en": "Weights",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 8v8M15 8v8\"/><path d=\"M9 12h6\"/><path d=\"M5 10v4M19 10v4\"/></svg>",
+  "color": "#FBBF24"
+ },
+ {
+  "id": "stopwatch-sport",
+  "ar": "ساعة رياضة",
+  "en": "Sport Watch",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"13\" r=\"7\"/><path d=\"M12 13V9\"/><path d=\"M10 2h4\"/><path d=\"M9 6l-2-2M15 6l2-2\"/></svg>",
+  "color": "#059669"
+ },
+ {
+  "id": "hand-cart",
+  "ar": "عربة يد",
+  "en": "Hand Cart",
+  "cat": "تسوق",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 5h3l2 9h10\"/><circle cx=\"9\" cy=\"19\" r=\"1.5\"/><circle cx=\"17\" cy=\"19\" r=\"1.5\"/><path d=\"M18 14V8h-6\"/></svg>",
+  "color": "#06B6D4"
+ },
+ {
+  "id": "money-bag-2",
+  "ar": "كيس فلوس",
+  "en": "Money Bag",
+  "cat": "مال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 7l-2-3h10l-2 3\"/><path d=\"M9 7h6a6 6 0 0 1 6 6v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2a6 6 0 0 1 6-6z\"/><path d=\"M12 12h.01M12 16h.01\"/></svg>",
+  "color": "#0EA5A4"
+ },
+ {
+  "id": "atm",
+  "ar": "ماكينة صراف",
+  "en": "ATM",
+  "cat": "مال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><rect x=\"7\" y=\"6\" width=\"10\" height=\"5\" rx=\"1\"/><path d=\"M8 14h8M8 17h5\"/></svg>",
+  "color": "#0F172A"
+ },
+ {
+  "id": "compass-draw-3",
+  "ar": "فرجار",
+  "en": "Drawing Compass",
+  "cat": "أدوات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v4\"/><circle cx=\"12\" cy=\"4\" r=\"1.5\"/><path d=\"M12 8l-4 12M12 8l4 12\"/><path d=\"M9 16h6\"/></svg>",
+  "color": "#10B981"
+ },
+ {
+  "id": "screwdriver-2",
+  "ar": "مفك",
+  "en": "Screwdriver Tool",
+  "cat": "أدوات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 3l6 6-3 3-6-6z\"/><path d=\"M12 6l-8 8v4h4l8-8\"/></svg>",
+  "color": "#1E293B"
+ },
+ {
+  "id": "tape-2",
+  "ar": "شريط لاصق",
+  "en": "Tape",
+  "cat": "مكتب",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"12\" r=\"7\"/><circle cx=\"10\" cy=\"12\" r=\"2.5\"/><path d=\"M17 9h4v6h-4\"/></svg>",
+  "color": "#1E3A8A"
+ },
+ {
+  "id": "paperclip-2",
+  "ar": "مشبك ورق",
+  "en": "Paperclip",
+  "cat": "مكتب",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 12V8a4 4 0 0 1 8 0v9a3 3 0 0 1-6 0V9a1.5 1.5 0 0 1 3 0v7\"/></svg>",
+  "color": "#1E40AF"
+ },
+ {
+  "id": "tablet-2",
+  "ar": "تابلت",
+  "en": "Tablet",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><path d=\"M10 18h4\"/></svg>",
+  "color": "#1F2937"
+ },
+ {
+  "id": "watch-3",
+  "ar": "ساعة يد",
+  "en": "Wristwatch",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"3\"/><path d=\"M12 10v2l2 1\"/><path d=\"M9 6V2h6v4M9 18v4h6v-4\"/></svg>",
+  "color": "#22D3EE"
+ },
+ {
+  "id": "projector",
+  "ar": "بروجيكتور",
+  "en": "Projector",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"8\" width=\"20\" height=\"9\" rx=\"2\"/><circle cx=\"8\" cy=\"12.5\" r=\"2\"/><path d=\"M14 11h5M14 14h3\"/><path d=\"M6 17v3M18 17v3\"/></svg>",
+  "color": "#34D399"
+ },
+ {
+  "id": "solar-panel",
+  "ar": "ألواح شمسية",
+  "en": "Solar Panel",
+  "cat": "طبيعة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 14l3-9h10l3 9z\"/><path d=\"M7 9h10M6 12h12\"/><path d=\"M12 14v7M8 21h8\"/></svg>",
+  "color": "#38BDF8"
+ },
+ {
+  "id": "wind-turbine",
+  "ar": "توربين رياح",
+  "en": "Wind Turbine",
+  "cat": "طبيعة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21V9\"/><path d=\"M12 9l6-3M12 9l-3 6M12 9l-6 0\"/><circle cx=\"12\" cy=\"9\" r=\"1.5\"/><path d=\"M8 21h8\"/></svg>",
+  "color": "#3B82F6"
+ },
+ {
+  "id": "toolbox",
+  "ar": "صندوق عُدة",
+  "en": "Toolbox",
+  "cat": "أدوات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"8\" width=\"20\" height=\"12\" rx=\"2\"/><path d=\"M8 8V6h8v2\"/><path d=\"M2 13h20\"/><path d=\"M10 13v3h4v-3\"/></svg>",
+  "color": "#4B5563"
+ },
+ {
+  "id": "paint-bucket",
+  "ar": "دلو دهان",
+  "en": "Paint Bucket",
+  "cat": "أدوات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 9l7-6 7 6-7 12z\"/><path d=\"M8 6l7 12\"/><path d=\"M19 15c1 1.5 1.5 2.5 1.5 3.5a1.5 1.5 0 0 1-3 0c0-1 .5-2 1.5-3.5z\"/></svg>",
+  "color": "#4F46E5"
  }
 ]
