@@ -358,5 +358,41 @@
   "value": "inset 0 -2px 6px rgba(15,23,42,.18)",
   "css": ".sh-inner-bottom{box-shadow:inset 0 -2px 6px rgba(15,23,42,.18)}",
   "desc": "ظل داخلي من تحت — حقول وشرائط."
+ },
+ {
+  "id": "sh-ring-accent",
+  "ar": "حلقة إجراء",
+  "en": "Accent Ring",
+  "cat": "توهج",
+  "value": "0 0 0 3px rgba(124,92,255,.28)",
+  "css": ".sh-ring-accent{box-shadow:0 0 0 3px rgba(124,92,255,.28)}",
+  "desc": "حلقة رقيقة حول العنصر المختار."
+ },
+ {
+  "id": "sh-card-lift",
+  "ar": "رفعة كارت",
+  "en": "Card Lift",
+  "cat": "طبقات",
+  "value": "0 10px 22px -8px rgba(15,23,42,.45)",
+  "css": ".sh-card-lift{box-shadow:0 10px 22px -8px rgba(15,23,42,.45)}",
+  "desc": "رفعة ناعمة لكروت المقدمة."
+ },
+ {
+  "id": "sh-glow-teal",
+  "ar": "توهج فيروزي",
+  "en": "Teal Glow",
+  "cat": "توهج",
+  "value": "0 0 22px rgba(13,148,136,.35)",
+  "css": ".sh-glow-teal{box-shadow:0 0 22px rgba(13,148,136,.35)}",
+  "desc": "توهج أخضر مزرق للأزرار الثانوية."
+ },
+ {
+  "id": "sh-outline-soft",
+  "ar": "إطار ناعم",
+  "en": "Soft Outline",
+  "cat": "حاد",
+  "value": "0 0 0 1px rgba(148,163,184,.35)",
+  "css": ".sh-outline-soft{box-shadow:0 0 0 1px rgba(148,163,184,.35)}",
+  "desc": "إطار رقيق بدل الحدود الصريحة."
  }
 ]
