@@ -7486,5 +7486,173 @@
   "cat": "أدوات",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 9l7-6 7 6-7 12z\"/><path d=\"M8 6l7 12\"/><path d=\"M19 15c1 1.5 1.5 2.5 1.5 3.5a1.5 1.5 0 0 1-3 0c0-1 .5-2 1.5-3.5z\"/></svg>",
   "color": "#4F46E5"
+ },
+ {
+  "id": "motorcycle",
+  "ar": "موتوسيكل",
+  "en": "Motorcycle",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"5\" cy=\"16\" r=\"3\"/><circle cx=\"19\" cy=\"16\" r=\"3\"/><path d=\"M8 16h5l3-6h-3\"/><path d=\"M11 10l-2-3H6\"/></svg>",
+  "color": "#5B21B6"
+ },
+ {
+  "id": "truck-2",
+  "ar": "شاحنة",
+  "en": "Truck",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"7\" width=\"11\" height=\"8\" rx=\"1\"/><path d=\"M13 10h4l4 4v1h-8z\"/><circle cx=\"6\" cy=\"18\" r=\"1.8\"/><circle cx=\"17\" cy=\"18\" r=\"1.8\"/></svg>",
+  "color": "#6B7280"
+ },
+ {
+  "id": "tractor",
+  "ar": "تراكتور",
+  "en": "Tractor",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"16\" r=\"4\"/><circle cx=\"18\" cy=\"17\" r=\"2.5\"/><path d=\"M3 16V8h5v5h6l2 3\"/><path d=\"M11 13V9h4\"/></svg>",
+  "color": "#6D28D9"
+ },
+ {
+  "id": "sailboat",
+  "ar": "قارب شراع",
+  "en": "Sailboat",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 17h18l-3 4H6z\"/><path d=\"M12 17V4l7 13z\"/><path d=\"M12 6v11\"/></svg>",
+  "color": "#78716C"
+ },
+ {
+  "id": "traffic-light",
+  "ar": "إشارة مرور",
+  "en": "Traffic Light",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"8\" y=\"2\" width=\"8\" height=\"15\" rx=\"2\"/><circle cx=\"12\" cy=\"6\" r=\"1.5\"/><circle cx=\"12\" cy=\"10\" r=\"1.5\"/><circle cx=\"12\" cy=\"14\" r=\"1.5\"/><path d=\"M12 17v4M9 21h6\"/></svg>",
+  "color": "#7F1D1D"
+ },
+ {
+  "id": "sun-cloud-2",
+  "ar": "شمس وسحابة",
+  "en": "Sun and Cloud",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"3\"/><path d=\"M8 2v1M3 8H2M14 8h-1M4.5 4.5l.7.7\"/><path d=\"M9 18a4 4 0 0 1 1-8 5 5 0 0 1 9 2 3 3 0 0 1 0 6z\"/></svg>",
+  "color": "#84CC16"
+ },
+ {
+  "id": "fog",
+  "ar": "شبورة",
+  "en": "Fog",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9a5 5 0 0 1 10-1 4 4 0 0 1 5 4\"/><path d=\"M3 14h18M5 18h14\"/></svg>",
+  "color": "#93C5FD"
+ },
+ {
+  "id": "thermometer-hot",
+  "ar": "حرارة عالية",
+  "en": "Hot Weather",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 13V5a2 2 0 0 1 4 0v8a4 4 0 1 1-4 0z\"/><path d=\"M12 9v7\"/><path d=\"M17 5l2-1M17 9h2\"/></svg>",
+  "color": "#94A3B8"
+ },
+ {
+  "id": "laptop-code",
+  "ar": "لابتوب كود",
+  "en": "Coding Laptop",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"11\" rx=\"2\"/><path d=\"M2 18h20l-2-3H4z\"/><path d=\"M10 8l-2 2 2 2M14 8l2 2-2 2\"/></svg>",
+  "color": "#A3E635"
+ },
+ {
+  "id": "browser-window",
+  "ar": "نافذة متصفح",
+  "en": "Browser Window",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/><path d=\"M2 9h20\"/><circle cx=\"5.5\" cy=\"6.5\" r=\".8\"/><circle cx=\"8\" cy=\"6.5\" r=\".8\"/></svg>",
+  "color": "#A855F7"
+ },
+ {
+  "id": "mouse-click",
+  "ar": "ضغطة ماوس",
+  "en": "Click",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"3\" width=\"10\" height=\"16\" rx=\"5\"/><path d=\"M12 3v6\"/><path d=\"M7 9h10\"/></svg>",
+  "color": "#C026D3"
+ },
+ {
+  "id": "cursor-arrow",
+  "ar": "مؤشر",
+  "en": "Cursor",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 3l14 8-6 1.5L10 19z\"/></svg>",
+  "color": "#CA8A04"
+ },
+ {
+  "id": "keyboard-3",
+  "ar": "كيبورد",
+  "en": "Keyboard",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"7\" width=\"20\" height=\"10\" rx=\"2\"/><path d=\"M6 10h.01M9 10h.01M12 10h.01M15 10h.01M18 10h.01M7 14h10\"/></svg>",
+  "color": "#D97706"
+ },
+ {
+  "id": "webcam",
+  "ar": "كاميرا ويب",
+  "en": "Webcam",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"4\"/><circle cx=\"12\" cy=\"8\" r=\"1.5\"/><path d=\"M12 12v4\"/><path d=\"M8 20h8l-1-4H9z\"/></svg>",
+  "color": "#E11D48"
+ },
+ {
+  "id": "smart-speaker",
+  "ar": "سماعة ذكية",
+  "en": "Smart Speaker",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"3\" width=\"10\" height=\"18\" rx=\"5\"/><path d=\"M10 7h4\"/><circle cx=\"12\" cy=\"15\" r=\"2\"/></svg>",
+  "color": "#EC4899"
+ },
+ {
+  "id": "e-reader",
+  "ar": "قارئ كتب",
+  "en": "E-Reader",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><path d=\"M8 6h8M8 10h8M8 14h5\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/></svg>",
+  "color": "#F0ABFC"
+ },
+ {
+  "id": "smartwatch",
+  "ar": "ساعة ذكية",
+  "en": "Smartwatch",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"4\"/><path d=\"M9 6V2h6v4M9 18v4h6v-4\"/><path d=\"M12 9v3h2\"/></svg>",
+  "color": "#F43F5E"
+ },
+ {
+  "id": "bicycle-2",
+  "ar": "عجلة",
+  "en": "Bicycle",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"6\" cy=\"17\" r=\"4\"/><circle cx=\"18\" cy=\"17\" r=\"4\"/><path d=\"M6 17l4-7h5l3 7\"/><path d=\"M10 10V7h3\"/></svg>",
+  "color": "#F472B6"
+ },
+ {
+  "id": "helmet-2",
+  "ar": "خوذة",
+  "en": "Helmet",
+  "cat": "سلامة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16a9 9 0 0 1 18 0z\"/><path d=\"M3 16h18\"/><path d=\"M9 8v8M15 8v8\"/></svg>",
+  "color": "#FACC15"
+ },
+ {
+  "id": "road-sign",
+  "ar": "لافتة تحذير",
+  "en": "Warning Sign",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l9 16H3z\"/><path d=\"M12 9v4M12 16h.01\"/></svg>",
+  "color": "#FBBF24"
+ },
+ {
+  "id": "fuel-pump",
+  "ar": "بنزين",
+  "en": "Fuel Pump",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"9\" height=\"16\" rx=\"2\"/><path d=\"M7 8h3\"/><path d=\"M13 8h3a2 2 0 0 1 2 2v6a2 2 0 0 0 4 0V9l-2-2\"/><path d=\"M3 20h11\"/></svg>",
+  "color": "#059669"
  }
 ]
