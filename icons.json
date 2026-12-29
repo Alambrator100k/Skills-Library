@@ -2581,5 +2581,185 @@
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M6.5 17.5l11-11\"/></svg>",
   "desc": "حظر — ممنوع.",
   "color": "#B91C1C"
+ },
+ {
+  "id": "ticket",
+  "ar": "تذكرة",
+  "en": "Ticket",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 8.5V6.5h17v2a2.5 2.5 0 0 0 0 5v2h-17v-2a2.5 2.5 0 0 0 0-5z\"/><path d=\"M12 7v10\" stroke-dasharray=\"2 2.6\"/></svg>",
+  "desc": "تذكرة — حدث ودخول.",
+  "color": "#C026D3"
+ },
+ {
+  "id": "chart-area",
+  "ar": "مساحة بيانية",
+  "en": "Area Chart",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 19h17\"/><path d=\"M4 15l4-4 3 2.5 4.5-5 4.5 3.5\"/><path d=\"M4 15v4h17v-1\"/></svg>",
+  "desc": "مساحة بيانية — اتجاه.",
+  "color": "#0284C7"
+ },
+ {
+  "id": "invoice-check",
+  "ar": "فاتورة مدفوعة",
+  "en": "Invoice Paid",
+  "cat": "بيزنس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h12v18l-3-2-3 2-3-2-3 2z\"/><path d=\"M9 8h6\"/><path d=\"M9.5 13l1.8 1.8 3.4-3.4\"/></svg>",
+  "desc": "فاتورة مدفوعة — سداد.",
+  "color": "#059669"
+ },
+ {
+  "id": "code-block",
+  "ar": "بلوك كود",
+  "en": "Code Block",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4.5\" width=\"18\" height=\"15\" rx=\"2.5\"/><path d=\"M8 10l-2 2 2 2\"/><path d=\"M13 10l2 2-2 2\"/></svg>",
+  "desc": "بلوك كود — مقتطف.",
+  "color": "#4338CA"
+ },
+ {
+  "id": "branch-merge",
+  "ar": "دمج فرع",
+  "en": "Merge",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"6\" r=\"2.4\"/><circle cx=\"7\" cy=\"18\" r=\"2.4\"/><circle cx=\"17\" cy=\"12\" r=\"2.4\"/><path d=\"M7 8.5v7\"/><path d=\"M9.5 17c4 0 5.5-1.5 5.5-5\"/></svg>",
+  "desc": "دمج فرع — إصدار.",
+  "color": "#0D9488"
+ },
+ {
+  "id": "webhook",
+  "ar": "ويب هوك",
+  "en": "Webhook",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"6\" cy=\"17\" r=\"2.6\"/><circle cx=\"18\" cy=\"17\" r=\"2.6\"/><circle cx=\"12\" cy=\"6\" r=\"2.6\"/><path d=\"M10.5 8.3L7.5 14.6\"/><path d=\"M13.5 8.3l3 6.3\"/><path d=\"M8.6 17h6.8\"/></svg>",
+  "desc": "ويب هوك — ربط أحداث.",
+  "color": "#7C3AED"
+ },
+ {
+  "id": "chip-ai",
+  "ar": "ذكاء اصطناعي",
+  "en": "AI Chip",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"3\"/><path d=\"M9.5 12h1.5\"/><path d=\"M13 12h1.5\"/><path d=\"M12 15h.01\"/><path d=\"M9 3v3\"/><path d=\"M15 3v3\"/><path d=\"M9 18v3\"/><path d=\"M15 18v3\"/><path d=\"M3 9h3\"/><path d=\"M3 15h3\"/><path d=\"M18 9h3\"/><path d=\"M18 15h3\"/></svg>",
+  "desc": "شريحة ذكاء — AI.",
+  "color": "#DB2777"
+ },
+ {
+  "id": "mic-off",
+  "ar": "ميكروفون مكتوم",
+  "en": "Mic Off",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"10\" rx=\"3\"/><path d=\"M5.5 11a6.5 6.5 0 0 0 10 5.6\"/><path d=\"M12 17.5V21\"/><path d=\"M3 3l18 18\"/></svg>",
+  "desc": "ميكروفون مكتوم — صامت.",
+  "color": "#B91C1C"
+ },
+ {
+  "id": "video-off",
+  "ar": "كاميرا مقطوعة",
+  "en": "Camera Off",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"6.5\" width=\"12\" height=\"11\" rx=\"2.5\"/><path d=\"M15 11l6-3v8l-6-3\"/><path d=\"M3 3l18 18\"/></svg>",
+  "desc": "كاميرا مقطوعة — مكالمة.",
+  "color": "#9F1239"
+ },
+ {
+  "id": "cast",
+  "ar": "بث",
+  "en": "Cast",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 7V5.5A1.5 1.5 0 0 1 4.5 4H20a1.5 1.5 0 0 1 1.5 1.5v11A1.5 1.5 0 0 1 20 18h-6\"/><path d=\"M3 12a6 6 0 0 1 6 6\"/><path d=\"M3 16a2 2 0 0 1 2 2\"/><path d=\"M3 20h.01\"/></svg>",
+  "desc": "بث — مشاركة شاشة.",
+  "color": "#0891B2"
+ },
+ {
+  "id": "calendar-check",
+  "ar": "تقويم تم",
+  "en": "Calendar Check",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"2.5\"/><path d=\"M3.5 10h17\"/><path d=\"M8 3v3.5\"/><path d=\"M16 3v3.5\"/><path d=\"M9 14.5l2 2 4-4\"/></svg>",
+  "desc": "تقويم صح — موعد مؤكد.",
+  "color": "#15803D"
+ },
+ {
+  "id": "list-checks",
+  "ar": "قائمة مهام",
+  "en": "List Checks",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 7h.01\"/><path d=\"M8 7h12\"/><path d=\"M4 12h.01\"/><path d=\"M8 12h12\"/><path d=\"M4 17h.01\"/><path d=\"M8 17h8\"/></svg>",
+  "desc": "قائمة مهام — تشيك ليست.",
+  "color": "#475569"
+ },
+ {
+  "id": "grid-dots",
+  "ar": "شبكة نقط",
+  "en": "Dot Grid",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"><circle cx=\"6\" cy=\"6\" r=\"1.5\"/><circle cx=\"12\" cy=\"6\" r=\"1.5\"/><circle cx=\"18\" cy=\"6\" r=\"1.5\"/><circle cx=\"6\" cy=\"12\" r=\"1.5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/><circle cx=\"18\" cy=\"12\" r=\"1.5\"/><circle cx=\"6\" cy=\"18\" r=\"1.5\"/><circle cx=\"12\" cy=\"18\" r=\"1.5\"/><circle cx=\"18\" cy=\"18\" r=\"1.5\"/></svg>",
+  "desc": "شبكة نقط — قائمة.",
+  "color": "#64748B"
+ },
+ {
+  "id": "move",
+  "ar": "تحريك",
+  "en": "Move",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3v18\"/><path d=\"M3 12h18\"/><path d=\"M9 6l3-3 3 3\"/><path d=\"M9 18l3 3 3-3\"/><path d=\"M6 9l-3 3 3 3\"/><path d=\"M18 9l3 3-3 3\"/></svg>",
+  "desc": "تحريك — سحب وإفلات.",
+  "color": "#7E22CE"
+ },
+ {
+  "id": "maximize-circle",
+  "ar": "ملء الشاشة",
+  "en": "Fullscreen",
+  "cat": "أسهم",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4.5H4.5V9\"/><path d=\"M15 19.5h4.5V15\"/><path d=\"M4.5 4.5L10 10\"/><path d=\"M19.5 19.5L14 14\"/></svg>",
+  "desc": "ملء الشاشة — عرض.",
+  "color": "#0369A1"
+ },
+ {
+  "id": "shield-user",
+  "ar": "حماية مستخدم",
+  "en": "User Shield",
+  "cat": "أمان",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 4.5-3.3 7.8-8 9-4.7-1.2-8-4.5-8-9V6z\"/><circle cx=\"12\" cy=\"10.5\" r=\"2\"/><path d=\"M9 15.5c.6-1.4 1.6-2.1 3-2.1s2.4.7 3 2.1\"/></svg>",
+  "desc": "حماية مستخدم — حساب آمن.",
+  "color": "#047857"
+ },
+ {
+  "id": "shield-check-fill",
+  "ar": "درع مليان",
+  "en": "Shield Filled",
+  "cat": "أمان",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"none\" aria-hidden=\"true\"><path d=\"M12 2.5l8.5 3.2v6.1c0 4.9-3.5 8.4-8.5 9.7-5-1.3-8.5-4.8-8.5-9.7V5.7z\"/><path d=\"M8.6 12l2.4 2.4 4.4-4.6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "desc": "درع مليان — أمان.",
+  "color": "#0E7490"
+ },
+ {
+  "id": "temperature-high",
+  "ar": "حرارة عالية",
+  "en": "High Temp",
+  "cat": "طقس",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 14.5V5a2 2 0 1 0-4 0v9.5a4 4 0 1 0 4 0z\"/><path d=\"M12 9v6\"/><path d=\"M17 6h3\"/><path d=\"M17 9.5h2\"/></svg>",
+  "desc": "حرارة عالية — طقس حار.",
+  "color": "#EA580C"
+ },
+ {
+  "id": "speaker",
+  "ar": "سماعة",
+  "en": "Speaker",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2.5\"/><circle cx=\"12\" cy=\"14.5\" r=\"3\"/><circle cx=\"12\" cy=\"7.5\" r=\"1.2\" fill=\"currentColor\"/></svg>",
+  "desc": "سماعة — صوت.",
+  "color": "#7C3AED"
+ },
+ {
+  "id": "waveform",
+  "ar": "موجة صوت",
+  "en": "Waveform",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12v3\"/><path d=\"M8 8v9\"/><path d=\"M12 5v14\"/><path d=\"M16 9v7\"/><path d=\"M20 11v4\"/></svg>",
+  "desc": "موجة صوت — ميديا.",
+  "color": "#0D9488"
  }
 ]
