@@ -3409,5 +3409,95 @@
   "desc": "فوتر صغير بسطر حقوق وصف أيقونات تواصل.",
   "html": "<section class=\"sec-fsr\">\n  <small>© ٢٠٢٦ المكتبة</small>\n  <div><a href=\"#\">in</a><a href=\"#\">x</a><a href=\"#\">gh</a></div>\n</section>",
   "css": ".sec-fsr{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border-top:1px solid var(--line);background:var(--surface)}\n.sec-fsr small{font-size:7px;color:var(--muted);white-space:nowrap}\n.sec-fsr div{display:flex;gap:5px;flex:none}\n.sec-fsr a{text-decoration:none;font-size:7px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 5px;white-space:nowrap}"
+ },
+ {
+  "id": "pricing-two-tiers",
+  "ar": "سعرين جنب بعض",
+  "en": "Two Tier Pricing",
+  "cat": "أسعار",
+  "desc": "خانتين سعر، واحدة عادية والتانية مميزة بحد ملون.",
+  "html": "<section class=\"sec-pt2\">\n  <div><small>أساسي</small><b>٩٩</b><span>ج.م / شهر</span></div>\n  <div class=\"hi\"><small>كامل</small><b>١٩٩</b><span>ج.م / شهر</span></div>\n</section>",
+  "css": ".sec-pt2{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.sec-pt2>div{min-width:0;padding:12px 8px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:2px;justify-items:center;text-align:center}\n.sec-pt2>div.hi{border-color:var(--accent);background:var(--surface-2)}\n.sec-pt2 small{font-size:7px;color:var(--muted)}\n.sec-pt2 b{font-size:16px;white-space:nowrap;line-height:1.2}\n.sec-pt2 span{font-size:7px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "pricing-toggle-switch",
+  "ar": "سعر بتبديل شهري وسنوي",
+  "en": "Pricing Toggle",
+  "cat": "أسعار",
+  "desc": "سعر كبير وتحته مفتاح تبديل بين شهري وسنوي.",
+  "html": "<section class=\"sec-pts\">\n  <b>١٩٩ <em>ج.م</em></b>\n  <div class=\"tog\"><span class=\"on\">شهري</span><span>سنوي</span></div>\n  <small>وفّر ٢٠٪ لو دفعت سنة</small>\n</section>",
+  "css": ".sec-pts{box-sizing:border-box;width:100%;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:8px;justify-items:center;text-align:center}\n.sec-pts b{font-size:22px;line-height:1.2;white-space:nowrap}\n.sec-pts b em{font-style:normal;font-size:9px;color:var(--muted);font-weight:400}\n.sec-pts .tog{display:flex;gap:2px;padding:3px;border-radius:9px;background:var(--surface-2);max-width:100%;box-sizing:border-box}\n.sec-pts .tog span{font-size:8px;padding:4px 10px;border-radius:7px;color:var(--muted);white-space:nowrap}\n.sec-pts .tog .on{background:var(--accent);color:#fff}\n.sec-pts small{font-size:7px;color:var(--muted)}"
+ },
+ {
+  "id": "pricing-note-row",
+  "ar": "سعر بملاحظة",
+  "en": "Price With Note",
+  "cat": "أسعار",
+  "desc": "سطر سعر على الشمال وملاحظة صغيرة على اليمين.",
+  "html": "<section class=\"sec-pnr\">\n  <div><b>٤٩٩</b><small>ج.م / نصف سنة</small></div>\n  <p>إلغاء في أي وقت قبل التجديد.</p>\n</section>",
+  "css": ".sec-pnr{box-sizing:border-box;width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}\n.sec-pnr>div{display:flex;align-items:baseline;gap:6px;min-width:0}\n.sec-pnr b{font-size:16px;white-space:nowrap;line-height:1.2}\n.sec-pnr small{font-size:7px;color:var(--muted);white-space:nowrap}\n.sec-pnr p{margin:0;font-size:7px;color:var(--muted);line-height:1.5;max-width:150px}"
+ },
+ {
+  "id": "form-search-inline",
+  "ar": "بحث بسطر",
+  "en": "Inline Search Form",
+  "cat": "فورم",
+  "desc": "حقل بحث وزر جنبه في نفس السطر.",
+  "html": "<section class=\"sec-fsi\">\n  <input type=\"search\" placeholder=\"دوّر على قسم…\" />\n  <button type=\"button\">بحث</button>\n</section>",
+  "css": ".sec-fsi{box-sizing:border-box;width:100%;display:flex;gap:6px;padding:10px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}\n.sec-fsi input{flex:1 1 auto;min-width:0;font:inherit;font-size:8px;padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);color:inherit}\n.sec-fsi button{flex:none;font:inherit;font-size:8px;padding:7px 14px;border:0;border-radius:9px;background:var(--accent);color:#fff;cursor:pointer;white-space:nowrap}"
+ },
+ {
+  "id": "testimonial-two-stack",
+  "ar": "رأيين متراكبين",
+  "en": "Two Stacked Testimonials",
+  "cat": "آراء",
+  "desc": "رأيين فوق بعض بخط فاصل بينهم وأسماء صغيرة.",
+  "html": "<section class=\"sec-tts\">\n  <div><p>وفّرت عليّ يوم كامل.</p><small>— هاني ر.</small></div>\n  <div><p>الكود نضيف جدًا.</p><small>— دينا ك.</small></div>\n</section>",
+  "css": ".sec-tts{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:9px}\n.sec-tts>div{display:grid;gap:4px;min-width:0}\n.sec-tts>div+div{padding-top:9px;border-top:1px solid var(--line)}\n.sec-tts p{margin:0;font-size:9px;line-height:1.6}\n.sec-tts small{font-size:7px;color:var(--muted)}"
+ },
+ {
+  "id": "testimonial-stars-line",
+  "ar": "رأي بنجوم",
+  "en": "Testimonial With Stars",
+  "cat": "آراء",
+  "desc": "رأي قصير وتحته نجوم صغيرة واسم صاحبه.",
+  "html": "<section class=\"sec-tsl2\">\n  <div class=\"st\">★★★★★</div>\n  <p>أحسن حاجة استخدمتها في الشغل.</p>\n  <small>مصطفى ع.</small>\n</section>",
+  "css": ".sec-tsl2{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:5px}\n.sec-tsl2 .st{font-size:9px;color:var(--accent);letter-spacing:1px;white-space:nowrap}\n.sec-tsl2 p{margin:0;font-size:9px;line-height:1.6}\n.sec-tsl2 small{font-size:7px;color:var(--muted)}"
+ },
+ {
+  "id": "hero-split-visual",
+  "ar": "هيرو نص وصورة",
+  "en": "Split Hero With Visual",
+  "cat": "هيرو",
+  "desc": "هيرو بنص على اليمين ومستطيل صورة وهمي على الشمال.",
+  "html": "<section class=\"sec-hsv\">\n  <div><b>أقسام جاهزة للنسخ</b><small>معاينة حية وكود HTML وCSS لكل قسم.</small><a href=\"#\">اتفرج</a></div>\n  <span class=\"ph\"></span>\n</section>",
+  "css": ".sec-hsv{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 44%;gap:9px;align-items:center;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-hsv>div{display:grid;gap:4px;min-width:0}\n.sec-hsv b{font-size:11px;line-height:1.4}\n.sec-hsv small{font-size:7px;color:var(--muted);line-height:1.5}\n.sec-hsv a{justify-self:start;margin-top:3px;text-decoration:none;font-size:8px;padding:6px 14px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-hsv .ph{display:block;height:86px;border-radius:10px;border:1px dashed var(--line);background-image:repeating-linear-gradient(135deg, var(--surface-2) 0 7px, transparent 7px 14px)}"
+ },
+ {
+  "id": "hero-centered-badge",
+  "ar": "هيرو بشارة",
+  "en": "Hero With Badge",
+  "cat": "هيرو",
+  "desc": "هيرو في النص بشارة صغيرة فوق العنوان وسطرين تحته.",
+  "html": "<section class=\"sec-hcb\">\n  <span class=\"bg\">جديد</span>\n  <b>مكتبة كاملة في مكان واحد</b>\n  <small>أقسام وأيقونات وتدرجات وظلال، كلها جاهزة للنسخ.</small>\n</section>",
+  "css": ".sec-hcb{box-sizing:border-box;width:100%;padding:16px 13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:5px;justify-items:center;text-align:center}\n.sec-hcb .bg{font-size:7px;padding:3px 9px;border-radius:20px;background:var(--surface-2);color:var(--accent);white-space:nowrap}\n.sec-hcb b{font-size:12px;line-height:1.4}\n.sec-hcb small{font-size:8px;color:var(--muted);line-height:1.6;max-width:220px}"
+ },
+ {
+  "id": "dashboard-table-mini",
+  "ar": "لوحة بجدول صغير",
+  "en": "Dashboard Mini Table",
+  "cat": "لوحات",
+  "desc": "لوحة بعنوان وجدول ثلاثة صفوف داخل نفس الكارت.",
+  "html": "<section class=\"sec-dtm\">\n  <div class=\"hd\"><b>آخر التحديثات</b><small>اليوم</small></div>\n  <table>\n    <tr><td>أقسام</td><td>+١٠</td></tr>\n    <tr><td>أيقونات</td><td>+٢٠</td></tr>\n    <tr><td>تدرجات</td><td>+٤</td></tr>\n  </table>\n</section>",
+  "css": ".sec-dtm{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-dtm .hd{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:5px}\n.sec-dtm .hd b{font-size:9px}\n.sec-dtm .hd small{font-size:7px;color:var(--muted)}\n.sec-dtm table{width:100%;border-collapse:collapse;table-layout:fixed}\n.sec-dtm td{font-size:8px;padding:5px 0;border-top:1px solid var(--line);white-space:nowrap}\n.sec-dtm td:last-child{text-align:left;color:var(--accent);width:34%}"
+ },
+ {
+  "id": "form-signup-compact",
+  "ar": "إنشاء حساب مختصر",
+  "en": "Compact Signup Form",
+  "cat": "فورم",
+  "desc": "فورم إنشاء حساب بحقل اسم وبريد وزر وسطر شرط صغير.",
+  "html": "<section class=\"sec-fsc\">\n  <b>اعمل حساب</b>\n  <input type=\"text\" placeholder=\"الاسم\" />\n  <input type=\"email\" dir=\"ltr\" placeholder=\"name@mail.com\" />\n  <button type=\"button\">إنشاء</button>\n  <small>بالضغط على إنشاء أنت موافق على الشروط.</small>\n</section>",
+  "css": ".sec-fsc{box-sizing:border-box;width:100%;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:7px}\n.sec-fsc b{font-size:10px;margin-bottom:1px}\n.sec-fsc input{width:100%;box-sizing:border-box;font:inherit;font-size:8px;padding:7px 9px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);color:inherit}\n.sec-fsc button{font:inherit;font-size:8px;padding:8px;border:0;border-radius:9px;background:var(--accent);color:#fff;cursor:pointer}\n.sec-fsc small{font-size:7px;color:var(--muted);line-height:1.5}"
  }
 ]
