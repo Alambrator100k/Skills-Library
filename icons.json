@@ -5230,5 +5230,165 @@
   "cat": "مكتب",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12l8-8h7v7l-8 8z\"/><circle cx=\"16\" cy=\"8\" r=\"1.4\"/></svg>",
   "color": "#A16207"
+ },
+ {
+  "id": "video-cam",
+  "ar": "كاميرا فيديو",
+  "en": "Video Camera",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"7\" width=\"12\" height=\"10\" rx=\"2\"/><path d=\"M15 11l6-3v8l-6-3z\"/></svg>",
+  "color": "#2563EB"
+ },
+ {
+  "id": "subtitles",
+  "ar": "ترجمة",
+  "en": "Subtitles",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M7 12h4\"/><path d=\"M13 12h4\"/><path d=\"M7 15h6\"/></svg>",
+  "color": "#B91C1C"
+ },
+ {
+  "id": "cast-screen",
+  "ar": "بث للشاشة",
+  "en": "Cast",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 7h18v10H3z\"/><path d=\"M7 20h10\"/><path d=\"M9 12a4 4 0 0 1 4 4\"/></svg>",
+  "color": "#7C3AED"
+ },
+ {
+  "id": "rss-feed",
+  "ar": "آر إس إس",
+  "en": "RSS",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 5a14 14 0 0 1 14 14\"/><path d=\"M5 11a8 8 0 0 1 8 8\"/><circle cx=\"6\" cy=\"18\" r=\"1.4\"/></svg>",
+  "color": "#0F766E"
+ },
+ {
+  "id": "share-nodes",
+  "ar": "مشاركة",
+  "en": "Share",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"17\" cy=\"6\" r=\"2.5\"/><circle cx=\"6\" cy=\"12\" r=\"2.5\"/><circle cx=\"17\" cy=\"18\" r=\"2.5\"/><path d=\"M8.2 10.8l6.6-3.6\"/><path d=\"M8.2 13.2l6.6 3.6\"/></svg>",
+  "color": "#C2410C"
+ },
+ {
+  "id": "bookmark-2",
+  "ar": "علامة حفظ",
+  "en": "Bookmark",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 4h12v17l-6-4-6 4z\"/></svg>",
+  "color": "#0891B2"
+ },
+ {
+  "id": "flag-2",
+  "ar": "علم",
+  "en": "Flag",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 21V4h11l-2 4 2 4H6\"/></svg>",
+  "color": "#4D7C0F"
+ },
+ {
+  "id": "filter-2",
+  "ar": "فلتر",
+  "en": "Filter",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 5h16l-6 7v7l-4-2v-5z\"/></svg>",
+  "color": "#9333EA"
+ },
+ {
+  "id": "sliders-2",
+  "ar": "إعدادات أفقية",
+  "en": "Sliders",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8h10\"/><path d=\"M18 8h2\"/><circle cx=\"16\" cy=\"8\" r=\"2\"/><path d=\"M4 16h4\"/><path d=\"M12 16h8\"/><circle cx=\"10\" cy=\"16\" r=\"2\"/></svg>",
+  "color": "#15803D"
+ },
+ {
+  "id": "toggle-switch",
+  "ar": "مفتاح تشغيل",
+  "en": "Toggle",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"8\" rx=\"4\"/><circle cx=\"16\" cy=\"12\" r=\"2.6\"/></svg>",
+  "color": "#A21CAF"
+ },
+ {
+  "id": "grid-2x2",
+  "ar": "شبكة مربعات",
+  "en": "Grid",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1\"/></svg>",
+  "color": "#0D9488"
+ },
+ {
+  "id": "list-bullets",
+  "ar": "قائمة نقط",
+  "en": "Bullet List",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6h12\"/><path d=\"M8 12h12\"/><path d=\"M8 18h12\"/><circle cx=\"4.5\" cy=\"6\" r=\"1\"/><circle cx=\"4.5\" cy=\"12\" r=\"1\"/><circle cx=\"4.5\" cy=\"18\" r=\"1\"/></svg>",
+  "color": "#EA580C"
+ },
+ {
+  "id": "refresh-2",
+  "ar": "تحديث",
+  "en": "Refresh",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 11a8 8 0 1 0-2.3 5.7\"/><path d=\"M20 5v6h-6\"/></svg>",
+  "color": "#4338CA"
+ },
+ {
+  "id": "download-2",
+  "ar": "تنزيل",
+  "en": "Download",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v11\"/><path d=\"M8 11l4 4 4-4\"/><path d=\"M4 19h16\"/></svg>",
+  "color": "#9F1239"
+ },
+ {
+  "id": "upload-2",
+  "ar": "رفع",
+  "en": "Upload",
+  "cat": "واجهة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 20V9\"/><path d=\"M8 13l4-4 4 4\"/><path d=\"M4 5h16\"/></svg>",
+  "color": "#65A30D"
+ },
+ {
+  "id": "bluetooth-2",
+  "ar": "بلوتوث",
+  "en": "Bluetooth",
+  "cat": "شبكة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3v18\"/><path d=\"M12 3l5 4-5 5\"/><path d=\"M12 21l5-4-5-5\"/></svg>",
+  "color": "#DB2777"
+ },
+ {
+  "id": "battery-charging",
+  "ar": "بطارية بتتشحن",
+  "en": "Battery Charging",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"15\" height=\"9\" rx=\"2\"/><path d=\"M21 11v3\"/><path d=\"M10 9l-2 4h3l-1 3 3-4h-3z\"/></svg>",
+  "color": "#1E40AF"
+ },
+ {
+  "id": "keyboard-2",
+  "ar": "كيبورد",
+  "en": "Keyboard",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"7\" width=\"20\" height=\"11\" rx=\"2\"/><path d=\"M6 11h.01\"/><path d=\"M10 11h.01\"/><path d=\"M14 11h.01\"/><path d=\"M18 11h.01\"/><path d=\"M8 15h8\"/></svg>",
+  "color": "#A16207"
+ },
+ {
+  "id": "mouse-2",
+  "ar": "ماوس",
+  "en": "Mouse",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"3\" width=\"10\" height=\"18\" rx=\"5\"/><path d=\"M12 7v4\"/></svg>",
+  "color": "#0284C7"
+ },
+ {
+  "id": "cpu-2",
+  "ar": "معالج",
+  "en": "CPU",
+  "cat": "أجهزة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"2\"/><path d=\"M10 3v4\"/><path d=\"M14 3v4\"/><path d=\"M10 17v4\"/><path d=\"M14 17v4\"/><path d=\"M3 10h4\"/><path d=\"M3 14h4\"/><path d=\"M17 10h4\"/><path d=\"M17 14h4\"/></svg>",
+  "color": "#BE185D"
  }
 ]
