@@ -1159,5 +1159,95 @@
   "desc": "سايدبار تنقل بعنوان صغير وخمس روابط، والعنصر النشط بخلفية ملوّنة وخط جانبي.",
   "html": "<section class=\"sec-side\">\n  <b class=\"t\">المكتبة</b>\n  <a class=\"on\" href=\"#\">الرئيسية</a>\n  <a href=\"#\">الأقسام</a>\n  <a href=\"#\">الأيقونات</a>\n  <a href=\"#\">الثيمات</a>\n  <a href=\"#\">المصادر</a>\n</section>",
   "css": ".sec-side{display:grid;gap:2px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);align-content:start}\n.sec-side .t{font-size:10.5px;color:var(--muted);padding:4px 8px 8px}\n.sec-side a{font-size:12px;color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;border-inline-start:2px solid transparent}\n.sec-side a.on{background:var(--accent-soft);color:var(--accent);border-inline-start-color:var(--accent)}"
+ },
+ {
+  "id": "hero-store",
+  "ar": "هيرو بتحميل",
+  "en": "App Hero",
+  "cat": "هيرو",
+  "desc": "هيرو لتطبيق: عنوان ووصف، وزرين بشكل متجر التطبيقات، وسطر تقييم بالنجوم تحت.",
+  "html": "<section class=\"sec-hstore\">\n  <h2>المكتبة على موبايلك</h2>\n  <p>أقسام وأيقونات في جيبك، بدون نت بعد أول تحميل.</p>\n  <div class=\"btns\"><a class=\"st\" href=\"#\">حمّل للتطبيق</a><a class=\"st alt\" href=\"#\">جرّب على الويب</a></div>\n  <small>★★★★★ · ٤.٩ من ١٢٠ تقييم</small>\n</section>",
+  "css": ".sec-hstore{padding:24px 18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-hstore h2{margin:0 0 6px;font-size:21px}\n.sec-hstore p{margin:0 0 14px;font-size:12.5px;color:var(--muted)}\n.sec-hstore .btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-block-end:10px}\n.sec-hstore .st{padding:9px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:12px}\n.sec-hstore .st.alt{background:var(--surface-2);color:var(--text);border:1px solid var(--line)}\n.sec-hstore small{font-size:10.5px;color:var(--muted)}"
+ },
+ {
+  "id": "features-timeline",
+  "ar": "خط زمني",
+  "en": "Timeline",
+  "cat": "ميزات",
+  "desc": "خط زمني أفقي بأربع مراحل، كل مرحلة بنقطة وعنوان وسطر. بيتحوّل لعمود على الموبايل.",
+  "html": "<section class=\"sec-tl\">\n  <div class=\"it on\"><i></i><b>التخطيط</b><small>أسبوع ١</small></div>\n  <div class=\"it on\"><i></i><b>التنفيذ</b><small>أسبوع ٢</small></div>\n  <div class=\"it\"><i></i><b>المراجعة</b><small>أسبوع ٣</small></div>\n  <div class=\"it\"><i></i><b>النشر</b><small>أسبوع ٤</small></div>\n</section>",
+  "css": ".sec-tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-tl .it{position:relative;display:grid;justify-items:center;gap:3px;padding-block-start:16px}\n.sec-tl .it::before{content:\"\";position:absolute;inset-block-start:5px;inset-inline:0;height:2px;background:var(--line)}\n.sec-tl .it:first-child::before{inset-inline-start:50%}\n.sec-tl .it:last-child::before{inset-inline-end:50%}\n.sec-tl .it i{position:absolute;inset-block-start:0;width:12px;height:12px;border-radius:50%;background:var(--surface-2);border:2px solid var(--line);z-index:1}\n.sec-tl .it.on i{background:var(--accent);border-color:var(--accent)}\n.sec-tl b{font-size:11px}\n.sec-tl small{font-size:9.5px;color:var(--muted)}"
+ },
+ {
+  "id": "pricing-lifetime",
+  "ar": "دفعة واحدة",
+  "en": "Lifetime Deal",
+  "cat": "أسعار",
+  "desc": "كارت سعر دفعة واحدة: سعر كبير ومكتوب «تدفع مرة واحدة»، وقائمة مميزات وزر.",
+  "html": "<section class=\"sec-life\">\n  <span class=\"pill\">دفعة واحدة</span>\n  <p class=\"p\"><b>١٬٤٩٠</b> جنيه<small> — تدفع مرة واحدة</small></p>\n  <ul><li>كل الأقسام والأيقونات</li><li>تحديثات مجانية للأبد</li><li>ترخيص تجاري</li></ul>\n  <a href=\"#\">اشترِ مرة واحدة</a>\n</section>",
+  "css": ".sec-life{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}\n.sec-life .pill{font-size:10.5px;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px}\n.sec-life .p{margin:10px 0;font-size:11.5px;color:var(--muted)}\n.sec-life .p b{font-size:26px;color:var(--text)}\n.sec-life ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:5px;font-size:11.5px;color:var(--muted);text-align:start}\n.sec-life li::before{content:\"✓\";color:var(--ok);margin-inline-end:6px}\n.sec-life a{display:block;padding:11px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:12.5px}"
+ },
+ {
+  "id": "testimonial-video",
+  "ar": "رأي بفيديو",
+  "en": "Video Quote",
+  "cat": "آراء",
+  "desc": "رأي عميل بصندوق فيديو صغير عليه زر تشغيل، وبجانبه الاقتباس والاسم.",
+  "html": "<section class=\"sec-vquote\">\n  <div class=\"v\"><span class=\"pl\"></span><small>٠:٤٨</small></div>\n  <div class=\"q\"><p>«وفّرت عليّ أسابيع شغل، والكود نضيف زي ما هو.»</p><span><i>ع</i> عمر حسن — مطوّر</span></div>\n</section>",
+  "css": ".sec-vquote{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-vquote .v{position:relative;height:96px;border-radius:11px;background:linear-gradient(140deg,var(--accent),var(--accent-2));display:grid;place-items:center;opacity:.9}\n.sec-vquote .pl{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);position:relative}\n.sec-vquote .pl::after{content:\"\";position:absolute;inset:0;margin:auto;width:0;height:0;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent #16181f;transform:translateX(1px)}\n.sec-vquote small{position:absolute;inset-block-end:6px;inset-inline-end:8px;font-size:9.5px;color:#fff;background:rgba(0,0,0,.4);padding:1px 6px;border-radius:5px}\n.sec-vquote p{margin:0 0 8px;font-size:12px;line-height:1.7}\n.sec-vquote span{display:flex;align-items:center;gap:6px;font-size:10.5px;color:var(--muted)}\n.sec-vquote i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-style:normal;font-size:9px}"
+ },
+ {
+  "id": "faq-cta",
+  "ar": "أسئلة ودعوة",
+  "en": "FAQ And CTA",
+  "cat": "أسئلة",
+  "desc": "أسئلة قصيرة فوق، وشريط دعوة ملوّن تحتها بزر واحد. بيقفل الصفحة بقرار.",
+  "html": "<section class=\"sec-faqcta\">\n  <div class=\"qs\"><details open><summary>لسه في سؤال؟</summary><p>ابعتلنا وإحنا بنرد بسرعة.</p></details><details><summary>في خصم للطلبة؟</summary><p>أيوه، ٥٠٪ ببريد الجامعة.</p></details></div>\n  <div class=\"cta\"><b>ابدأ مجانًا</b><a href=\"#\">افتح المكتبة</a></div>\n</section>",
+  "css": ".sec-faqcta{display:grid;gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-faqcta details{border-block-end:1px solid var(--line-soft);padding:8px 0}\n.sec-faqcta details:last-child{border-block-end:0}\n.sec-faqcta summary{font-size:12px;font-weight:600;cursor:pointer;list-style:none}\n.sec-faqcta summary::-webkit-details-marker{display:none}\n.sec-faqcta summary::before{content:\"+\";color:var(--accent);margin-inline-end:6px}\n.sec-faqcta details[open] summary::before{content:\"−\"}\n.sec-faqcta details p{margin:5px 0 0;font-size:11px;color:var(--muted)}\n.sec-faqcta .cta{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;background:var(--accent-soft);flex-wrap:wrap}\n.sec-faqcta .cta b{font-size:12.5px;color:var(--accent)}\n.sec-faqcta .cta a{padding:8px 14px;border-radius:9px;background:var(--accent);color:#fff;text-decoration:none;font-size:11.5px}"
+ },
+ {
+  "id": "gallery-full",
+  "ar": "صورة كاملة",
+  "en": "Full Image",
+  "cat": "معرض",
+  "desc": "صورة بعرض القسم كامل بارتفاع ثابت، وتسمية صغيرة على الطرف. أبسط شكل لعرض عمل واحد.",
+  "html": "<section class=\"sec-gfull\">\n  <div class=\"im\"><span>لوحة تحكم · ٢٠٢٦</span></div>\n</section>",
+  "css": ".sec-gfull{padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-gfull .im{position:relative;height:150px;border-radius:11px;background:linear-gradient(140deg,var(--accent-soft),var(--surface-2));border:1px solid var(--line-soft);display:grid;align-items:end;justify-items:start;padding:10px}\n.sec-gfull span{font-size:10px;color:var(--muted);background:var(--surface);padding:3px 8px;border-radius:6px;border:1px solid var(--line-soft)}"
+ },
+ {
+  "id": "team-board",
+  "ar": "مجلس الإدارة",
+  "en": "Board Members",
+  "cat": "فريق",
+  "desc": "أربعة أعضاء بصور دائرية أكبر، اسم ومسمى تحت كل واحد، في شبكة ٢×٢.",
+  "html": "<section class=\"sec-board\">\n  <div><span>أ</span><b>أحمد فتحي</b><small>الرئيس التنفيذي</small></div>\n  <div><span>س</span><b>سارة منير</b><small>التقنية</small></div>\n  <div><span>ع</span><b>عمر حسن</b><small>المنتج</small></div>\n  <div><span>ن</span><b>نور عادل</b><small>التصميم</small></div>\n</section>",
+  "css": ".sec-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-board div{display:grid;justify-items:center;gap:4px;padding:14px 8px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface-2);text-align:center}\n.sec-board span{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:15px;margin-block-end:4px}\n.sec-board b{font-size:12px}\n.sec-board small{font-size:10.5px;color:var(--muted)}"
+ },
+ {
+  "id": "form-booking",
+  "ar": "فورم حجز",
+  "en": "Booking Form",
+  "cat": "فورم",
+  "desc": "فورم حجز بسيط: التاريخ، الوقت، عدد الأشخاص، وزر تأكيد. كل الحقول جوّه صندوق واحد.",
+  "html": "<section class=\"sec-book\">\n  <b>احجز موعد</b>\n  <label>التاريخ<input type=\"date\" /></label>\n  <label>الوقت<input type=\"time\" /></label>\n  <label>عدد الأشخاص<input type=\"number\" value=\"2\" min=\"1\" /></label>\n  <button type=\"button\">أكّد الحجز</button>\n</section>",
+  "css": ".sec-book{display:grid;gap:8px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-book b{font-size:12.5px}\n.sec-book label{display:grid;gap:4px;font-size:11px;color:var(--muted)}\n.sec-book input{padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:12px}\n.sec-book button{padding:10px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-size:12.5px;cursor:pointer}"
+ },
+ {
+  "id": "content-specs",
+  "ar": "جدول مواصفات",
+  "en": "Specs Table",
+  "cat": "محتوى",
+  "desc": "جدول مواصفات بسيط: مفتاح على اليمين وقيمة على الشمال، بصفوف مفصولة بخطوط.",
+  "html": "<section class=\"sec-specs\">\n  <div><span>الحجم</span><b>٤٢ كيلو</b></div>\n  <div><span>المكتبات</span><b>صفر</b></div>\n  <div><span>الدعم</span><b>RTL كامل</b></div>\n  <div><span>الترخيص</span><b>مجاني وتجاري</b></div>\n</section>",
+  "css": ".sec-specs{padding:6px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-specs div{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-block-end:1px solid var(--line-soft);font-size:11.5px}\n.sec-specs div:last-child{border-block-end:0}\n.sec-specs span{color:var(--muted)}\n.sec-specs b{font-size:11.5px}"
+ },
+ {
+  "id": "nav-announce",
+  "ar": "شريط إعلان",
+  "en": "Announcement Bar",
+  "cat": "تنقل",
+  "desc": "شريط إعلان رفيع فوق الهيدر بنص قصير وزر إغلاق صغير، بخلفية ملوّنة.",
+  "html": "<section class=\"sec-ann\">\n  <div class=\"bar\"><span>خصم ٢٥٪ على أول شهر — الكود EMPEROR25</span><a href=\"#\">×</a></div>\n</section>",
+  "css": ".sec-ann{padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ann .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;border-radius:9px;background:var(--accent-soft)}\n.sec-ann span{font-size:11px;color:var(--accent)}\n.sec-ann a{font-size:13px;color:var(--accent);text-decoration:none;line-height:1}"
  }
 ]
