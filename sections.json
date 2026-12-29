@@ -1473,7 +1473,7 @@
   "cat": "معرض",
   "desc": "معرض بتبويبات فلترة فوقه وأربع بلاطات، التبويب النشط بلون الإجراء.",
   "html": "<section class=\"sec-gtb\">\n  <div class=\"tb\"><b>الكل</b><span>تصميم</span><span>كود</span><span>فيديو</span></div>\n  <div class=\"gr\"><i></i><i></i><i></i><i></i></div>\n</section>",
-  "css": ".sec-gtb{display:grid;gap:10px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-gtb .tb{display:flex;gap:6px;flex-wrap:wrap;font-size:10px}\n.sec-gtb .tb>*{padding:4px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}\n.sec-gtb .tb b{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}\n.sec-gtb .gr{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}\n.sec-gtb .gr i{display:block;aspect-ratio:4/3;border-radius:10px;background:linear-gradient(135deg,var(--surface-2),var(--line))}"
+  "css": ".sec-gtb{display:grid;gap:10px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-gtb .tb{display:flex;gap:6px;flex-wrap:wrap;font-size:10px}\n.sec-gtb .tb>*{padding:4px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}\n.sec-gtb .tb b{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}\n.sec-gtb .gr{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}\n.sec-gtb .gr i{display:block;position:relative;height:0;padding-bottom:75%;border-radius:10px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 7px,transparent 7px 14px),linear-gradient(135deg,var(--surface-2),var(--line))}\n.sec-gtb .gr i::after{content:\"\";position:absolute;inset:0;margin:auto;width:22px;height:22px;border:1.5px solid var(--muted);border-radius:5px;opacity:.55;background:linear-gradient(135deg,transparent 45%,var(--muted) 45% 55%,transparent 55%)}"
  },
  {
   "id": "team-card-stats",
@@ -1563,7 +1563,7 @@
   "cat": "معرض",
   "desc": "بلاطتين جانب بعض بعنوان «قبل» و«بعد» وسهم في النص بينهم.",
   "html": "<section class=\"sec-baf\">\n  <div class=\"pair\">\n    <figure><span>قبل</span></figure>\n    <div class=\"ar\">↔</div>\n    <figure class=\"after\"><span>بعد</span></figure>\n  </div>\n  <small>تجديد واجهة متجر — ٣ أسابيع شغل</small>\n</section>",
-  "css": ".sec-baf{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-baf .pair{display:grid;grid-template-columns:1fr 22px 1fr;align-items:center;gap:6px;min-width:0}\n.sec-baf figure{margin:0;position:relative;aspect-ratio:4/3;border-radius:10px;background:linear-gradient(135deg,var(--surface-2),var(--line));min-width:0}\n.sec-baf figure.after{background:linear-gradient(135deg,var(--accent),var(--surface-2))}\n.sec-baf figure span{position:absolute;inset-block-end:5px;inset-inline-start:5px;font-size:9px;background:rgba(0,0,0,.45);color:#fff;border-radius:5px;padding:1px 5px}\n.sec-baf .ar{text-align:center;color:var(--muted);font-size:12px}\n.sec-baf small{font-size:10px;color:var(--muted);text-align:center}"
+  "css": ".sec-baf{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-baf .pair{display:grid;grid-template-columns:1fr 22px 1fr;align-items:center;gap:6px;min-width:0}\n.sec-baf figure{margin:0;position:relative;aspect-ratio:4/3;border-radius:10px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 7px,transparent 7px 14px),linear-gradient(135deg,var(--surface-2),var(--line));min-width:0}\n.sec-baf figure::after{content:\"\";position:absolute;inset:0;margin:auto;width:20px;height:20px;border:1.5px solid var(--muted);border-radius:5px;opacity:.5;background:linear-gradient(135deg,transparent 45%,var(--muted) 45% 55%,transparent 55%)}\n.sec-baf figure.after{box-shadow:inset 0 0 0 2px var(--accent)}\n.sec-baf figure span{position:absolute;inset-block-end:5px;inset-inline-start:5px;font-size:9px;background:rgba(0,0,0,.45);color:#fff;border-radius:5px;padding:1px 5px}\n.sec-baf .ar{text-align:center;color:var(--muted);font-size:12px}\n.sec-baf small{font-size:10px;color:var(--muted);text-align:center}"
  },
  {
   "id": "team-mini-row",
@@ -1671,7 +1671,7 @@
   "cat": "معرض",
   "desc": "ثلاث بلاطات طولية جانب بعض بتدرجات مختلفة، مناسبة لأعمال التصميم.",
   "html": "<section class=\"sec-gpr\">\n  <div class=\"r\"><i></i><i></i><i></i></div>\n  <small>٣ أعمال مختارة من المعرض</small>\n</section>",
-  "css": ".sec-gpr{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-gpr .r{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;min-width:0;align-items:start}\n.sec-gpr .r i{display:block;width:100%;height:auto;aspect-ratio:3/4;border-radius:10px;background:linear-gradient(160deg,var(--surface-2),var(--line))}\n.sec-gpr .r i:nth-child(2){background:linear-gradient(160deg,var(--accent),var(--surface-2))}\n.sec-gpr small{font-size:10px;color:var(--muted);text-align:center}"
+  "css": ".sec-gpr{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-gpr .r{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;min-width:0;align-items:start}\n.sec-gpr .r i{display:block;position:relative;width:100%;height:0;padding-bottom:133%;border-radius:10px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 7px,transparent 7px 14px),linear-gradient(135deg,var(--surface-2),var(--line))}\n.sec-gpr .r i::after{content:\"\";position:absolute;inset:0;margin:auto;width:22px;height:22px;border:1.5px solid var(--muted);border-radius:5px;opacity:.55;background:linear-gradient(135deg,transparent 45%,var(--muted) 45% 55%,transparent 55%)}\n.sec-gpr .r i:nth-child(2){box-shadow:inset 0 0 0 2px var(--accent)}\n.sec-gpr small{font-size:10px;color:var(--muted);text-align:center}"
  },
  {
   "id": "form-login-split",
@@ -1761,7 +1761,7 @@
   "cat": "معرض",
   "desc": "بلاطة كبيرة بشريط وصف أسفلها فيه الاسم والسنة.",
   "html": "<section class=\"sec-gcs\">\n  <div class=\"im\"></div>\n  <div class=\"cp\"><b>مشروع نور</b><small>هوية بصرية — ٢٠٢٦</small></div>\n</section>",
-  "css": ".sec-gcs{box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}\n.sec-gcs .im{aspect-ratio:16/9;background:linear-gradient(135deg,var(--surface-2),var(--line))}\n.sec-gcs .cp{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 11px;border-top:1px solid var(--line);min-width:0}\n.sec-gcs b{font-size:11px}\n.sec-gcs small{font-size:9px;color:var(--muted);white-space:nowrap}"
+  "css": ".sec-gcs{box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}\n.sec-gcs .im{position:relative;height:0;padding-bottom:56.25%;background:repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 7px,transparent 7px 14px),linear-gradient(135deg,var(--surface-2),var(--line))}\n.sec-gcs .im::after{content:\"\";position:absolute;inset:0;margin:auto;width:34px;height:34px;border:1.5px solid var(--muted);border-radius:8px;opacity:.55;background:linear-gradient(135deg,transparent 45%,var(--muted) 45% 55%,transparent 55%)}\n.sec-gcs .cp{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 11px;border-top:1px solid var(--line);min-width:0}\n.sec-gcs b{font-size:11px}\n.sec-gcs small{font-size:9px;color:var(--muted);white-space:nowrap}"
  },
  {
   "id": "team-spotlight",
@@ -1789,5 +1789,95 @@
   "desc": "تبديل لغة بزرارين جانب بعض، النشط بلون الإجراء، ومعاه أيقونة كرة أرضية.",
   "html": "<section class=\"sec-nls\">\n  <div class=\"gl\">◎</div>\n  <div class=\"sw\"><b>عربي</b><span>EN</span></div>\n  <small>العربية</small>\n</section>",
   "css": ".sec-nls{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:99px;background:var(--surface)}\n.sec-nls .gl{flex:0 0 auto;color:var(--muted);font-size:13px}\n.sec-nls .sw{display:flex;gap:2px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:2px;min-width:0}\n.sec-nls .sw>*{font-size:9px;padding:3px 9px;border-radius:99px;white-space:nowrap}\n.sec-nls .sw b{background:var(--accent);color:#fff;font-weight:600}\n.sec-nls .sw span{color:var(--muted)}\n.sec-nls small{font-size:9px;color:var(--muted);margin-inline-start:auto}"
+ },
+ {
+  "id": "hero-center-badge",
+  "ar": "هيرو بشارة في النص",
+  "en": "Center Badge Hero",
+  "cat": "هيرو",
+  "desc": "هيرو بعنوان في النص وشارة صغيرة فوقه وسطرين تحته وزرارين جانب بعض.",
+  "html": "<section class=\"sec-hcb\">\n  <span class=\"bd\">جديد · نسخة ٢</span>\n  <b>كل حاجة بتحتاجها للتصميم في مكان واحد</b>\n  <p>أكواد جاهزة وألوان وأيقونات، كلها بمعاينة حقيقية.</p>\n  <div class=\"bt\"><a class=\"p\" href=\"#\">ابدأ مجانًا</a><a class=\"s\" href=\"#\">شوف الأمثلة</a></div>\n</section>",
+  "css": ".sec-hcb{box-sizing:border-box;width:100%;display:grid;gap:8px;justify-items:center;text-align:center;padding:20px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-hcb .bd{font-size:9px;color:var(--accent);border:1px solid var(--line);border-radius:99px;padding:2px 9px}\n.sec-hcb b{font-size:16px;line-height:1.6}\n.sec-hcb p{margin:0;font-size:11px;color:var(--muted);line-height:1.8}\n.sec-hcb .bt{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:4px}\n.sec-hcb a{font-size:10px;text-decoration:none;border-radius:9px;padding:7px 13px;white-space:nowrap}\n.sec-hcb .p{background:var(--accent);color:#fff}\n.sec-hcb .s{border:1px solid var(--line);color:var(--text)}"
+ },
+ {
+  "id": "features-compare-columns",
+  "ar": "ميزات بعمودين مقارنة",
+  "en": "Compare Columns",
+  "cat": "ميزات",
+  "desc": "ميزات في عمودين: «من غيرنا» و«معانا» بعلامات مختلفة الألوان.",
+  "html": "<section class=\"sec-fcc\">\n  <div class=\"c bad\"><b>من غير المكتبة</b><p>✕ تدوّر على كل عنصر لوحده</p><p>✕ تنسخ كود مش متأكد منه</p></div>\n  <div class=\"c good\"><b>مع المكتبة</b><p>✓ كل حاجة في مكان واحد</p><p>✓ معاينة قبل النسخ</p></div>\n</section>",
+  "css": ".sec-fcc{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fcc .c{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);min-width:0}\n.sec-fcc b{font-size:10px;display:block;margin-bottom:6px}\n.sec-fcc p{margin:0 0 4px;font-size:9px;color:var(--muted);line-height:1.6}\n.sec-fcc .bad b{color:#ef4444}\n.sec-fcc .good{border-color:var(--accent)}\n.sec-fcc .good b{color:var(--accent)}"
+ },
+ {
+  "id": "pricing-annual-note",
+  "ar": "أسعار بملاحظة سنوية",
+  "en": "Annual Note Pricing",
+  "cat": "أسعار",
+  "desc": "كارت سعر بملاحظة صغيرة تحت السعر عن التوفير السنوي.",
+  "html": "<section class=\"sec-pan\">\n  <div class=\"hd\"><b>الخطة السنوية</b><span>الأكثر توفيرًا</span></div>\n  <div class=\"pr\"><strong>٣٩٠٠</strong><small>ج.م / سنة</small></div>\n  <p class=\"nt\">بتوفر ١٨٠٠ ج.م مقارنة بالشهري</p>\n  <a href=\"#\">اشترك سنوي</a>\n</section>",
+  "css": ".sec-pan{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:14px;border:1px solid var(--accent);border-radius:16px;background:var(--surface)}\n.sec-pan .hd{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:10px;color:var(--muted)}\n.sec-pan .hd b{font-size:12px;color:var(--text)}\n.sec-pan .hd span{font-size:9px;color:var(--accent);border:1px solid var(--line);border-radius:99px;padding:1px 7px;white-space:nowrap}\n.sec-pan .pr{display:flex;align-items:baseline;gap:4px}\n.sec-pan .pr strong{font-size:24px;line-height:1}\n.sec-pan .pr small{font-size:10px;color:var(--muted)}\n.sec-pan .nt{margin:0;font-size:9px;color:var(--muted);background:var(--bg);border-radius:8px;padding:6px 8px;line-height:1.6}\n.sec-pan a{text-align:center;text-decoration:none;background:var(--accent);color:#fff;border-radius:9px;padding:8px;font-size:11px}"
+ },
+ {
+  "id": "stats-bars-horizontal",
+  "ar": "أرقام بأشرطة أفقية",
+  "en": "Horizontal Bars",
+  "cat": "أرقام",
+  "desc": "ثلاثة أرقام بأشرطة أفقية بتوضح النسبة، مع القيمة على الشمال.",
+  "html": "<section class=\"sec-sbh\">\n  <div><span>تصميم</span><b>٧٢٪</b><i><u style=\"width:72%\"></u></i></div>\n  <div><span>كود</span><b>٥٨٪</b><i><u style=\"width:58%\"></u></i></div>\n  <div><span>محتوى</span><b>٣٤٪</b><i><u style=\"width:34%\"></u></i></div>\n</section>",
+  "css": ".sec-sbh{box-sizing:border-box;width:100%;display:grid;gap:9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-sbh>div{display:grid;grid-template-columns:1fr auto;gap:4px 8px;align-items:center;min-width:0}\n.sec-sbh span{font-size:10px;color:var(--muted)}\n.sec-sbh b{font-size:10px}\n.sec-sbh i{grid-column:1/-1;display:block;height:6px;border-radius:3px;background:var(--surface-2);overflow:hidden}\n.sec-sbh u{display:block;height:100%;border-radius:3px;background:var(--accent);text-decoration:none}"
+ },
+ {
+  "id": "testimonial-two-cards",
+  "ar": "رأيين جانب بعض",
+  "en": "Two Testimonials",
+  "cat": "آراء",
+  "desc": "كارتين رأي جانب بعض بأفاتار واسم قصير، بيتحوّلوا لعمود على الموبايل.",
+  "html": "<section class=\"sec-ttc\">\n  <article><div class=\"av\">ع</div><p>وفرت عليّ أسبوع شغل في أول مشروع.</p><b>عمر ح.</b></article>\n  <article><div class=\"av\">ل</div><p>النسخ والتجربة سهلين جدًا.</p><b>ليلى م.</b></article>\n</section>",
+  "css": ".sec-ttc{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-ttc article{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);min-width:0;display:grid;gap:5px}\n.sec-ttc .av{width:24px;height:24px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;font-size:10px;color:var(--accent)}\n.sec-ttc p{margin:0;font-size:10px;line-height:1.7;color:var(--muted)}\n.sec-ttc b{font-size:9px}"
+ },
+ {
+  "id": "faq-inline-answer",
+  "ar": "أسئلة بجواب ظاهر",
+  "en": "Inline Answer FAQ",
+  "cat": "أسئلة",
+  "desc": "سؤال بجواب ظاهر على طول بسطر صغير، من غير أكورديون.",
+  "html": "<section class=\"sec-fia\">\n  <div><b>بتشتغل على الموبايل؟</b><p>أيوه، كل قسم متظبط على ٣٢٠ و٣٦٠ و٣٩٠.</p></div>\n  <div><b>في كود للنسخ؟</b><p>كل عنصر معاه HTML وCSS جاهزين.</p></div>\n</section>",
+  "css": ".sec-fia{box-sizing:border-box;width:100%;display:grid;gap:10px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fia>div{padding-bottom:9px;border-bottom:1px solid var(--line);min-width:0}\n.sec-fia>div:last-child{border:0;padding-bottom:0}\n.sec-fia b{font-size:11px;display:block}\n.sec-fia p{margin:3px 0 0;font-size:10px;color:var(--muted);line-height:1.7}"
+ },
+ {
+  "id": "gallery-mixed-sizes",
+  "ar": "معرض بمقاسات مختلفة",
+  "en": "Mixed Sizes Gallery",
+  "cat": "معرض",
+  "desc": "شبكة معرض ببلاطة كبيرة وثلاث صغيرة جانبها.",
+  "html": "<section class=\"sec-gms\">\n  <div class=\"big\"></div>\n  <div class=\"sm\"><i></i><i></i><i></i></div>\n</section>",
+  "css": ".sec-gms{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1.4fr 1fr;gap:7px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-gms>div{position:relative;border-radius:10px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 7px,transparent 7px 14px),linear-gradient(135deg,var(--surface-2),var(--line));min-width:0}\n.sec-gms>div::after{content:\"\";position:absolute;inset:0;margin:auto;width:20px;height:20px;border:1.5px solid var(--muted);border-radius:5px;opacity:.5;background:linear-gradient(135deg,transparent 45%,var(--muted) 45% 55%,transparent 55%)}\n.sec-gms .big{min-height:150px}\n.sec-gms .sm{background:none;display:grid;grid-template-rows:1fr 1fr 1fr;gap:7px}\n.sec-gms .sm::after{content:none}\n.sec-gms .sm i{position:relative;display:block;border-radius:8px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 7px,transparent 7px 14px),linear-gradient(135deg,var(--surface-2),var(--line))}\n.sec-gms .sm i::after{content:\"\";position:absolute;inset:0;margin:auto;width:14px;height:14px;border:1.5px solid var(--muted);border-radius:4px;opacity:.5}"
+ },
+ {
+  "id": "team-quote-card",
+  "ar": "كارت عضو باقتباس",
+  "en": "Team Quote Card",
+  "cat": "فريق",
+  "desc": "كارت عضو فريق بصورته واسمه واقتباس قصير عنه.",
+  "html": "<section class=\"sec-tqc\">\n  <div class=\"av\">ح</div>\n  <div class=\"tx\"><b>حسام الدين</b><small>مهندس واجهات</small><p>«أي عنصر مش بيشتغل مش بيتنشر.»</p></div>\n</section>",
+  "css": ".sec-tqc{box-sizing:border-box;width:100%;display:flex;align-items:flex-start;gap:10px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-tqc .av{width:38px;height:38px;flex:0 0 38px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--surface-2));display:grid;place-items:center;color:#fff;font-size:13px}\n.sec-tqc .tx{min-width:0}\n.sec-tqc b{font-size:11px;display:block}\n.sec-tqc small{font-size:9px;color:var(--muted);display:block;margin-bottom:4px}\n.sec-tqc p{margin:0;font-size:10px;color:var(--muted);line-height:1.7}"
+ },
+ {
+  "id": "form-address-fields",
+  "ar": "فورم عنوان",
+  "en": "Address Form",
+  "cat": "فورم",
+  "desc": "فورم عنوان: شارع ومدينة جانب بعض، ومحافظة بعرض كامل.",
+  "html": "<section class=\"sec-fad\">\n  <b>عنوان التوصيل</b>\n  <div class=\"rw\"><input placeholder=\"الشارع\" /><input placeholder=\"المدينة\" /></div>\n  <input placeholder=\"المحافظة\" />\n  <button type=\"button\">حفظ العنوان</button>\n</section>",
+  "css": ".sec-fad{box-sizing:border-box;width:100%;display:grid;gap:7px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fad>b{font-size:12px}\n.sec-fad .rw{display:grid;grid-template-columns:1fr 1fr;gap:6px;min-width:0}\n.sec-fad input{width:100%;box-sizing:border-box;min-width:0;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text);padding:8px;font:inherit;font-size:10px}\n.sec-fad button{border:0;border-radius:9px;background:var(--accent);color:#fff;padding:9px;font:inherit;font-size:11px;cursor:pointer}"
+ },
+ {
+  "id": "footer-back-to-top",
+  "ar": "فوتر بزر للأعلى",
+  "en": "Back To Top Footer",
+  "cat": "فوتر",
+  "desc": "فوتر بسطر واحد وزر دائري للرجوع لأول الصفحة على الشمال.",
+  "html": "<section class=\"sec-fbt\">\n  <div><b>المكتبة</b><small>عناصر جاهزة بمعاينة حقيقية</small></div>\n  <a href=\"#\" aria-label=\"للأعلى\">↑</a>\n</section>",
+  "css": ".sec-fbt{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-fbt>div{min-width:0}\n.sec-fbt b{font-size:11px;display:block}\n.sec-fbt small{font-size:9px;color:var(--muted);display:block}\n.sec-fbt a{flex:0 0 28px;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--text);text-decoration:none;font-size:12px;background:var(--bg)}"
  }
 ]
