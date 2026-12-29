@@ -7654,5 +7654,165 @@
   "cat": "نقل",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"9\" height=\"16\" rx=\"2\"/><path d=\"M7 8h3\"/><path d=\"M13 8h3a2 2 0 0 1 2 2v6a2 2 0 0 0 4 0V9l-2-2\"/><path d=\"M3 20h11\"/></svg>",
   "color": "#059669"
+ },
+ {
+  "id": "curtains",
+  "ar": "ستارة",
+  "en": "Curtains",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h18\"/><path d=\"M6 3v18M18 3v18\"/><path d=\"M9 3c0 6 1 12 3 18 2-6 3-12 3-18\"/></svg>",
+  "color": "#06B6D4"
+ },
+ {
+  "id": "doormat",
+  "ar": "سجادة باب",
+  "en": "Doormat",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"10\" width=\"18\" height=\"8\" rx=\"1\"/><path d=\"M7 13h10M7 16h6\"/></svg>",
+  "color": "#0E7490"
+ },
+ {
+  "id": "keyhole",
+  "ar": "خرم مفتاح",
+  "en": "Keyhole",
+  "cat": "حماية",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"9\" r=\"4\"/><path d=\"M10.5 12.5L9 20h6l-1.5-7.5\"/></svg>",
+  "color": "#0EA5A4"
+ },
+ {
+  "id": "spatula",
+  "ar": "سكينة تقليب",
+  "en": "Spatula",
+  "cat": "مطبخ",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h8l1 7H6z\"/><path d=\"M9 10v11h4V10\"/><path d=\"M8 5h6\"/></svg>",
+  "color": "#0F172A"
+ },
+ {
+  "id": "colander",
+  "ar": "مصفاة",
+  "en": "Colander",
+  "cat": "مطبخ",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18a9 9 0 0 1-18 0z\"/><path d=\"M7 14h.01M11 15h.01M15 14h.01\"/><path d=\"M8 7V4M16 7V4\"/></svg>",
+  "color": "#10B981"
+ },
+ {
+  "id": "glue",
+  "ar": "غرا",
+  "en": "Glue",
+  "cat": "أدوات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3h6v4H9z\"/><path d=\"M8 7h8l1 12a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z\"/><path d=\"M10 13h4\"/></svg>",
+  "color": "#1D4ED8"
+ },
+ {
+  "id": "sticky-note-2",
+  "ar": "ورقة لاصقة",
+  "en": "Sticky Note",
+  "cat": "مكتب",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h16v11l-5 5H4z\"/><path d=\"M15 20v-5h5\"/></svg>",
+  "color": "#1E293B"
+ },
+ {
+  "id": "crutch",
+  "ar": "عكاز",
+  "en": "Crutch",
+  "cat": "صحة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3v4a4 4 0 0 0 8 0V3\"/><path d=\"M11 7v14\"/><path d=\"M8 12h6\"/></svg>",
+  "color": "#1E3A8A"
+ },
+ {
+  "id": "wheelchair",
+  "ar": "كرسي متحرك",
+  "en": "Wheelchair",
+  "cat": "صحة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"16\" r=\"5\"/><path d=\"M10 16V8h5l2 5h3\"/><path d=\"M15 16h4\"/></svg>",
+  "color": "#1E40AF"
+ },
+ {
+  "id": "yoga-mat",
+  "ar": "سجادة رياضة",
+  "en": "Yoga Mat",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"13\" height=\"8\" rx=\"4\"/><circle cx=\"17\" cy=\"12\" r=\"4\"/><path d=\"M17 12h.01\"/></svg>",
+  "color": "#1F2937"
+ },
+ {
+  "id": "accordion",
+  "ar": "أكورديون",
+  "en": "Accordion",
+  "cat": "موسيقى",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"2\"/><path d=\"M8 7v10M12 7v10M16 7v10\"/></svg>",
+  "color": "#22D3EE"
+ },
+ {
+  "id": "banjo",
+  "ar": "بانجو",
+  "en": "Banjo",
+  "cat": "موسيقى",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"14\" r=\"6\"/><circle cx=\"9\" cy=\"14\" r=\"2\"/><path d=\"M13 10L20 3M15 12l4-2\"/></svg>",
+  "color": "#34D399"
+ },
+ {
+  "id": "studio-light",
+  "ar": "ضوء استوديو",
+  "en": "Studio Light",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"2\" width=\"10\" height=\"8\" rx=\"1\"/><path d=\"M9 10v5\"/><path d=\"M6 15h6l2 6H4z\"/></svg>",
+  "color": "#38BDF8"
+ },
+ {
+  "id": "clapperboard",
+  "ar": "كلاكيت",
+  "en": "Clapperboard",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"9\" width=\"20\" height=\"12\" rx=\"2\"/><path d=\"M2 9l2-5h16l2 5\"/><path d=\"M7 4l-1 5M12 4l-1 5M17 4l-1 5\"/></svg>",
+  "color": "#3B82F6"
+ },
+ {
+  "id": "ticket-admit",
+  "ar": "تذكرة دخول",
+  "en": "Admit Ticket",
+  "cat": "مناسبات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9V6h18v3a3 3 0 0 0 0 6v3H3v-3a3 3 0 0 0 0-6z\"/><path d=\"M12 7v2M12 12v2M12 16v1\"/></svg>",
+  "color": "#4B5563"
+ },
+ {
+  "id": "fireplace",
+  "ar": "مدفأة",
+  "en": "Fireplace",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"15\" rx=\"2\"/><path d=\"M8 21v-6a4 4 0 0 1 8 0v6\"/><path d=\"M12 18c-1-1-1-2 0-3 1 1 1 2 0 3z\"/></svg>",
+  "color": "#4F46E5"
+ },
+ {
+  "id": "shoe-rack",
+  "ar": "رف أحذية",
+  "en": "Shoe Rack",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18M3 16h18\"/><path d=\"M5 10v11M19 10v11\"/><path d=\"M8 13h3M14 13h2\"/></svg>",
+  "color": "#5B21B6"
+ },
+ {
+  "id": "bath-tub",
+  "ar": "بانيو",
+  "en": "Bathtub",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z\"/><path d=\"M6 11V6a2 2 0 0 1 4 0\"/><path d=\"M7 21l-1 1M17 21l1 1\"/></svg>",
+  "color": "#6B7280"
+ },
+ {
+  "id": "broom",
+  "ar": "مكنسة",
+  "en": "Broom",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3l8 8\"/><path d=\"M14 9l4-4 3 3-4 4z\"/><path d=\"M13 12l-6 6H4v-3l6-6\"/></svg>",
+  "color": "#6D28D9"
+ },
+ {
+  "id": "hose-reel",
+  "ar": "بكرة خرطوم",
+  "en": "Hose Reel",
+  "cat": "أدوات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M20 12h2\"/></svg>",
+  "color": "#78716C"
  }
 ]
