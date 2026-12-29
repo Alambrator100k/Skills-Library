@@ -7,6 +7,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const CHUNK = 24;
+  const CHUNKS = { anim: 24, prompts: 24, skills: 24, icons: 30, sections: 12 };
 
   const DATA = { anim: [], pal: [], themes: [], prompts: [], skills: [], grads: [], shadows: [], icons: [], sections: [] };
   const state = {
@@ -23,7 +24,7 @@
       prompts: { cat: 'الكل' },
       skills: { cat: 'الكل', featured: true }
     },
-    shown: { anim: CHUNK, prompts: CHUNK, skills: CHUNK, pal: 999, themes: 999, grads: 999, shadows: 999, icons: 999, sections: 999 },
+    shown: { anim: CHUNK, prompts: CHUNK, skills: CHUNK, pal: 999, themes: 999, grads: 999, shadows: 999, icons: CHUNKS.icons, sections: CHUNKS.sections },
     favs: {}
   };
 
@@ -317,12 +318,29 @@
     const cats = ['الكل'].concat([...new Set(DATA.sections.map(g => g.cat))]);
     const f = state.filters.sections;
     const list = f.cat === 'الكل' ? DATA.sections : DATA.sections.filter(g => g.cat === f.cat);
+    const shown = list.slice(0, state.shown.sections);
     return `<div class="section-head">
         <div><h2>أقسام جاهزة</h2><p>${DATA.sections.length} قسم صفحة كامل: هيرو، ميزات، أسعار، جداول، لوحات تحكم، كروت إحصائية، آراء، أسئلة، معرض، فورم، فوتر. المعاينة هي نفس الـHTML والـCSS اللي بيتنسخوا.</p></div>
         <a class="btn sm" href="#/icons">شوف الأيقونات</a>
       </div>
       <div class="chips">${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="sections:cat:${esc(c)}">${esc(c)}</button>`).join('')}</div>
-      <div class="sec-grid">${list.map(g => `<article class="sec-card">
+      <div class="sec-grid">${shown.map(sectionCard).join('')}</div>
+      ${list.length > shown.length ? moreBtn('sections', list.length - shown.length) : ''}`;
+  }
+
+  const iconCard = (g) => `<article class="icon-card">
+        <div class="icon-preview"${g.color ? ` style="color:${esc(g.color)}"` : ''}>${g.svg}</div>
+        <div class="icon-body">
+          <b>${esc(g.ar)}</b><small>${esc(g.en)}</small>
+          <p>${esc(g.desc)}</p>
+        </div>
+        <div class="icon-foot">
+          ${starBtn('icon', g.id)}
+          <button class="btn sm ghost" data-act="copy-icon" data-id="${esc(g.id)}"><svg class="ico"><use href="#i-copy"/></svg>SVG</button>
+        </div>
+      </article>`;
+
+  const sectionCard = (g) => `<article class="sec-card">
         <div class="sec-preview">${g.html}</div>
         <div class="sec-body">
           <div class="grad-title"><b>${esc(g.ar)}</b><small>${esc(g.en)}</small></div>
@@ -335,29 +353,22 @@
             </span>
           </div>
         </div>
-      </article>`).join('')}</div>`;
-  }
+      </article>`;
+
+  const moreBtn = (type, left) => `<div class="more-wrap" style="text-align:center;margin-top:22px"><button class="btn" data-act="more" data-type="${type}">عرض المزيد (${left})</button></div>`;
 
   function viewIcons() {
     const cats = ['الكل'].concat([...new Set(DATA.icons.map(g => g.cat))]);
     const f = state.filters.icons;
     const list = f.cat === 'الكل' ? DATA.icons : DATA.icons.filter(g => g.cat === f.cat);
+    const shown = list.slice(0, state.shown.icons);
     return `<div class="section-head">
         <div><h2>الأيقونات</h2><p>${DATA.icons.length} أيقونة SVG بأشكال مختلفة — خط واحد وأشكال مليانة — وكل واحدة بلونها، وكودها جاهز للنسخ. من غير أي مكتبة.</p></div>
         <a class="btn sm" href="#/shadows">شوف الظلال</a>
       </div>
       <div class="chips">${cats.map(c => `<button class="chip ${f.cat === c ? 'on' : ''}" data-filter="icons:cat:${esc(c)}">${esc(c)}</button>`).join('')}</div>
-      <div class="icon-grid">${list.map(g => `<article class="icon-card">
-        <div class="icon-preview"${g.color ? ` style="color:${esc(g.color)}"` : ''}>${g.svg}</div>
-        <div class="icon-body">
-          <b>${esc(g.ar)}</b><small>${esc(g.en)}</small>
-          <p>${esc(g.desc)}</p>
-        </div>
-        <div class="icon-foot">
-          ${starBtn('icon', g.id)}
-          <button class="btn sm ghost" data-act="copy-icon" data-id="${esc(g.id)}"><svg class="ico"><use href="#i-copy"/></svg>SVG</button>
-        </div>
-      </article>`).join('')}</div>`;
+      <div class="icon-grid">${shown.map(iconCard).join('')}</div>
+      ${list.length > shown.length ? moreBtn('icons', list.length - shown.length) : ''}`;
   }
 
   function viewShadows() {
@@ -646,6 +657,16 @@
   }
 
   /* ───────── render ───────── */
+  let moreObs = null;
+  function watchMore() {
+    if (!('IntersectionObserver' in window)) return;
+    if (moreObs) moreObs.disconnect();
+    moreObs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.click(); } });
+    }, { rootMargin: '800px 0px' });
+    $$('button[data-act="more"]').forEach((b) => { if (!b.disabled) moreObs.observe(b); });
+  }
+
   function render() {
     const main = $('#main');
     const r = state.route;
@@ -672,6 +693,7 @@
     </footer>`;
     paintNav();
     if (r === 'anim' || r === 'home') mountPreviews(main);
+    watchMore();
     main.scrollTop = 0;
     window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   }
@@ -687,6 +709,14 @@
     if (type === 'prompts') {
       const f = state.filters.prompts;
       return f.cat === 'الكل' ? DATA.prompts : DATA.prompts.filter(p => p.cat === f.cat);
+    }
+    if (type === 'icons') {
+      const f = state.filters.icons;
+      return f.cat === 'الكل' ? DATA.icons : DATA.icons.filter(g => g.cat === f.cat);
+    }
+    if (type === 'sections') {
+      const f = state.filters.sections;
+      return f.cat === 'الكل' ? DATA.sections : DATA.sections.filter(g => g.cat === f.cat);
     }
     if (type === 'skills') {
       const f = state.filters.skills;
@@ -708,7 +738,7 @@
   function wire() {
     window.addEventListener('hashchange', () => {
       state.route = parseHash();
-      state.shown = { anim: CHUNK, prompts: CHUNK, skills: CHUNK, pal: 999, themes: 999 };
+      state.shown = { anim: CHUNK, prompts: CHUNK, skills: CHUNK, pal: 999, themes: 999, grads: 999, shadows: 999, icons: CHUNKS.icons, sections: CHUNKS.sections };
       render();
     });
 
@@ -738,8 +768,8 @@
         if (sec === 'skills' && key === 'featured') state.filters.skills.featured = !state.filters.skills.featured;
         else if (sec === 'skills') { state.filters.skills.cat = val; }
         else state.filters[sec][key] = val;
-        state.shown[sec === 'colors' ? 'anim' : sec] = CHUNK;
-        state.shown[sec] = CHUNK;
+        state.shown[sec === 'colors' ? 'anim' : sec] = CHUNKS.anim;
+        if (CHUNKS[sec]) state.shown[sec] = CHUNKS[sec];
         render();
         return;
       }
@@ -820,38 +850,25 @@
       }
       if (act === 'more') {
         const type = t.dataset.type;
-        const gridSel = { anim: '.anim-grid', prompts: '.prompt-grid', skills: '.skill-list' }[type];
-        const renderOne = { anim: animCard, prompts: promptCard, skills: skillCard }[type];
+        const gridSel = { anim: '.anim-grid', prompts: '.prompt-grid', skills: '.skill-list', icons: '.icon-grid', sections: '.sec-grid' }[type];
+        const renderOne = { anim: animCard, prompts: promptCard, skills: skillCard, icons: iconCard, sections: sectionCard }[type];
         const grid = $(gridSel);
-        if (!grid) return;
-        const firstNew = grid.children.length;
+        if (!grid || !renderOne) return;
+        const list = listFor(type);
+        const have = grid.children.length;
+        if (have >= list.length) { const w = t.parentElement; if (w) w.remove(); return; }
         t.disabled = true;
         t.textContent = 'بيحمّل…';
-        let passes = 0;
-        while (passes < 4) {
-          const list = listFor(type);
-          const have = grid.children.length;
-          if (have >= list.length) break;
-          const rest = list.slice(have);
-          let html = '';
-          for (let k = 0; k < rest.length; k++) {
-            try { html += renderOne(rest[k]); } catch (e) {}
-          }
-          try { grid.insertAdjacentHTML('beforeend', html); } catch (e) {}
-          passes++;
-        }
-        state.shown[type] = listFor(type).length;
+        const chunk = list.slice(have, have + (CHUNKS[type] || CHUNK));
+        let html = '';
+        for (let k = 0; k < chunk.length; k++) { try { html += renderOne(chunk[k]); } catch (e) {} }
+        try { grid.insertAdjacentHTML('beforeend', html); } catch (e) {}
+        state.shown[type] = grid.children.length;
         if (type === 'anim') mountPreviews(grid);
-        const left = listFor(type).length - grid.children.length;
+        const left = list.length - grid.children.length;
         if (left <= 0) { const w = t.parentElement; if (w) w.remove(); }
         else { t.disabled = false; t.textContent = 'عرض المزيد (' + left + ')'; }
-        const target = grid.children[firstNew];
-        if (target) {
-          const y = target.getBoundingClientRect().top + window.scrollY - 76;
-          window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
-          target.classList.add('just-added');
-          setTimeout(() => target.classList.remove('just-added'), 1400);
-        }
+        watchMore();
         return;
       }
     });
@@ -899,25 +916,39 @@
       }
       return out;
     };
-    const [animParts, pal, themes, prompts, skills, grads, shadows, icons, sections] = await Promise.all([
+    // المرحلة الأولى: كل اللي الصفحة الأولى محتاجاه (بدون المهارات والبرومبتات، أكبر ملفين)
+    const [animParts, pal, themes, grads, shadows, icons, sections] = await Promise.all([
       loadMany(ANIM_FILES, 3), load('palettes.json'), load('themes.json'),
-      load('prompts.json'), load('skills.json'), load('gradients.json'), load('shadows.json'), load('icons.json'), load('sections.json')
+      load('gradients.json'), load('shadows.json'), load('icons.json'), load('sections.json')
     ]);
     DATA.anim = animParts.flat();
-    DATA.pal = pal || []; DATA.themes = themes || []; DATA.prompts = prompts || []; DATA.skills = skills || [];
-    DATA.grads = grads || []; DATA.shadows = shadows || []; DATA.icons = icons || []; DATA.sections = sections || [];
+    DATA.pal = pal || []; DATA.themes = themes || []; DATA.grads = grads || [];
+    DATA.shadows = shadows || []; DATA.icons = icons || []; DATA.sections = sections || [];
 
     injectAnimCss();
-    if (LOAD_FAILS.length) {
-      const warn = document.createElement('div');
-      warn.className = 'load-warn';
-      warn.innerHTML = 'بعض ملفات المكتبة مبتحمّلش دلوقتي (' + LOAD_FAILS.length + ' ملف). اعمل تحديث للصفحة.';
-      document.body.insertBefore(warn, document.body.firstChild);
-    }
     state.route = parseHash();
     render();
     paintNav();
     wire();
+
+    const warnIfFailed = () => {
+      if (!LOAD_FAILS.length) return;
+      const warn = document.createElement('div');
+      warn.className = 'load-warn';
+      warn.innerHTML = 'بعض ملفات المكتبة مبتحمّلش دلوقتي (' + LOAD_FAILS.length + ' ملف). اعمل تحديث للصفحة.';
+      document.body.insertBefore(warn, document.body.firstChild);
+    };
+    warnIfFailed();
+
+    // المرحلة التانية: البرومبتات والمهارات بعد ما الصفحة تكون ظهرت
+    const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 200));
+    idle(async () => {
+      const [prompts, skills] = await Promise.all([load('prompts.json'), load('skills.json')]);
+      DATA.prompts = prompts || []; DATA.skills = skills || [];
+      paintNav();
+      if (['prompts', 'skills', 'search', 'home', 'favs'].includes(state.route)) render();
+      warnIfFailed();
+    });
   }
 
   boot();
