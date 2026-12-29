@@ -3319,5 +3319,95 @@
   "desc": "سطر واحد بعدد العملاء وفاصل ونص صغير.",
   "html": "<section class=\"sec-ccl\">\n  <b>٢٠+</b>\n  <small>فريق بيستخدم المكتبة كل يوم</small>\n</section>",
   "css": ".sec-ccl{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:flex;align-items:center;gap:10px;flex-wrap:wrap}\n.sec-ccl b{font-size:18px;white-space:nowrap;line-height:1.2;flex:none}\n.sec-ccl small{font-size:8px;color:var(--muted);min-width:0;line-height:1.5}"
+ },
+ {
+  "id": "team-two-cards",
+  "ar": "فريق بكرتين",
+  "en": "Two Team Cards",
+  "cat": "فريق",
+  "desc": "كرتين أعضاء جنب بعض بأفاتار دائري واسم ودور.",
+  "html": "<section class=\"sec-ttc2\">\n  <div><i>م</i><b>منى سالم</b><small>تصميم</small></div>\n  <div><i>ع</i><b>عمر فتحي</b><small>كود</small></div>\n</section>",
+  "css": ".sec-ttc2{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.sec-ttc2>div{min-width:0;padding:12px 8px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:3px;justify-items:center;text-align:center}\n.sec-ttc2 i{width:26px;height:26px;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:9px}\n.sec-ttc2 b{font-size:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}\n.sec-ttc2 small{font-size:7px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "team-social-line",
+  "ar": "عضو بسطر تواصل",
+  "en": "Team Member Social Line",
+  "cat": "فريق",
+  "desc": "سطر عضو بأفاتار واسم ودور وأيقونات تواصل على الطرف.",
+  "html": "<section class=\"sec-tsl\">\n  <div class=\"p\"><i>س</i><div><b>سلمى يوسف</b><small>محتوى</small></div></div>\n  <div class=\"s\"><a href=\"#\">in</a><a href=\"#\">x</a></div>\n</section>",
+  "css": ".sec-tsl{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}\n.sec-tsl .p{display:flex;align-items:center;gap:8px;min-width:0}\n.sec-tsl .p>div{display:grid;gap:1px;min-width:0}\n.sec-tsl i{width:22px;height:22px;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:8px;flex:none}\n.sec-tsl b{font-size:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tsl small{font-size:7px;color:var(--muted)}\n.sec-tsl .s{display:flex;gap:5px;flex:none}\n.sec-tsl .s a{text-decoration:none;font-size:7px;color:var(--muted);border:1px solid var(--line);border-radius:7px;padding:3px 6px;white-space:nowrap}"
+ },
+ {
+  "id": "team-lead-bio",
+  "ar": "عضو رئيسي بسيرة",
+  "en": "Team Lead Bio",
+  "cat": "فريق",
+  "desc": "كارت لعضو رئيسي بأفاتار كبير واسم وسطرين سيرة.",
+  "html": "<section class=\"sec-tlb\">\n  <i>ن</i>\n  <b>نور عبد الله</b>\n  <small>بتكتب الأقسام وتراجع الكود قبل النشر.</small>\n</section>",
+  "css": ".sec-tlb{box-sizing:border-box;width:100%;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:5px;justify-items:center;text-align:center}\n.sec-tlb i{width:34px;height:34px;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:12px}\n.sec-tlb b{font-size:9px}\n.sec-tlb small{font-size:8px;color:var(--muted);line-height:1.6;max-width:190px}"
+ },
+ {
+  "id": "faq-numbered-list",
+  "ar": "أسئلة مرقمة",
+  "en": "Numbered FAQ List",
+  "cat": "أسئلة",
+  "desc": "قائمة أسئلة مرقمة بأرقام دائرية وسطر جواب صغير.",
+  "html": "<section class=\"sec-fnl\">\n  <div><i>١</i><div><b>الكود مجاني؟</b><small>أيوه، كله مفتوح للنسخ.</small></div></div>\n  <div><i>٢</i><div><b>محتاج مكتبات؟</b><small>لأ، HTML وCSS بس.</small></div></div>\n</section>",
+  "css": ".sec-fnl{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:9px}\n.sec-fnl>div{display:flex;gap:8px;align-items:flex-start;min-width:0}\n.sec-fnl i{width:17px;height:17px;border-radius:50%;background:var(--surface-2);color:var(--muted);display:grid;place-items:center;font-style:normal;font-size:7px;flex:none;margin-top:1px}\n.sec-fnl div>div{display:grid;gap:2px;min-width:0}\n.sec-fnl b{font-size:9px}\n.sec-fnl small{font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "faq-contact-box",
+  "ar": "صندوق سؤال مفتوح",
+  "en": "Open Question Box",
+  "cat": "أسئلة",
+  "desc": "صندوق آخر سؤال لسه محتاج جواب وزر تواصل.",
+  "html": "<section class=\"sec-fcb\">\n  <b>سؤالك مش هنا؟</b>\n  <small>ابعتلنا وإحنا نضيفه مع الجواب.</small>\n  <a href=\"#\">اسأل</a>\n</section>",
+  "css": ".sec-fcb{box-sizing:border-box;width:100%;padding:13px;border:1px dashed var(--line);border-radius:16px;background:var(--surface-2);display:grid;gap:4px}\n.sec-fcb b{font-size:9px}\n.sec-fcb small{font-size:7px;color:var(--muted);line-height:1.5}\n.sec-fcb a{margin-top:5px;justify-self:start;text-decoration:none;font-size:8px;padding:6px 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:inherit;white-space:nowrap}"
+ },
+ {
+  "id": "gallery-grid-four",
+  "ar": "معرض شبكة أربعة",
+  "en": "Four Tile Gallery",
+  "cat": "معرض",
+  "desc": "أربع مربعات في شبكة ٢×٢ بأسماء صغيرة تحت كل واحد.",
+  "html": "<section class=\"sec-gg4\">\n  <div><span class=\"ph\"></span><small>هيرو</small></div>\n  <div><span class=\"ph\"></span><small>أسعار</small></div>\n  <div><span class=\"ph\"></span><small>آراء</small></div>\n  <div><span class=\"ph\"></span><small>فوتر</small></div>\n</section>",
+  "css": ".sec-gg4{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.sec-gg4>div{min-width:0;display:grid;gap:4px}\n.sec-gg4 .ph{height:52px;border-radius:10px;border:1px dashed var(--line);background-image:repeating-linear-gradient(135deg, var(--surface-2) 0 7px, transparent 7px 14px);display:block}\n.sec-gg4 small{font-size:7px;color:var(--muted);text-align:center;white-space:nowrap}"
+ },
+ {
+  "id": "gallery-two-tall",
+  "ar": "معرض عمودين بارتفاعات",
+  "en": "Two Tall Gallery",
+  "cat": "معرض",
+  "desc": "عمودين، واحد فيهم صورة طويلة والتاني صورتين قصار.",
+  "html": "<section class=\"sec-g2t\">\n  <span class=\"ph tall\"></span>\n  <div class=\"col\"><span class=\"ph\"></span><span class=\"ph\"></span></div>\n</section>",
+  "css": ".sec-g2t{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-g2t .ph{display:block;border-radius:10px;border:1px dashed var(--line);background-image:repeating-linear-gradient(135deg, var(--surface-2) 0 7px, transparent 7px 14px)}\n.sec-g2t .tall{height:112px}\n.sec-g2t .col{display:grid;gap:7px}\n.sec-g2t .col .ph{height:52px}"
+ },
+ {
+  "id": "features-two-big",
+  "ar": "ميزتين كبار",
+  "en": "Two Big Features",
+  "cat": "ميزات",
+  "desc": "ميزتين بأيقونة كبيرة وعنوان وسطرين شرح.",
+  "html": "<section class=\"sec-ftb\">\n  <div><i>◆</i><b>معاينة حقيقية</b><small>نفس الكود اللي بيتنسخ هو اللي شايفه.</small></div>\n  <div><i>◆</i><b>ملفات مقسمة</b><small>كل نوع في ملفه، بتحمّل على مراحل.</small></div>\n</section>",
+  "css": ".sec-ftb{box-sizing:border-box;width:100%;display:grid;gap:8px}\n.sec-ftb>div{min-width:0;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:3px}\n.sec-ftb i{font-style:normal;font-size:13px;color:var(--accent);line-height:1}\n.sec-ftb b{font-size:9px;margin-top:2px}\n.sec-ftb small{font-size:7px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "features-inline-row",
+  "ar": "سطر ميزات بفواصل",
+  "en": "Inline Features Row",
+  "cat": "ميزات",
+  "desc": "ثلاث ميزات قصيرة في سطر واحد بفواصل بينهم.",
+  "html": "<section class=\"sec-fir\">\n  <span>من غير مكتبات</span><i>|</i><span>كود نظيف</span><i>|</i><span>نسخ بضغطة</span>\n</section>",
+  "css": ".sec-fir{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}\n.sec-fir span{font-size:8px;white-space:nowrap}\n.sec-fir i{font-style:normal;font-size:8px;color:var(--line)}"
+ },
+ {
+  "id": "footer-social-row",
+  "ar": "فوتر بصف تواصل",
+  "en": "Footer Social Row",
+  "cat": "فوتر",
+  "desc": "فوتر صغير بسطر حقوق وصف أيقونات تواصل.",
+  "html": "<section class=\"sec-fsr\">\n  <small>© ٢٠٢٦ المكتبة</small>\n  <div><a href=\"#\">in</a><a href=\"#\">x</a><a href=\"#\">gh</a></div>\n</section>",
+  "css": ".sec-fsr{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border-top:1px solid var(--line);background:var(--surface)}\n.sec-fsr small{font-size:7px;color:var(--muted);white-space:nowrap}\n.sec-fsr div{display:flex;gap:5px;flex:none}\n.sec-fsr a{text-decoration:none;font-size:7px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 5px;white-space:nowrap}"
  }
 ]
