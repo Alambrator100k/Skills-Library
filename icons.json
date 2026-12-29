@@ -7166,5 +7166,165 @@
   "cat": "منزل",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 11l8-7 8 7v9H4z\"/><circle cx=\"12\" cy=\"15\" r=\"2\"/><path d=\"M10 21v-2h4v2\"/></svg>",
   "color": "#1F2937"
+ },
+ {
+  "id": "pen-tool",
+  "ar": "قلم تصميم",
+  "en": "Pen Tool",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20l3-1 11-11-2-2L5 17z\"/><path d=\"M16 4l4 4\"/><circle cx=\"5\" cy=\"5\" r=\"1.5\"/></svg>",
+  "color": "#22D3EE"
+ },
+ {
+  "id": "layers-2",
+  "ar": "طبقات",
+  "en": "Layers",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 13l9 5 9-5\"/></svg>",
+  "color": "#34D399"
+ },
+ {
+  "id": "crop-2",
+  "ar": "قص",
+  "en": "Crop",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 2v16h16\"/><path d=\"M2 6h16v16\"/></svg>",
+  "color": "#38BDF8"
+ },
+ {
+  "id": "image-2",
+  "ar": "صورة",
+  "en": "Image",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"1.8\"/><path d=\"M4 18l5-5 4 4 3-3 4 4\"/></svg>",
+  "color": "#3B82F6"
+ },
+ {
+  "id": "video-2",
+  "ar": "فيديو",
+  "en": "Video",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"6\" width=\"13\" height=\"12\" rx=\"2\"/><path d=\"M15 10l7-3v10l-7-3z\"/></svg>",
+  "color": "#4B5563"
+ },
+ {
+  "id": "music-2",
+  "ar": "نوتة",
+  "en": "Music Note",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"18\" r=\"2.5\"/><circle cx=\"17\" cy=\"16\" r=\"2.5\"/><path d=\"M9.5 18V7l10-2v11\"/></svg>",
+  "color": "#4F46E5"
+ },
+ {
+  "id": "mic-2",
+  "ar": "مايك",
+  "en": "Microphone",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"10\" rx=\"3\"/><path d=\"M5 11a7 7 0 0 0 14 0\"/><path d=\"M12 18v3\"/></svg>",
+  "color": "#5B21B6"
+ },
+ {
+  "id": "volume-2",
+  "ar": "صوت",
+  "en": "Volume",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9h4l5-4v14l-5-4H4z\"/><path d=\"M16 9a4 4 0 0 1 0 6\"/><path d=\"M18.5 6.5a8 8 0 0 1 0 11\"/></svg>",
+  "color": "#6B7280"
+ },
+ {
+  "id": "shuffle",
+  "ar": "خلط",
+  "en": "Shuffle",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 7h4l10 10h4\"/><path d=\"M3 17h4l10-10h4\"/><path d=\"M18 4l3 3-3 3M18 14l3 3-3 3\"/></svg>",
+  "color": "#6D28D9"
+ },
+ {
+  "id": "repeat-2",
+  "ar": "تكرار",
+  "en": "Repeat",
+  "cat": "وسائط",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10V8a3 3 0 0 1 3-3h10l-3-3\"/><path d=\"M20 14v2a3 3 0 0 1-3 3H7l3 3\"/></svg>",
+  "color": "#78716C"
+ },
+ {
+  "id": "grid-2",
+  "ar": "شبكة",
+  "en": "Grid",
+  "cat": "أشكال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/></svg>",
+  "color": "#7F1D1D"
+ },
+ {
+  "id": "columns-2",
+  "ar": "أعمدة",
+  "en": "Columns",
+  "cat": "أشكال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M12 4v16\"/></svg>",
+  "color": "#84CC16"
+ },
+ {
+  "id": "cpu",
+  "ar": "معالج",
+  "en": "CPU",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/><rect x=\"9.5\" y=\"9.5\" width=\"5\" height=\"5\" rx=\"1\"/><path d=\"M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4\"/></svg>",
+  "color": "#93C5FD"
+ },
+ {
+  "id": "gpu",
+  "ar": "كارت شاشة",
+  "en": "GPU",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"7\" width=\"20\" height=\"10\" rx=\"2\"/><circle cx=\"9\" cy=\"12\" r=\"2.5\"/><path d=\"M14 10h5M14 14h5\"/><path d=\"M6 17v3M18 17v3\"/></svg>",
+  "color": "#94A3B8"
+ },
+ {
+  "id": "ai-chip",
+  "ar": "شريحة ذكاء",
+  "en": "AI Chip",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"5\" width=\"14\" height=\"14\" rx=\"3\"/><path d=\"M9.5 9.5l2.5 5 2.5-5\"/><path d=\"M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3\"/></svg>",
+  "color": "#A3E635"
+ },
+ {
+  "id": "pixel-grid",
+  "ar": "بكسلات",
+  "en": "Pixels",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"5\" height=\"5\"/><rect x=\"10\" y=\"3\" width=\"5\" height=\"5\"/><rect x=\"3\" y=\"10\" width=\"5\" height=\"5\"/><rect x=\"16\" y=\"10\" width=\"5\" height=\"5\"/><rect x=\"10\" y=\"16\" width=\"5\" height=\"5\"/></svg>",
+  "color": "#A855F7"
+ },
+ {
+  "id": "radar",
+  "ar": "رادار",
+  "en": "Radar",
+  "cat": "تقني",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><path d=\"M12 12l6-4\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/></svg>",
+  "color": "#CA8A04"
+ },
+ {
+  "id": "antenna",
+  "ar": "إرسال",
+  "en": "Antenna",
+  "cat": "شبكة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21v-9\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M7 7a7 7 0 0 1 10 0\"/><path d=\"M4 4a11 11 0 0 1 16 0\"/><path d=\"M8 21h8\"/></svg>",
+  "color": "#D97706"
+ },
+ {
+  "id": "ruler-2",
+  "ar": "مسطرة",
+  "en": "Ruler",
+  "cat": "أدوات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"8\" width=\"20\" height=\"8\" rx=\"2\"/><path d=\"M6 8v3M10 8v4M14 8v3M18 8v4\"/></svg>",
+  "color": "#E11D48"
+ },
+ {
+  "id": "palette-2",
+  "ar": "باليتة",
+  "en": "Palette",
+  "cat": "أشكال",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a3 3 0 0 0 3-3 9 9 0 0 0-8-11z\"/><circle cx=\"8\" cy=\"9\" r=\"1.2\"/><circle cx=\"12\" cy=\"7\" r=\"1.2\"/><circle cx=\"16\" cy=\"9\" r=\"1.2\"/></svg>",
+  "color": "#EC4899"
  }
 ]
