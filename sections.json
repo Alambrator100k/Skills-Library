@@ -1699,5 +1699,95 @@
   "desc": "قائمة منسدلة بثلاثة أعمدة روابط وعنوان لكل عمود.",
   "html": "<section class=\"sec-mgm\">\n  <div class=\"bar\"><b>المنتجات</b><span>الحلول</span><span>الأسعار</span></div>\n  <div class=\"mm\">\n    <div><b>الأساسيات</b><a href=\"#\">البداية</a><a href=\"#\">الإعداد</a></div>\n    <div><b>الفرق</b><a href=\"#\">الأعضاء</a><a href=\"#\">الصلاحيات</a></div>\n    <div><b>المتقدّم</b><a href=\"#\">API</a><a href=\"#\">الويب هوك</a></div>\n  </div>\n</section>",
   "css": ".sec-mgm{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-mgm .bar{display:flex;gap:10px;font-size:11px;flex-wrap:wrap;min-width:0}\n.sec-mgm .bar b{color:var(--accent)}\n.sec-mgm .bar span{color:var(--muted)}\n.sec-mgm .mm{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-width:0}\n.sec-mgm .mm div{display:grid;gap:4px;min-width:0}\n.sec-mgm .mm b{font-size:10px}\n.sec-mgm .mm a{font-size:9px;color:var(--muted);text-decoration:none}"
+ },
+ {
+  "id": "hero-countdown",
+  "ar": "هيرو بعدّاد",
+  "en": "Countdown Hero",
+  "cat": "هيرو",
+  "desc": "هيرو بعرض عرض محدود وعدّاد بأربع خانات (يوم/ساعة/دقيقة/ثانية).",
+  "html": "<section class=\"sec-hcd\">\n  <span class=\"tag\">العرض بينتهي قريب</span>\n  <b>خصم ٣٠٪ على كل الخطط</b>\n  <div class=\"cd\"><div><b>٢</b><small>يوم</small></div><div><b>٨</b><small>ساعة</small></div><div><b>٤٥</b><small>دقيقة</small></div><div><b>١٠</b><small>ثانية</small></div></div>\n  <a href=\"#\">استخدم العرض</a>\n</section>",
+  "css": ".sec-hcd{box-sizing:border-box;width:100%;display:grid;gap:8px;justify-items:center;text-align:center;padding:18px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-hcd .tag{font-size:9px;color:var(--warn);border:1px solid var(--line);border-radius:99px;padding:2px 8px}\n.sec-hcd>b{font-size:15px}\n.sec-hcd .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:100%;min-width:0}\n.sec-hcd .cd div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 2px;min-width:0}\n.sec-hcd .cd b{font-size:14px;display:block;line-height:1.3}\n.sec-hcd .cd small{font-size:8px;color:var(--muted)}\n.sec-hcd a{font-size:11px;text-decoration:none;background:var(--accent);color:#fff;border-radius:9px;padding:7px 14px}"
+ },
+ {
+  "id": "features-grid-borders",
+  "ar": "ميزات بإطارات",
+  "en": "Bordered Features",
+  "cat": "ميزات",
+  "desc": "أربع ميزات في شبكة بإطارات داخلية بينهم، من غير كروت منفصلة.",
+  "html": "<section class=\"sec-fgb\">\n  <div><b>سرعة</b><small>تحميل في أقل من ثانية</small></div>\n  <div><b>أمان</b><small>تشفير من الطرف للطرف</small></div>\n  <div><b>مرونة</b><small>تخصيص كل جزء</small></div>\n  <div><b>دعم</b><small>رد خلال ساعة</small></div>\n</section>",
+  "css": ".sec-fgb{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface)}\n.sec-fgb>div{padding:12px 10px;border-bottom:1px solid var(--line);border-inline-start:1px solid var(--line);min-width:0}\n.sec-fgb>div:nth-child(1),.sec-fgb>div:nth-child(2){border-bottom:1px solid var(--line)}\n.sec-fgb>div:nth-child(odd){border-inline-start:0}\n.sec-fgb>div:nth-child(3),.sec-fgb>div:nth-child(4){border-bottom:0}\n.sec-fgb b{font-size:11px;display:block;margin-bottom:3px}\n.sec-fgb small{font-size:9px;color:var(--muted);line-height:1.5;display:block}"
+ },
+ {
+  "id": "pricing-trial-banner",
+  "ar": "بانر تجربة",
+  "en": "Trial Banner",
+  "cat": "أسعار",
+  "desc": "بانر تجربة مجانية بسطر واحد وزر على الشمال، بيتحوّل لعمود على الموبايل.",
+  "html": "<section class=\"sec-ptb\">\n  <div><b>جرّب ١٤ يوم مجانًا</b><small>من غير كارت بنكي، وتقدر تلغي في أي وقت.</small></div>\n  <a href=\"#\">ابدأ التجربة</a>\n</section>",
+  "css": ".sec-ptb{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface-2)}\n.sec-ptb>div{min-width:0;flex:1 1 150px}\n.sec-ptb b{font-size:12px;display:block}\n.sec-ptb small{font-size:9px;color:var(--muted);display:block;line-height:1.5}\n.sec-ptb a{flex:0 0 auto;font-size:10px;text-decoration:none;color:#fff;background:var(--accent);border-radius:9px;padding:7px 12px;white-space:nowrap}"
+ },
+ {
+  "id": "stats-compare-two",
+  "ar": "مقارنة رقمين",
+  "en": "Compare Two",
+  "cat": "أرقام",
+  "desc": "مقارنة رقمين جانب بعض بسهم في النص ونسبة التغيّر تحته.",
+  "html": "<section class=\"sec-sct\">\n  <div><small>قبل</small><b>١٢٤</b></div>\n  <div class=\"ar\">→</div>\n  <div class=\"now\"><small>بعد</small><b>٢٤٨</b></div>\n  <span class=\"ch\">+١٠٠٪ في ٣ شهور</span>\n</section>",
+  "css": ".sec-sct{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 22px 1fr;align-items:center;gap:6px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-sct>div{text-align:center;min-width:0}\n.sec-sct small{font-size:9px;color:var(--muted);display:block}\n.sec-sct b{font-size:20px;line-height:1.3}\n.sec-sct .now b{color:var(--accent)}\n.sec-sct .ar{color:var(--muted);text-align:center;font-size:13px}\n.sec-sct .ch{grid-column:1/-1;text-align:center;font-size:9px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px;margin-top:4px}"
+ },
+ {
+  "id": "testimonial-carousel-arrows",
+  "ar": "آراء بأسهم",
+  "en": "Testimonial Arrows",
+  "cat": "آراء",
+  "desc": "رأي واحد كبير بأسهم تنقّل على الجنبين ونقط تحته.",
+  "html": "<section class=\"sec-tca\">\n  <div class=\"ar\">›</div>\n  <div class=\"tx\"><p>أحسن حاجة إن كل عنصر ليه كود جاهز للنسخ.</p><b>كريم عبد الله</b></div>\n  <div class=\"ar\">‹</div>\n  <div class=\"dt\"><i></i><i class=\"on\"></i><i></i></div>\n</section>",
+  "css": ".sec-tca{box-sizing:border-box;width:100%;display:grid;grid-template-columns:18px 1fr 18px;align-items:center;gap:6px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-tca .ar{color:var(--muted);font-size:18px;text-align:center;line-height:1}\n.sec-tca .tx{text-align:center;min-width:0}\n.sec-tca p{margin:0 0 4px;font-size:11px;line-height:1.8}\n.sec-tca b{font-size:9px;color:var(--muted);font-weight:400}\n.sec-tca .dt{grid-column:1/-1;display:flex;justify-content:center;gap:4px;margin-top:6px}\n.sec-tca .dt i{width:5px;height:5px;border-radius:50%;background:var(--line)}\n.sec-tca .dt i.on{background:var(--accent);width:14px;border-radius:99px}"
+ },
+ {
+  "id": "faq-toggle-group",
+  "ar": "أسئلة بمجموعة",
+  "en": "FAQ Toggle Group",
+  "cat": "أسئلة",
+  "desc": "أسئلة في مجموعة واحدة بإطار واحد وخطوط فاصلة، علامة + على الشمال.",
+  "html": "<section class=\"sec-fqt\">\n  <div class=\"it\"><b>بتشتغل على الموبايل؟</b><i>+</i></div>\n  <div class=\"it\"><b>في نسخة مجانية؟</b><i>+</i></div>\n  <div class=\"it\"><b>أقدر أشارك الملفات؟</b><i>+</i></div>\n</section>",
+  "css": ".sec-fqt{box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}\n.sec-fqt .it{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 12px;border-bottom:1px solid var(--line);min-width:0}\n.sec-fqt .it:last-child{border:0}\n.sec-fqt b{font-size:11px;font-weight:500;min-width:0}\n.sec-fqt i{flex:0 0 18px;width:18px;height:18px;border-radius:5px;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:12px}"
+ },
+ {
+  "id": "gallery-caption-strip",
+  "ar": "معرض بشريط وصف",
+  "en": "Caption Strip",
+  "cat": "معرض",
+  "desc": "بلاطة كبيرة بشريط وصف أسفلها فيه الاسم والسنة.",
+  "html": "<section class=\"sec-gcs\">\n  <div class=\"im\"></div>\n  <div class=\"cp\"><b>مشروع نور</b><small>هوية بصرية — ٢٠٢٦</small></div>\n</section>",
+  "css": ".sec-gcs{box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}\n.sec-gcs .im{aspect-ratio:16/9;background:linear-gradient(135deg,var(--surface-2),var(--line))}\n.sec-gcs .cp{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 11px;border-top:1px solid var(--line);min-width:0}\n.sec-gcs b{font-size:11px}\n.sec-gcs small{font-size:9px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "team-spotlight",
+  "ar": "عضو فريق بارز",
+  "en": "Team Spotlight",
+  "cat": "فريق",
+  "desc": "عضو واحد بارز بصورة دائرية كبيرة واقتباس عنه وزر تواصل.",
+  "html": "<section class=\"sec-tsp\">\n  <div class=\"av\">ي</div>\n  <b>ياسمين فؤاد</b><small>قائدة فريق التصميم</small>\n  <p>بتحوّل الأفكار لمقاسات وواجهات بسرعة، وبتراجع كل تفصيلة.</p>\n  <a href=\"#\">تواصل معاها</a>\n</section>",
+  "css": ".sec-tsp{box-sizing:border-box;width:100%;display:grid;justify-items:center;gap:4px;text-align:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-tsp .av{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--surface-2));display:grid;place-items:center;color:#fff;font-size:18px;margin-bottom:4px}\n.sec-tsp b{font-size:12px}\n.sec-tsp small{font-size:9px;color:var(--muted)}\n.sec-tsp p{margin:6px 0 8px;font-size:10px;color:var(--muted);line-height:1.7}\n.sec-tsp a{font-size:10px;text-decoration:none;color:var(--accent);border:1px solid var(--line);border-radius:99px;padding:5px 12px}"
+ },
+ {
+  "id": "form-survey-scale",
+  "ar": "فورم تقييم بمقياس",
+  "en": "Scale Survey",
+  "cat": "فورم",
+  "desc": "سؤال تقييم بمقياس من ١ لـ ٥ مربعات مرقّمة، والاختيار المحدد بلون الإجراء.",
+  "html": "<section class=\"sec-fsv\">\n  <b>قد إيه المكتبة ساعدتك؟</b>\n  <div class=\"sc\"><i>١</i><i>٢</i><i class=\"on\">٣</i><i>٤</i><i>٥</i></div>\n  <div class=\"lb\"><small>قليل</small><small>كتير</small></div>\n</section>",
+  "css": ".sec-fsv{box-sizing:border-box;width:100%;display:grid;gap:8px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-fsv>b{font-size:12px}\n.sec-fsv .sc{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;min-width:0}\n.sec-fsv .sc i{aspect-ratio:1;border:1px solid var(--line);border-radius:8px;display:grid;place-items:center;font-style:normal;font-size:11px;color:var(--muted);background:var(--bg)}\n.sec-fsv .sc i.on{background:var(--accent);border-color:var(--accent);color:#fff}\n.sec-fsv .lb{display:flex;justify-content:space-between;font-size:9px;color:var(--muted)}"
+ },
+ {
+  "id": "nav-language-switch",
+  "ar": "تبديل لغة",
+  "en": "Language Switch",
+  "cat": "تنقل",
+  "desc": "تبديل لغة بزرارين جانب بعض، النشط بلون الإجراء، ومعاه أيقونة كرة أرضية.",
+  "html": "<section class=\"sec-nls\">\n  <div class=\"gl\">◎</div>\n  <div class=\"sw\"><b>عربي</b><span>EN</span></div>\n  <small>العربية</small>\n</section>",
+  "css": ".sec-nls{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:99px;background:var(--surface)}\n.sec-nls .gl{flex:0 0 auto;color:var(--muted);font-size:13px}\n.sec-nls .sw{display:flex;gap:2px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:2px;min-width:0}\n.sec-nls .sw>*{font-size:9px;padding:3px 9px;border-radius:99px;white-space:nowrap}\n.sec-nls .sw b{background:var(--accent);color:#fff;font-weight:600}\n.sec-nls .sw span{color:var(--muted)}\n.sec-nls small{font-size:9px;color:var(--muted);margin-inline-start:auto}"
  }
 ]
