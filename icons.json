@@ -8326,5 +8326,165 @@
   "cat": "أمان",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z\"/><circle cx=\"12\" cy=\"10\" r=\"2\"/><path d=\"M12 12v4\"/></svg>",
   "color": "#0F172A"
+ },
+ {
+  "id": "shark",
+  "ar": "قرش",
+  "en": "Shark",
+  "cat": "بحر",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12c4-5 10-5 13 0-3 5-9 5-13 0z\"/><path d=\"M8 9V5l4 3\"/><path d=\"M16 10l4-3v6z\"/><circle cx=\"7\" cy=\"11\" r=\".8\"/></svg>",
+  "color": "#10B981"
+ },
+ {
+  "id": "penguin",
+  "ar": "بطريق",
+  "en": "Penguin",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3c3 0 5 2.5 5 6v6c0 3-2 6-5 6s-5-3-5-6V9c0-3.5 2-6 5-6z\"/><path d=\"M9 21l-1 2M15 21l1 2\"/><path d=\"M12 7l2.5 1.5L12 10z\"/><path d=\"M9 13h6\"/></svg>",
+  "color": "#1D4ED8"
+ },
+ {
+  "id": "frog",
+  "ar": "ضفدع",
+  "en": "Frog",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"15\" rx=\"8\" ry=\"5\"/><circle cx=\"8\" cy=\"7\" r=\"2.2\"/><circle cx=\"16\" cy=\"7\" r=\"2.2\"/><path d=\"M8 19l-2 3M16 19l2 3\"/><path d=\"M10 15h4\"/></svg>",
+  "color": "#1E293B"
+ },
+ {
+  "id": "snake",
+  "ar": "تعبان",
+  "en": "Snake",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 18c4 0 4-4 8-4s4 4 8 4\"/><path d=\"M4 12c4 0 4-4 8-4s4 4 8 4\"/><circle cx=\"19\" cy=\"7\" r=\"1.5\"/><path d=\"M21 9l2 1\"/></svg>",
+  "color": "#1E3A8A"
+ },
+ {
+  "id": "spider",
+  "ar": "عنكبوت",
+  "en": "Spider",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"13\" r=\"4\"/><circle cx=\"12\" cy=\"8\" r=\"2\"/><path d=\"M8 11L4 9M8 14H3M9 16l-3 4M16 11l4-2M16 14h5M15 16l3 4\"/></svg>",
+  "color": "#1E40AF"
+ },
+ {
+  "id": "elephant",
+  "ar": "فيل",
+  "en": "Elephant",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"11\" cy=\"13\" rx=\"7\" ry=\"5\"/><path d=\"M18 11c1.5 0 2.5 1.5 2.5 3.5S19.5 18 18 18\"/><path d=\"M5 17v3M9 18v2M14 18v2\"/><circle cx=\"15\" cy=\"11\" r=\".8\"/></svg>",
+  "color": "#1F2937"
+ },
+ {
+  "id": "sheep",
+  "ar": "خروف",
+  "en": "Sheep",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"9\" cy=\"8\" r=\"2\"/><circle cx=\"15\" cy=\"8\" r=\"2\"/><circle cx=\"15\" cy=\"16\" r=\"2\"/><circle cx=\"9\" cy=\"16\" r=\"2\"/><path d=\"M9 19v2M15 19v2\"/></svg>",
+  "color": "#22D3EE"
+ },
+ {
+  "id": "rooster",
+  "ar": "ديك",
+  "en": "Rooster",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 12a5 5 0 0 1 10 0v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3z\"/><path d=\"M9 12c-2-1-3-3-3-5 2 1 3 2 4 3\"/><path d=\"M14 7V4l2 2 2-1v3\"/><circle cx=\"15\" cy=\"11\" r=\".8\"/></svg>",
+  "color": "#334155"
+ },
+ {
+  "id": "fox",
+  "ar": "تعلب",
+  "en": "Fox",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 5l4 4h8l4-4-1 8-7 7-7-7z\"/><circle cx=\"9.5\" cy=\"11\" r=\".8\"/><circle cx=\"14.5\" cy=\"11\" r=\".8\"/><path d=\"M12 14v2\"/></svg>",
+  "color": "#34D399"
+ },
+ {
+  "id": "hedgehog",
+  "ar": "قنفد",
+  "en": "Hedgehog",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 17a8 8 0 0 1 16 0z\"/><path d=\"M7 12l1-2M11 10l1-2M15 10l1-2\"/><path d=\"M3 17h18\"/><circle cx=\"16\" cy=\"15\" r=\".8\"/></svg>",
+  "color": "#38BDF8"
+ },
+ {
+  "id": "toilet",
+  "ar": "حمام",
+  "en": "Toilet",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"3\" width=\"7\" height=\"5\" rx=\"1\"/><path d=\"M6 8h10l-2 9H8z\"/><path d=\"M7 20h8\"/><path d=\"M14 5h3v4\"/></svg>",
+  "color": "#3B82F6"
+ },
+ {
+  "id": "sink",
+  "ar": "حوض",
+  "en": "Sink",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z\"/><path d=\"M12 11V6a3 3 0 0 1 3-3\"/><path d=\"M12 17v3\"/></svg>",
+  "color": "#4B5563"
+ },
+ {
+  "id": "shower",
+  "ar": "دش",
+  "en": "Shower",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3v5\"/><path d=\"M3 8h12l-2 4H5z\"/><path d=\"M6 16v2M9 16v3M12 16v2\"/></svg>",
+  "color": "#4D7C0F"
+ },
+ {
+  "id": "wardrobe",
+  "ar": "دولاب",
+  "en": "Wardrobe",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M12 3v16\"/><path d=\"M9.5 11v2M14.5 11v2\"/><path d=\"M6 19v2M18 19v2\"/></svg>",
+  "color": "#4F46E5"
+ },
+ {
+  "id": "bench",
+  "ar": "دكة",
+  "en": "Bench",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18\"/><path d=\"M3 14h18\"/><path d=\"M5 10v4M19 10v4\"/><path d=\"M6 14v6M18 14v6\"/><path d=\"M4 10V7M20 10V7\"/></svg>",
+  "color": "#5B21B6"
+ },
+ {
+  "id": "asteroid",
+  "ar": "كويكب",
+  "en": "Asteroid",
+  "cat": "فلك",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"13\" cy=\"12\" r=\"6\"/><circle cx=\"7\" cy=\"7\" r=\"1.5\"/><circle cx=\"19\" cy=\"18\" r=\"1.2\"/><path d=\"M10 9a4 4 0 0 1 2-1\"/></svg>",
+  "color": "#65A30D"
+ },
+ {
+  "id": "astronaut",
+  "ar": "رائد فضاء",
+  "en": "Astronaut",
+  "cat": "فلك",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"4.5\"/><path d=\"M8 12v4a4 4 0 0 0 8 0v-4\"/><path d=\"M9 20v1M15 20v1\"/><path d=\"M5 12h2M17 12h2\"/></svg>",
+  "color": "#6B7280"
+ },
+ {
+  "id": "tropical-fish",
+  "ar": "سمكة ملوّنة",
+  "en": "Tropical Fish",
+  "cat": "بحر",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12c4-5 10-5 13 0-3 5-9 5-13 0z\"/><path d=\"M17 12l4-3v6z\"/><circle cx=\"8\" cy=\"11\" r=\".8\"/><path d=\"M11 9c0 2 0 4 0 6\"/></svg>",
+  "color": "#6D28D9"
+ },
+ {
+  "id": "starfish",
+  "ar": "نجم البحر",
+  "en": "Starfish",
+  "cat": "بحر",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z\"/><path d=\"M12 10v3\"/></svg>",
+  "color": "#78716C"
+ },
+ {
+  "id": "submarine",
+  "ar": "غواصة",
+  "en": "Submarine",
+  "cat": "بحر",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 13h18v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z\"/><path d=\"M9 13V9h6v4\"/><path d=\"M12 9V6\"/><circle cx=\"8\" cy=\"15\" r=\".8\"/><circle cx=\"12\" cy=\"15\" r=\".8\"/></svg>",
+  "color": "#7E22CE"
  }
 ]
