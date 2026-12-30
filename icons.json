@@ -11586,5 +11586,185 @@
   "color": "#4D7C0F",
   "desc": "حامل نشر.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9h18\"/><path d=\"M7 9L4 20M17 9l3 11\"/><path d=\"M8 15h8\"/></svg>"
+ },
+ {
+  "id": "car-jack",
+  "ar": "كوريك",
+  "en": "Car Jack",
+  "cat": "عربيات",
+  "color": "#78350F",
+  "desc": "كوريك.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 19h18\"/><path d=\"M5 19l5-7M19 19l-5-7\"/><path d=\"M10 12h4\"/><path d=\"M8 5h8v2H8z\"/><path d=\"M12 7v5\"/></svg>"
+ },
+ {
+  "id": "jump-cables",
+  "ar": "كابلات بطارية",
+  "en": "Jump Cables",
+  "cat": "عربيات",
+  "color": "#4F46E5",
+  "desc": "كابلات بطارية.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"7\" height=\"8\" rx=\"1.5\"/><path d=\"M6 8V5.5M8 8V5.5\"/><path d=\"M10 10.5h3a3.5 3.5 0 013.5 3.5v2.5\"/><path d=\"M14 16.5h3\"/></svg>"
+ },
+ {
+  "id": "oil-can",
+  "ar": "علبة زيت",
+  "en": "Oil Can",
+  "cat": "عربيات",
+  "color": "#5B21B6",
+  "desc": "علبة زيت.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 11h9v7a1 1 0 01-1 1H5a1 1 0 01-1-1z\"/><path d=\"M13 13h3l4-3v5l-4 2\"/><path d=\"M7 11V8h4v3\"/></svg>"
+ },
+ {
+  "id": "car-tire",
+  "ar": "إطار",
+  "en": "Tire",
+  "cat": "عربيات",
+  "color": "#6B7280",
+  "desc": "إطار.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3.2\"/><path d=\"M12 4v2.6M12 17.4V20M4 12h2.6M17.4 12H20\"/></svg>"
+ },
+ {
+  "id": "warning-triangle",
+  "ar": "مثلث تحذير",
+  "en": "Warning Triangle",
+  "cat": "عربيات",
+  "color": "#6D28D9",
+  "desc": "مثلث تحذير.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4l9 16H3z\"/><path d=\"M12 10v4\"/><circle cx=\"12\" cy=\"17\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+ },
+ {
+  "id": "dashcam",
+  "ar": "كاميرا داشكام",
+  "en": "Dashcam",
+  "cat": "عربيات",
+  "color": "#78716C",
+  "desc": "كاميرا داشكام.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"7\" width=\"12\" height=\"8\" rx=\"2\"/><path d=\"M15 10l5-2v7l-5-2\"/><path d=\"M6 15v3h6v-3\"/></svg>"
+ },
+ {
+  "id": "roof-rack",
+  "ar": "حمالة سقف",
+  "en": "Roof Rack",
+  "cat": "عربيات",
+  "color": "#7E22CE",
+  "desc": "حمالة سقف.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 14h18\"/><path d=\"M3 14c0 3 2 4 4 4M21 14c0 3-2 4-4 4\"/><path d=\"M6 14V9h12v5\"/><path d=\"M9 9V6h6v3\"/></svg>"
+ },
+ {
+  "id": "tow-hook",
+  "ar": "خطاف سحب",
+  "en": "Tow Hook",
+  "cat": "عربيات",
+  "color": "#94A3B8",
+  "desc": "خطاف سحب.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6h6a4 4 0 014 4v3\"/><path d=\"M16 13a3 3 0 11-3 3\"/><path d=\"M6 4v4\"/></svg>"
+ },
+ {
+  "id": "air-filter",
+  "ar": "فلتر هواء",
+  "en": "Air Filter",
+  "cat": "عربيات",
+  "color": "#9F1239",
+  "desc": "فلتر هواء.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"1.5\"/><path d=\"M7 7l-2 10M11 7L9 17M15 7l-2 10M19 7l-2 10\"/></svg>"
+ },
+ {
+  "id": "side-mirror",
+  "ar": "مراية جانبية",
+  "en": "Side Mirror",
+  "cat": "عربيات",
+  "color": "#A855F7",
+  "desc": "مراية عربية جانبية.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8h8a2 2 0 012 2v4a2 2 0 01-2 2H3z\"/><path d=\"M13 10l6-2.5v9L13 14\"/><path d=\"M6 16v4\"/></svg>"
+ },
+ {
+  "id": "headlight",
+  "ar": "كشاف",
+  "en": "Headlight",
+  "cat": "عربيات",
+  "color": "#C026D3",
+  "desc": "كشاف.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 7h7a5 5 0 010 10H3z\"/><path d=\"M14 8l6-2M14 12h7M14 16l6 2\"/></svg>"
+ },
+ {
+  "id": "seatbelt",
+  "ar": "حزام أمان",
+  "en": "Seat Belt",
+  "cat": "عربيات",
+  "color": "#D946EF",
+  "desc": "حزام أمان.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 5h8l6 14\"/><path d=\"M5 5v3\"/><rect x=\"9\" y=\"11\" width=\"5\" height=\"4\" rx=\"1\"/></svg>"
+ },
+ {
+  "id": "gear-shift",
+  "ar": "عصاية فتيس",
+  "en": "Gear Shifter",
+  "cat": "عربيات",
+  "color": "#D97706",
+  "desc": "عصاية فتيس.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"5\" r=\"2.2\"/><path d=\"M12 7.2V17\"/><path d=\"M8 20h8\"/><path d=\"M12 17l-2 3\"/></svg>"
+ },
+ {
+  "id": "key-fob",
+  "ar": "ريموت عربية",
+  "en": "Key Fob",
+  "cat": "عربيات",
+  "color": "#E11D48",
+  "desc": "ريموت عربية.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"3\"/><circle cx=\"12\" cy=\"9\" r=\"2.6\"/><path d=\"M10 15h4M10 18h4\"/></svg>"
+ },
+ {
+  "id": "wheel-wrench",
+  "ar": "مفتاح عجل",
+  "en": "Wheel Wrench",
+  "cat": "عربيات",
+  "color": "#EA580C",
+  "desc": "مفتاح عجل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v16M4 12h16\"/><circle cx=\"12\" cy=\"12\" r=\"2.2\"/><path d=\"M10.4 2.5h3.2v2h-3.2zM10.4 19.5h3.2v2h-3.2zM2.5 10.4h2v3.2h-2zM19.5 10.4h2v3.2h-2z\"/></svg>"
+ },
+ {
+  "id": "fuse-box",
+  "ar": "علبة فيوزات",
+  "en": "Fuse Box",
+  "cat": "عربيات",
+  "color": "#EC4899",
+  "desc": "علبة فيوزات.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"2\"/><path d=\"M7 12h3M14 12h3\"/><rect x=\"10\" y=\"9.5\" width=\"4\" height=\"5\" rx=\"1\"/></svg>"
+ },
+ {
+  "id": "coolant-bottle",
+  "ar": "سائل تبريد",
+  "en": "Coolant Bottle",
+  "cat": "عربيات",
+  "color": "#F43F5E",
+  "desc": "سائل تبريد.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3h6v3H9z\"/><path d=\"M8 6h8l1 4v9a2 2 0 01-2 2H9a2 2 0 01-2-2V10z\"/><path d=\"M8 13h8\"/><path d=\"M11 16h2\"/></svg>"
+ },
+ {
+  "id": "tire-gauge",
+  "ar": "مقياس ضغط",
+  "en": "Tire Gauge",
+  "cat": "عربيات",
+  "color": "#F472B6",
+  "desc": "مقياس ضغط.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"14\" r=\"5\"/><path d=\"M9 14l3-3\"/><path d=\"M13.5 10.5L20 4\"/><path d=\"M18 3h3v3\"/></svg>"
+ },
+ {
+  "id": "car-battery",
+  "ar": "بطارية عربية",
+  "en": "Car Battery",
+  "cat": "عربيات",
+  "color": "#F97316",
+  "desc": "بطارية عربية.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"11\" rx=\"2\"/><path d=\"M7 8V6h3v2M14 8V6h3v2\"/><path d=\"M7 13h3M8.5 11.5v3\"/><path d=\"M14 13h3\"/></svg>"
+ },
+ {
+  "id": "parking-sensor",
+  "ar": "حساس ركن",
+  "en": "Parking Sensor",
+  "cat": "عربيات",
+  "color": "#0369A1",
+  "desc": "حساس ركن.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"17\" r=\"2.2\"/><path d=\"M11 14a7 7 0 010 6\"/><path d=\"M14.5 11.5a11 11 0 010 11\"/></svg>"
  }
 ]
