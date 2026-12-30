@@ -11766,5 +11766,185 @@
   "color": "#0369A1",
   "desc": "حساس ركن.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"17\" r=\"2.2\"/><path d=\"M11 14a7 7 0 010 6\"/><path d=\"M14.5 11.5a11 11 0 010 11\"/></svg>"
+ },
+ {
+  "id": "fishing-rod",
+  "ar": "سنارة صيد",
+  "en": "Fishing Rod",
+  "cat": "بحر وصيد",
+  "color": "#78350F",
+  "desc": "سنارة صيد.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 20L18 4\"/><path d=\"M18 4v7\"/><path d=\"M18 11l-2 3\"/><circle cx=\"3\" cy=\"20\" r=\"1.6\"/></svg>"
+ },
+ {
+  "id": "fish-hook",
+  "ar": "خطاف صيد",
+  "en": "Fish Hook",
+  "cat": "بحر وصيد",
+  "color": "#047857",
+  "desc": "خطاف صيد.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 3v9a4 4 0 11-8 0\"/><path d=\"M13 3h4\"/></svg>"
+ },
+ {
+  "id": "fishing-reel",
+  "ar": "بكرة صيد",
+  "en": "Fishing Reel",
+  "cat": "بحر وصيد",
+  "color": "#059669",
+  "desc": "بكرة صيد.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"12\" r=\"6\"/><path d=\"M17 12h4\"/><path d=\"M11 6V4\"/><circle cx=\"11\" cy=\"12\" r=\"1.6\"/></svg>"
+ },
+ {
+  "id": "bobber",
+  "ar": "عوامة",
+  "en": "Bobber",
+  "cat": "بحر وصيد",
+  "color": "#06B6D4",
+  "desc": "عوامة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"13\" r=\"6\"/><path d=\"M12 7V4\"/><path d=\"M6 13h12\"/></svg>"
+ },
+ {
+  "id": "fishing-net",
+  "ar": "شبكة صيد",
+  "en": "Fishing Net",
+  "cat": "بحر وصيد",
+  "color": "#0F172A",
+  "desc": "شبكة صيد.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 20l6-6\"/><path d=\"M9 14a6 6 0 0112 0z\"/><path d=\"M11 9.5l-1 4.5M14 8.6v5.4M17 9.5l-1 4.5\"/></svg>"
+ },
+ {
+  "id": "snorkel-mask",
+  "ar": "نظارة غطس",
+  "en": "Snorkel Mask",
+  "cat": "بحر وصيد",
+  "color": "#10B981",
+  "desc": "نظارة غطس.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"9\" width=\"13\" height=\"6\" rx=\"3\"/><path d=\"M16 10h3a2 2 0 012 2v5\"/><path d=\"M8 9V7h4v2\"/></svg>"
+ },
+ {
+  "id": "flippers",
+  "ar": "زعانف",
+  "en": "Flippers",
+  "cat": "بحر وصيد",
+  "color": "#14B8A6",
+  "desc": "زعانف.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h4l1 9-1 7H6l-1-7z\"/><path d=\"M15 4h4l1 9-1 7h-3l-1-7z\"/></svg>"
+ },
+ {
+  "id": "surfboard",
+  "ar": "لوح ركمجة",
+  "en": "Surfboard",
+  "cat": "بحر وصيد",
+  "color": "#1D4ED8",
+  "desc": "لوح ركمجة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2c3 4 4 9 4 12s-2 6-4 8c-2-2-4-5-4-8s1-8 4-12z\"/><path d=\"M12 8v8\"/></svg>"
+ },
+ {
+  "id": "beach-bucket",
+  "ar": "سطل رملة",
+  "en": "Beach Bucket",
+  "cat": "بحر وصيد",
+  "color": "#1E293B",
+  "desc": "سطل رملة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9h12l-2 11H8z\"/><path d=\"M5 9h14\"/><path d=\"M9.2 12v5M12 12v5M14.8 12v5\"/></svg>"
+ },
+ {
+  "id": "tackle-box",
+  "ar": "علبة طعم",
+  "en": "Tackle Box",
+  "cat": "بحر وصيد",
+  "color": "#1E3A8A",
+  "desc": "علبة طعم.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"9\" width=\"18\" height=\"10\" rx=\"2\"/><path d=\"M3 13h18\"/><path d=\"M9 9V7h6v2\"/><path d=\"M7 16h2M12 16h2\"/></svg>"
+ },
+ {
+  "id": "life-jacket",
+  "ar": "سترة نجاة",
+  "en": "Life Jacket",
+  "cat": "بحر وصيد",
+  "color": "#1E40AF",
+  "desc": "سترة نجاة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 4h8l2 6v10H6V10z\"/><path d=\"M12 4v16\"/><path d=\"M6 12h12\"/></svg>"
+ },
+ {
+  "id": "bait-worm",
+  "ar": "طعم",
+  "en": "Bait",
+  "cat": "بحر وصيد",
+  "color": "#1F2937",
+  "desc": "طعم.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 16c2-3 5-1 6-4s-2-5 1-7\"/><path d=\"M11 5a2 2 0 11-1 3\"/><path d=\"M6 20h6\"/></svg>"
+ },
+ {
+  "id": "seashell",
+  "ar": "صدفة",
+  "en": "Seashell",
+  "cat": "بحر وصيد",
+  "color": "#22C55E",
+  "desc": "صدفة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 20c-6 0-9-4-9-8a9 6 0 0118 0c0 4-3 8-9 8z\"/><path d=\"M12 20V8M8 19l1-10M16 19l-1-10\"/></svg>"
+ },
+ {
+  "id": "beach-umbrella",
+  "ar": "شمسية شاطئ",
+  "en": "Beach Umbrella",
+  "cat": "بحر وصيد",
+  "color": "#3B82F6",
+  "desc": "شمسية شاطئ.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11a9 9 0 0118 0z\"/><path d=\"M12 11v9\"/><path d=\"M9 20h6\"/><path d=\"M8 6l1 5M16 6l-1 5\"/></svg>"
+ },
+ {
+  "id": "diving-tank",
+  "ar": "أسطوانة غطس",
+  "en": "Diving Tank",
+  "cat": "بحر وصيد",
+  "color": "#4B5563",
+  "desc": "أسطوانة أكسجين للغطس.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"6\" width=\"6\" height=\"14\" rx=\"3\"/><path d=\"M12 6V3h4\"/><path d=\"M9 10h6M9 14h6\"/></svg>"
+ },
+ {
+  "id": "paddle",
+  "ar": "مجذاف",
+  "en": "Paddle",
+  "cat": "بحر وصيد",
+  "color": "#4D7C0F",
+  "desc": "مجذاف.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 19l7-7\"/><path d=\"M4 20l2-2\"/><path d=\"M12 12l5-5\"/><path d=\"M15 4l5 5-4 4-5-5z\"/></svg>"
+ },
+ {
+  "id": "beach-towel",
+  "ar": "فوطة شاطئ",
+  "en": "Beach Towel",
+  "cat": "بحر وصيد",
+  "color": "#78350F",
+  "desc": "فوطة شاطئ.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"6\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M4 10h16M4 14h16\"/><path d=\"M8 6v12\"/></svg>"
+ },
+ {
+  "id": "sand-castle",
+  "ar": "قلعة رمل",
+  "en": "Sand Castle",
+  "cat": "بحر وصيد",
+  "color": "#4F46E5",
+  "desc": "قلعة رمل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20h16\"/><path d=\"M6 20v-8h4v8\"/><path d=\"M14 20v-8h4v8\"/><path d=\"M10 20v-4h4v4\"/><path d=\"M6 12l2-2 2 2M14 12l2-2 2 2\"/></svg>"
+ },
+ {
+  "id": "fish-basket",
+  "ar": "سلة سمك",
+  "en": "Fish Basket",
+  "cat": "بحر وصيد",
+  "color": "#5B21B6",
+  "desc": "سلة سمك.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10h16l-2 9H6z\"/><path d=\"M8 10c0-3 8-3 8 0\"/><path d=\"M9 13l1 4M12 13v4M15 13l-1 4\"/></svg>"
+ },
+ {
+  "id": "crab-pot",
+  "ar": "قفص سرطان",
+  "en": "Crab Pot",
+  "cat": "بحر وصيد",
+  "color": "#6B7280",
+  "desc": "قفص سرطان.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"7\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M4 11h16M4 15h16M9 7v12M15 7v12\"/></svg>"
  }
 ]
