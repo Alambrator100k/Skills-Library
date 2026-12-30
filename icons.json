@@ -11946,5 +11946,185 @@
   "color": "#6B7280",
   "desc": "قفص سرطان.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"7\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M4 11h16M4 15h16M9 7v12M15 7v12\"/></svg>"
+ },
+ {
+  "id": "pipe-elbow",
+  "ar": "كوع مواسير",
+  "en": "Pipe Elbow",
+  "cat": "سباكة",
+  "color": "#78350F",
+  "desc": "كوع مواسير.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20V9a5 5 0 015-5h11\"/><path d=\"M4 16h4M16 4v4\"/></svg>"
+ },
+ {
+  "id": "pipe-coupling",
+  "ar": "وصلة مواسير",
+  "en": "Pipe Coupling",
+  "cat": "سباكة",
+  "color": "#6D28D9",
+  "desc": "وصلة مواسير.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"8\" y=\"6\" width=\"8\" height=\"8\" rx=\"2\"/><path d=\"M4 10h4M16 10h4M12 14v7\"/><path d=\"M10 19h4\"/></svg>"
+ },
+ {
+  "id": "water-meter",
+  "ar": "عداد مياه",
+  "en": "Water Meter",
+  "cat": "سباكة",
+  "color": "#78716C",
+  "desc": "عداد مياه.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"10\" rx=\"3\"/><circle cx=\"9\" cy=\"13\" r=\"2.4\"/><path d=\"M14 12h4M14 15h4\"/></svg>"
+ },
+ {
+  "id": "boiler-tank",
+  "ar": "سخان مياه",
+  "en": "Water Heater",
+  "cat": "سباكة",
+  "color": "#7E22CE",
+  "desc": "سخان مياه.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"4\"/><path d=\"M12 8v4\"/><path d=\"M9 16h6\"/><path d=\"M4 20h16\"/></svg>"
+ },
+ {
+  "id": "drain-grate",
+  "ar": "شبكة بالوعة",
+  "en": "Drain Grate",
+  "cat": "سباكة",
+  "color": "#94A3B8",
+  "desc": "شبكة بالوعة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2.5\"/><path d=\"M9 4v16M15 4v16\"/></svg>"
+ },
+ {
+  "id": "ptfe-tape",
+  "ar": "شريط تفلون",
+  "en": "PTFE Tape",
+  "cat": "سباكة",
+  "color": "#9F1239",
+  "desc": "شريط تفلون.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3.2\"/><path d=\"M12 4c4 1 7 4 8 8\"/></svg>"
+ },
+ {
+  "id": "basin-trap",
+  "ar": "سيفون حوض",
+  "en": "Basin Trap",
+  "cat": "سباكة",
+  "color": "#A855F7",
+  "desc": "سيفون حوض.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 4v5a4 4 0 004 4h4a4 4 0 014 4v3\"/><path d=\"M4 4h4M16 20h4\"/><path d=\"M14 13h4\"/></svg>"
+ },
+ {
+  "id": "water-filter",
+  "ar": "فلتر مياه",
+  "en": "Water Filter",
+  "cat": "سباكة",
+  "color": "#BE185D",
+  "desc": "فلتر مياه.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3h6v4l-1 3v9a2 2 0 01-2 2 2 2 0 01-2-2v-9L9 7z\"/><path d=\"M9 12h6\"/></svg>"
+ },
+ {
+  "id": "adjustable-wrench",
+  "ar": "مفتاح إنجليزي",
+  "en": "Adjustable Wrench",
+  "cat": "سباكة",
+  "color": "#C026D3",
+  "desc": "مفتاح إنجليزي قابل للتظبيط.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 3a4.5 4.5 0 014.2 6.1l-3.4.9-1.9-1.9.9-3.4A4.5 4.5 0 0115 3z\"/><path d=\"M13.6 6.6L4 16.2V20h3.8l9.6-9.6\"/></svg>"
+ },
+ {
+  "id": "solder-torch",
+  "ar": "شعلة لحام",
+  "en": "Solder Torch",
+  "cat": "سباكة",
+  "color": "#D946EF",
+  "desc": "شعلة لحام.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"12\" width=\"7\" height=\"8\" rx=\"2\"/><path d=\"M11 14h4l4-4-2-2-4 4\"/><path d=\"M17 5l2-2M19 9l2-1\"/></svg>"
+ },
+ {
+  "id": "pipe-clamp",
+  "ar": "مشبك مواسير",
+  "en": "Pipe Clamp",
+  "cat": "سباكة",
+  "color": "#D97706",
+  "desc": "مشبك مواسير.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16\"/><path d=\"M7 12a5 5 0 0110 0\"/><path d=\"M4 9v6M20 9v6\"/></svg>"
+ },
+ {
+  "id": "shutoff-valve",
+  "ar": "محبس",
+  "en": "Shutoff Valve",
+  "cat": "سباكة",
+  "color": "#E11D48",
+  "desc": "محبس.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"3.4\"/><path d=\"M4 12h4.6M15.4 12H20\"/><path d=\"M12 8.6V4M9.6 6.2L12 4l2.4 2.2\"/></svg>"
+ },
+ {
+  "id": "hose-nozzle",
+  "ar": "رأس خرطوم",
+  "en": "Hose Nozzle",
+  "cat": "سباكة",
+  "color": "#EA580C",
+  "desc": "رأس خرطوم.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9h8l2 3-2 3H3z\"/><path d=\"M13 12h3\"/><path d=\"M18 7l3-2M18 12h3.5M18 17l3 2\"/></svg>"
+ },
+ {
+  "id": "water-leak",
+  "ar": "تسريب",
+  "en": "Water Leak",
+  "cat": "سباكة",
+  "color": "#EC4899",
+  "desc": "تسريب.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3c3 4 5 6.5 5 9a5 5 0 11-10 0c0-2.5 2-5 5-9z\"/><path d=\"M10 13h4\"/></svg>"
+ },
+ {
+  "id": "sink-strainer",
+  "ar": "مصفاة حوض",
+  "en": "Sink Strainer",
+  "cat": "سباكة",
+  "color": "#EF4444",
+  "desc": "مصفاة حوض.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"4.5\"/><path d=\"M12 4v3.5M12 16.5V20M4 12h3.5M16.5 12H20\"/></svg>"
+ },
+ {
+  "id": "toilet-flush",
+  "ar": "صندوق طرد",
+  "en": "Toilet Flush",
+  "cat": "سباكة",
+  "color": "#F43F5E",
+  "desc": "صندوق طرد.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"8\" rx=\"2\"/><circle cx=\"12\" cy=\"7\" r=\"1.6\"/><path d=\"M8 11v5a3 3 0 003 3h2a3 3 0 003-3v-5\"/></svg>"
+ },
+ {
+  "id": "shower-mixer",
+  "ar": "خلاط دش",
+  "en": "Shower Mixer",
+  "cat": "سباكة",
+  "color": "#F472B6",
+  "desc": "خلاط دش.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9h8a3 3 0 013 3v8\"/><path d=\"M11 9V6h4\"/><circle cx=\"3\" cy=\"9\" r=\"0\"/><path d=\"M16 6h4v4h-4z\"/></svg>"
+ },
+ {
+  "id": "water-pump",
+  "ar": "مضخة مياه",
+  "en": "Water Pump",
+  "cat": "سباكة",
+  "color": "#F97316",
+  "desc": "مضخة مياه.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"10\" width=\"9\" height=\"8\" rx=\"2\"/><path d=\"M12 13h6v5\"/><path d=\"M6 10V6h4v4\"/><path d=\"M6 18v3M10 18v3\"/></svg>"
+ },
+ {
+  "id": "water-tank",
+  "ar": "خزان مياه",
+  "en": "Water Tank",
+  "cat": "سباكة",
+  "color": "#0369A1",
+  "desc": "خزان مياه.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"4\" width=\"14\" height=\"14\" rx=\"4\"/><path d=\"M5 11h14\"/><path d=\"M9 18v3M15 18v3\"/></svg>"
+ },
+ {
+  "id": "drain-snake",
+  "ar": "سلك تسليك",
+  "en": "Drain Snake",
+  "cat": "سباكة",
+  "color": "#047857",
+  "desc": "سلك تسليك.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M9 16c3-3 6 1 9-2\"/><path d=\"M15 12l4-3\"/></svg>"
  }
 ]
