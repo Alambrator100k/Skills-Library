@@ -5929,5 +5929,95 @@
   "desc": "خانة بريد وسطر موافقة بمربع اختيار.",
   "html": "<section class=\"sec-fnc\">\n  <b>خليك على أول التحديثات</b>\n  <div class=\"r\"><input placeholder=\"بريدك\"><a href=\"#\">اشترك</a></div>\n  <label><span></span>موافق على استلام رسالة كل أسبوع.</label>\n</section>",
   "css": ".sec-fnc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-fnc b{font-size:7.6px;white-space:nowrap}\n.sec-fnc .r{display:flex;gap:5px;min-width:0}\n.sec-fnc input{flex:1;min-width:0;font:inherit;font-size:6.2px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--fg)}\n.sec-fnc a{text-decoration:none;font-size:6.2px;padding:6px 11px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-fnc label{display:flex;align-items:center;gap:5px;font-size:5.5px;color:var(--muted);white-space:nowrap}\n.sec-fnc label span{width:9px;height:9px;border-radius:3px;border:1px solid var(--accent);flex:none;position:relative}\n.sec-fnc label span::after{content:\"\";position:absolute;inset:2px;border-radius:1px;background:var(--accent)}"
+ },
+ {
+  "id": "tooltip-box",
+  "ar": "تلميح فوق زر",
+  "en": "Tooltip Box",
+  "cat": "عناصر واجهة",
+  "desc": "زر وتحته سهم وتلميح صغير.",
+  "html": "<section class=\"sec-ttb\">\n  <div class=\"tp\">شرح مختصر<i></i></div>\n  <a href=\"#\">مرّر عليّ</a>\n</section>",
+  "css": ".sec-ttb{box-sizing:border-box;width:100%;padding:16px 12px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:9px;justify-items:center}\n.sec-ttb .tp{position:relative;font-size:6px;padding:5px 9px;border-radius:7px;background:var(--surface-2);border:1px solid var(--line);color:var(--fg);white-space:nowrap}\n.sec-ttb .tp i{position:absolute;bottom:-4px;right:50%;margin-right:-4px;width:7px;height:7px;background:var(--surface-2);border-right:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg)}\n.sec-ttb a{text-decoration:none;font-size:6.2px;padding:5px 12px;border-radius:8px;border:1px dashed var(--line);color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "dropdown-menu-mini",
+  "ar": "قائمة منسدلة",
+  "en": "Dropdown Menu",
+  "cat": "عناصر واجهة",
+  "desc": "زر مفتوح تحته قائمة بخمس عناصر.",
+  "html": "<section class=\"sec-ddm\">\n  <button type=\"button\">خيارات <em>&#9662;</em></button>\n  <ul><li>تعديل</li><li>نسخ الرابط</li><li>نقل</li><li class=\"d\">حذف</li></ul>\n</section>",
+  "css": ".sec-ddm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:5px;justify-items:start}\n.sec-ddm button{font:inherit;font-size:6.2px;display:flex;align-items:center;gap:5px;padding:5px 10px;border-radius:8px;border:1px solid var(--accent);background:transparent;color:var(--accent);white-space:nowrap}\n.sec-ddm button em{font-style:normal;font-size:7px}\n.sec-ddm ul{margin:0;padding:4px;list-style:none;width:112px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);display:grid;gap:1px}\n.sec-ddm li{font-size:6px;padding:5px 7px;border-radius:6px;color:var(--fg);white-space:nowrap}\n.sec-ddm li.d{color:#DC2626}"
+ },
+ {
+  "id": "toggle-switch-row",
+  "ar": "مفتاح تشغيل بسطر",
+  "en": "Toggle Row",
+  "cat": "عناصر واجهة",
+  "desc": "سطر بعنوان ووصف ومفتاح مفتوح.",
+  "html": "<section class=\"sec-tsr\">\n  <div><b>الإشعارات</b><p>وصلك رسالة عند أي تحديث.</p></div>\n  <i class=\"on\"><em></em></i>\n</section>",
+  "css": ".sec-tsr{box-sizing:border-box;width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:9px}\n.sec-tsr div{flex:1;min-width:0;display:grid;gap:2px}\n.sec-tsr b{font-size:6.6px;white-space:nowrap}\n.sec-tsr p{margin:0;font-size:5.6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tsr i{flex:none;width:26px;height:14px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);display:flex;align-items:center;padding:1px}\n.sec-tsr i em{display:block;width:10px;height:10px;border-radius:50%;background:var(--muted);transition:none}\n.sec-tsr i.on{background:var(--accent);border-color:var(--accent);justify-content:flex-start}\n.sec-tsr i.on em{background:#fff}"
+ },
+ {
+  "id": "quantity-stepper",
+  "ar": "عدّاد كمية",
+  "en": "Quantity Stepper",
+  "cat": "عناصر واجهة",
+  "desc": "زرار ناقص ورقم وزرار زائد.",
+  "html": "<section class=\"sec-qst\">\n  <span>الكمية</span>\n  <div><em>&#8722;</em><b>٢</b><em class=\"p\">+</em></div>\n</section>",
+  "css": ".sec-qst{box-sizing:border-box;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:8px}\n.sec-qst span{font-size:6.2px;color:var(--muted);white-space:nowrap}\n.sec-qst div{display:flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:8px;padding:2px;background:var(--surface-2)}\n.sec-qst em{font-style:normal;width:16px;height:16px;display:grid;place-items:center;font-size:8px;border-radius:6px;color:var(--muted);white-space:nowrap}\n.sec-qst em.p{background:var(--accent);color:#fff}\n.sec-qst b{font-size:6.6px;min-width:14px;text-align:center;white-space:nowrap}"
+ },
+ {
+  "id": "segmented-tabs",
+  "ar": "تابات مقسّمة",
+  "en": "Segmented Tabs",
+  "cat": "تنقل",
+  "desc": "تلات تابات في صندوق واحد والوسط مختار.",
+  "html": "<section class=\"sec-sgt\">\n  <div><span>يومي</span><span class=\"on\">أسبوعي</span><span>شهري</span></div>\n</section>",
+  "css": ".sec-sgt{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid}\n.sec-sgt div{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;padding:2px;border-radius:9px;background:var(--surface-2);border:1px solid var(--line)}\n.sec-sgt span{text-align:center;font-size:6px;padding:5px 4px;border-radius:7px;color:var(--muted);white-space:nowrap}\n.sec-sgt span.on{background:var(--surface);color:var(--fg);border:1px solid var(--line)}"
+ },
+ {
+  "id": "skeleton-card",
+  "ar": "هيكل تحميل",
+  "en": "Skeleton Card",
+  "cat": "عناصر واجهة",
+  "desc": "بلوكات رمادية بتحاكي شكل كارت قبل التحميل.",
+  "html": "<section class=\"sec-skc\">\n  <div class=\"i\"></div>\n  <div class=\"l w1\"></div>\n  <div class=\"l w2\"></div>\n  <div class=\"l w3\"></div>\n</section>",
+  "css": ".sec-skc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-skc .i{height:40px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line)}\n.sec-skc .l{height:6px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line)}\n.sec-skc .w1{width:100%}\n.sec-skc .w2{width:78%}\n.sec-skc .w3{width:46%}"
+ },
+ {
+  "id": "kbd-shortcuts",
+  "ar": "اختصارات كيبورد",
+  "en": "Keyboard Shortcuts",
+  "cat": "عناصر واجهة",
+  "desc": "سطرين باختصار كيبورد جنب وصفهم.",
+  "html": "<section class=\"sec-kbs\">\n  <div><span>نسخ الكود</span><b><i>Ctrl</i><i>C</i></b></div>\n  <div><span>بحث سريع</span><b><i>/</i></b></div>\n</section>",
+  "css": ".sec-kbs{box-sizing:border-box;width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:8px}\n.sec-kbs div{display:flex;align-items:center;justify-content:space-between;gap:8px}\n.sec-kbs span{font-size:6.1px;color:var(--muted);white-space:nowrap}\n.sec-kbs b{display:flex;gap:3px}\n.sec-kbs i{font-style:normal;font-size:5.4px;padding:2px 5px;border-radius:4px;border:1px solid var(--line);border-bottom-width:2px;background:var(--surface-2);color:var(--fg);white-space:nowrap}"
+ },
+ {
+  "id": "status-badges-set",
+  "ar": "مجموعة شارات حالة",
+  "en": "Status Badges Set",
+  "cat": "عناصر واجهة",
+  "desc": "أربع شارات حالة بألوان مختلفة في سطر.",
+  "html": "<section class=\"sec-sbs\">\n  <em>مكتمل</em><em class=\"p\">قيد التنفيذ</em><em class=\"w\">معلّق</em><em class=\"d\">ملغي</em>\n</section>",
+  "css": ".sec-sbs{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;flex-wrap:nowrap;gap:5px;align-items:center;overflow:hidden}\n.sec-sbs em{font-style:normal;font-size:5.6px;padding:3px 7px;border-radius:99px;border:1px solid #16A34A;color:#16A34A;white-space:nowrap}\n.sec-sbs em.p{border-color:var(--accent);color:var(--accent)}\n.sec-sbs em.w{border-color:#D97706;color:#D97706}\n.sec-sbs em.d{border-color:#DC2626;color:#DC2626}"
+ },
+ {
+  "id": "banner-mini-note",
+  "ar": "شريط ملاحظة صغير",
+  "en": "Mini Note Banner",
+  "cat": "تنبيهات",
+  "desc": "شريط قصير بأيقونة استفهام ونص.",
+  "html": "<section class=\"sec-bmn\">\n  <i>?</i>\n  <p>النسخ شغال على المتصفحات الحديثة.</p>\n</section>",
+  "css": ".sec-bmn{box-sizing:border-box;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);display:flex;align-items:center;gap:7px}\n.sec-bmn i{width:13px;height:13px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:7px;border:1px solid var(--muted);color:var(--muted);flex:none}\n.sec-bmn p{margin:0;flex:1;min-width:0;font-size:5.9px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "range-slider-value",
+  "ar": "شريط تمرير بقيمة",
+  "en": "Range Slider",
+  "cat": "فورم",
+  "desc": "عنوان وقيمة وشريط تمرير بمقبض.",
+  "html": "<section class=\"sec-rsv\">\n  <div class=\"h\"><b>عدد العناصر</b><span>٤٠</span></div>\n  <u><em style=\"width:58%\"><i></i></em></u>\n  <div class=\"l\"><span>١٠</span><span>١٠٠</span></div>\n</section>",
+  "css": ".sec-rsv{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-rsv .h{display:flex;align-items:center;justify-content:space-between;gap:6px}\n.sec-rsv b{font-size:6.2px;white-space:nowrap}\n.sec-rsv .h span{font-size:6.2px;color:var(--accent);white-space:nowrap}\n.sec-rsv u{display:block;height:5px;border-radius:99px;background:var(--surface-2);text-decoration:none;position:relative}\n.sec-rsv u em{display:block;height:100%;border-radius:99px;background:var(--accent);position:relative}\n.sec-rsv u em i{position:absolute;left:0;top:50%;margin-top:-5px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--accent)}\n.sec-rsv .l{display:flex;justify-content:space-between}\n.sec-rsv .l span{font-size:5.4px;color:var(--muted);white-space:nowrap}"
  }
 ]
