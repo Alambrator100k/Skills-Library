@@ -4219,5 +4219,95 @@
   "desc": "شريط غامق بعنوان وسطر وزر بسهم على الجنب.",
   "html": "<section class=\"sec-cds\">\n  <div><b>ابدأ من قسم جاهز</b><small>أقسام جاهزة لكل صفحة</small></div>\n  <a href=\"#\">افتح <span>←</span></a>\n</section>",
   "css": ".sec-cds{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:9px;padding:13px;border-radius:15px;background:#14161c;color:#fff}\n.sec-cds div{min-width:0;display:grid;gap:2px}\n.sec-cds b{font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cds small{font-size:7px;color:#9aa3b2;white-space:nowrap}\n.sec-cds a{text-decoration:none;flex:none;font-size:7px;padding:7px 12px;border-radius:9px;background:#fff;color:#14161c;white-space:nowrap}\n.sec-cds a span{margin-right:3px}"
+ },
+ {
+  "id": "stats-big-small-pair",
+  "ar": "إحصائية كبيرة وصغيرة",
+  "en": "Big And Small Stat",
+  "cat": "كروت إحصائية",
+  "desc": "كارت إحصائي كبير جنبه كارتين صغيرين.",
+  "html": "<section class=\"sec-sbs\">\n  <div class=\"big\"><small>إجمالي العناصر</small><b>٢٬٤٨٠</b><em>+١٢ هذا الشهر</em></div>\n  <div class=\"col\">\n    <div><small>أقسام</small><b>١٨٤</b></div>\n    <div><small>أيقونات</small><b>٤٦٠</b></div>\n  </div>\n</section>",
+  "css": ".sec-sbs{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1.4fr 1fr;gap:7px}\n.sec-sbs .big{min-width:0;padding:12px 11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:3px;align-content:center}\n.sec-sbs .big small{font-size:7px;color:var(--muted);white-space:nowrap}\n.sec-sbs .big b{font-size:17px;line-height:1.2;white-space:nowrap}\n.sec-sbs .big em{font-style:normal;font-size:6.5px;color:var(--accent);white-space:nowrap}\n.sec-sbs .col{display:grid;gap:7px;min-width:0}\n.sec-sbs .col>div{min-width:0;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:grid;gap:1px}\n.sec-sbs .col small{font-size:6.5px;color:var(--muted);white-space:nowrap}\n.sec-sbs .col b{font-size:10px;white-space:nowrap}"
+ },
+ {
+  "id": "steps-vertical-line",
+  "ar": "خطوات بخط جانبي",
+  "en": "Vertical Line Steps",
+  "cat": "خطوات",
+  "desc": "خط رفيع على الجنب وثلاث خطوات بنقط عليها.",
+  "html": "<section class=\"sec-svl\">\n  <div><i></i><p><b>افتح القسم</b><small>شوف المعاينة الأول</small></p></div>\n  <div><i></i><p><b>انسخ الكود</b><small>HTML وCSS مع بعض</small></p></div>\n  <div><i></i><p><b>الصقه وعدّل</b><small>غيّر الألوان براحتك</small></p></div>\n</section>",
+  "css": ".sec-svl{box-sizing:border-box;width:100%;padding:4px 12px;display:grid;gap:0}\n.sec-svl>div{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:7px 0;position:relative;min-width:0}\n.sec-svl>div:not(:last-child)::after{content:\"\";position:absolute;right:5px;top:20px;bottom:-7px;width:1px;background:var(--line)}\n.sec-svl i{width:11px;height:11px;border-radius:50%;border:2px solid var(--accent);background:var(--surface);flex:none;margin-top:2px}\n.sec-svl p{margin:0;display:grid;gap:2px;min-width:0}\n.sec-svl b{font-size:8px}\n.sec-svl small{font-size:7px;color:var(--muted);line-height:1.4}"
+ },
+ {
+  "id": "pricing-compare-row",
+  "ar": "صف مقارنة سعرين",
+  "en": "Pricing Compare Row",
+  "cat": "أسعار",
+  "desc": "سعرين في صف واحد بعنوان وميزة وزر لكل واحد.",
+  "html": "<section class=\"sec-pcr\">\n  <div><b>شخصي</b><strong>٢٩</strong><small>مستخدم واحد</small><a href=\"#\">اختار</a></div>\n  <div class=\"pick\"><b>فريق</b><strong>٧٩</strong><small>لحد ١٠ مستخدمين</small><a href=\"#\">اختار</a></div>\n</section>",
+  "css": ".sec-pcr{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-pcr>div{min-width:0;padding:11px 10px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px;justify-items:center}\n.sec-pcr>div.pick{border-color:var(--accent)}\n.sec-pcr b{font-size:7.5px;color:var(--muted);white-space:nowrap}\n.sec-pcr strong{font-size:14px;white-space:nowrap}\n.sec-pcr small{font-size:6.5px;color:var(--muted);text-align:center;line-height:1.4}\n.sec-pcr a{text-decoration:none;margin-top:4px;font-size:7px;padding:6px 13px;border-radius:8px;border:1px solid var(--line);color:inherit;white-space:nowrap}\n.sec-pcr .pick a{background:var(--accent);border-color:var(--accent);color:#fff}"
+ },
+ {
+  "id": "faq-accordion-open",
+  "ar": "سؤال مفتوح بإجابة",
+  "en": "Open FAQ Item",
+  "cat": "أسئلة",
+  "desc": "سؤال ظاهر بإجابته وجنبهم سؤال مقفول بسهم.",
+  "html": "<section class=\"sec-fao\">\n  <div class=\"op\"><b>إزاي أنسخ القسم؟</b><span>−</span><p>افتح الكارت ودوس على زر النسخ، الكود بيتحط في الكليبورد على طول.</p></div>\n  <div><b>الأقسام بتشتغل مع بعض؟</b><span>+</span></div>\n</section>",
+  "css": ".sec-fao{box-sizing:border-box;width:100%;display:grid;gap:7px}\n.sec-fao>div{min-width:0;padding:10px 11px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:grid;grid-template-columns:1fr auto;gap:4px 8px;align-items:center}\n.sec-fao b{font-size:8px;min-width:0}\n.sec-fao span{font-size:10px;color:var(--muted);line-height:1}\n.sec-fao p{grid-column:1/-1;margin:2px 0 0;font-size:7px;color:var(--muted);line-height:1.6}\n.sec-fao .op{border-color:var(--accent)}"
+ },
+ {
+  "id": "testimonial-avatar-stars",
+  "ar": "رأي بأفاتار ونجوم",
+  "en": "Avatar Star Testimonial",
+  "cat": "آراء",
+  "desc": "أفاتار واسم ونجوم فوق ورأي سطرين تحت.",
+  "html": "<section class=\"sec-tas\">\n  <div class=\"hd\"><i>ن</i><div><b>نور الدين</b><small>مطوّر واجهات</small></div><em>★★★★★</em></div>\n  <p>القسم ركّب معايا من أول مرة، والكود نضيف ومفيهوش زحمة.</p>\n</section>",
+  "css": ".sec-tas{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:7px}\n.sec-tas .hd{display:flex;align-items:center;gap:8px;min-width:0}\n.sec-tas i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:9px}\n.sec-tas .hd div{min-width:0;display:grid;gap:1px;flex:1}\n.sec-tas b{font-size:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tas small{font-size:6.5px;color:var(--muted);white-space:nowrap}\n.sec-tas em{font-style:normal;font-size:7px;color:var(--accent);white-space:nowrap}\n.sec-tas p{margin:0;font-size:7.5px;line-height:1.65;color:var(--muted)}"
+ },
+ {
+  "id": "gallery-three-tiles",
+  "ar": "معرض ثلاثة مربعات",
+  "en": "Three Tiles Gallery",
+  "cat": "معرض",
+  "desc": "ثلاث صور مربعة في سطر مع سطر عنوان فوق.",
+  "html": "<section class=\"sec-g3t\">\n  <b>آخر الشغل</b>\n  <div><i>١</i><i>٢</i><i>٣</i></div>\n</section>",
+  "css": ".sec-g3t{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:8px}\n.sec-g3t b{font-size:8px}\n.sec-g3t div{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}\n.sec-g3t i{display:grid;place-items:center;aspect-ratio:1/1;border-radius:9px;border:1px solid var(--line);font-style:normal;font-size:7px;color:var(--muted);background:repeating-linear-gradient(45deg,var(--surface-2) 0 5px,transparent 5px 10px)}"
+ },
+ {
+  "id": "team-list-rows",
+  "ar": "فريق في صفوف",
+  "en": "Team Rows",
+  "cat": "فريق",
+  "desc": "ثلاثة أعضاء في صفوف بأفاتار واسم ودور.",
+  "html": "<section class=\"sec-tlr\">\n  <div><i>أ</i><p><b>أحمد سيد</b><small>تصميم</small></p><em>متاح</em></div>\n  <div><i>م</i><p><b>مريم فؤاد</b><small>برمجة</small></p><em>مشغول</em></div>\n  <div><i>ك</i><p><b>كريم منير</b><small>محتوى</small></p><em>متاح</em></div>\n</section>",
+  "css": ".sec-tlr{box-sizing:border-box;width:100%;display:grid;gap:6px}\n.sec-tlr>div{display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid var(--line);border-radius:11px;background:var(--surface);min-width:0}\n.sec-tlr i{flex:none;width:20px;height:20px;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:8px}\n.sec-tlr p{margin:0;flex:1;min-width:0;display:grid;gap:1px}\n.sec-tlr b{font-size:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tlr small{font-size:6.5px;color:var(--muted);white-space:nowrap}\n.sec-tlr em{font-style:normal;font-size:6.5px;padding:2px 7px;border-radius:20px;background:var(--surface-2);color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "form-two-col-fields",
+  "ar": "فورم بعمودين",
+  "en": "Two Column Form",
+  "cat": "فورم",
+  "desc": "أربع خانات في عمودين وزر بعرض كامل تحت.",
+  "html": "<section class=\"sec-f2f\">\n  <input placeholder=\"الاسم\"><input placeholder=\"الإيميل\">\n  <input placeholder=\"الموضوع\"><input placeholder=\"الموبايل\">\n  <a href=\"#\">ابعت الرسالة</a>\n</section>",
+  "css": ".sec-f2f{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-f2f input{min-width:0;width:100%;font:inherit;font-size:8px;padding:8px 9px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);color:inherit;outline:none}\n.sec-f2f a{grid-column:1/-1;text-decoration:none;text-align:center;font-size:8px;padding:8px;border-radius:9px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "footer-cta-above",
+  "ar": "فوتر بشريط دعوة فوقه",
+  "en": "Footer With CTA",
+  "cat": "فوتر",
+  "desc": "شريط دعوة صغير فوق سطر الحقوق والروابط.",
+  "html": "<section class=\"sec-fca\">\n  <div class=\"cta\"><b>جاهز تبدأ؟</b><a href=\"#\">افتح المعرض</a></div>\n  <div class=\"bt\"><small>© ٢٠٢٦ مكتبة الإمبراطور</small><nav><a href=\"#\">الشروط</a><a href=\"#\">الخصوصية</a></nav></div>\n</section>",
+  "css": ".sec-fca{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:9px}\n.sec-fca .cta{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 10px;border-radius:11px;background:var(--surface-2);min-width:0}\n.sec-fca .cta b{font-size:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-fca .cta a{text-decoration:none;flex:none;font-size:7px;padding:6px 11px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-fca .bt{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:8px;border-top:1px solid var(--line);min-width:0}\n.sec-fca .bt small{font-size:6.5px;color:var(--muted);white-space:nowrap}\n.sec-fca nav{display:flex;gap:8px;flex:none}\n.sec-fca nav a{text-decoration:none;font-size:6.5px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "features-grid-quad",
+  "ar": "ميزات في شبكة رباعية",
+  "en": "Quad Features Grid",
+  "cat": "ميزات",
+  "desc": "أربع ميزات صغيرة في شبكة مربعات بأيقونة وعنوان.",
+  "html": "<section class=\"sec-fgq\">\n  <div><i>◆</i><b>سريع</b></div>\n  <div><i>◈</i><b>خفيف</b></div>\n  <div><i>◇</i><b>مرن</b></div>\n  <div><i>✦</i><b>واضح</b></div>\n</section>",
+  "css": ".sec-fgq{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-fgq>div{min-width:0;padding:10px 9px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:grid;gap:4px;justify-items:center}\n.sec-fgq i{font-style:normal;font-size:12px;color:var(--accent);line-height:1}\n.sec-fgq b{font-size:7.5px;white-space:nowrap}"
  }
 ]
