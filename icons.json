@@ -8646,5 +8646,165 @@
   "cat": "حيوانات",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"13\" r=\"7\"/><circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"18\" cy=\"6\" r=\"2.5\"/><circle cx=\"9.5\" cy=\"11\" r=\"1.5\"/><circle cx=\"14.5\" cy=\"11\" r=\"1.5\"/><path d=\"M12 15v1\"/></svg>",
   "color": "#FACC15"
+ },
+ {
+  "id": "hoodie",
+  "ar": "هودي",
+  "en": "Hoodie",
+  "cat": "أزياء",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 5l5-2 5 2 3 4-2 2v10H6V9L4 7z\"/><path d=\"M9 3c0 3 6 3 6 0\"/><path d=\"M9 17h6\"/></svg>",
+  "color": "#FBBF24"
+ },
+ {
+  "id": "jeans",
+  "ar": "بنطلون",
+  "en": "Jeans",
+  "cat": "أزياء",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h12l-1 8-1 10h-3l-1-9-1 9H8L7 11z\"/><path d=\"M6 7h12\"/></svg>",
+  "color": "#059669"
+ },
+ {
+  "id": "cap",
+  "ar": "كاب",
+  "en": "Cap",
+  "cat": "أزياء",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 14a7 7 0 0 1 14 0\"/><path d=\"M3 14h18v2H3z\"/><path d=\"M12 7V5\"/></svg>",
+  "color": "#06B6D4"
+ },
+ {
+  "id": "monkey",
+  "ar": "قرد",
+  "en": "Monkey",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"6\" cy=\"10\" r=\"2\"/><circle cx=\"18\" cy=\"10\" r=\"2\"/><circle cx=\"10\" cy=\"11\" r=\".9\"/><circle cx=\"14\" cy=\"11\" r=\".9\"/><path d=\"M10 15c1 1 3 1 4 0\"/></svg>",
+  "color": "#0E7490"
+ },
+ {
+  "id": "giraffe",
+  "ar": "زرافة",
+  "en": "Giraffe",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 21V9l1-5h3v17\"/><path d=\"M10 13h4M10 17h4\"/><path d=\"M14 4l2-2\"/><circle cx=\"11\" cy=\"4\" r=\"1.5\"/><path d=\"M8 21h8\"/></svg>",
+  "color": "#0EA5A4"
+ },
+ {
+  "id": "parrot",
+  "ar": "بغبغان",
+  "en": "Parrot",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16 4c-4 0-7 3-7 7 0 3 2 5 4 5\"/><path d=\"M9 16c0 3-1 5-3 5\"/><path d=\"M16 4l2-2 1 3\"/><circle cx=\"14\" cy=\"8\" r=\".8\"/><path d=\"M13 13l4-1\"/></svg>",
+  "color": "#0F172A"
+ },
+ {
+  "id": "duck",
+  "ar": "بطة",
+  "en": "Duck",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"10\" cy=\"15\" rx=\"7\" ry=\"4\"/><circle cx=\"17\" cy=\"8\" r=\"2.5\"/><path d=\"M19 8h3l-2 2\"/><path d=\"M6 18l-2 2\"/></svg>",
+  "color": "#10B981"
+ },
+ {
+  "id": "koala",
+  "ar": "كوالا",
+  "en": "Koala",
+  "cat": "حيوانات",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"13\" r=\"6\"/><circle cx=\"6\" cy=\"7\" r=\"3\"/><circle cx=\"18\" cy=\"7\" r=\"3\"/><circle cx=\"10\" cy=\"12\" r=\".9\"/><circle cx=\"14\" cy=\"12\" r=\".9\"/><ellipse cx=\"12\" cy=\"16\" rx=\"2\" ry=\"1.5\"/></svg>",
+  "color": "#1D4ED8"
+ },
+ {
+  "id": "boxing-glove",
+  "ar": "قفاز ملاكمة",
+  "en": "Boxing Glove",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 8a5 5 0 0 1 9 3v5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z\"/><path d=\"M15 10h2a2 2 0 0 1 0 4h-2\"/><path d=\"M8 19v2h6v-2\"/></svg>",
+  "color": "#1E293B"
+ },
+ {
+  "id": "basketball",
+  "ar": "كرة سلة",
+  "en": "Basketball",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3v18\"/><path d=\"M5.6 5.6c3 3 3 9.8 0 12.8M18.4 5.6c-3 3-3 9.8 0 12.8\"/></svg>",
+  "color": "#1E3A8A"
+ },
+ {
+  "id": "football",
+  "ar": "كرة قدم",
+  "en": "Football",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7l4 3-1.5 5h-5L8 10z\"/><path d=\"M12 3v4M20 9l-4 1M17 20l-2-5M7 20l2-5M4 9l4 1\"/></svg>",
+  "color": "#1E40AF"
+ },
+ {
+  "id": "volleyball",
+  "ar": "كرة طائرة",
+  "en": "Volleyball",
+  "cat": "رياضة",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3c3 4 4 8 4 12M4 8c4 1 8 4 10 8M20 8c-4 1-8 4-10 8\"/></svg>",
+  "color": "#1F2937"
+ },
+ {
+  "id": "maracas",
+  "ar": "شخاشيخ",
+  "en": "Maracas",
+  "cat": "موسيقى",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"8\" cy=\"7\" rx=\"3.5\" ry=\"4.5\"/><path d=\"M8 11.5V21\"/><ellipse cx=\"16\" cy=\"7\" rx=\"3.5\" ry=\"4.5\"/><path d=\"M16 11.5V21\"/><path d=\"M5 21h6M13 21h6\"/></svg>",
+  "color": "#22D3EE"
+ },
+ {
+  "id": "burger",
+  "ar": "برجر",
+  "en": "Burger",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 10a8 8 0 0 1 16 0z\"/><path d=\"M3 13h18\"/><path d=\"M4 16h16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z\"/><path d=\"M8 7h.01M12 6h.01\"/></svg>",
+  "color": "#334155"
+ },
+ {
+  "id": "sushi",
+  "ar": "سوشي",
+  "en": "Sushi",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"16\" rx=\"7\" ry=\"4\"/><path d=\"M6 14c2-3 10-3 12 0\"/><path d=\"M9 12l3-5 3 5\"/></svg>",
+  "color": "#34D399"
+ },
+ {
+  "id": "taco",
+  "ar": "تاكو",
+  "en": "Taco",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 17a9 9 0 0 1 18 0z\"/><path d=\"M6 13c2-1 4 1 6 0s4-1 6 0\"/><path d=\"M8 16h8\"/></svg>",
+  "color": "#38BDF8"
+ },
+ {
+  "id": "popcorn",
+  "ar": "فشار",
+  "en": "Popcorn",
+  "cat": "أكل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 9h14l-1 12H6z\"/><path d=\"M5 9c0-2 2-3 3-2 0-2 2-3 4-2 2-1 4 0 4 2 1-1 3 0 3 2\"/><path d=\"M9 13h.01M13 15h.01\"/></svg>",
+  "color": "#3B82F6"
+ },
+ {
+  "id": "helicopter",
+  "ar": "هليكوبتر",
+  "en": "Helicopter",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"11\" cy=\"13\" rx=\"7\" ry=\"4\"/><path d=\"M4 13H2\"/><path d=\"M18 13l4 2\"/><path d=\"M8 9V6h8\"/><path d=\"M6 6h12\"/><path d=\"M11 17v3M8 20h6\"/></svg>",
+  "color": "#4B5563"
+ },
+ {
+  "id": "cable-car",
+  "ar": "تليفريك",
+  "en": "Cable Car",
+  "cat": "نقل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"8\" width=\"12\" height=\"8\" rx=\"2\"/><path d=\"M3 6h18\"/><path d=\"M12 6v2\"/><path d=\"M8 16v3M16 16v3\"/><path d=\"M6 11h12\"/></svg>",
+  "color": "#4D7C0F"
+ },
+ {
+  "id": "fence",
+  "ar": "سور",
+  "en": "Fence",
+  "cat": "منزل",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 21V7l3-3 3 3v14\"/><path d=\"M13 21V7l3-3 3 3v14\"/><path d=\"M3 12h18M3 17h18\"/></svg>",
+  "color": "#4F46E5"
  }
 ]
