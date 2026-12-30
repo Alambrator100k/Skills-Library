@@ -5029,5 +5029,95 @@
   "desc": "سؤالين مفتوحين وكارت مساعدة صغير.",
   "html": "<section class=\"sec-fhc\">\n  <details open><summary>إزاى أنسخ القسم؟</summary><p>اضغط زرار النسخ فوق المعاينة.</p></details>\n  <details><summary>بيشتغل مع رياكت؟</summary><p>أيوه، الكود HTML عادى.</p></details>\n  <div><b>لسه محتاج مساعدة؟</b><a href=\"#\">ابعت سؤالك</a></div>\n</section>",
   "css": ".sec-fhc{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-fhc details{border:1px solid var(--line);border-radius:9px;background:var(--surface-2);padding:7px 8px}\n.sec-fhc summary{font-size:7px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-fhc p{margin:5px 0 0;font-size:6.2px;color:var(--muted);line-height:1.55}\n.sec-fhc>div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 8px;border-radius:9px;border:1px dashed var(--accent)}\n.sec-fhc b{font-size:6.8px;white-space:nowrap}\n.sec-fhc a{text-decoration:none;font-size:6.5px;padding:5px 10px;border-radius:7px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "hero-split-media-right",
+  "ar": "هيرو بصورة جانبية",
+  "en": "Hero With Media",
+  "cat": "هيرو",
+  "desc": "كلام على اليمين وصورة إطار على الشمال.",
+  "html": "<section class=\"sec-hsm\">\n  <div><b>صفحة بتفتح في ثانية</b><p>قسم جاهز بمساحة للصورة أو الفيديو.</p><a href=\"#\">شوف الأقسام</a></div>\n  <i>صورة</i>\n</section>",
+  "css": ".sec-hsm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:9px;align-items:center}\n.sec-hsm div{min-width:0;display:grid;gap:5px}\n.sec-hsm b{font-size:9.5px;line-height:1.45}\n.sec-hsm p{margin:0;font-size:6.4px;color:var(--muted);line-height:1.55}\n.sec-hsm a{text-decoration:none;justify-self:start;font-size:6.5px;padding:5px 10px;border-radius:7px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-hsm i{display:grid;place-items:center;height:78px;border-radius:10px;border:1px solid var(--line);font-style:normal;font-size:6.5px;color:var(--muted);background:repeating-linear-gradient(45deg,var(--surface-2) 0 6px,transparent 6px 12px)}"
+ },
+ {
+  "id": "features-two-column-list",
+  "ar": "ميزات بقائمة عمودين",
+  "en": "Two Column List",
+  "cat": "ميزات",
+  "desc": "ست ميزات بقائمة مقسومة عمودين بعلامة صح.",
+  "html": "<section class=\"sec-ftl\">\n  <h4>كل اللي محتاجه في مكان واحد</h4>\n  <ul><li>أقسام جاهزة</li><li>أيقونات SVG</li><li>ثيمات فاتحة وغامقة</li><li>تدرجات وظلال</li><li>نسخ بكود واحد</li><li>معاينة قبل النسخ</li></ul>\n</section>",
+  "css": ".sec-ftl{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:8px}\n.sec-ftl h4{margin:0;font-size:8.5px}\n.sec-ftl ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:5px 8px}\n.sec-ftl li{font-size:6.4px;color:var(--muted);padding-right:11px;position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-ftl li::before{content:\"✓\";position:absolute;right:0;top:0;color:var(--accent);font-size:6px}"
+ },
+ {
+  "id": "stats-mini-cards-row",
+  "ar": "صف كروت أرقام صغيرة",
+  "en": "Mini Stat Cards",
+  "cat": "كروت إحصائية",
+  "desc": "٣ كروت صغيرة برقم وعنوان وسهم.",
+  "html": "<section class=\"sec-msc\">\n  <article><small>زيارات</small><b>١٢٠٠</b><u>+٨٪</u></article>\n  <article><small>مستخدمين</small><b>٣٤٠</b><u>+٥٪</u></article>\n  <article><small>طلبات</small><b>٩٨</b><u>+٢٪</u></article>\n</section>",
+  "css": ".sec-msc{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:repeat(3,1fr);gap:6px}\n.sec-msc article{padding:8px 6px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);display:grid;gap:2px;justify-items:center;min-width:0}\n.sec-msc small{font-size:5.8px;color:var(--muted);white-space:nowrap}\n.sec-msc b{font-size:9.5px;white-space:nowrap}\n.sec-msc u{text-decoration:none;font-size:5.6px;color:var(--accent);white-space:nowrap}"
+ },
+ {
+  "id": "cta-banner-inline",
+  "ar": "بانر CTA سطرى",
+  "en": "Inline CTA Banner",
+  "cat": "CTA",
+  "desc": "بانر رفيع بعنوان وزر على الطرف.",
+  "html": "<section class=\"sec-cbi\">\n  <div><b>جاهز تنشر صفحتك؟</b><small>ابدأ بأي قسم وخلّص في نص ساعة.</small></div>\n  <a href=\"#\">ابدأ</a>\n</section>",
+  "css": ".sec-cbi{box-sizing:border-box;width:100%;padding:10px 12px;border:1px solid var(--accent);border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:space-between;gap:8px}\n.sec-cbi b{display:block;font-size:8px;white-space:nowrap}\n.sec-cbi small{display:block;margin-top:2px;font-size:6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cbi a{text-decoration:none;flex:0 0 auto;font-size:6.8px;padding:6px 12px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "footer-newsletter-inline",
+  "ar": "فوتر بنموذج نشرة",
+  "en": "Footer Newsletter",
+  "cat": "فوتر",
+  "desc": "حقوق النشر جانب حقل بريد وزر اشتراك.",
+  "html": "<section class=\"sec-fni\">\n  <small>© ٢٠٢٦ مكتبة المهارات</small>\n  <form><input placeholder=\"بريدك للنشرة\"><a href=\"#\">اشترك</a></form>\n</section>",
+  "css": ".sec-fni{box-sizing:border-box;width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:8px}\n.sec-fni small{font-size:6.2px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-fni form{display:grid;grid-template-columns:1fr auto;gap:6px;min-width:0}\n.sec-fni input{box-sizing:border-box;width:100%;min-width:0;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);font-size:6.4px;color:inherit}\n.sec-fni a{text-decoration:none;font-size:6.4px;padding:6px 11px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "gallery-six-grid",
+  "ar": "معرض ٦ صور",
+  "en": "Gallery Six Grid",
+  "cat": "معرض",
+  "desc": "شبكة ٣×٢ بصور وأسماء.",
+  "html": "<section class=\"sec-gsg\">\n  <figure><i></i><figcaption>لاندنج</figcaption></figure>\n  <figure><i></i><figcaption>متجر</figcaption></figure>\n  <figure><i></i><figcaption>مدونة</figcaption></figure>\n  <figure><i></i><figcaption>بورتفوليو</figcaption></figure>\n  <figure><i></i><figcaption>داشبورد</figcaption></figure>\n  <figure><i></i><figcaption>فورم</figcaption></figure>\n</section>",
+  "css": ".sec-gsg{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:repeat(3,1fr);gap:6px}\n.sec-gsg figure{margin:0;min-width:0;display:grid;gap:3px}\n.sec-gsg i{display:block;height:44px;border-radius:8px;border:1px solid var(--line);background:repeating-linear-gradient(45deg,var(--surface-2) 0 5px,transparent 5px 10px)}\n.sec-gsg figcaption{font-size:5.8px;color:var(--muted);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "pricing-per-seat-row",
+  "ar": "سعر لكل مستخدم",
+  "en": "Per Seat Pricing",
+  "cat": "أسعار",
+  "desc": "سطر سعر لكل مستخدم بحاسبة عدد.",
+  "html": "<section class=\"sec-pps\">\n  <div><b>١٩ ج.م</b><small>لكل مستخدم / شهر</small></div>\n  <div class=\"ct\"><button type=\"button\">−</button><span>٥</span><button type=\"button\">+</button></div>\n  <div class=\"tt\"><small>الإجمالي</small><b>٩٥ ج.م</b></div>\n</section>",
+  "css": ".sec-pps{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}\n.sec-pps>div:first-child{min-width:0}\n.sec-pps b{font-size:11px;white-space:nowrap}\n.sec-pps small{display:block;font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-pps .ct{display:flex;align-items:center;gap:5px;padding:3px 5px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2)}\n.sec-pps .ct button{width:14px;height:14px;padding:0;border:0;border-radius:4px;background:var(--surface);color:inherit;font-size:8px;line-height:1;cursor:pointer}\n.sec-pps .ct span{font-size:7px;min-width:9px;text-align:center;white-space:nowrap}\n.sec-pps .tt{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;padding-top:6px;border-top:1px solid var(--line)}\n.sec-pps .tt small{font-size:6.2px}\n.sec-pps .tt b{font-size:9px;color:var(--accent)}"
+ },
+ {
+  "id": "table-total-row",
+  "ar": "جدول بصف مجموع",
+  "en": "Table With Total",
+  "cat": "جداول",
+  "desc": "جدول فاتورة بثلاث بنود وصف مجموع.",
+  "html": "<section class=\"sec-ttr\">\n  <table><tbody>\n  <tr><td>تصميم صفحة</td><td>٤٠٠</td></tr>\n  <tr><td>أيقونات</td><td>١٢٠</td></tr>\n  <tr><td>مراجعة</td><td>٨٠</td></tr>\n  <tr class=\"tt\"><td>الإجمالي</td><td>٦٠٠ ج.م</td></tr>\n  </tbody></table>\n</section>",
+  "css": ".sec-ttr{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}\n.sec-ttr table{width:100%;border-collapse:collapse;table-layout:fixed}\n.sec-ttr td{font-size:6.6px;padding:6px 4px;border-bottom:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-ttr td:last-child{text-align:left;color:var(--muted)}\n.sec-ttr tr.tt td{border-bottom:0;font-size:7.4px;padding-top:7px;color:var(--accent)}\n.sec-ttr tr.tt td:first-child{font-weight:600}"
+ },
+ {
+  "id": "gallery-thumb-strip",
+  "ar": "معرض بمصغرات",
+  "en": "Gallery Thumbs",
+  "cat": "معرض",
+  "desc": "صورة كبيرة وتحتها شريط ٤ مصغرات.",
+  "html": "<section class=\"sec-gts\">\n  <i class=\"big\">صورة رئيسية</i>\n  <div><i></i><i></i><i></i><i></i></div>\n</section>",
+  "css": ".sec-gts{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-gts i{display:grid;place-items:center;border-radius:8px;border:1px solid var(--line);font-style:normal;font-size:6px;color:var(--muted);background:repeating-linear-gradient(45deg,var(--surface-2) 0 6px,transparent 6px 12px)}\n.sec-gts i.big{height:76px}\n.sec-gts div{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}\n.sec-gts div i{height:26px;font-size:0}"
+ },
+ {
+  "id": "cta-download-row",
+  "ar": "بانر تحميل ملف",
+  "en": "Download CTA",
+  "cat": "CTA",
+  "desc": "بانر بأيقونة ملف وزر تحميل.",
+  "html": "<section class=\"sec-cdr\">\n  <i></i>\n  <div><b>ملف الأقسام كامل</b><small>JSON · ملف واحد</small></div>\n  <a href=\"#\">حمّل</a>\n</section>",
+  "css": ".sec-cdr{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center}\n.sec-cdr i{width:26px;height:32px;border-radius:5px;border:1px solid var(--line);background:repeating-linear-gradient(45deg,var(--surface-2) 0 4px,transparent 4px 8px);position:relative}\n.sec-cdr i::after{content:\"\";position:absolute;left:4px;right:4px;bottom:5px;height:2px;background:var(--accent);opacity:.6}\n.sec-cdr div{min-width:0}\n.sec-cdr b{display:block;font-size:7.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cdr small{display:block;margin-top:2px;font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-cdr a{text-decoration:none;font-size:6.4px;padding:6px 11px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);white-space:nowrap}"
  }
 ]
