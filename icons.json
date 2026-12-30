@@ -11046,5 +11046,185 @@
   "color": "#C2410C",
   "desc": "كوب معدني فيه أقلام.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 8h8l-1 13H9z\"/><path d=\"M8 8V6h8v2\"/><path d=\"M11 6V2M13 6V3\"/></svg>"
+ },
+ {
+  "id": "thimble",
+  "ar": "كشتبان",
+  "en": "Thimble",
+  "cat": "خياطة",
+  "color": "#78350F",
+  "desc": "كشتبان.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 15v-2a4 4 0 018 0v2\"/><path d=\"M8 15h8l-1 5H9z\"/><path d=\"M10 12.5v1M12 12v1M14 12.5v1\"/></svg>"
+ },
+ {
+  "id": "needle-thread",
+  "ar": "إبرة وخيط",
+  "en": "Needle And Thread",
+  "cat": "خياطة",
+  "color": "#4F46E5",
+  "desc": "إبرة وخيط.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20L16 8\"/><circle cx=\"17\" cy=\"7\" r=\"1.4\"/><path d=\"M17.5 5.6c2-1 3.4 1 2.4 3s-3.4 1.4-3.4 3.4\"/></svg>"
+ },
+ {
+  "id": "thread-spool",
+  "ar": "بكرة خيط",
+  "en": "Thread Spool",
+  "cat": "خياطة",
+  "color": "#5B21B6",
+  "desc": "بكرة خيط.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4h6M9 20h6\"/><path d=\"M10 4v16M14 4v16\"/><path d=\"M10 8h4M10 12h4M10 16h4\"/></svg>"
+ },
+ {
+  "id": "pin-cushion",
+  "ar": "وسادة دبابيس",
+  "en": "Pin Cushion",
+  "cat": "خياطة",
+  "color": "#6B7280",
+  "desc": "وسادة دبابيس.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 14a7 5 0 0114 0v3H5z\"/><path d=\"M9 14V9M12 14V7M15 14V10\"/></svg>"
+ },
+ {
+  "id": "seam-ripper",
+  "ar": "فاتح خياطة",
+  "en": "Seam Ripper",
+  "cat": "خياطة",
+  "color": "#78716C",
+  "desc": "فاتح خياطة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20l2.5-2.5\"/><path d=\"M7 17l5-5\"/><path d=\"M12 12l4-4 3 3-4 4z\"/></svg>"
+ },
+ {
+  "id": "tape-coil",
+  "ar": "شريط قياس ملفوف",
+  "en": "Tape Coil",
+  "cat": "خياطة",
+  "color": "#94A3B8",
+  "desc": "شريط قياس ملفوف.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M18 12h3v4\"/></svg>"
+ },
+ {
+  "id": "sew-button",
+  "ar": "زرار بأربع خرم",
+  "en": "Four Hole Button",
+  "cat": "خياطة",
+  "color": "#9F1239",
+  "desc": "زرار بأربع خرم.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"7\"/><circle cx=\"10.2\" cy=\"10.2\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"13.8\" cy=\"10.2\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10.2\" cy=\"13.8\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"13.8\" cy=\"13.8\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+ },
+ {
+  "id": "zipper",
+  "ar": "سحاب",
+  "en": "Zipper",
+  "cat": "خياطة",
+  "color": "#A855F7",
+  "desc": "سحاب.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3h8\"/><path d=\"M12 6v15\"/><path d=\"M9 8h2M13 8h2M9 11h2M13 11h2M9 14h2M13 14h2\"/><path d=\"M10.5 17h3v4h-3z\"/></svg>"
+ },
+ {
+  "id": "fabric-fold",
+  "ar": "قماش مطوي",
+  "en": "Folded Fabric",
+  "cat": "خياطة",
+  "color": "#C026D3",
+  "desc": "قماش مطوي.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9h16v10H4z\"/><path d=\"M4 9c4-3 12-3 16 0\"/><path d=\"M12 9v10\"/></svg>"
+ },
+ {
+  "id": "dress-form",
+  "ar": "مانيكان خياطة",
+  "en": "Dress Form",
+  "cat": "خياطة",
+  "color": "#D946EF",
+  "desc": "مانيكان خياطة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 4h4\"/><path d=\"M10 4c0 2.2-2.6 3-2.6 6s3 3.6 3 6h3.2c0-2.4 3-2.6 3-6s-2.6-3.8-2.6-6\"/><path d=\"M12 16v4M9.2 20h5.6\"/></svg>"
+ },
+ {
+  "id": "hook-and-eye",
+  "ar": "كلاب وسنانير",
+  "en": "Hook And Eye",
+  "cat": "خياطة",
+  "color": "#EC4899",
+  "desc": "كلاب وسنانير لتثبيت القماش.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8.5h6v4H4z\"/><path d=\"M13 10.5a3 3 0 110 3 3 3 0 110-3z\"/><path d=\"M10 10.5h3\"/></svg>"
+ },
+ {
+  "id": "bobbin",
+  "ar": "بكرة ماكينة",
+  "en": "Bobbin",
+  "cat": "خياطة",
+  "color": "#F43F5E",
+  "desc": "بكرة ماكينة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 7h8v10H8z\"/><path d=\"M8 10h8M8 14h8\"/><path d=\"M10 4h4M10 20h4\"/></svg>"
+ },
+ {
+  "id": "sewing-machine",
+  "ar": "ماكينة خياطة",
+  "en": "Sewing Machine",
+  "cat": "خياطة",
+  "color": "#F472B6",
+  "desc": "ماكينة خياطة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 17h18v3H3z\"/><path d=\"M6 17V8h10v4\"/><path d=\"M16 12v4\"/><path d=\"M9 8V5h4\"/></svg>"
+ },
+ {
+  "id": "crochet-hook",
+  "ar": "إبرة كروشيه",
+  "en": "Crochet Hook",
+  "cat": "خياطة",
+  "color": "#0369A1",
+  "desc": "إبرة كروشيه.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 20c0-4 4-4 7-4s6-2 6-5\"/><path d=\"M19 11a2 2 0 10-2-2\"/></svg>"
+ },
+ {
+  "id": "knitting-needles",
+  "ar": "إبر تريكو",
+  "en": "Knitting Needles",
+  "cat": "خياطة",
+  "color": "#047857",
+  "desc": "إبر تريكو.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20L18 4\"/><path d=\"M8 21L21 6\"/><circle cx=\"18.6\" cy=\"3.4\" r=\"1.4\"/><circle cx=\"21.6\" cy=\"5.4\" r=\"1.4\"/></svg>"
+ },
+ {
+  "id": "yarn-ball",
+  "ar": "كرة صوف",
+  "en": "Yarn Ball",
+  "cat": "خياطة",
+  "color": "#059669",
+  "desc": "كرة صوف.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"13\" r=\"7\"/><path d=\"M6.5 8.5c4 1.6 6.8 5 7.4 10\"/><path d=\"M15.4 6.8c-2 3-2.6 6.6-2.1 9.8\"/><path d=\"M18 8.4c2 1.2 2.8 3.2 2.3 5.2\"/></svg>"
+ },
+ {
+  "id": "embroidery-hoop",
+  "ar": "طارة تطريز",
+  "en": "Embroidery Hoop",
+  "cat": "خياطة",
+  "color": "#06B6D4",
+  "desc": "طارة تطريز.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"13.5\" r=\"7\"/><circle cx=\"12\" cy=\"13.5\" r=\"4.8\"/><path d=\"M12 6.5V3.5M10 3.5h4\"/></svg>"
+ },
+ {
+  "id": "fabric-patch",
+  "ar": "رقعة",
+  "en": "Fabric Patch",
+  "cat": "خياطة",
+  "color": "#10B981",
+  "desc": "رقعة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9l3-4h8l1 8-4 5H7z\"/><path d=\"M9 8h6M9 12h5\" stroke-dasharray=\"2 2\"/></svg>"
+ },
+ {
+  "id": "pattern-paper",
+  "ar": "ورق باترون",
+  "en": "Pattern Paper",
+  "cat": "خياطة",
+  "color": "#1E293B",
+  "desc": "ورق باترون.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h14v16H5z\"/><path d=\"M8 8h8M8 12h6M8 16h8\" stroke-dasharray=\"2 2\"/></svg>"
+ },
+ {
+  "id": "tailor-chalk",
+  "ar": "طباشير خياطة",
+  "en": "Tailor Chalk",
+  "cat": "خياطة",
+  "color": "#1E3A8A",
+  "desc": "طباشير خياطة بخط قص متقطع.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4.5\" y=\"6.5\" width=\"9\" height=\"11\" rx=\"2.5\"/><path d=\"M16.5 12h4\" stroke-dasharray=\"2 2.2\"/></svg>"
  }
 ]
