@@ -5209,5 +5209,95 @@
   "desc": "عرض على اليمين وعدّاد بسيط على الشمال.",
   "html": "<section class=\"sec-cso\">\n  <div><b>خصم ٢٠٪ على الباقة السنوية</b><small>العرض لحد آخر الشهر.</small></div>\n  <div class=\"cd\"><span>١٢</span><small>يوم باقي</small></div>\n</section>",
   "css": ".sec-cso{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--accent);border-radius:14px;background:var(--accent-soft);display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center}\n.sec-cso b{display:block;font-size:8px;line-height:1.5}\n.sec-cso small{display:block;margin-top:2px;font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-cso .cd{padding:6px 10px;border-radius:9px;background:var(--surface);border:1px solid var(--line);text-align:center}\n.sec-cso .cd span{display:block;font-size:11px;color:var(--accent);white-space:nowrap}\n.sec-cso .cd small{margin:0;font-size:5.6px;white-space:nowrap}"
+ },
+ {
+  "id": "features-tabbed-list",
+  "ar": "ميزات بتبويبات",
+  "en": "Tabbed Features",
+  "cat": "ميزات",
+  "desc": "شريط تبويبات فوق نص ميزة.",
+  "html": "<section class=\"sec-ftb\">\n  <div class=\"tb\"><span class=\"on\">تصميم</span><span>كود</span><span>سرعة</span></div>\n  <h4>ألوان جاهزة لكل ثيم</h4>\n  <p>غيّر متغير واحد وتتغير كل الأقسام مع بعض.</p>\n</section>",
+  "css": ".sec-ftb{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-ftb .tb{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:3px;border-radius:9px;background:var(--surface-2);border:1px solid var(--line)}\n.sec-ftb .tb span{text-align:center;font-size:6.2px;padding:4px 0;border-radius:6px;color:var(--muted);white-space:nowrap}\n.sec-ftb .tb span.on{background:var(--surface);color:var(--accent);border:1px solid var(--line)}\n.sec-ftb h4{margin:3px 0 0;font-size:8.5px}\n.sec-ftb p{margin:0;font-size:6.4px;color:var(--muted);line-height:1.6}"
+ },
+ {
+  "id": "pricing-three-compact",
+  "ar": "٣ باقات مضغوطة",
+  "en": "Three Compact Tiers",
+  "cat": "أسعار",
+  "desc": "ثلاث باقات في صف بأسعار قصيرة.",
+  "html": "<section class=\"sec-ptc\">\n  <article><h4>بداية</h4><b>٠</b><small>مجانًا</small></article>\n  <article class=\"hi\"><h4>نمو</h4><b>٩٩</b><small>شهري</small></article>\n  <article><h4>شركات</h4><b>٢٤٩</b><small>شهري</small></article>\n</section>",
+  "css": ".sec-ptc{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:repeat(3,1fr);gap:6px}\n.sec-ptc article{padding:9px 6px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);text-align:center;min-width:0;display:grid;gap:2px}\n.sec-ptc article.hi{border-color:var(--accent);background:var(--accent-soft)}\n.sec-ptc h4{margin:0;font-size:6.4px;color:var(--muted);white-space:nowrap}\n.sec-ptc b{font-size:11px;white-space:nowrap}\n.sec-ptc small{font-size:5.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "stats-donut-card",
+  "ar": "كارت دائرة نسبة",
+  "en": "Donut Stat Card",
+  "cat": "كروت إحصائية",
+  "desc": "دايرة نسبة مئوية جانب وصف قصير.",
+  "html": "<section class=\"sec-sdc\">\n  <div class=\"dn\"><b>٦٨٪</b></div>\n  <div><h4>معدل الإكمال</h4><p>١٧ من ٢٥ مستخدم خلّصوا الإعداد.</p></div>\n</section>",
+  "css": ".sec-sdc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center}\n.sec-sdc .dn{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--accent) 0 68%,var(--surface-2) 68% 100%)}\n.sec-sdc .dn b{width:38px;height:38px;border-radius:50%;background:var(--surface);display:grid;place-items:center;font-size:8px;white-space:nowrap}\n.sec-sdc h4{margin:0;font-size:8px}\n.sec-sdc p{margin:3px 0 0;font-size:6.2px;color:var(--muted);line-height:1.55}"
+ },
+ {
+  "id": "testimonial-avatar-grid",
+  "ar": "آراء بشبكة صور",
+  "en": "Avatar Quote Grid",
+  "cat": "آراء",
+  "desc": "٤ آراء قصيرة بصور دايرية.",
+  "html": "<section class=\"sec-tag\">\n  <article><i></i><p>«نضيف.»</p></article>\n  <article><i></i><p>«سريع.»</p></article>\n  <article><i></i><p>«منظم.»</p></article>\n  <article><i></i><p>«مفيد.»</p></article>\n</section>",
+  "css": ".sec-tag{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:6px}\n.sec-tag article{display:flex;align-items:center;gap:6px;padding:7px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);min-width:0}\n.sec-tag i{width:20px;height:20px;border-radius:50%;flex:0 0 auto;border:1px solid var(--line);background:repeating-linear-gradient(45deg,var(--surface) 0 3px,transparent 3px 6px)}\n.sec-tag p{margin:0;font-size:6.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "faq-search-bar",
+  "ar": "أسئلة بشريط بحث",
+  "en": "FAQ Search Bar",
+  "cat": "أسئلة",
+  "desc": "شريط بحث فوق سؤالين.",
+  "html": "<section class=\"sec-fsb\">\n  <div class=\"sr\"><input placeholder=\"دوّر على سؤال\"><a href=\"#\">ابحث</a></div>\n  <details open><summary>إزاي أنشر القسم؟</summary><p>انسخ الـHTML والـCSS وحطهم في صفحتك.</p></details>\n  <details><summary>الأقسام بتشتغل مع تايلويند؟</summary><p>أيوه، CSS عادي مش هيتعارض.</p></details>\n</section>",
+  "css": ".sec-fsb{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-fsb .sr{display:grid;grid-template-columns:1fr auto;gap:5px;min-width:0}\n.sec-fsb input{box-sizing:border-box;width:100%;min-width:0;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);font-size:6.4px;color:inherit}\n.sec-fsb .sr a{text-decoration:none;font-size:6.2px;padding:6px 10px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-fsb details{padding:7px 8px;border-radius:9px;border:1px solid var(--line);background:var(--surface-2)}\n.sec-fsb summary{font-size:6.6px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-fsb p{margin:4px 0 0;font-size:6px;color:var(--muted);line-height:1.55}"
+ },
+ {
+  "id": "team-avatar-row",
+  "ar": "فريق بصف صور",
+  "en": "Team Avatar Row",
+  "cat": "فريق",
+  "desc": "٥ صور دايرية وأسماء تحت.",
+  "html": "<section class=\"sec-tar\">\n  <figure><i></i><figcaption>منى</figcaption></figure>\n  <figure><i></i><figcaption>حسام</figcaption></figure>\n  <figure><i></i><figcaption>نور</figcaption></figure>\n  <figure><i></i><figcaption>كريم</figcaption></figure>\n  <figure><i></i><figcaption>سلمى</figcaption></figure>\n</section>",
+  "css": ".sec-tar{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:repeat(5,1fr);gap:5px}\n.sec-tar figure{margin:0;min-width:0;display:grid;gap:3px;justify-items:center}\n.sec-tar i{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);background:repeating-linear-gradient(45deg,var(--surface-2) 0 4px,transparent 4px 8px)}\n.sec-tar figcaption{font-size:5.6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}"
+ },
+ {
+  "id": "form-upload-dropzone",
+  "ar": "فورم برفع ملف",
+  "en": "Upload Dropzone",
+  "cat": "فورم",
+  "desc": "منطقة رفع متقطعة الإطار وزر إرسال.",
+  "html": "<section class=\"sec-fud\">\n  <div class=\"dz\"><b>اسحب ملفك هنا</b><small>PNG أو JPG لحد ٥ ميجا</small></div>\n  <div class=\"rw\"><input placeholder=\"بريدك\"><a href=\"#\">ارفع</a></div>\n</section>",
+  "css": ".sec-fud{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:7px}\n.sec-fud .dz{display:grid;gap:2px;justify-items:center;padding:14px 8px;border:1px dashed var(--accent);border-radius:10px;background:var(--surface-2);text-align:center}\n.sec-fud .dz b{font-size:7.2px;white-space:nowrap}\n.sec-fud .dz small{font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-fud .rw{display:grid;grid-template-columns:1fr auto;gap:6px;min-width:0}\n.sec-fud input{box-sizing:border-box;width:100%;min-width:0;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);font-size:6.4px;color:inherit}\n.sec-fud .rw a{text-decoration:none;font-size:6.4px;padding:6px 12px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "table-sort-header",
+  "ar": "جدول برأس مرتب",
+  "en": "Sortable Table Header",
+  "cat": "جداول",
+  "desc": "جدول برأس فيه أسهم ترتيب.",
+  "html": "<section class=\"sec-tsh\">\n  <table><thead><tr><th>الاسم ↑</th><th>الحالة</th><th>التاريخ</th></tr></thead>\n  <tbody><tr><td>طلب ١</td><td>مكتمل</td><td>١٢/٣</td></tr><tr><td>طلب ٢</td><td>قيد التنفيذ</td><td>١٣/٣</td></tr></tbody></table>\n</section>",
+  "css": ".sec-tsh{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}\n.sec-tsh table{width:100%;border-collapse:collapse;table-layout:fixed}\n.sec-tsh th{font-size:6.2px;text-align:right;padding:6px;background:var(--surface-2);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tsh th:first-child{color:var(--accent)}\n.sec-tsh td{font-size:6.4px;padding:6px;border-bottom:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tsh tr:last-child td{border-bottom:0}"
+ },
+ {
+  "id": "hero-badge-strip",
+  "ar": "هيرو بشريط شارات",
+  "en": "Hero With Badge Strip",
+  "cat": "هيرو",
+  "desc": "عنوان متوسط وشريط ٣ شارات تحته.",
+  "html": "<section class=\"sec-hbs\">\n  <h3>كل عنصر بيتشغّل قبل ما تاخده</h3>\n  <p>معاينة حية لكل قسم وأيقونة.</p>\n  <div><span>بدون مكتبات</span><span>RTL جاهز</span><span>نسخ بكليك</span></div>\n</section>",
+  "css": ".sec-hbs{box-sizing:border-box;width:100%;padding:14px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:5px;justify-items:center;text-align:center}\n.sec-hbs h3{margin:0;font-size:10.5px;line-height:1.4}\n.sec-hbs p{margin:0;font-size:6.4px;color:var(--muted)}\n.sec-hbs div{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}\n.sec-hbs span{font-size:5.8px;padding:3px 8px;border-radius:99px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "footer-contact-lines",
+  "ar": "فوتر بسطور تواصل",
+  "en": "Footer Contact Lines",
+  "cat": "فوتر",
+  "desc": "عنوان و٣ سطور تواصل مباشرة.",
+  "html": "<section class=\"sec-fcl\">\n  <b>تواصل معانا</b>\n  <small>بريد: <span dir=\"ltr\">hello@example.com</span></small>\n  <small>تليجرام: <span dir=\"ltr\">@example</span></small>\n  <small>القاهرة، مصر</small>\n</section>",
+  "css": ".sec-fcl{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:5px}\n.sec-fcl b{font-size:7.4px;color:var(--accent)}\n.sec-fcl small{font-size:6.2px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
  }
 ]
