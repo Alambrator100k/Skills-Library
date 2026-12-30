@@ -11406,5 +11406,185 @@
   "color": "#F43F5E",
   "desc": "ملف طبي.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M9 4V3h6v1\"/><path d=\"M9 9h6M9 13h4\"/><path d=\"M12 16v4M10 18h4\"/></svg>"
+ },
+ {
+  "id": "wood-plane",
+  "ar": "مسحجة",
+  "en": "Wood Plane",
+  "cat": "عدة ونجارة",
+  "color": "#78350F",
+  "desc": "مسحجة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 15h18v3H3z\"/><path d=\"M6 15V9h9v6\"/><path d=\"M8 9V6h5v3\"/><path d=\"M15 11l3-2\"/></svg>"
+ },
+ {
+  "id": "chisel",
+  "ar": "إزميل",
+  "en": "Chisel",
+  "cat": "عدة ونجارة",
+  "color": "#F472B6",
+  "desc": "إزميل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h5v8H6z\"/><path d=\"M6 11h5l-1 6h-3z\"/><path d=\"M9 17v4\"/></svg>"
+ },
+ {
+  "id": "clamp",
+  "ar": "مشبك نجارة",
+  "en": "Bar Clamp",
+  "cat": "عدة ونجارة",
+  "color": "#F97316",
+  "desc": "مشبك نجارة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 3v18\"/><path d=\"M5 3h9\"/><path d=\"M5 12h9v4H5z\"/><path d=\"M14 14h5\"/><circle cx=\"20.5\" cy=\"14\" r=\"1.8\"/></svg>"
+ },
+ {
+  "id": "sandpaper",
+  "ar": "ورق صنفرة",
+  "en": "Sandpaper",
+  "cat": "عدة ونجارة",
+  "color": "#0369A1",
+  "desc": "ورق صنفرة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h10l4 4v12H5z\"/><path d=\"M15 4v4h4\"/><circle cx=\"9\" cy=\"12\" r=\".8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"15\" r=\".8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"9.5\" cy=\"17\" r=\".8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"14.5\" cy=\"12\" r=\".8\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+ },
+ {
+  "id": "wood-screw",
+  "ar": "برغي خشب",
+  "en": "Wood Screw",
+  "cat": "عدة ونجارة",
+  "color": "#047857",
+  "desc": "برغي خشب برأس وسنان.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3h6v3H9z\"/><path d=\"M10 6h4l-2 13z\"/><path d=\"M9.6 9h4.8M10.2 12h3.6M10.8 15h2.4\"/></svg>"
+ },
+ {
+  "id": "workbench",
+  "ar": "طاولة عمل",
+  "en": "Workbench",
+  "cat": "عدة ونجارة",
+  "color": "#059669",
+  "desc": "طاولة عمل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18v4H3z\"/><path d=\"M6 14v7M18 14v7\"/><path d=\"M6 18h12\"/><path d=\"M8 10V7h6v3\"/></svg>"
+ },
+ {
+  "id": "nails-set",
+  "ar": "مسامير",
+  "en": "Nails",
+  "cat": "عدة ونجارة",
+  "color": "#06B6D4",
+  "desc": "مسامير.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 4v14\"/><path d=\"M5.5 4h3\"/><path d=\"M14 6v12\"/><path d=\"M12.5 6h3\"/><path d=\"M19 8v10\"/><path d=\"M17.5 8h3\"/></svg>"
+ },
+ {
+  "id": "bolts-nuts",
+  "ar": "صواميل وبراغي",
+  "en": "Bolts And Nuts",
+  "cat": "عدة ونجارة",
+  "color": "#0F172A",
+  "desc": "صواميل وبراغي.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 4h5v10H6z\"/><path d=\"M8.5 14v6\"/><circle cx=\"17\" cy=\"9\" r=\"4\"/><path d=\"M17 13v7\"/></svg>"
+ },
+ {
+  "id": "hacksaw",
+  "ar": "منشار حديد",
+  "en": "Hacksaw",
+  "cat": "عدة ونجارة",
+  "color": "#10B981",
+  "desc": "منشار حديد.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12h13\"/><path d=\"M3 12V7h10l3 5\"/><path d=\"M5 12l1 2 1-2 1 2 1-2 1 2 1-2 1 2 1-2 1 2 1-2\"/></svg>"
+ },
+ {
+  "id": "file-rasp",
+  "ar": "مبرد",
+  "en": "File Rasp",
+  "cat": "عدة ونجارة",
+  "color": "#14B8A6",
+  "desc": "مبرد.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20l4-4\"/><path d=\"M8 16l9-9 4 4-9 9z\"/><path d=\"M11 9l4 4\"/></svg>"
+ },
+ {
+  "id": "awl",
+  "ar": "مخرز",
+  "en": "Awl",
+  "cat": "عدة ونجارة",
+  "color": "#1D4ED8",
+  "desc": "مخرز.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4h5v6H9z\"/><path d=\"M11.5 10v10\"/><circle cx=\"11.5\" cy=\"4\" r=\"0\"/></svg>"
+ },
+ {
+  "id": "trowel",
+  "ar": "مالج",
+  "en": "Trowel",
+  "cat": "عدة ونجارة",
+  "color": "#1E293B",
+  "desc": "مالج.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 14l6-6 4 4-6 6z\"/><path d=\"M13 11l4-4 3 3-4 4\"/><path d=\"M17 4l3 3\"/></svg>"
+ },
+ {
+  "id": "putty-knife",
+  "ar": "سكين معجون",
+  "en": "Putty Knife",
+  "cat": "عدة ونجارة",
+  "color": "#1E3A8A",
+  "desc": "سكين معجون.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 17l7-7 4 4-7 7z\"/><path d=\"M10 10l4-4 4 4-4 4\"/><path d=\"M17 4l3 3\"/></svg>"
+ },
+ {
+  "id": "caulk-gun",
+  "ar": "مسدس سيليكون",
+  "en": "Caulk Gun",
+  "cat": "عدة ونجارة",
+  "color": "#1E40AF",
+  "desc": "مسدس سيليكون.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2.5\" y=\"8\" width=\"10\" height=\"5\" rx=\"2.5\"/><path d=\"M12.5 10.5h3l4.5-2.5v6l-4.5-2.5\"/><path d=\"M7 13v4l3 3\"/><path d=\"M17 19h4\"/></svg>"
+ },
+ {
+  "id": "try-square",
+  "ar": "زاوية قائمة",
+  "en": "Try Square",
+  "cat": "عدة ونجارة",
+  "color": "#1F2937",
+  "desc": "زاوية قائمة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4v16h16\"/><path d=\"M8 8v8h8\"/><path d=\"M4 12h4M12 20v-4\"/></svg>"
+ },
+ {
+  "id": "dust-mask",
+  "ar": "كمامة غبار",
+  "en": "Dust Mask",
+  "cat": "عدة ونجارة",
+  "color": "#22C55E",
+  "desc": "كمامة غبار.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 6h8a4 4 0 014 4v1a6 6 0 01-12 0v-1a4 4 0 014-4z\"/><circle cx=\"12\" cy=\"13\" r=\"2.6\"/><path d=\"M8 8L5.5 6M16 8l2.5-2\"/></svg>"
+ },
+ {
+  "id": "safety-goggles",
+  "ar": "نظارة حماية",
+  "en": "Safety Goggles",
+  "cat": "عدة ونجارة",
+  "color": "#3B82F6",
+  "desc": "نظارة حماية.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"3\"/><path d=\"M12 9v6\"/><path d=\"M3 11H1M21 11h2\"/></svg>"
+ },
+ {
+  "id": "ear-muffs",
+  "ar": "واقي سمع",
+  "en": "Ear Muffs",
+  "cat": "عدة ونجارة",
+  "color": "#4B5563",
+  "desc": "واقي سمع.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 13v-1a7 7 0 0114 0v1\"/><rect x=\"2.5\" y=\"12.5\" width=\"4.5\" height=\"7\" rx=\"2\"/><rect x=\"17\" y=\"12.5\" width=\"4.5\" height=\"7\" rx=\"2\"/></svg>"
+ },
+ {
+  "id": "plumb-bob",
+  "ar": "شاقول",
+  "en": "Plumb Bob",
+  "cat": "عدة ونجارة",
+  "color": "#78350F",
+  "desc": "شاقول.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2.5v5.5\"/><path d=\"M8 8h8l-4 13z\"/></svg>"
+ },
+ {
+  "id": "saw-horse",
+  "ar": "حامل نشر",
+  "en": "Saw Horse",
+  "cat": "عدة ونجارة",
+  "color": "#4D7C0F",
+  "desc": "حامل نشر.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9h18\"/><path d=\"M7 9L4 20M17 9l3 11\"/><path d=\"M8 15h8\"/></svg>"
  }
 ]
