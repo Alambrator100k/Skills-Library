@@ -6829,5 +6829,95 @@
   "desc": "سؤال وجواب تحت بطاقة سعر.",
   "html": "<section class=\"sec-fpm\">\n  <div class=\"fpm-q\"><b>أقدر ألغي في أي وقت؟</b><i>+</i></div>\n  <p>أيوه، الإلغاء فوري ومن غير رسوم.</p>\n</section>",
   "css": ".sec-fpm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-fpm .fpm-q{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}\n.sec-fpm b{font-size:5.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-fpm i{flex:0 0 auto;font-style:normal;font-size:8px;color:var(--accent);line-height:1}\n.sec-fpm p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "order-cancel-row",
+  "ar": "إلغاء طلب",
+  "en": "Cancel Row",
+  "cat": "تجارة",
+  "desc": "صف طلب بحالة وزر إلغاء.",
+  "html": "<section class=\"sec-ocr\">\n  <div><b>طلب #٤٨٢١</b><p>اتجهز امبارح</p></div>\n  <span>إلغاء</span>\n</section>",
+  "css": ".sec-ocr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:8px}\n.sec-ocr div{min-width:0}\n.sec-ocr b{display:block;font-size:5.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-ocr p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap}\n.sec-ocr span{flex:0 0 auto;font-size:4.8px;padding:4px 8px;border-radius:7px;border:1px solid #ef4444;color:#ef4444;white-space:nowrap}"
+ },
+ {
+  "id": "table-row-expand",
+  "ar": "صف موسع",
+  "en": "Expand Row",
+  "cat": "جداول",
+  "desc": "صف جدول وفيه تفاصيل مفتوحة.",
+  "html": "<section class=\"sec-tre\">\n  <div class=\"tre-h\"><b>محمود سيد</b><em>-</em></div>\n  <div class=\"tre-d\"><span>الإيميل</span><em>mahmoud@site.com</em></div>\n  <div class=\"tre-d\"><span>الدور</span><em>محرر</em></div>\n</section>",
+  "css": ".sec-tre{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px;padding:10px 12px}\n.sec-tre .tre-h{display:flex;align-items:center;justify-content:space-between;gap:6px;padding-bottom:4px;border-bottom:1px solid var(--line)}\n.sec-tre .tre-h b{font-size:5.8px;white-space:nowrap}\n.sec-tre .tre-h em{font-style:normal;font-size:7px;color:var(--accent);line-height:1}\n.sec-tre .tre-d{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;padding:2px 0 2px 6px}\n.sec-tre .tre-d span{font-size:4.8px;color:var(--muted);white-space:nowrap}\n.sec-tre .tre-d em{font-style:normal;font-size:4.8px;color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;direction:ltr}"
+ },
+ {
+  "id": "stat-gauge-arc",
+  "ar": "مؤشر قوسي",
+  "en": "Gauge Arc",
+  "cat": "إحصائيات",
+  "desc": "قوس مؤشر بنسبة في النص.",
+  "html": "<section class=\"sec-sga\">\n  <div class=\"sga-a\"><b>٧٢٪</b></div>\n  <p>من الهدف الشهري</p>\n</section>",
+  "css": ".sec-sga{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;justify-items:center;gap:3px}\n.sec-sga .sga-a{width:76px;height:38px;border-radius:76px 76px 0 0;background:conic-gradient(from -90deg at 50% 100%,var(--accent) 0 129.6deg,var(--line) 129.6deg 180deg,transparent 180deg);display:grid;place-items:end center;position:relative}\n.sec-sga .sga-a::after{content:\"\";position:absolute;inset:auto 6px 0;height:26px;border-radius:76px 76px 0 0;background:var(--surface)}\n.sec-sga .sga-a b{position:relative;font-size:8px;color:var(--fg);padding-bottom:2px;z-index:1}\n.sec-sga p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "sidebar-storage-meter",
+  "ar": "مقياس تخزين",
+  "en": "Storage Meter",
+  "cat": "واجهة",
+  "desc": "مقياس مساحة مستخدمة وزر ترقية.",
+  "html": "<section class=\"sec-ssm\">\n  <div class=\"ssm-h\"><b>المساحة</b><em>٦٤٪</em></div>\n  <div class=\"ssm-b\"><i style=\"width:64%\"></i></div>\n  <p>6.4 من 10 جيجا</p>\n  <span>ترقية</span>\n</section>",
+  "css": ".sec-ssm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-ssm .ssm-h{display:flex;align-items:center;justify-content:space-between;gap:6px}\n.sec-ssm b{font-size:5.8px;white-space:nowrap}\n.sec-ssm em{font-style:normal;font-size:4.8px;color:var(--muted);white-space:nowrap}\n.sec-ssm .ssm-b{height:5px;border-radius:5px;background:var(--line);overflow:hidden}\n.sec-ssm .ssm-b i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#f59e0b)}\n.sec-ssm p{margin:0;font-size:4.6px;color:var(--muted);white-space:nowrap}\n.sec-ssm span{font-size:4.8px;text-align:center;padding:4px;border-radius:7px;border:1px solid var(--accent);color:var(--accent);white-space:nowrap}"
+ },
+ {
+  "id": "progress-segments",
+  "ar": "تقدم مقسم",
+  "en": "Segmented Progress",
+  "cat": "إحصائيات",
+  "desc": "تقدم على أربع مراحل.",
+  "html": "<section class=\"sec-psg\">\n  <b>المراحل</b>\n  <div class=\"psg-s\"><i class=\"psg-d\"></i><i class=\"psg-d\"></i><i class=\"psg-n\"></i><i></i></div>\n  <p>٢ من ٤ خلصوا</p>\n</section>",
+  "css": ".sec-psg{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-psg b{font-size:6px;white-space:nowrap}\n.sec-psg .psg-s{display:flex;gap:3px}\n.sec-psg .psg-s i{flex:1 1 0;height:6px;border-radius:3px;background:var(--line);display:block}\n.sec-psg .psg-s i.psg-d{background:var(--ok)}\n.sec-psg .psg-s i.psg-n{background:var(--accent)}\n.sec-psg p{margin:0;font-size:4.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "map-mini-card",
+  "ar": "بطاقة خريطة",
+  "en": "Map Card",
+  "cat": "كروت",
+  "desc": "بطاقة موقع بخريطة وعنوان.",
+  "html": "<section class=\"sec-mmc\">\n  <div class=\"mmc-m\"><i class=\"mmc-p\"></i></div>\n  <div class=\"mmc-t\"><b>مكتب القاهرة</b><p>التجمع الخامس</p></div>\n</section>",
+  "css": ".sec-mmc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);padding:8px;display:grid;gap:6px}\n.sec-mmc .mmc-m{height:56px;border-radius:8px;background:linear-gradient(135deg,var(--surface-2),var(--line));position:relative;overflow:hidden}\n.sec-mmc .mmc-m::before{content:\"\";position:absolute;inset:0;background-image:linear-gradient(var(--surface) 1px,transparent 1px),linear-gradient(90deg,var(--surface) 1px,transparent 1px);background-size:14px 14px;opacity:.7}\n.sec-mmc .mmc-p{position:absolute;inset:0;margin:auto;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(99,102,241,.25);z-index:1}\n.sec-mmc .mmc-t{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;padding:0 2px}\n.sec-mmc b{font-size:5.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-mmc p{margin:0;flex:0 0 auto;font-size:4.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "table-totals-row",
+  "ar": "صف إجمالي",
+  "en": "Totals Row",
+  "cat": "جداول",
+  "desc": "صف إجمالي تحت جدول.",
+  "html": "<section class=\"sec-ttr\">\n  <div class=\"ttr-r\"><span>بنود</span><em>3</em></div>\n  <div class=\"ttr-r\"><span>ضريبة</span><em>$12</em></div>\n  <div class=\"ttr-r ttr-t\"><b>الإجمالي</b><em>$412</em></div>\n</section>",
+  "css": ".sec-ttr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-ttr .ttr-r{display:flex;align-items:center;justify-content:space-between;gap:6px}\n.sec-ttr .ttr-r span{font-size:4.8px;color:var(--muted);white-space:nowrap}\n.sec-ttr .ttr-r em{font-style:normal;font-size:4.8px;color:var(--fg);direction:ltr;white-space:nowrap}\n.sec-ttr .ttr-t{padding-top:4px;border-top:1px dashed var(--line)}\n.sec-ttr .ttr-t b{font-size:5.8px;white-space:nowrap}\n.sec-ttr .ttr-t em{font-size:6.4px;font-weight:700}"
+ },
+ {
+  "id": "avatar-list-tags",
+  "ar": "أفاتار ووسوم",
+  "en": "Avatar Tags",
+  "cat": "كروت",
+  "desc": "صف أفاتار مع وسم لكل شخص.",
+  "html": "<section class=\"sec-alt\">\n  <div class=\"alt-r\"><i>أ</i><b>أيمن</b><em>مصمم</em></div>\n  <div class=\"alt-r\"><i class=\"alt-2\">س</i><b>سارة</b><em>مطورة</em></div>\n</section>",
+  "css": ".sec-alt{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-alt .alt-r{display:flex;align-items:center;gap:6px;min-width:0}\n.sec-alt .alt-r i{flex:0 0 auto;width:16px;height:16px;border-radius:50%;background:#6366f1;display:grid;place-items:center;font-style:normal;font-size:5px;color:#fff}\n.sec-alt .alt-r i.alt-2{background:#22d3ee;color:#0b1020}\n.sec-alt .alt-r b{flex:1 1 auto;min-width:0;font-size:5.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-alt .alt-r em{flex:0 0 auto;font-style:normal;font-size:4.4px;padding:2px 6px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "image-caption-card",
+  "ar": "بطاقة بتعليق",
+  "en": "Media Caption",
+  "cat": "كروت",
+  "desc": "صورة وتعليق وزر صغير.",
+  "html": "<section class=\"sec-icc\">\n  <div class=\"icc-i\"></div>\n  <div class=\"icc-c\"><b>غرفة الاجتماعات</b><p>الدور التالت</p></div>\n</section>",
+  "css": ".sec-icc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);padding:8px;display:grid;gap:6px}\n.sec-icc .icc-i{height:58px;border-radius:8px;background:repeating-linear-gradient(45deg,var(--surface-2) 0 6px,var(--line) 6px 7px);border:1px solid var(--line)}\n.sec-icc .icc-c{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;padding:0 2px}\n.sec-icc b{font-size:5.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-icc p{margin:0;flex:0 0 auto;font-size:4.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "cta-inline-note",
+  "ar": "دعوة برابط",
+  "en": "Inline CTA",
+  "cat": "كروت",
+  "desc": "نص مع رابط دعوة في سطر.",
+  "html": "<section class=\"sec-cin\">\n  <b>عايز تضيف قسم جديد؟</b>\n  <p>افتح صفحة الأقسام واختار اللي يناسبك <em>من هنا</em></p>\n</section>",
+  "css": ".sec-cin{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px}\n.sec-cin b{font-size:6px;white-space:nowrap}\n.sec-cin p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cin em{font-style:normal;color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:1px}"
  }
 ]
