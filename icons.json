@@ -12126,5 +12126,185 @@
   "color": "#047857",
   "desc": "سلك تسليك.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M9 16c3-3 6 1 9-2\"/><path d=\"M15 12l4-3\"/></svg>"
+ },
+ {
+  "id": "baby-crib",
+  "ar": "سرير أطفال",
+  "en": "Baby Crib",
+  "cat": "أطفال",
+  "color": "#78350F",
+  "desc": "سرير أطفال.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8h18v11H3z\"/><path d=\"M3 13h18\"/><path d=\"M7 8v11M12 8v11M17 8v11\"/><path d=\"M3 19v2M21 19v2\"/></svg>"
+ },
+ {
+  "id": "pacifier",
+  "ar": "تيتينة",
+  "en": "Pacifier",
+  "cat": "أطفال",
+  "color": "#059669",
+  "desc": "تيتينة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"14\" r=\"6\"/><path d=\"M10 8V5h4v3\"/><path d=\"M9 6h6\"/><circle cx=\"12\" cy=\"14\" r=\"2\"/></svg>"
+ },
+ {
+  "id": "baby-bottle",
+  "ar": "ببرونة",
+  "en": "Baby Bottle",
+  "cat": "أطفال",
+  "color": "#06B6D4",
+  "desc": "ببرونة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 8h6v11a2 2 0 01-2 2h-2a2 2 0 01-2-2z\"/><path d=\"M10 8V6h4v2\"/><path d=\"M11 6V3h2v3\"/><path d=\"M9 12h6M9 16h6\"/></svg>"
+ },
+ {
+  "id": "baby-bath-tub",
+  "ar": "حوض استحمام طفل",
+  "en": "Baby Bath Tub",
+  "cat": "أطفال",
+  "color": "#0F172A",
+  "desc": "حوض استحمام طفل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11h18v3a5 5 0 01-5 5H8a5 5 0 01-5-5z\"/><path d=\"M7 11V7a2 2 0 014 0\"/><path d=\"M17 11V8\"/></svg>"
+ },
+ {
+  "id": "rattle",
+  "ar": "شخشيخة",
+  "en": "Rattle",
+  "cat": "أطفال",
+  "color": "#10B981",
+  "desc": "شخشيخة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"6.5\" r=\"3.6\"/><path d=\"M10.5 10v2.5h3V10\"/><path d=\"M9 12.5h6l-1 8h-4z\"/><path d=\"M9.5 4L8 2.4M14.5 4L16 2.4\"/></svg>"
+ },
+ {
+  "id": "bib",
+  "ar": "مريلة",
+  "en": "Bib",
+  "cat": "أطفال",
+  "color": "#14B8A6",
+  "desc": "مريلة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 5a6 6 0 0112 0v3c0 6-3 11-6 11s-6-5-6-11z\"/><path d=\"M9 5h6\"/></svg>"
+ },
+ {
+  "id": "onesie",
+  "ar": "أفرول",
+  "en": "Baby Onesie",
+  "cat": "أطفال",
+  "color": "#16A34A",
+  "desc": "أفرول.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 4h8l2 4-2 2v9H8v-9L6 8z\"/><path d=\"M9 4l3 3 3-3\"/><path d=\"M10 15h4\"/></svg>"
+ },
+ {
+  "id": "high-chair",
+  "ar": "كرسي أكل",
+  "en": "High Chair",
+  "cat": "أطفال",
+  "color": "#1D4ED8",
+  "desc": "كرسي أكل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6h10v5H6z\"/><path d=\"M7 11l-2 9M17 11l2 9\"/><path d=\"M6 17h11\"/><path d=\"M6 6V4h10v2\"/></svg>"
+ },
+ {
+  "id": "baby-monitor",
+  "ar": "جهاز مراقبة",
+  "en": "Baby Monitor",
+  "cat": "أطفال",
+  "color": "#1E293B",
+  "desc": "جهاز مراقبة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"9\" width=\"9\" height=\"8\" rx=\"2\"/><circle cx=\"7.5\" cy=\"13\" r=\"2\"/><path d=\"M15 11a6 6 0 010 6\"/><path d=\"M18 8a10 10 0 010 12\"/></svg>"
+ },
+ {
+  "id": "baby-carrier",
+  "ar": "حمالة طفل",
+  "en": "Baby Carrier",
+  "cat": "أطفال",
+  "color": "#1E3A8A",
+  "desc": "حمالة طفل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6h12v9a4 4 0 01-4 4h-4a4 4 0 01-4-4z\"/><path d=\"M9 6V4h6v2\"/><path d=\"M12 10v5\"/></svg>"
+ },
+ {
+  "id": "baby-spoon",
+  "ar": "معلقة أطفال",
+  "en": "Baby Spoon",
+  "cat": "أطفال",
+  "color": "#1E40AF",
+  "desc": "معلقة أطفال.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 4a3 3 0 016 0v4a3 3 0 01-6 0z\"/><path d=\"M9 11v9\"/></svg>"
+ },
+ {
+  "id": "baby-lotion",
+  "ar": "لوشن أطفال",
+  "en": "Baby Lotion",
+  "cat": "أطفال",
+  "color": "#1F2937",
+  "desc": "لوشن أطفال.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"8\" y=\"8\" width=\"8\" height=\"12\" rx=\"2\"/><path d=\"M11 8V6h2v2\"/><path d=\"M12 5V3\"/><path d=\"M9.5 13h5\"/></svg>"
+ },
+ {
+  "id": "teether",
+  "ar": "عضاضة",
+  "en": "Teether",
+  "cat": "أطفال",
+  "color": "#22C55E",
+  "desc": "عضاضة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"14\" r=\"6\"/><path d=\"M10 8V5a2 2 0 014 0v3\"/><circle cx=\"9\" cy=\"13\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15\" cy=\"13\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"17\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+ },
+ {
+  "id": "baby-mobile",
+  "ar": "موبايل معلق",
+  "en": "Baby Mobile",
+  "cat": "أطفال",
+  "color": "#3B82F6",
+  "desc": "موبايل معلق.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h16\"/><path d=\"M12 4v6\"/><path d=\"M6 12l2-4M18 12l-2-4\"/><circle cx=\"6\" cy=\"14\" r=\"2\"/><circle cx=\"18\" cy=\"14\" r=\"2\"/><circle cx=\"12\" cy=\"12.5\" r=\"1.8\"/></svg>"
+ },
+ {
+  "id": "playpen",
+  "ar": "حظيرة لعب",
+  "en": "Playpen",
+  "cat": "أطفال",
+  "color": "#4B5563",
+  "desc": "حظيرة لعب.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9h18v10H3z\"/><path d=\"M7 9v10M12 9v10M17 9v10\"/><path d=\"M3 12h18\"/></svg>"
+ },
+ {
+  "id": "night-light",
+  "ar": "أباجورة ليلية",
+  "en": "Night Light",
+  "cat": "أطفال",
+  "color": "#4D7C0F",
+  "desc": "أباجورة ليلية.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 14a4 4 0 118 0z\"/><path d=\"M12 14v5\"/><path d=\"M9 21h6\"/><path d=\"M4 8l2 1M20 8l-2 1\"/></svg>"
+ },
+ {
+  "id": "baby-hat",
+  "ar": "طاقية طفل",
+  "en": "Baby Hat",
+  "cat": "أطفال",
+  "color": "#4F46E5",
+  "desc": "طاقية طفل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 15a6 6 0 0112 0z\"/><path d=\"M6 15h12\"/><path d=\"M18 12.5c1.8 0 2.6 1 2.6 2.5\"/><circle cx=\"12\" cy=\"7\" r=\"1.6\"/></svg>"
+ },
+ {
+  "id": "potty",
+  "ar": "قصرية",
+  "en": "Potty",
+  "cat": "أطفال",
+  "color": "#5B21B6",
+  "desc": "قصرية.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14v4a4 4 0 01-4 4H9a4 4 0 01-4-4z\"/><path d=\"M7 12V9a2 2 0 012-2h6a2 2 0 012 2v3\"/></svg>"
+ },
+ {
+  "id": "diaper-bag",
+  "ar": "شنطة حفاضات",
+  "en": "Diaper Bag",
+  "cat": "أطفال",
+  "color": "#65A30D",
+  "desc": "شنطة حفاضات.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 9h14v10a2 2 0 01-2 2H7a2 2 0 01-2-2z\"/><path d=\"M9 9V7a3 3 0 016 0v2\"/><path d=\"M9 14h6\"/></svg>"
+ },
+ {
+  "id": "baby-socks",
+  "ar": "جوارب أطفال",
+  "en": "Baby Socks",
+  "cat": "أطفال",
+  "color": "#6B7280",
+  "desc": "جوارب أطفال.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 4h5v9c0 3-2 5-5 5s-4-2-4-4 2-3 4-3z\"/><path d=\"M15 4h5v9c0 3-2 5-5 5\"/></svg>"
  }
 ]
