@@ -12306,5 +12306,185 @@
   "color": "#6B7280",
   "desc": "جوارب أطفال.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 4h5v9c0 3-2 5-5 5s-4-2-4-4 2-3 4-3z\"/><path d=\"M15 4h5v9c0 3-2 5-5 5\"/></svg>"
+ },
+ {
+  "id": "hair-straightener",
+  "ar": "مكواة شعر",
+  "en": "Hair Straightener",
+  "cat": "تجميل",
+  "color": "#78350F",
+  "desc": "مكواة شعر.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h6l1 14H6z\"/><path d=\"M14 3h3l1 14h-3z\"/><path d=\"M6 8h9\"/></svg>"
+ },
+ {
+  "id": "hair-clipper",
+  "ar": "ماكينة حلاقة",
+  "en": "Hair Clipper",
+  "cat": "تجميل",
+  "color": "#6D28D9",
+  "desc": "ماكينة حلاقة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"10\" width=\"10\" height=\"8\" rx=\"2\"/><path d=\"M14 12h6v4h-6\"/><path d=\"M6 10V7h6v3\"/><path d=\"M7 7V5M9.5 7V5M12 7V5\"/></svg>"
+ },
+ {
+  "id": "shaving-brush",
+  "ar": "فرشاة حلاقة",
+  "en": "Shaving Brush",
+  "cat": "تجميل",
+  "color": "#78716C",
+  "desc": "فرشاة حلاقة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4h6l-1 7H10z\"/><path d=\"M10 11h4v3h-4z\"/><path d=\"M8 14h8v6H8z\"/><path d=\"M9.5 3V2M12 3V2M14.5 3V2\"/></svg>"
+ },
+ {
+  "id": "nail-clipper",
+  "ar": "قصافة",
+  "en": "Nail Clipper",
+  "cat": "تجميل",
+  "color": "#7E22CE",
+  "desc": "قصافة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 16c2-6 6-9 10-9\"/><path d=\"M14 7l4-3 2 3-4 3\"/><path d=\"M6 18l4-2\"/></svg>"
+ },
+ {
+  "id": "nail-file",
+  "ar": "مبرد أظافر",
+  "en": "Nail File",
+  "cat": "تجميل",
+  "color": "#8B5CF6",
+  "desc": "مبرد أظافر.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 19l5-5\"/><path d=\"M10 14l7-9 3 2-7 9z\"/><path d=\"M12 15l1 2M14 13l1 2\"/></svg>"
+ },
+ {
+  "id": "perfume-bottle",
+  "ar": "عطر",
+  "en": "Perfume Bottle",
+  "cat": "تجميل",
+  "color": "#94A3B8",
+  "desc": "عطر.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"9\" width=\"12\" height=\"11\" rx=\"3\"/><path d=\"M10 9V6h4v3\"/><path d=\"M12 6V3h3\"/><path d=\"M9 14h6\"/></svg>"
+ },
+ {
+  "id": "face-roller",
+  "ar": "رولر وجه",
+  "en": "Face Roller",
+  "cat": "تجميل",
+  "color": "#9F1239",
+  "desc": "رولر وجه.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"4.5\" width=\"12\" height=\"7\" rx=\"3.5\"/><path d=\"M12 11.5v9\"/></svg>"
+ },
+ {
+  "id": "face-scrub",
+  "ar": "مقشر وجه",
+  "en": "Face Scrub",
+  "cat": "تجميل",
+  "color": "#A21CAF",
+  "desc": "مقشر وجه.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7.5\" y=\"7\" width=\"9\" height=\"13\" rx=\"3\"/><path d=\"M9.5 7V4.5h5V7\"/><circle cx=\"11\" cy=\"13\" r=\".7\"/><circle cx=\"13.4\" cy=\"16.5\" r=\".7\"/></svg>"
+ },
+ {
+  "id": "hair-curler",
+  "ar": "بكرة شعر",
+  "en": "Hair Curler",
+  "cat": "تجميل",
+  "color": "#A855F7",
+  "desc": "بكرة شعر.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"8\" width=\"16\" height=\"8\" rx=\"4\"/><path d=\"M9 8v8M15 8v8\"/></svg>"
+ },
+ {
+  "id": "hair-pin",
+  "ar": "بنانة شعر",
+  "en": "Hair Pin",
+  "cat": "تجميل",
+  "color": "#BE185D",
+  "desc": "بنانة شعر.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 4v10a5 5 0 0 0 10 0V4\"/><path d=\"M12 4v10\"/></svg>"
+ },
+ {
+  "id": "makeup-brush",
+  "ar": "فرشاة مكياج",
+  "en": "Makeup Brush",
+  "cat": "تجميل",
+  "color": "#C026D3",
+  "desc": "فرشاة مكياج.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3h4l-1 8h-2z\"/><path d=\"M10 11h2l1 8h-4z\"/><path d=\"M9 19h6\"/></svg>"
+ },
+ {
+  "id": "lipstick",
+  "ar": "أحمر شفايف",
+  "en": "Lipstick",
+  "cat": "تجميل",
+  "color": "#C2410C",
+  "desc": "أحمر شفايف.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"8\" y=\"12\" width=\"8\" height=\"9\" rx=\"1.5\"/><path d=\"M9 12V6h6v6\"/><path d=\"M9 6l6-3v3\"/></svg>"
+ },
+ {
+  "id": "nail-polish",
+  "ar": "منيكير",
+  "en": "Nail Polish",
+  "cat": "تجميل",
+  "color": "#CA8A04",
+  "desc": "منيكير.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"10\" width=\"10\" height=\"11\" rx=\"2\"/><path d=\"M10 10V6h4v4\"/><path d=\"M11 6V3h2v3\"/><path d=\"M10 15h4\"/></svg>"
+ },
+ {
+  "id": "shower-cap",
+  "ar": "غطاء استحمام",
+  "en": "Shower Cap",
+  "cat": "تجميل",
+  "color": "#D946EF",
+  "desc": "غطاء استحمام.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 15a8 5 0 0116 0z\"/><path d=\"M4 15h16\"/><path d=\"M8 15v3M16 15v3\"/></svg>"
+ },
+ {
+  "id": "bath-robe",
+  "ar": "روب حمام",
+  "en": "Bath Robe",
+  "cat": "تجميل",
+  "color": "#D97706",
+  "desc": "روب حمام.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 4h8l2 5-2 2v9H8v-9L6 9z\"/><path d=\"M12 4v16\"/><path d=\"M9 9h6\"/></svg>"
+ },
+ {
+  "id": "foot-file",
+  "ar": "حجر قدم",
+  "en": "Foot File",
+  "cat": "تجميل",
+  "color": "#DC2626",
+  "desc": "حجر قدم.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"3\"/><path d=\"M8 9v6M12 9v6M16 9v6\"/></svg>"
+ },
+ {
+  "id": "cotton-pads",
+  "ar": "أقراص قطن",
+  "en": "Cotton Pads",
+  "cat": "تجميل",
+  "color": "#E11D48",
+  "desc": "أقراص قطن.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/></svg>"
+ },
+ {
+  "id": "shaving-cream",
+  "ar": "كريم حلاقة",
+  "en": "Shaving Cream",
+  "cat": "تجميل",
+  "color": "#EA580C",
+  "desc": "كريم حلاقة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 9h8v10a2 2 0 01-2 2h-4a2 2 0 01-2-2z\"/><path d=\"M10 9V6h4v3\"/><path d=\"M9 5h6\"/><path d=\"M9 14h6\"/></svg>"
+ },
+ {
+  "id": "hair-wax",
+  "ar": "واكس شعر",
+  "en": "Hair Wax",
+  "cat": "تجميل",
+  "color": "#EC4899",
+  "desc": "واكس شعر.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"14\" r=\"7\"/><path d=\"M8 12c2-1 6-1 8 0\"/><path d=\"M9 17c2-1 4-1 6 0\"/></svg>"
+ },
+ {
+  "id": "vanity-tray",
+  "ar": "صينية أدوات",
+  "en": "Vanity Tray",
+  "cat": "تجميل",
+  "color": "#EF4444",
+  "desc": "صينية أدوات.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"10\" width=\"18\" height=\"8\" rx=\"2\"/><path d=\"M3 10V8h18v2\"/><path d=\"M8 10v8M16 10v8\"/></svg>"
  }
 ]
