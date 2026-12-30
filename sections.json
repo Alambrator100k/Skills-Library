@@ -5119,5 +5119,95 @@
   "desc": "بانر بأيقونة ملف وزر تحميل.",
   "html": "<section class=\"sec-cdr\">\n  <i></i>\n  <div><b>ملف الأقسام كامل</b><small>JSON · ملف واحد</small></div>\n  <a href=\"#\">حمّل</a>\n</section>",
   "css": ".sec-cdr{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center}\n.sec-cdr i{width:26px;height:32px;border-radius:5px;border:1px solid var(--line);background:repeating-linear-gradient(45deg,var(--surface-2) 0 4px,transparent 4px 8px);position:relative}\n.sec-cdr i::after{content:\"\";position:absolute;left:4px;right:4px;bottom:5px;height:2px;background:var(--accent);opacity:.6}\n.sec-cdr div{min-width:0}\n.sec-cdr b{display:block;font-size:7.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cdr small{display:block;margin-top:2px;font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-cdr a{text-decoration:none;font-size:6.4px;padding:6px 11px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);white-space:nowrap}"
+ },
+ {
+  "id": "features-badge-grid",
+  "ar": "ميزات بشارات صغيرة",
+  "en": "Badge Features",
+  "cat": "ميزات",
+  "desc": "٤ ميزات كل واحدة بشارة أيقونة صغيرة.",
+  "html": "<section class=\"sec-fbg\">\n  <article><i></i><b>سريع</b><small>ملف واحد بدون مكتبات.</small></article>\n  <article><i></i><b>ألوان</b><small>بتتغير من متغير واحد.</small></article>\n  <article><i></i><b>موبايل</b><small>من ٣٢٠ بكسل.</small></article>\n  <article><i></i><b>نسخ</b><small>كود جاهز على طول.</small></article>\n</section>",
+  "css": ".sec-fbg{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.sec-fbg article{display:grid;gap:3px;padding:9px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);min-width:0}\n.sec-fbg i{width:18px;height:18px;border-radius:6px;display:grid;place-items:center;background:var(--accent-soft);font-style:normal}\n.sec-fbg i::before{content:\"✓\";font-size:8px;color:var(--accent)}\n.sec-fbg b{font-size:7.6px}\n.sec-fbg small{font-size:6px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "stats-trend-row",
+  "ar": "إحصائيات باتجاه",
+  "en": "Stats With Trend",
+  "cat": "كروت إحصائية",
+  "desc": "رقم كبير وسهم اتجاه ونسبة تحته.",
+  "html": "<section class=\"sec-str\">\n  <div><small>الإيراد</small><b>١٢٬٤٠٠</b><em>↑ ١٢٪</em></div>\n  <div><small>التسجيلات</small><b>٤٢٠</b><em>↓ ٣٪</em></div>\n</section>",
+  "css": ".sec-str{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.sec-str>div{padding:9px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);min-width:0;display:grid;gap:2px}\n.sec-str small{font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-str b{font-size:11px;white-space:nowrap}\n.sec-str em{font-style:normal;font-size:6px;color:var(--accent);white-space:nowrap}\n.sec-str>div:last-child em{color:var(--muted)}"
+ },
+ {
+  "id": "testimonial-star-row",
+  "ar": "آراء بنجوم جانبية",
+  "en": "Star Row Testimonials",
+  "cat": "آراء",
+  "desc": "٣ آراء صغيرة كل واحدة بنجوم.",
+  "html": "<section class=\"sec-tsr\">\n  <article><u>★★★★★</u><p>«سهل جدًا.»</p><small>سارة</small></article>\n  <article><u>★★★★★</u><p>«وفّر وقت.»</p><small>كريم</small></article>\n  <article><u>★★★★☆</u><p>«كود نضيف.»</p><small>نور</small></article>\n</section>",
+  "css": ".sec-tsr{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:repeat(3,1fr);gap:6px}\n.sec-tsr article{padding:8px 6px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);min-width:0;display:grid;gap:3px;justify-items:center;text-align:center}\n.sec-tsr u{text-decoration:none;font-size:6px;color:var(--accent);letter-spacing:.5px;white-space:nowrap}\n.sec-tsr p{margin:0;font-size:6.2px;line-height:1.5}\n.sec-tsr small{font-size:5.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "team-grid-four",
+  "ar": "فريق ٤ أعضاء",
+  "en": "Team Grid Four",
+  "cat": "فريق",
+  "desc": "شبكة ٢×٢ بصور واسم ودور.",
+  "html": "<section class=\"sec-tgf\">\n  <figure><i></i><figcaption>مصمم</figcaption></figure>\n  <figure><i></i><figcaption>مطور</figcaption></figure>\n  <figure><i></i><figcaption>محتوى</figcaption></figure>\n  <figure><i></i><figcaption>تسويق</figcaption></figure>\n</section>",
+  "css": ".sec-tgf{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-tgf figure{margin:0;min-width:0;display:grid;gap:4px;justify-items:center;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2)}\n.sec-tgf i{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:repeating-linear-gradient(45deg,var(--surface) 0 4px,transparent 4px 8px)}\n.sec-tgf figcaption{font-size:6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "form-contact-two-col",
+  "ar": "فورم تواصل بعمودين",
+  "en": "Contact Form Two Col",
+  "cat": "فورم",
+  "desc": "اسم وبريد جنب بعض ورسالة تحتهم.",
+  "html": "<section class=\"sec-fct\">\n  <h4>كلّمنا</h4>\n  <div><input placeholder=\"الاسم\"><input placeholder=\"البريد\"></div>\n  <textarea rows=\"2\" placeholder=\"رسالتك\"></textarea>\n  <a href=\"#\">ابعت</a>\n</section>",
+  "css": ".sec-fct{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-fct h4{margin:0;font-size:8.5px}\n.sec-fct div{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n.sec-fct input,.sec-fct textarea{box-sizing:border-box;width:100%;min-width:0;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);font-size:6.4px;color:inherit;font-family:inherit;resize:none}\n.sec-fct a{text-decoration:none;justify-self:start;font-size:6.6px;padding:6px 14px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "footer-app-badges",
+  "ar": "فوتر بشارات تطبيق",
+  "en": "Footer App Badges",
+  "cat": "فوتر",
+  "desc": "عنوان صغير وزرين تحميل وشعار.",
+  "html": "<section class=\"sec-fab\">\n  <div><b>خد المكتبة معاك</b><small>نفس الأقسام على الموبايل.</small></div>\n  <div class=\"bd\"><a href=\"#\">App Store</a><a href=\"#\">Google Play</a></div>\n</section>",
+  "css": ".sec-fab{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:8px;justify-items:center;text-align:center}\n.sec-fab b{font-size:8px;white-space:nowrap}\n.sec-fab small{display:block;margin-top:2px;font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-fab .bd{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}\n.sec-fab .bd a{text-decoration:none;font-size:6.2px;padding:5px 10px;border-radius:7px;border:1px solid var(--line);background:var(--surface-2);color:inherit;white-space:nowrap}"
+ },
+ {
+  "id": "cta-steps-vertical",
+  "ar": "CTA بخطوات رأسية",
+  "en": "Vertical Steps CTA",
+  "cat": "CTA",
+  "desc": "٣ خطوات مرقمة وزر في الآخر.",
+  "html": "<section class=\"sec-csv\">\n  <ol><li>اختار القسم</li><li>انسخ الكود</li><li>الصقه في موقعك</li></ol>\n  <a href=\"#\">ابدأ الخطوة الأولى</a>\n</section>",
+  "css": ".sec-csv{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:8px;justify-items:center}\n.sec-csv ol{margin:0;padding:0;list-style:none;display:grid;gap:5px;width:100%}\n.sec-csv li{counter-increment:s;position:relative;padding-right:20px;font-size:6.6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-csv li::before{content:counter(s);position:absolute;right:0;top:-1px;width:13px;height:13px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-size:5.8px;display:grid;place-items:center}\n.sec-csv ol{counter-reset:s}\n.sec-csv a{text-decoration:none;font-size:6.8px;padding:7px 14px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "gallery-two-column",
+  "ar": "معرض بعمودين",
+  "en": "Gallery Two Column",
+  "cat": "معرض",
+  "desc": "صورتين كبيرتين جنب بعض بوصف.",
+  "html": "<section class=\"sec-gtc\">\n  <figure><i></i><figcaption>تصميم صفحة هبوط</figcaption></figure>\n  <figure><i></i><figcaption>لوحة تحكم بيانات</figcaption></figure>\n</section>",
+  "css": ".sec-gtc{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-gtc figure{margin:0;min-width:0;display:grid;gap:4px}\n.sec-gtc i{display:block;height:70px;border-radius:9px;border:1px solid var(--line);background:repeating-linear-gradient(45deg,var(--surface-2) 0 6px,transparent 6px 12px)}\n.sec-gtc figcaption{font-size:5.8px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "table-two-column-kv",
+  "ar": "جدول مفتاح وقيمة",
+  "en": "Key Value Table",
+  "cat": "جداول",
+  "desc": "جدول بسيط للخصائص والقيم.",
+  "html": "<section class=\"sec-tkv\">\n  <table><tbody>\n  <tr><th>المقاس</th><td><span dir=\"ltr\">١٢٠ × ٨٠</span></td></tr>\n  <tr><th>الملف</th><td>JSON</td></tr>\n  <tr><th>الترخيص</th><td>مجاني</td></tr>\n  </tbody></table>\n</section>",
+  "css": ".sec-tkv{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}\n.sec-tkv table{width:100%;border-collapse:collapse;table-layout:fixed}\n.sec-tkv th{width:40%;font-size:6.4px;font-weight:600;color:var(--muted);text-align:right;padding:6px;background:var(--surface-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tkv td{font-size:6.6px;padding:6px;border-bottom:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tkv tr:last-child td,.sec-tkv tr:last-child th{border-bottom:0}"
+ },
+ {
+  "id": "cta-split-offer",
+  "ar": "بانر عرض بعمودين",
+  "en": "Split Offer CTA",
+  "cat": "CTA",
+  "desc": "عرض على اليمين وعدّاد بسيط على الشمال.",
+  "html": "<section class=\"sec-cso\">\n  <div><b>خصم ٢٠٪ على الباقة السنوية</b><small>العرض لحد آخر الشهر.</small></div>\n  <div class=\"cd\"><span>١٢</span><small>يوم باقي</small></div>\n</section>",
+  "css": ".sec-cso{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--accent);border-radius:14px;background:var(--accent-soft);display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center}\n.sec-cso b{display:block;font-size:8px;line-height:1.5}\n.sec-cso small{display:block;margin-top:2px;font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-cso .cd{padding:6px 10px;border-radius:9px;background:var(--surface);border:1px solid var(--line);text-align:center}\n.sec-cso .cd span{display:block;font-size:11px;color:var(--accent);white-space:nowrap}\n.sec-cso .cd small{margin:0;font-size:5.6px;white-space:nowrap}"
  }
 ]
