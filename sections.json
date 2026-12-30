@@ -5659,5 +5659,95 @@
   "desc": "عرض بشريط عدّاد تنازلي بسيط.",
   "html": "<section class=\"sec-cts2\">\n  <b>العرض بينتهي بكرة</b>\n  <div class=\"tm\"><span>٠٩</span><i>:</i><span>٤٥</span><i>:</i><span>١٢</span></div>\n  <a href=\"#\">استفيد</a>\n</section>",
   "css": ".sec-cts2{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px;justify-items:center;text-align:center}\n.sec-cts2 b{font-size:7.6px;white-space:nowrap}\n.sec-cts2 .tm{display:flex;align-items:center;gap:3px}\n.sec-cts2 .tm span{direction:ltr;font-size:8.5px;padding:3px 6px;border-radius:6px;background:var(--surface-2);border:1px solid var(--line);white-space:nowrap}\n.sec-cts2 .tm i{font-style:normal;font-size:7px;color:var(--muted)}\n.sec-cts2 a{text-decoration:none;font-size:6.4px;padding:6px 13px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "navbar-mini-links",
+  "ar": "شريط تنقل مصغّر",
+  "en": "Mini Navbar",
+  "cat": "شريط تنقل",
+  "desc": "شعار وروابط وزر دخول في سطر واحد.",
+  "html": "<nav class=\"sec-nvml\">\n  <i>المكتبة</i>\n  <ul><li>الأقسام</li><li>الأيقونات</li><li>الثيمات</li></ul>\n  <a href=\"#\">دخول</a>\n</nav>",
+  "css": ".sec-nvml{box-sizing:border-box;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:flex;align-items:center;gap:8px}\n.sec-nvml i{font-style:normal;font-size:7.6px;white-space:nowrap}\n.sec-nvml ul{margin:0;padding:0;list-style:none;display:flex;gap:7px;flex:1;min-width:0;overflow:hidden}\n.sec-nvml li{font-size:6.2px;color:var(--muted);white-space:nowrap}\n.sec-nvml a{text-decoration:none;font-size:6.2px;padding:4px 9px;border-radius:7px;border:1px solid var(--line);color:var(--fg);white-space:nowrap}"
+ },
+ {
+  "id": "features-icon-grid-four",
+  "ar": "ميزات بأربع أيقونات",
+  "en": "Four Icon Features",
+  "cat": "ميزات",
+  "desc": "أربع ميزات بشبكة أيقونات مربعة.",
+  "html": "<section class=\"sec-fig4\">\n  <div><i></i><b>نسخ بكود واحد</b><p>HTML وCSS جاهزين.</p></div>\n  <div><i></i><b>معاينة حية</b><p>تشوف قبل ما تاخد.</p></div>\n  <div><i></i><b>ألوان متناسقة</b><p>ثيمات فاتحة وغامقة.</p></div>\n  <div><i></i><b>من غير مكتبات</b><p>CSS نضيف بس.</p></div>\n</section>",
+  "css": ".sec-fig4{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:9px}\n.sec-fig4 div{min-width:0;display:grid;gap:3px}\n.sec-fig4 i{width:17px;height:17px;border-radius:6px;border:1px solid var(--accent);display:grid;place-items:center;position:relative}\n.sec-fig4 i::after{content:\"\";width:6px;height:6px;border-radius:2px;background:var(--accent)}\n.sec-fig4 b{font-size:6.6px;white-space:nowrap}\n.sec-fig4 p{margin:0;font-size:5.9px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "pricing-three-strip",
+  "ar": "تلات باقات في شريط",
+  "en": "Three Tier Strip",
+  "cat": "أسعار",
+  "desc": "تلات باقات جنب بعض والوسطى مميزة.",
+  "html": "<section class=\"sec-pt3\">\n  <div><b>أساسي</b><strong>٠</strong><span>مجاني للأبد</span></div>\n  <div class=\"m\"><b>احترافي</b><strong>٩٩</strong><span>الأكثر طلبًا</span></div>\n  <div><b>فريق</b><strong>٢٤٩</strong><span>لخمسة أفراد</span></div>\n</section>",
+  "css": ".sec-pt3{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}\n.sec-pt3 div{min-width:0;padding:8px 5px;border:1px solid var(--line);border-radius:10px;display:grid;gap:3px;justify-items:center;text-align:center;background:var(--surface-2)}\n.sec-pt3 div.m{border-color:var(--accent)}\n.sec-pt3 b{font-size:6.2px;white-space:nowrap}\n.sec-pt3 strong{font-size:11px;color:var(--accent);white-space:nowrap}\n.sec-pt3 span{font-size:5.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "testimonial-quote-mark",
+  "ar": "رأي بعلامة اقتباس",
+  "en": "Quote Testimonial",
+  "cat": "آراء",
+  "desc": "اقتباس كبير بعلامة تنصيص واسم صاحبه.",
+  "html": "<section class=\"sec-tqm\">\n  <i>&#8221;</i>\n  <p>أول مكتبة ألاقي فيها الكود جاهز للنسخ فعلاً.</p>\n  <div><b>منى شريف</b><span>مصممة واجهات</span></div>\n</section>",
+  "css": ".sec-tqm{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:5px}\n.sec-tqm i{font-style:normal;font-size:22px;line-height:.6;color:var(--accent);height:12px}\n.sec-tqm p{margin:0;font-size:7.4px;line-height:1.6}\n.sec-tqm div{display:flex;align-items:baseline;gap:6px;margin-top:2px}\n.sec-tqm b{font-size:6.4px;white-space:nowrap}\n.sec-tqm span{font-size:5.9px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "stats-bars-vertical",
+  "ar": "إحصائيات بأعمدة رأسية",
+  "en": "Vertical Bar Stats",
+  "cat": "إحصائيات",
+  "desc": "خمس أعمدة بأشهر تحتيهم.",
+  "html": "<section class=\"sec-sbv\">\n  <b>النمو الشهري</b>\n  <div class=\"bs\"><i></i><i></i><i></i><i></i><i></i></div>\n  <div class=\"lb\"><span>ينا</span><span>فبر</span><span>مار</span><span>أبر</span><span>ماي</span></div>\n</section>",
+  "css": ".sec-sbv{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-sbv b{font-size:7.6px}\n.sec-sbv .bs{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;align-items:end;height:56px}\n.sec-sbv .bs i{display:block;border-radius:4px 4px 0 0;background:var(--accent);opacity:.85}\n.sec-sbv .bs i:nth-child(1){height:42%}\n.sec-sbv .bs i:nth-child(2){height:58%}\n.sec-sbv .bs i:nth-child(3){height:50%}\n.sec-sbv .bs i:nth-child(4){height:76%}\n.sec-sbv .bs i:nth-child(5){height:96%;opacity:1}\n.sec-sbv .lb{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;text-align:center}\n.sec-sbv .lb span{font-size:5.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "faq-two-col-compact",
+  "ar": "أسئلة في عمودين",
+  "en": "Two Column FAQ",
+  "cat": "أسئلة",
+  "desc": "أربع أسئلة قصيرة في عمودين.",
+  "html": "<section class=\"sec-ftc\">\n  <h4>أسئلة متكررة</h4>\n  <div class=\"g\">\n    <div><b>الملفات مجانية؟</b><p>أيوه كلها مفتوحة.</p></div>\n    <div><b>محتاج مكتبات؟</b><p>لأ، CSS بس.</p></div>\n    <div><b>ينفع تجاري؟</b><p>أيوه من غير شروط.</p></div>\n    <div><b>فيه تحديثات؟</b><p>كل فترة بندف.</p></div>\n  </div>\n</section>",
+  "css": ".sec-ftc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:7px}\n.sec-ftc h4{margin:0;font-size:8px}\n.sec-ftc .g{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n.sec-ftc .g div{min-width:0;padding:6px 7px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line)}\n.sec-ftc b{display:block;font-size:6.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-ftc p{margin:2px 0 0;font-size:5.6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "newsletter-inline-field",
+  "ar": "اشتراك بسطر واحد",
+  "en": "Inline Newsletter",
+  "cat": "فورم",
+  "desc": "خانة بريد وزر اشتراك في سطر.",
+  "html": "<section class=\"sec-nif\">\n  <b>اشترك في النشرة</b>\n  <form><input placeholder=\"بريدك الإلكتروني\"><a href=\"#\">اشترك</a></form>\n  <p>مفيش سبام، تقدر تلغي في أي وقت.</p>\n</section>",
+  "css": ".sec-nif{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-nif b{font-size:7.8px}\n.sec-nif form{display:flex;gap:5px;min-width:0}\n.sec-nif input{flex:1;min-width:0;font:inherit;font-size:6.2px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--fg)}\n.sec-nif a{text-decoration:none;font-size:6.2px;padding:6px 11px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-nif p{margin:0;font-size:5.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "blog-card-horizontal",
+  "ar": "كارت مقال أفقي",
+  "en": "Horizontal Post Card",
+  "cat": "مقالات",
+  "desc": "صورة على الشمال ونص المقال جنبها.",
+  "html": "<article class=\"sec-bch\">\n  <i>صورة</i>\n  <div><span>تصميم</span><b>إزاي تختار ألوان واجهتك</b><p>٤ دقايق قراءة</p></div>\n</article>",
+  "css": ".sec-bch{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:64px 1fr;gap:9px;align-items:center}\n.sec-bch i{display:grid;place-items:center;height:58px;border-radius:9px;border:1px solid var(--line);font-style:normal;font-size:6.2px;color:var(--muted);background:repeating-linear-gradient(45deg,var(--surface-2) 0 6px,transparent 6px 12px)}\n.sec-bch div{min-width:0;display:grid;gap:3px}\n.sec-bch span{font-size:5.6px;color:var(--accent);white-space:nowrap}\n.sec-bch b{font-size:7.4px;line-height:1.45}\n.sec-bch p{margin:0;font-size:5.8px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "chart-line-mini",
+  "ar": "رسم خط مصغّر",
+  "en": "Mini Line Chart",
+  "cat": "لوحة تحكم",
+  "desc": "رسم خط بسيط بـ SVG مع رقم كبير.",
+  "html": "<section class=\"sec-clm\">\n  <div class=\"h\"><b>الزيارات</b><span>+١٢٪</span></div>\n  <strong>٨٬٤٢٠</strong>\n  <svg viewBox=\"0 0 120 34\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><polyline points=\"0,26 18,20 36,23 54,14 72,17 90,9 108,12 120,4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n</section>",
+  "css": ".sec-clm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:5px;color:var(--accent)}\n.sec-clm .h{display:flex;align-items:center;justify-content:space-between;gap:6px;color:var(--fg)}\n.sec-clm .h b{font-size:6.6px;white-space:nowrap}\n.sec-clm .h span{font-size:5.8px;padding:1px 6px;border-radius:99px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}\n.sec-clm strong{font-size:13px;color:var(--fg);white-space:nowrap;line-height:1.2}\n.sec-clm svg{display:block;width:100%;height:34px}"
+ },
+ {
+  "id": "toast-stack-mini",
+  "ar": "تنبيهات متراكبة",
+  "en": "Toast Stack",
+  "cat": "تنبيهات",
+  "desc": "تنبيهين فوق بعض بأيقونة ونص قصير.",
+  "html": "<section class=\"sec-tsm\">\n  <div><i></i><b>تم الحفظ</b><span>التغييرات اتسجلت.</span></div>\n  <div class=\"w\"><i></i><b>راجع البريد</b><span>محتاج تأكيد الحساب.</span></div>\n</section>",
+  "css": ".sec-tsm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-tsm div{min-width:0;display:grid;grid-template-columns:12px 1fr;grid-template-rows:auto auto;gap:1px 7px;padding:7px 9px;border-radius:9px;border:1px solid var(--line);background:var(--surface-2)}\n.sec-tsm i{grid-row:1 / span 2;align-self:center;width:12px;height:12px;border-radius:50%;border:1px solid var(--accent);display:grid;place-items:center;position:relative}\n.sec-tsm i::after{content:\"\";width:5px;height:5px;border-radius:50%;background:var(--accent)}\n.sec-tsm div.w i{border-color:#D97706}\n.sec-tsm div.w i::after{background:#D97706}\n.sec-tsm b{font-size:6.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tsm span{font-size:5.6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
  }
 ]
