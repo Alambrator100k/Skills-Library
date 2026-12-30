@@ -14026,5 +14026,145 @@
   "cat": "حواسيب",
   "color": "#ec4899",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ec4899\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 8h10a4 4 0 0 1 4 4v1a3 3 0 0 1-5 2l-1-1H9l-1 1a3 3 0 0 1-5-2v-1a4 4 0 0 1 4-4Z\"/><path d=\"M7 12h.01M5.5 13.5h3\"/><circle cx=\"16\" cy=\"12\" r=\"1\"/></svg>"
+ },
+ {
+  "id": "bg-dice",
+  "ar": "زهر",
+  "cat": "ألعاب لوحية",
+  "color": "#ef4444",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"3\"/><circle cx=\"9\" cy=\"9\" r=\"1\"/><circle cx=\"15\" cy=\"9\" r=\"1\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"9\" cy=\"15\" r=\"1\"/><circle cx=\"15\" cy=\"15\" r=\"1\"/></svg>"
+ },
+ {
+  "id": "bg-dice-pair",
+  "ar": "زهرين",
+  "cat": "ألعاب لوحية",
+  "color": "#f97316",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"7\" width=\"11\" height=\"11\" rx=\"2.5\"/><rect x=\"12\" y=\"3\" width=\"10\" height=\"10\" rx=\"2.5\"/><circle cx=\"6\" cy=\"11\" r=\".9\"/><circle cx=\"9\" cy=\"14\" r=\".9\"/><circle cx=\"16\" cy=\"7\" r=\".9\"/><circle cx=\"18.5\" cy=\"9.5\" r=\".9\"/></svg>"
+ },
+ {
+  "id": "bg-chess-knight",
+  "ar": "حصان شطرنج",
+  "cat": "ألعاب لوحية",
+  "color": "#a855f7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 20h8\"/><path d=\"M8 17h8l-1-4-3-2 1-3-4 2-2 4 2 1-1 2Z\"/></svg>"
+ },
+ {
+  "id": "bg-chess-rook",
+  "ar": "رخ شطرنج",
+  "cat": "ألعاب لوحية",
+  "color": "#8b5cf6",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#8b5cf6\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 21V10l-2-2V5h3v2h2V5h4v2h2V5h3v3l-2 2v11H7Z\"/><path d=\"M4 21h16\"/></svg>"
+ },
+ {
+  "id": "bg-chess-queen",
+  "ar": "وزير شطرنج",
+  "cat": "ألعاب لوحية",
+  "color": "#6366f1",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#6366f1\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 20h12\"/><path d=\"M7 17h10l1-8-3 2-3-4-3 4-3-2 1 8Z\"/></svg>"
+ },
+ {
+  "id": "bg-cards-fan",
+  "ar": "كوتشينة",
+  "cat": "ألعاب لوحية",
+  "color": "#e11d48",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"6\" width=\"9\" height=\"13\" rx=\"1.5\" transform=\"rotate(-12 8 12)\"/><rect x=\"11\" y=\"5\" width=\"9\" height=\"13\" rx=\"1.5\" transform=\"rotate(8 15 11)\"/></svg>"
+ },
+ {
+  "id": "bg-card-suit",
+  "ar": "رمز كوتشينة",
+  "cat": "ألعاب لوحية",
+  "color": "#ec4899",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ec4899\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3s5 4 5 7a3 3 0 0 1-5 2 3 3 0 0 1-5-2c0-3 5-7 5-7Z\"/><path d=\"M12 14v6M9 20h6\"/></svg>"
+ },
+ {
+  "id": "bg-domino",
+  "ar": "دومينو",
+  "cat": "ألعاب لوحية",
+  "color": "#14b8a6",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#14b8a6\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"2\" width=\"14\" height=\"20\" rx=\"2\"/><path d=\"M5 12h14\"/><circle cx=\"9\" cy=\"7\" r=\"1\"/><circle cx=\"15\" cy=\"7\" r=\"1\"/><circle cx=\"12\" cy=\"16\" r=\"1\"/></svg>"
+ },
+ {
+  "id": "bg-checker",
+  "ar": "قطعة ضامة",
+  "cat": "ألعاب لوحية",
+  "color": "#0ea5e9",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"10\" r=\"6\"/><path d=\"M6 16h12l-2 4H8l-2-4Z\"/></svg>"
+ },
+ {
+  "id": "bg-backgammon",
+  "ar": "طاولة زهر",
+  "cat": "ألعاب لوحية",
+  "color": "#0284c7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 4v16M21 4v16\"/><path d=\"M3 4h18v16H3z\"/><path d=\"M7 4v16M11 4v16M15 4v16\"/></svg>"
+ },
+ {
+  "id": "bg-puzzle",
+  "ar": "بازل",
+  "cat": "ألعاب لوحية",
+  "color": "#22c55e",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22c55e\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6h5a2 2 0 1 1 4 0h5v5a2 2 0 1 0 0 4v5h-5a2 2 0 1 0-4 0H4v-5a2 2 0 1 0 0-4V6Z\"/></svg>"
+ },
+ {
+  "id": "bg-jigsaw-piece",
+  "ar": "قطعة بازل",
+  "cat": "ألعاب لوحية",
+  "color": "#16a34a",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 4h5a2 2 0 1 1 4 0h3v5a2 2 0 1 0 0 4v7H6V4Z\"/></svg>"
+ },
+ {
+  "id": "bg-spinner",
+  "ar": "قرص دوّار",
+  "cat": "ألعاب لوحية",
+  "color": "#84cc16",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4v16M4 12h16M6.5 6.5l11 11M17.5 6.5l-11 11\"/></svg>"
+ },
+ {
+  "id": "bg-board-grid",
+  "ar": "لوحة لعب",
+  "cat": "ألعاب لوحية",
+  "color": "#f59e0b",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M9 3v18M15 3v18M3 9h18M3 15h18\"/></svg>"
+ },
+ {
+  "id": "bg-darts",
+  "ar": "سهام",
+  "cat": "ألعاب لوحية",
+  "color": "#d946ef",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#d946ef\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M15 9l6-6M21 9V3h-6\"/></svg>"
+ },
+ {
+  "id": "bg-bingo-ball",
+  "ar": "كرة بنجو",
+  "cat": "ألعاب لوحية",
+  "color": "#f43f5e",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f43f5e\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 3v2M12 19v2M3 12h2M19 12h2\"/></svg>"
+ },
+ {
+  "id": "bg-token",
+  "ar": "قطعة لعب",
+  "cat": "ألعاب لوحية",
+  "color": "#0891b2",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0891b2\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"7\"/><path d=\"M12 8v8M9.5 10h5M9.5 14h5\"/></svg>"
+ },
+ {
+  "id": "bg-score-pad",
+  "ar": "ورقة نقاط",
+  "cat": "ألعاب لوحية",
+  "color": "#64748b",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><path d=\"M8 8h8M8 12h5M8 16h8\"/></svg>"
+ },
+ {
+  "id": "bg-timer",
+  "ar": "مؤقت اللعب",
+  "cat": "ألعاب لوحية",
+  "color": "#0d9488",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"13\" r=\"7\"/><path d=\"M12 10v3l2 2\"/><path d=\"M9 3h6\"/><path d=\"M12 3v3\"/></svg>"
+ },
+ {
+  "id": "bg-trophy-cup",
+  "ar": "كأس فوز",
+  "cat": "ألعاب لوحية",
+  "color": "#eab308",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 4h10v4a5 5 0 0 1-10 0V4Z\"/><path d=\"M7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3\"/><path d=\"M12 13v4M9 20h6\"/></svg>"
  }
 ]
