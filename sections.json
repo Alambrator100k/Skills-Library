@@ -6199,5 +6199,95 @@
   "desc": "تلات صفوف بأفاتار ونقطة حالة.",
   "html": "<section class=\"sec-sla\">\n  <div><i>أ</i><b>أحمد فتحي</b><em class=\"on\">متاح</em></div>\n  <div><i>م</i><b>منى شريف</b><em class=\"b\">مشغول</em></div>\n  <div><i>س</i><b>سارة علي</b><em>بعيد</em></div>\n</section>",
   "css": ".sec-sla{box-sizing:border-box;width:100%;padding:6px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid}\n.sec-sla div{display:flex;align-items:center;gap:7px;padding:6px 0;border-bottom:1px solid var(--line)}\n.sec-sla div:last-child{border-bottom:0}\n.sec-sla i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:6.4px;border:1px solid var(--line);background:var(--surface-2);flex:none}\n.sec-sla b{flex:1;min-width:0;font-size:6.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-sla em{font-style:normal;font-size:5.2px;color:var(--muted);white-space:nowrap;flex:none;padding-right:9px;position:relative}\n.sec-sla em::before{content:\"\";position:absolute;right:0;top:50%;margin-top:-2px;width:4px;height:4px;border-radius:50%;background:var(--muted)}\n.sec-sla em.on{color:#16A34A}\n.sec-sla em.on::before{background:#16A34A}\n.sec-sla em.b{color:#D97706}\n.sec-sla em.b::before{background:#D97706}"
+ },
+ {
+  "id": "tabs-underline-three",
+  "ar": "تابات بخط سفلي",
+  "en": "Underline Tabs",
+  "cat": "تنقل",
+  "desc": "تلات تابات والوسط تحتيه خط أكسنت.",
+  "html": "<section class=\"sec-tu3\">\n  <div><span>نظرة عامة</span><span class=\"on\">المحتوى</span><span>المراجعات</span></div>\n  <p>١٢ عنصر جاهز للنسخ.</p>\n</section>",
+  "css": ".sec-tu3{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:8px}\n.sec-tu3 div{display:flex;gap:10px;border-bottom:1px solid var(--line);padding-bottom:5px}\n.sec-tu3 span{font-size:6px;color:var(--muted);white-space:nowrap;padding-bottom:4px;position:relative}\n.sec-tu3 span.on{color:var(--fg)}\n.sec-tu3 span.on::after{content:\"\";position:absolute;right:0;left:0;bottom:-6px;height:2px;background:var(--accent);border-radius:2px}\n.sec-tu3 p{margin:0;font-size:5.8px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "accordion-single-open",
+  "ar": "أكورديون عنصر مفتوح",
+  "en": "Single Open Accordion",
+  "cat": "أسئلة",
+  "desc": "سؤالين واحد مفتوح والتاني مقفول.",
+  "html": "<section class=\"sec-aso\">\n  <div class=\"op\"><b>الملفات بتتحدّث؟</b><em>&#8722;</em><p>أيوه كل أسبوع بندف عناصر جديدة.</p></div>\n  <div><b>ينفع أعدّل الكود؟</b><em>+</em></div>\n</section>",
+  "css": ".sec-aso{box-sizing:border-box;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-aso div{display:grid;grid-template-columns:1fr auto;gap:4px 8px;align-items:center;padding:6px 0}\n.sec-aso div.op{border-bottom:1px solid var(--line)}\n.sec-aso b{font-size:6.2px;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}\n.sec-aso em{font-style:normal;font-size:8px;color:var(--accent);line-height:1}\n.sec-aso p{grid-column:1 / -1;margin:0;font-size:5.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "card-price-strike",
+  "ar": "سعر قبل وبعد",
+  "en": "Price With Strike",
+  "cat": "أسعار",
+  "desc": "سعر قديم مشطوب وسعر جديد وشارة خصم.",
+  "html": "<section class=\"sec-cps\">\n  <div><span>٤٩٩ ج.م</span><b>٣٤٩ ج.م</b></div>\n  <em>-٣٠٪</em>\n  <p>العرض ساري لحد آخر الشهر.</p>\n</section>",
+  "css": ".sec-cps{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:9px;flex-wrap:wrap}\n.sec-cps div{display:grid;gap:1px;justify-items:start}\n.sec-cps span{font-size:6.4px;color:var(--muted);text-decoration:line-through;white-space:nowrap}\n.sec-cps b{font-size:11px;white-space:nowrap}\n.sec-cps em{direction:ltr;font-style:normal;font-size:5.6px;padding:2px 7px;border-radius:99px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-cps p{flex-basis:100%;margin:0;font-size:5.4px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "badge-new-corner",
+  "ar": "شارة زاوية",
+  "en": "Corner Badge",
+  "cat": "عناصر واجهة",
+  "desc": "كارت صغير بشارة على الزاوية.",
+  "html": "<section class=\"sec-bnc\">\n  <i>جديد</i>\n  <b>حزمة الأيقونات</b>\n  <p>٢٠ أيقونة بأشكال مختلفة.</p>\n</section>",
+  "css": ".sec-bnc{box-sizing:border-box;position:relative;width:100%;padding:13px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px;overflow:hidden}\n.sec-bnc i{position:absolute;top:0;left:0;font-style:normal;font-size:5px;padding:2px 9px;background:var(--accent);color:#fff;border-bottom-right-radius:8px;white-space:nowrap}\n.sec-bnc b{font-size:6.8px;white-space:nowrap}\n.sec-bnc p{margin:0;font-size:5.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "progress-steps-labels",
+  "ar": "خطوات بأسماء",
+  "en": "Steps With Labels",
+  "cat": "عناصر واجهة",
+  "desc": "تلات خطوات بأرقام وأسماء تحتها.",
+  "html": "<section class=\"sec-psl\">\n  <div class=\"r\"><i class=\"d\">&#10003;</i><span></span><i class=\"d\">&#10003;</i><span></span><i>٣</i></div>\n  <div class=\"l\"><span>الطلب</span><span>الدفع</span><span>التأكيد</span></div>\n</section>",
+  "css": ".sec-psl{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-psl .r{display:flex;align-items:center;gap:4px}\n.sec-psl .r i{width:15px;height:15px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:6.4px;border:1px solid var(--line);color:var(--muted);flex:none;background:var(--surface-2)}\n.sec-psl .r i.d{background:var(--accent);border-color:var(--accent);color:#fff}\n.sec-psl .r span{flex:1;height:1px;background:var(--line)}\n.sec-psl .l{display:flex;justify-content:space-between;gap:4px}\n.sec-psl .l span{font-size:5.4px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "search-suggestions-list",
+  "ar": "اقتراحات بحث",
+  "en": "Search Suggestions",
+  "cat": "عناصر واجهة",
+  "desc": "خانة بحث مفتوحة تحتها أربع اقتراحات.",
+  "html": "<section class=\"sec-ssl\">\n  <div class=\"f\"><input placeholder=\"اكتب اسم القسم\"><i></i></div>\n  <ul><li>هيرو بصورة</li><li>كارت سعر</li><li>فوتر بروابط</li><li>فورم تسجيل</li></ul>\n</section>",
+  "css": ".sec-ssl{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-ssl .f{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;border:1px solid var(--accent);background:var(--surface-2)}\n.sec-ssl .f input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:6px;color:var(--fg)}\n.sec-ssl .f i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--muted);flex:none}\n.sec-ssl ul{margin:0;padding:4px;list-style:none;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);display:grid;gap:1px}\n.sec-ssl li{font-size:5.8px;padding:4px 7px;border-radius:6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "notification-bell-count",
+  "ar": "جرس بعدد",
+  "en": "Bell With Count",
+  "cat": "عناصر واجهة",
+  "desc": "جرس عليه رقم إشعارات وسطر شرح.",
+  "html": "<section class=\"sec-nbc\">\n  <div class=\"b\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9a6 6 0 0112 0c0 4 1.5 5.5 2 6H4c.5-.5 2-2 2-6z\"/><path d=\"M10 19a2 2 0 004 0\"/></svg><em>٣</em></div>\n  <p>عندك ٣ إشعارات جديدة.</p>\n</section>",
+  "css": ".sec-nbc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px;justify-items:center}\n.sec-nbc .b{position:relative;width:30px;height:30px;border-radius:9px;border:1px solid var(--line);background:var(--surface-2);display:grid;place-items:center;color:var(--fg)}\n.sec-nbc .b svg{width:15px;height:15px;display:block}\n.sec-nbc .b em{position:absolute;top:1px;left:1px;font-style:normal;font-size:5px;min-width:11px;height:11px;border-radius:99px;background:#DC2626;color:#fff;display:grid;place-items:center;padding:0 2px}\n.sec-nbc p{margin:0;font-size:5.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "avatar-upload-box",
+  "ar": "رفع صورة شخصية",
+  "en": "Avatar Upload",
+  "cat": "فورم",
+  "desc": "دايرة أفاتار فاضية وزر اختيار صورة.",
+  "html": "<section class=\"sec-aub\">\n  <div class=\"a\">+</div>\n  <b>صورة الحساب</b>\n  <a href=\"#\">اختار صورة</a>\n  <p>PNG أو JPG، أقصى حجم ٢ ميجا.</p>\n</section>",
+  "css": ".sec-aub{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px;justify-items:center;text-align:center}\n.sec-aub .a{width:34px;height:34px;border-radius:50%;border:1px dashed var(--line);display:grid;place-items:center;font-size:13px;color:var(--muted);background:var(--surface-2)}\n.sec-aub b{font-size:6.2px;white-space:nowrap}\n.sec-aub a{text-decoration:none;font-size:5.8px;padding:4px 11px;border-radius:7px;border:1px solid var(--accent);color:var(--accent);white-space:nowrap}\n.sec-aub p{margin:0;font-size:5.2px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "card-image-overlay-title",
+  "ar": "صورة بعنوان فوقها",
+  "en": "Image Overlay Title",
+  "cat": "معرض",
+  "desc": "صورة إطار وعنوان وتاج فوقها.",
+  "html": "<section class=\"sec-ciot\">\n  <i>صورة</i>\n  <div><em>تصميم</em><b>ألوان هادية لواجهة نظيفة</b></div>\n</section>",
+  "css": ".sec-ciot{box-sizing:border-box;position:relative;width:100%;height:96px;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:var(--surface)}\n.sec-ciot>i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:6px;color:var(--muted);background:repeating-linear-gradient(45deg,var(--surface-2) 0 7px,transparent 7px 14px)}\n.sec-ciot>div{position:absolute;right:0;left:0;bottom:0;padding:8px 10px;display:grid;gap:2px;background:linear-gradient(to top,rgba(15,23,42,.92),rgba(15,23,42,0))}\n.sec-ciot em{font-style:normal;font-size:5px;color:var(--accent);white-space:nowrap}\n.sec-ciot b{font-size:6.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "inline-stat-chips",
+  "ar": "شرائح أرقام في سطر",
+  "en": "Inline Stat Chips",
+  "cat": "إحصائيات",
+  "desc": "تلات شرائح صغيرة بأرقام وتسميات.",
+  "html": "<section class=\"sec-isc\">\n  <div><b>١٢٠</b><span>قسم</span></div>\n  <div><b>٤٥٠</b><span>أيقونة</span></div>\n  <div><b>٢٠</b><span>تدرج</span></div>\n</section>",
+  "css": ".sec-isc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;grid-template-columns:repeat(3,1fr);gap:6px}\n.sec-isc div{min-width:0;display:grid;gap:1px;justify-items:center;padding:6px 3px;border-radius:9px;border:1px solid var(--line);background:var(--surface-2)}\n.sec-isc b{font-size:7.4px;white-space:nowrap}\n.sec-isc span{font-size:5px;color:var(--muted);white-space:nowrap}"
  }
 ]
