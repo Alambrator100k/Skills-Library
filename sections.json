@@ -6368,7 +6368,7 @@
   "en": "Checklist Note",
   "cat": "عناصر واجهة",
   "desc": "كارت ملاحظة فيه تلات مهام واحد متعلم.",
-  "html": "<section class=\"sec-ncl\">\n  <b>قبل النشر</b>\n  <div><i class=\"d\">&#10003;</i><span>راجع المعاينة</span></div>\n  <div><i class=\"d\">&#10003;</i><span>افحص الـoverflow</span></div>\n  <div><i></i><span>حدّث العدادات</span></div>\n</section>",
+  "html": "<section class=\"sec-ncl\">\n  <b>قبل النشر</b>\n  <div><i class=\"d\">&#10003;</i><span>راجع المعاينة</span></div>\n  <div><i class=\"d\">&#10003;</i><span>افحص الـ<bdi>overflow</bdi></span></div>\n  <div><i></i><span>حدّث العدادات</span></div>\n</section>",
   "css": ".sec-ncl{box-sizing:border-box;width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-ncl b{font-size:6.6px;white-space:nowrap}\n.sec-ncl div{display:flex;align-items:center;gap:6px}\n.sec-ncl i{width:10px;height:10px;border-radius:3px;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font-size:5.6px;color:#fff;flex:none}\n.sec-ncl i.d{background:var(--accent);border-color:var(--accent)}\n.sec-ncl span{font-size:5.8px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-ncl i.d+span{opacity:.55}"
  },
  {
@@ -6404,7 +6404,7 @@
   "en": "Locked Feature",
   "cat": "كروت",
   "desc": "بطاقة ميزة مقفولة بشارة برو وزر ترقية.",
-  "html": "<section class=\"sec-clf\">\n  <div class=\"clf-h\"><b>تقارير متقدمة</b><em>PRO</em></div>\n  <p>تحليل أسبوعي وتصدير PDF</p>\n  <span class=\"clf-b\">ترقية الباقة</span>\n</section>",
+  "html": "<section class=\"sec-clf\">\n  <div class=\"clf-h\"><b>تقارير متقدمة</b><em>PRO</em></div>\n  <p>تحليل أسبوعي وتصدير <bdi>PDF</bdi></p>\n  <span class=\"clf-b\">ترقية الباقة</span>\n</section>",
   "css": ".sec-clf{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-clf .clf-h{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}\n.sec-clf b{font-size:6.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-clf em{font-style:normal;flex:0 0 auto;font-size:5px;padding:2px 5px;border-radius:5px;background:var(--accent);color:#fff;letter-spacing:.5px}\n.sec-clf p{margin:0;font-size:5.4px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-clf .clf-b{font-size:5.6px;text-align:center;padding:5px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);white-space:nowrap}"
  },
  {
@@ -6593,8 +6593,8 @@
   "en": "File Row",
   "cat": "كروت",
   "desc": "صف ملف بمجلد وحجمه.",
-  "html": "<section class=\"sec-fmr\">\n  <i class=\"fmr-ic\"></i>\n  <div><b>تقرير-ديسمبر.pdf</b><p>2.4 MB · PDF</p></div>\n  <em>⋮</em>\n</section>",
-  "css": ".sec-fmr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:8px}\n.sec-fmr .fmr-ic{flex:0 0 auto;width:20px;height:24px;border-radius:4px;border:1.5px solid var(--accent);background:rgba(99,102,241,.12);position:relative}\n.sec-fmr .fmr-ic::after{content:\"\";position:absolute;top:0;left:0;width:7px;height:7px;border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);border-radius:0 0 3px 0}\n.sec-fmr div{min-width:0;flex:1 1 auto}\n.sec-fmr b{display:block;font-size:5.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-fmr p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap;direction:ltr;text-align:right}\n.sec-fmr em{flex:0 0 auto;font-style:normal;font-size:8px;color:var(--muted);line-height:1}"
+  "html": "<section class=\"sec-fmr\">\n  <i class=\"fmr-ic\"></i>\n  <div><b>تقرير ديسمبر <bdi>PDF</bdi></b><p>2.4 MB · PDF</p></div>\n  <em>⋮</em>\n</section>",
+  "css": ".sec-fmr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:8px}\n.sec-fmr .fmr-ic{flex:0 0 auto;width:20px;height:24px;border-radius:4px;border:1.5px solid var(--accent);background:rgba(99,102,241,.12);position:relative}\n.sec-fmr .fmr-ic::after{content:\"\";position:absolute;top:0;left:0;width:7px;height:7px;border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);border-radius:0 0 3px 0}\n.sec-fmr div{min-width:0;flex:1 1 auto}\n.sec-fmr b{display:block;unicode-bidi:isolate;font-size:5.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-fmr p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap;direction:ltr;text-align:right}\n.sec-fmr em{flex:0 0 auto;font-style:normal;font-size:8px;color:var(--muted);line-height:1}"
  },
  {
   "id": "subscription-card-active",
@@ -6638,7 +6638,7 @@
   "en": "Order Item",
   "cat": "تجارة",
   "desc": "صف منتج بصورة صغيرة وكمية وسعر.",
-  "html": "<section class=\"sec-oir\">\n  <i class=\"oir-th\"></i>\n  <div><b>تيشيرت أسود</b><p>مقاس L</p></div>\n  <em class=\"oir-q\">×2</em>\n  <b class=\"oir-p\">$48</b>\n</section>",
+  "html": "<section class=\"sec-oir\">\n  <i class=\"oir-th\"></i>\n  <div><b>تيشيرت أسود</b><p>مقاس <bdi>L</bdi></p></div>\n  <em class=\"oir-q\">×2</em>\n  <b class=\"oir-p\">$48</b>\n</section>",
   "css": ".sec-oir{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:8px}\n.sec-oir .oir-th{flex:0 0 auto;width:26px;height:26px;border-radius:7px;background:repeating-linear-gradient(45deg,var(--surface-2) 0 5px,var(--line) 5px 6px);border:1px solid var(--line)}\n.sec-oir div{min-width:0;flex:1 1 auto}\n.sec-oir div b{display:block;font-size:5.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-oir div p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap}\n.sec-oir .oir-q{flex:0 0 auto;font-style:normal;font-size:5px;color:var(--muted);white-space:nowrap}\n.sec-oir .oir-p{flex:0 0 auto;font-size:6.2px;direction:ltr;white-space:nowrap}"
  },
  {
