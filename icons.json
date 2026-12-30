@@ -14866,5 +14866,145 @@
   "cat": "حيوانات مزرعة",
   "color": "#ea580c",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9l-1.5-5 4 2h7l4-2L18 9v3a6 6 0 0 1-6 6 6 6 0 0 1-6-6V9z\"/><circle cx=\"9.5\" cy=\"11\" r=\".9\"/><circle cx=\"14.5\" cy=\"11\" r=\".9\"/><path d=\"M12 13.5l-1.2 1.6h2.4L12 13.5z\"/></svg>"
+ },
+ {
+  "id": "sp-football",
+  "ar": "كورة قدم",
+  "cat": "رياضة",
+  "color": "#334155",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7l3 2.2-1.2 3.6h-3.6L9 9.2 12 7z\"/><path d=\"M12 3v4M5.2 9.5l3.8-.3M18.8 9.5l-3.8-.3M7.6 19.4l2.2-3.3M16.4 19.4l-2.2-3.3\"/></svg>"
+ },
+ {
+  "id": "sp-basketball",
+  "ar": "كورة سلة",
+  "cat": "رياضة",
+  "color": "#f97316",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3v18\"/><path d=\"M5.6 5.6c3.4 3.4 3.4 9.4 0 12.8M18.4 5.6c-3.4 3.4-3.4 9.4 0 12.8\"/></svg>"
+ },
+ {
+  "id": "sp-tennis-racket",
+  "ar": "مضرب تنس",
+  "cat": "رياضة",
+  "color": "#65a30d",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#65a30d\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"9\" cy=\"9\" rx=\"6\" ry=\"6.5\" transform=\"rotate(-35 9 9)\"/><path d=\"M7.2 6.4l4.4 4.4M5.4 8.6l4.4 4.4\"/><path d=\"M13.4 13.6L20 21\"/></svg>"
+ },
+ {
+  "id": "sp-goal",
+  "ar": "مرمى",
+  "cat": "رياضة",
+  "color": "#0f766e",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6v14M20 6v14M4 20h16\"/><path d=\"M4 10h16M4 14h16\"/><path d=\"M8 6v14M16 6v14\"/></svg>"
+ },
+ {
+  "id": "sp-whistle",
+  "ar": "صافرة",
+  "cat": "رياضة",
+  "color": "#eab308",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 7h7v5h-7\"/><circle cx=\"9\" cy=\"15\" r=\"5\"/><circle cx=\"9\" cy=\"15\" r=\"1.6\"/><path d=\"M14 9l-4 3\"/></svg>"
+ },
+ {
+  "id": "sp-medal",
+  "ar": "ميدالية",
+  "cat": "رياضة",
+  "color": "#ca8a04",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ca8a04\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 3l2 6M16 3l-2 6\"/><circle cx=\"12\" cy=\"15\" r=\"6\"/><path d=\"M12 12.4l.9 1.8 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3.9-1.8z\"/></svg>"
+ },
+ {
+  "id": "sp-dumbbell",
+  "ar": "دمبل",
+  "cat": "رياضة",
+  "color": "#475569",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"9\" y=\"10\" width=\"6\" height=\"4\" rx=\"1\"/><rect x=\"5\" y=\"7.5\" width=\"3.5\" height=\"9\" rx=\"1.4\"/><rect x=\"15.5\" y=\"7.5\" width=\"3.5\" height=\"9\" rx=\"1.4\"/><path d=\"M3.5 10v4M20.5 10v4\"/></svg>"
+ },
+ {
+  "id": "sp-stopwatch",
+  "ar": "ساعة إيقاف",
+  "cat": "رياضة",
+  "color": "#dc2626",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"14\" r=\"7\"/><path d=\"M12 14V10.5\"/><path d=\"M10 2h4M12 2v2.5\"/><path d=\"M18 6l1.6-1.6\"/></svg>"
+ },
+ {
+  "id": "sp-jersey",
+  "ar": "قميص فريق",
+  "cat": "رياضة",
+  "color": "#2563eb",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 4l4 2 4-2 4 4-3 3v9H7v-9L4 8l4-4z\"/><path d=\"M9 12h6\"/></svg>"
+ },
+ {
+  "id": "sp-sneaker",
+  "ar": "كوتشي",
+  "cat": "رياضة",
+  "color": "#78716c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#78716c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 17V8.6A1.6 1.6 0 0 1 6.6 7h2.2a1.6 1.6 0 0 1 1.6 1.6v2.6l5.9 2.3A3.2 3.2 0 0 1 18.4 16v1H5z\"/><path d=\"M3 17h17.4\"/><path d=\"M6.2 9.8h3.4\"/></svg>"
+ },
+ {
+  "id": "sp-skateboard",
+  "ar": "سكيت",
+  "cat": "رياضة",
+  "color": "#a855f7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 13h18\"/><path d=\"M3 13c-1 0-1.5 1-1 2s1.5 1 2.5 1\"/><path d=\"M21 13c1 0 1.5 1 1 2s-1.5 1-2.5 1\"/><circle cx=\"8\" cy=\"18.5\" r=\"1.6\"/><circle cx=\"16\" cy=\"18.5\" r=\"1.6\"/></svg>"
+ },
+ {
+  "id": "sp-bicycle",
+  "ar": "عجلة",
+  "cat": "رياضة",
+  "color": "#0ea5e9",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"6\" cy=\"17\" r=\"3.6\"/><circle cx=\"18\" cy=\"17\" r=\"3.6\"/><path d=\"M6 17l3.5-6h5L18 17\"/><path d=\"M9.5 11L12 7h2.5\"/><path d=\"M12 7h3\"/></svg>"
+ },
+ {
+  "id": "sp-swimming",
+  "ar": "سباحة",
+  "cat": "رياضة",
+  "color": "#06b6d4",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#06b6d4\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"8\" cy=\"8\" r=\"2\"/><path d=\"M4 12l5-2 4 3 5-2\"/><path d=\"M2 17c2-1.6 4-1.6 6 0s4 1.6 6 0 4-1.6 6 0\"/></svg>"
+ },
+ {
+  "id": "sp-badminton",
+  "ar": "بادمينتون",
+  "cat": "رياضة",
+  "color": "#22c55e",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22c55e\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"10.4\" rx=\"3\" ry=\"2\"/><path d=\"M9.6 10.6L6 3.4M14.4 10.6L18 3.4M12 10.8V2.6\"/><path d=\"M9.6 10.6l1.4 9h2l1.4-9\"/></svg>"
+ },
+ {
+  "id": "sp-pingpong",
+  "ar": "تنس طاولة",
+  "cat": "رياضة",
+  "color": "#ef4444",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"9.5\" cy=\"9\" rx=\"5\" ry=\"5.6\" transform=\"rotate(-30 9.5 9)\"/><path d=\"M6.2 6.2l6.6 6.6\"/><path d=\"M12.9 12.3L19.8 20\"/><circle cx=\"17.2\" cy=\"4.8\" r=\"2.2\"/></svg>"
+ },
+ {
+  "id": "sp-boxing-glove",
+  "ar": "قفاز ملاكمة",
+  "cat": "رياضة",
+  "color": "#b91c1c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 11c0-3.5 2.5-6 6-6h2c3 0 5 2 5 4.5 0 1.6-.8 2.4-2 2.9V16a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-5z\"/><path d=\"M9 18v3h8v-3\"/><path d=\"M13 8.5h3\"/></svg>"
+ },
+ {
+  "id": "sp-yoga-mat",
+  "ar": "سجادة رياضة",
+  "cat": "رياضة",
+  "color": "#8b5cf6",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#8b5cf6\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"9\" width=\"18\" height=\"7\" rx=\"3.5\"/><path d=\"M8 9v7M16 9v7\"/><path d=\"M3 16c0 1.5 1 2 2.5 2H20\"/></svg>"
+ },
+ {
+  "id": "sp-kettlebell",
+  "ar": "كيتل بل",
+  "cat": "رياضة",
+  "color": "#57534e",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#57534e\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 9c-2 1.5-3 3.5-3 6a6 6 0 0 0 12 0c0-2.5-1-4.5-3-6\"/><path d=\"M9 9c0-2 1.3-3.5 3-3.5S15 7 15 9\"/></svg>"
+ },
+ {
+  "id": "sp-podium",
+  "ar": "منصة تتويج",
+  "cat": "رياضة",
+  "color": "#f59e0b",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"9\" y=\"9\" width=\"6\" height=\"12\"/><rect x=\"2\" y=\"13\" width=\"6\" height=\"8\"/><rect x=\"16\" y=\"15\" width=\"6\" height=\"6\"/><path d=\"M12 6l.8 1.6 1.7.2-1.3 1.2.3 1.7L12 9.9l-1.5.8.3-1.7-1.3-1.2 1.7-.2L12 6z\"/></svg>"
+ },
+ {
+  "id": "sp-helmet",
+  "ar": "خوذة",
+  "cat": "رياضة",
+  "color": "#1d4ed8",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 14a8 8 0 0 1 16 0v3H4v-3z\"/><path d=\"M4 14h16\"/><path d=\"M8 14V9M12 14V7M16 14v-4\"/></svg>"
  }
 ]
