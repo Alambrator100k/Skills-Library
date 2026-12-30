@@ -7009,5 +7009,95 @@
   "desc": "كرتين اختيار بأيقونة ووصف.",
   "html": "<section class=\"sec-fcc\">\n  <b>اختار الباقة</b>\n  <div class=\"fcc-g\">\n    <div class=\"fcc-on\"><i class=\"fcc-ic\"></i><span>شخصي</span><em>للمشاريع الصغيرة</em></div>\n    <div><i class=\"fcc-ic\"></i><span>شركة</span><em>لفريق شغال</em></div>\n  </div>\n</section>",
   "css": ".sec-fcc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-fcc b{font-size:6px;white-space:nowrap}\n.sec-fcc .fcc-g{display:grid;grid-template-columns:1fr 1fr;gap:6px;min-width:0}\n.sec-fcc .fcc-g div{border:1px solid var(--line);border-radius:9px;padding:7px 6px;display:grid;gap:2px;justify-items:center;background:var(--surface-2);min-width:0}\n.sec-fcc .fcc-g div.fcc-on{border-color:var(--accent);background:rgba(99,102,241,.12)}\n.sec-fcc .fcc-ic{width:12px;height:12px;border-radius:4px;background:var(--accent);opacity:.7;display:block}\n.sec-fcc span{font-size:5px;white-space:nowrap}\n.sec-fcc em{font-style:normal;font-size:4.2px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}"
+ },
+ {
+  "id": "hero-app-badges",
+  "ar": "أزرار تحميل",
+  "en": "App Badges",
+  "cat": "هيرو",
+  "desc": "زرارين تحميل المتجر.",
+  "html": "<section class=\"sec-hab\">\n  <b>نزّل التطبيق</b>\n  <div class=\"hab-g\"><span><i></i>آب ستور</span><span><i></i>جوجل بلاي</span></div>\n</section>",
+  "css": ".sec-hab{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-hab b{font-size:6px;white-space:nowrap}\n.sec-hab .hab-g{display:flex;gap:6px;min-width:0;flex-wrap:wrap}\n.sec-hab span{flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:4px;font-size:4.8px;padding:5px 4px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--fg);white-space:nowrap;min-width:0}\n.sec-hab span i{width:8px;height:8px;border-radius:2px;background:var(--accent);display:block;flex:0 0 auto}"
+ },
+ {
+  "id": "list-check-marks",
+  "ar": "قائمة بعلامات",
+  "en": "Check List",
+  "cat": "كروت",
+  "desc": "أربع مزايا بعلامات صح.",
+  "html": "<section class=\"sec-lcm\">\n  <div class=\"lcm-r\"><i>✓</i><span>نسخ فوري للكود</span></div>\n  <div class=\"lcm-r\"><i>✓</i><span>معاينة حية</span></div>\n  <div class=\"lcm-r\"><i>✓</i><span>بدون مكتبات</span></div>\n</section>",
+  "css": ".sec-lcm{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-lcm .lcm-r{display:flex;align-items:center;gap:6px;min-width:0}\n.sec-lcm .lcm-r i{flex:0 0 auto;width:12px;height:12px;border-radius:50%;background:rgba(16,185,129,.18);color:var(--ok);display:grid;place-items:center;font-style:normal;font-size:6px}\n.sec-lcm .lcm-r span{font-size:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "chart-spark-bars",
+  "ar": "أعمدة صغيرة",
+  "en": "Spark Bars",
+  "cat": "إحصائيات",
+  "desc": "ستة أعمدة صغيرة بآخر قيمة.",
+  "html": "<section class=\"sec-csb\">\n  <div class=\"csb-h\"><b>الطلبات</b><em>+١٤٪</em></div>\n  <div class=\"csb-c\"><i style=\"height:38%\"></i><i style=\"height:55%\"></i><i style=\"height:42%\"></i><i style=\"height:68%\"></i><i style=\"height:50%\"></i><i style=\"height:80%\"></i><i style=\"height:45%\"></i><i style=\"height:62%\"></i><i style=\"height:58%\"></i><i style=\"height:74%\"></i><i style=\"height:66%\"></i><i style=\"height:100%\"></i></div>\n</section>",
+  "css": ".sec-csb{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-csb .csb-h{display:flex;align-items:center;justify-content:space-between;gap:6px}\n.sec-csb b{font-size:5.8px;white-space:nowrap}\n.sec-csb em{font-style:normal;font-size:4.6px;color:var(--ok);white-space:nowrap}\n.sec-csb .csb-c{display:flex;align-items:flex-end;gap:3px;height:30px}\n.sec-csb .csb-c i{flex:1 1 0;border-radius:3px;background:rgba(99,102,241,.55);display:block}\n.sec-csb .csb-c i:last-child{background:var(--accent)}"
+ },
+ {
+  "id": "banner-trial-strip",
+  "ar": "شريط تجربة",
+  "en": "Trial Strip",
+  "cat": "كروت",
+  "desc": "شريط تجربة مجانية وزر.",
+  "html": "<section class=\"sec-bts\">\n  <div><b>جرّب ١٤ يوم مجانًا</b><p>من غير كارت بنكي</p></div>\n  <span>ابدأ</span>\n</section>",
+  "css": ".sec-bts{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:8px;background:rgba(99,102,241,.1);border-color:var(--accent)}\n.sec-bts div{min-width:0}\n.sec-bts b{display:block;font-size:5.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-bts p{margin:0;font-size:4.6px;color:var(--muted);white-space:nowrap}\n.sec-bts span{flex:0 0 auto;font-size:4.8px;padding:4px 9px;border-radius:7px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "table-user-cell",
+  "ar": "خلية مستخدم",
+  "en": "User Cell",
+  "cat": "جداول",
+  "desc": "صف جدول فيه أفاتار واسم وإيميل.",
+  "html": "<section class=\"sec-tuc\">\n  <i>أ</i>\n  <div><b>أيمن محمد</b><p>ayman@site.com</p></div>\n  <em>محرر</em>\n</section>",
+  "css": ".sec-tuc{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:7px;padding:10px 12px}\n.sec-tuc i{flex:0 0 auto;width:18px;height:18px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#22d3ee);display:grid;place-items:center;font-style:normal;font-size:5.4px;color:#fff}\n.sec-tuc div{flex:1 1 auto;min-width:0}\n.sec-tuc b{display:block;font-size:5.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tuc p{margin:0;font-size:4.4px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;direction:ltr;text-align:right}\n.sec-tuc em{flex:0 0 auto;font-style:normal;font-size:4.4px;padding:2px 6px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "card-image-side",
+  "ar": "كارت بصورة",
+  "en": "Side Image Card",
+  "cat": "كروت",
+  "desc": "صورة على الجنب ونص وزر.",
+  "html": "<section class=\"sec-cis\">\n  <div class=\"cis-i\"></div>\n  <div class=\"cis-t\"><b>قالب لوحة تحكم</b><p>١٢ مكوّن جاهز</p><span>اعرض</span></div>\n</section>",
+  "css": ".sec-cis{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:8px;padding:9px}\n.sec-cis .cis-i{flex:0 0 auto;width:44px;height:44px;border-radius:8px;background:repeating-linear-gradient(45deg,var(--surface-2) 0 6px,var(--line) 6px 7px);border:1px solid var(--line)}\n.sec-cis .cis-t{min-width:0;display:grid;gap:1px}\n.sec-cis b{font-size:5.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cis p{margin:0;font-size:4.4px;color:var(--muted);white-space:nowrap}\n.sec-cis span{font-size:4.4px;color:var(--accent);white-space:nowrap}"
+ },
+ {
+  "id": "form-textarea-count",
+  "ar": "عداد حروف",
+  "en": "Char Count",
+  "cat": "فورم",
+  "desc": "خانة نص كبيرة مع عدّاد.",
+  "html": "<section class=\"sec-ftc\">\n  <b>الوصف</b>\n  <div class=\"ftc-a\"><em>اكتب وصف قصير للمشروع…</em><i>0 / 200</i></div>\n</section>",
+  "css": ".sec-ftc{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-ftc b{font-size:5.8px;white-space:nowrap}\n.sec-ftc .ftc-a{position:relative;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);padding:6px 7px 14px}\n.sec-ftc em{font-style:normal;font-size:4.8px;color:var(--muted);white-space:nowrap;display:block;overflow:hidden;text-overflow:ellipsis}\n.sec-ftc i{position:absolute;inset-inline-end:7px;bottom:4px;font-style:normal;font-size:4.2px;color:var(--muted);direction:ltr}"
+ },
+ {
+  "id": "sidebar-nested-list",
+  "ar": "قائمة متداخلة",
+  "en": "Nested List",
+  "cat": "واجهة",
+  "desc": "بند رئيسي وتحته تلات بنود.",
+  "html": "<section class=\"sec-snl\">\n  <div class=\"snl-p\"><b>الوثائق</b><em>⌄</em></div>\n  <div class=\"snl-c\"><span>البداية</span></div>\n  <div class=\"snl-c snl-on\"><span>المكوّنات</span></div>\n  <div class=\"snl-c\"><span>الأسئلة</span></div>\n</section>",
+  "css": ".sec-snl{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:2px;align-content:start}\n.sec-snl .snl-p{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:3px 2px}\n.sec-snl b{font-size:5.4px;white-space:nowrap}\n.sec-snl .snl-p em{font-style:normal;font-size:6px;color:var(--muted);line-height:1}\n.sec-snl .snl-c{padding:3px 2px 3px 10px;border-inline-start:1.5px solid var(--line);margin-inline-start:3px}\n.sec-snl .snl-c span{font-size:4.8px;color:var(--muted);white-space:nowrap}\n.sec-snl .snl-c.snl-on{border-color:var(--accent)}\n.sec-snl .snl-c.snl-on span{color:var(--accent)}"
+ },
+ {
+  "id": "notification-bell-row",
+  "ar": "صف إشعار",
+  "en": "Bell Row",
+  "cat": "كروت",
+  "desc": "جرس عليه عدّاد ونص إشعار.",
+  "html": "<section class=\"sec-nbr\">\n  <i class=\"nbr-b\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M6 16V11a6 6 0 0 1 12 0v5\"/><path d=\"M4 16h16\"/><path d=\"M10 19a2 2 0 0 0 4 0\"/></svg><em>3</em></i>\n  <div><b>٣ إشعارات جديدة</b><p>آخرها قبل ٥ دقايق</p></div>\n</section>",
+  "css": ".sec-nbr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:8px}\n.sec-nbr .nbr-b{position:relative;flex:0 0 auto;width:20px;height:20px;border-radius:7px;background:var(--surface-2);border:1px solid var(--line);display:grid;place-items:center;color:var(--fg)}\n.sec-nbr .nbr-b svg{width:11px;height:11px}\n.sec-nbr .nbr-b em{position:absolute;top:-4px;inset-inline-end:-4px;font-style:normal;font-size:4.2px;min-width:9px;height:9px;border-radius:99px;background:#ef4444;color:#fff;display:grid;place-items:center;direction:ltr}\n.sec-nbr div{min-width:0}\n.sec-nbr b{display:block;font-size:5.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-nbr p{margin:0;font-size:4.4px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "hero-trust-row",
+  "ar": "صف ثقة",
+  "en": "Trust Row",
+  "cat": "هيرو",
+  "desc": "نص ثقة وتحته شعارات نصية.",
+  "html": "<section class=\"sec-htr\">\n  <p>بيستخدموه أكتر من ٢٠٠ مصمم</p>\n  <div class=\"htr-l\"><em>Acme</em><em>Nova</em><em>Kite</em><em>Orbit</em></div>\n</section>",
+  "css": ".sec-htr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px;justify-items:center}\n.sec-htr p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap}\n.sec-htr .htr-l{display:flex;gap:8px;min-width:0;opacity:.75}\n.sec-htr em{font-style:normal;font-size:5px;color:var(--fg);letter-spacing:.5px;white-space:nowrap;direction:ltr}"
  }
 ]
