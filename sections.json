@@ -5389,5 +5389,95 @@
   "desc": "جدول بصفوف مخططة وأرقام.",
   "html": "<section class=\"sec-tzc\">\n  <table><tbody>\n  <tr><td>يناير</td><td>١٢٠</td></tr><tr class=\"z\"><td>فبراير</td><td>١٤٥</td></tr><tr><td>مارس</td><td>١٦٠</td></tr><tr class=\"z\"><td>أبريل</td><td>١٣٢</td></tr>\n  </tbody></table>\n</section>",
   "css": ".sec-tzc{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}\n.sec-tzc table{width:100%;border-collapse:collapse;table-layout:fixed}\n.sec-tzc td{font-size:6.5px;padding:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tzc td:last-child{text-align:left;color:var(--muted)}\n.sec-tzc tr.z td{background:var(--surface-2)}"
+ },
+ {
+  "id": "features-grid-six-cells",
+  "ar": "ميزات ٦ خلايا",
+  "en": "Six Cell Features",
+  "cat": "ميزات",
+  "desc": "ست خلايا صغيرة بأيقونة صح ونص.",
+  "html": "<section class=\"sec-fg6\">\n  <div><i></i><b>نسخ بكليك</b></div>\n  <div><i></i><b>معاينة حية</b></div>\n  <div><i></i><b>RTL جاهز</b></div>\n  <div><i></i><b>بدون مكتبات</b></div>\n  <div><i></i><b>ثيمات</b></div>\n  <div><i></i><b>موبايل أولًا</b></div>\n</section>",
+  "css": ".sec-fg6{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:repeat(3,1fr);gap:6px}\n.sec-fg6>div{display:grid;gap:4px;justify-items:center;text-align:center;padding:8px 5px;border-radius:9px;border:1px solid var(--line);background:var(--surface-2);min-width:0}\n.sec-fg6 i{width:14px;height:14px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft)}\n.sec-fg6 i::before{content:\"✓\";font-size:6px;color:var(--accent)}\n.sec-fg6 b{font-size:5.8px;font-weight:500;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}"
+ },
+ {
+  "id": "pricing-comparison-bars",
+  "ar": "أسعار بأشرطة مقارنة",
+  "en": "Pricing Compare Bars",
+  "cat": "أسعار",
+  "desc": "باقتين بأشرطة توضح الفروق.",
+  "html": "<section class=\"sec-pcb\">\n  <div><span>أساسي</span><i><u style=\"width:45%\"></u></i><b>٤٩</b></div>\n  <div><span>كامل</span><i><u style=\"width:90%\"></u></i><b>٩٩</b></div>\n  <small>السعر شهري، والأشرطة بتوضح اللي بتاخده.</small>\n</section>",
+  "css": ".sec-pcb{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:7px}\n.sec-pcb>div{display:grid;grid-template-columns:auto 1fr auto;gap:6px;align-items:center}\n.sec-pcb span{font-size:6.2px;color:var(--muted);white-space:nowrap;min-width:28px}\n.sec-pcb i{height:6px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden;display:block}\n.sec-pcb u{display:block;height:100%;background:var(--accent);border-radius:99px}\n.sec-pcb b{font-size:7px;white-space:nowrap}\n.sec-pcb small{font-size:5.8px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "testimonial-timeline",
+  "ar": "آراء على خط زمني",
+  "en": "Testimonial Timeline",
+  "cat": "آراء",
+  "desc": "خط رأسي بثلاث آراء متتابعة.",
+  "html": "<section class=\"sec-ttl\">\n  <div><i></i><b>أسبوع ١</b><p>«بدأت بقسم الهيرو.»</p></div>\n  <div><i></i><b>أسبوع ٢</b><p>«ضفت الأسعار والآراء.»</p></div>\n  <div><i></i><b>أسبوع ٣</b><p>«الصفحة نزلت.»</p></div>\n</section>",
+  "css": ".sec-ttl{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:8px;position:relative}\n.sec-ttl>div{display:grid;grid-template-columns:auto 1fr;gap:2px 7px;align-items:start;position:relative;padding-right:12px}\n.sec-ttl>div::before{content:\"\";position:absolute;right:3px;top:5px;bottom:-8px;width:1px;background:var(--line)}\n.sec-ttl>div:last-child::before{display:none}\n.sec-ttl i{position:absolute;right:0;top:3px;width:7px;height:7px;border-radius:50%;background:var(--accent);border:1px solid var(--surface)}\n.sec-ttl b{font-size:6.2px;color:var(--accent);white-space:nowrap;grid-column:2}\n.sec-ttl p{margin:0;font-size:6.4px;color:var(--muted);line-height:1.5;grid-column:2}"
+ },
+ {
+  "id": "faq-single-open",
+  "ar": "سؤال واحد مفتوح",
+  "en": "Single Open FAQ",
+  "cat": "أسئلة",
+  "desc": "سؤال كبير بجواب مفصل.",
+  "html": "<section class=\"sec-fso\">\n  <details open><summary>إزاي بستخدم الأقسام في مشروعي؟</summary><p>افتح القسم، اضغط نسخ، وبعدين الصق الـHTML في صفحتك والـCSS في ملف الستايل. مفيش أي اعتماد على مكتبات خارجية.</p></details>\n</section>",
+  "css": ".sec-fso{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-fso details{padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2)}\n.sec-fso summary{font-size:7.4px;cursor:pointer;line-height:1.5}\n.sec-fso p{margin:6px 0 0;font-size:6.4px;color:var(--muted);line-height:1.7}"
+ },
+ {
+  "id": "team-hiring-card",
+  "ar": "كارت وظيفة شاغرة",
+  "en": "Hiring Card",
+  "cat": "فريق",
+  "desc": "دعوة للانضمام مع زر.",
+  "html": "<section class=\"sec-thc\">\n  <div><b>بنشوف مطور واجهة</b><small>عن بعد · دوام كامل</small></div>\n  <a href=\"#\">قدّم</a>\n</section>",
+  "css": ".sec-thc{box-sizing:border-box;width:100%;padding:12px;border:1px dashed var(--accent);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}\n.sec-thc b{display:block;font-size:7.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-thc small{display:block;margin-top:2px;font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-thc a{text-decoration:none;font-size:6.4px;padding:6px 12px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "form-progress-header",
+  "ar": "فورم برأس تقدم",
+  "en": "Form Progress Header",
+  "cat": "فورم",
+  "desc": "شريط تقدم فوق حقلين.",
+  "html": "<section class=\"sec-fph\">\n  <div class=\"pg\"><span>الخطوة ٢ من ٣</span><i><u style=\"width:66%\"></u></i></div>\n  <input placeholder=\"اسم الشركة\">\n  <input placeholder=\"حجم الفريق\">\n  <a href=\"#\">التالي</a>\n</section>",
+  "css": ".sec-fph{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px}\n.sec-fph .pg{display:grid;gap:4px}\n.sec-fph .pg span{font-size:6px;color:var(--muted);white-space:nowrap}\n.sec-fph .pg i{display:block;height:4px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden}\n.sec-fph .pg u{display:block;height:100%;background:var(--accent)}\n.sec-fph input{box-sizing:border-box;width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);font-size:6.4px;color:inherit}\n.sec-fph a{text-decoration:none;justify-self:start;font-size:6.6px;padding:6px 13px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "footer-map-placeholder",
+  "ar": "فوتر بخريطة",
+  "en": "Footer With Map",
+  "cat": "فوتر",
+  "desc": "بيانات التواصل جانب مربع خريطة.",
+  "html": "<section class=\"sec-fmp\">\n  <div><b>العنوان</b><small>شارع ٩، المعادي، القاهرة</small><small>من ١٠ ص لـ ٦ م</small></div>\n  <i>خريطة</i>\n</section>",
+  "css": ".sec-fmp{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:9px;align-items:center}\n.sec-fmp b{font-size:7px;color:var(--accent)}\n.sec-fmp small{display:block;margin-top:3px;font-size:6px;color:var(--muted);line-height:1.5}\n.sec-fmp i{display:grid;place-items:center;height:60px;border-radius:9px;border:1px solid var(--line);font-style:normal;font-size:6px;color:var(--muted);background:repeating-linear-gradient(90deg,var(--surface-2) 0 8px,transparent 8px 16px),repeating-linear-gradient(0deg,var(--surface-2) 0 8px,transparent 8px 16px)}"
+ },
+ {
+  "id": "gallery-filter-chips",
+  "ar": "معرض بشرائح تصنيف",
+  "en": "Gallery Filter Chips",
+  "cat": "معرض",
+  "desc": "شرائح تصنيف فوق ٤ صور.",
+  "html": "<section class=\"sec-gfc\">\n  <div class=\"ch\"><span class=\"on\">الكل</span><span>مواقع</span><span>متاجر</span></div>\n  <div class=\"im\"><i></i><i></i><i></i><i></i></div>\n</section>",
+  "css": ".sec-gfc{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:7px}\n.sec-gfc .ch{display:flex;gap:4px;flex-wrap:wrap}\n.sec-gfc .ch span{font-size:5.8px;padding:3px 8px;border-radius:99px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted);white-space:nowrap}\n.sec-gfc .ch span.on{background:var(--accent);border-color:var(--accent);color:#fff}\n.sec-gfc .im{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}\n.sec-gfc .im i{height:38px;border-radius:7px;border:1px solid var(--line);background:repeating-linear-gradient(45deg,var(--surface-2) 0 5px,transparent 5px 10px)}"
+ },
+ {
+  "id": "table-inline-status",
+  "ar": "جدول بحالة ملونة",
+  "en": "Table With Status",
+  "cat": "جداول",
+  "desc": "جدول فيه عمود حالة بنقطة لون.",
+  "html": "<section class=\"sec-tis\">\n  <table><tbody>\n  <tr><td>مهمة أ</td><td><span class=\"ok\">منتهية</span></td></tr>\n  <tr><td>مهمة ب</td><td><span class=\"run\">شغالة</span></td></tr>\n  <tr><td>مهمة ج</td><td><span class=\"wait\">مستنية</span></td></tr>\n  </tbody></table>\n</section>",
+  "css": ".sec-tis{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}\n.sec-tis table{width:100%;border-collapse:collapse;table-layout:fixed}\n.sec-tis td{font-size:6.4px;padding:7px 5px;border-bottom:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tis tr:last-child td{border-bottom:0}\n.sec-tis td:last-child{text-align:left}\n.sec-tis span{font-size:5.6px;padding:2px 6px;border-radius:99px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}\n.sec-tis span.ok{color:var(--accent);border-color:var(--accent)}\n.sec-tis span.run{background:var(--accent-soft);color:var(--accent);border-color:transparent}"
+ },
+ {
+  "id": "cta-newsletter-strip",
+  "ar": "CTA بشريط نشرة",
+  "en": "Newsletter CTA Strip",
+  "cat": "CTA",
+  "desc": "سطر عنوان وحقل بريد في شريط.",
+  "html": "<section class=\"sec-cns\">\n  <b>خد جديد المكتبة على بريدك</b>\n  <form><input placeholder=\"بريدك\"><a href=\"#\">اشترك</a></form>\n</section>",
+  "css": ".sec-cns{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--accent);border-radius:14px;background:var(--accent-soft);display:grid;gap:7px}\n.sec-cns b{font-size:7.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cns form{display:grid;grid-template-columns:1fr auto;gap:5px;min-width:0}\n.sec-cns input{box-sizing:border-box;width:100%;min-width:0;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:6.4px;color:inherit}\n.sec-cns a{text-decoration:none;font-size:6.4px;padding:6px 11px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}"
  }
 ]
