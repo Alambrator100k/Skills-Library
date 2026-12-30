@@ -6469,5 +6469,95 @@
   "desc": "قائمة جانبية مصغرة بخمس أيقونات.",
   "html": "<section class=\"sec-scm\">\n  <b>القائمة</b>\n  <div class=\"scm-m\"><i class=\"scm-on\"></i><i></i><i></i><i></i><i></i></div>\n</section>",
   "css": ".sec-scm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:7px;justify-items:center}\n.sec-scm b{font-size:6.4px;white-space:nowrap}\n.sec-scm .scm-m{display:flex;flex-direction:column;gap:4px;padding:5px;border-radius:10px;background:var(--surface-2);border:1px solid var(--line)}\n.sec-scm .scm-m i{width:14px;height:14px;border-radius:5px;background:var(--line);display:block}\n.sec-scm .scm-m i.scm-on{background:var(--accent)}"
+ },
+ {
+  "id": "progress-ring-card",
+  "ar": "حلقة تقدم",
+  "en": "Progress Ring",
+  "cat": "كروت",
+  "desc": "حلقة تقدم ٦٨٪ مع نص توضيحي.",
+  "html": "<section class=\"sec-prc\">\n  <div class=\"prc-ring\"><div><b>68%</b></div></div>\n  <div class=\"prc-tx\"><b>خلصت ٦٨٪ من الكورس</b><p>فاضل ٤ دروس</p></div>\n</section>",
+  "css": ".sec-prc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:10px}\n.sec-prc .prc-ring{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:conic-gradient(var(--accent) 0 68%,var(--line) 68% 100%);display:grid;place-items:center}\n.sec-prc .prc-ring div{width:34px;height:34px;border-radius:50%;background:var(--surface);display:grid;place-items:center}\n.sec-prc .prc-ring b{font-size:7px;color:var(--fg);direction:ltr}\n.sec-prc .prc-tx{min-width:0;display:grid;gap:2px}\n.sec-prc .prc-tx b{font-size:6.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-prc .prc-tx p{margin:0;font-size:5.2px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "kanban-mini-board",
+  "ar": "لوحة كانبان",
+  "en": "Mini Kanban",
+  "cat": "كروت",
+  "desc": "تلات أعمدة كانبان مصغرة.",
+  "html": "<section class=\"sec-kmb\">\n  <b>لوحة الشغل</b>\n  <div class=\"kmb-g\">\n    <div><em>للعمل</em><span></span><span></span></div>\n    <div><em>شغال</em><span class=\"kmb-a\"></span></div>\n    <div><em>خلص</em><span class=\"kmb-d\"></span></div>\n  </div>\n</section>",
+  "css": ".sec-kmb{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:7px}\n.sec-kmb b{font-size:6.4px;white-space:nowrap}\n.sec-kmb .kmb-g{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;min-width:0}\n.sec-kmb .kmb-g div{display:grid;gap:4px;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:5px;min-width:0}\n.sec-kmb em{font-style:normal;font-size:5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-kmb span{height:12px;border-radius:5px;background:var(--surface);border:1px solid var(--line);display:block}\n.sec-kmb span.kmb-a{border-color:var(--accent);background:rgba(99,102,241,.14)}\n.sec-kmb span.kmb-d{background:rgba(16,185,129,.16);border-color:var(--ok)}"
+ },
+ {
+  "id": "media-player-row",
+  "ar": "مشغل صوت",
+  "en": "Audio Player",
+  "cat": "وسائط",
+  "desc": "صف مشغل صوت بزمن التشغيل.",
+  "html": "<section class=\"sec-mpr\">\n  <i class=\"mpr-play\"></i>\n  <div class=\"mpr-bar\"><span></span></div>\n  <em>1:24</em>\n</section>",
+  "css": ".sec-mpr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:8px}\n.sec-mpr .mpr-play{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--accent);position:relative}\n.sec-mpr .mpr-play::after{content:\"\";position:absolute;inset:0;margin:auto;width:0;height:0;border-style:solid;border-width:4px 0 4px 7px;border-color:transparent transparent transparent #fff}\n.sec-mpr .mpr-bar{flex:1 1 auto;min-width:0;height:3px;border-radius:3px;background:var(--line);position:relative}\n.sec-mpr .mpr-bar span{position:absolute;inset-inline-start:0;top:0;bottom:0;width:42%;border-radius:3px;background:var(--accent)}\n.sec-mpr em{flex:0 0 auto;font-style:normal;font-size:5.4px;color:var(--muted);direction:ltr}"
+ },
+ {
+  "id": "code-snippet-card",
+  "ar": "بطاقة كود",
+  "en": "Code Card",
+  "cat": "كروت",
+  "desc": "بطاقة كود بسطرين وزر نسخ.",
+  "html": "<section class=\"sec-csc\">\n  <div class=\"csc-h\"><em>HTML</em><span>نسخ</span></div>\n  <pre>&lt;div class=\"box\"&gt;\n  &lt;b&gt;أهلاً&lt;/b&gt;\n&lt;/div&gt;</pre>\n</section>",
+  "css": ".sec-csc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px;background:var(--surface-2)}\n.sec-csc .csc-h{display:flex;align-items:center;justify-content:space-between;gap:6px}\n.sec-csc em{font-style:normal;font-size:5px;padding:2px 6px;border-radius:5px;background:rgba(99,102,241,.16);color:var(--accent);letter-spacing:.5px}\n.sec-csc span{font-size:5px;color:var(--muted);white-space:nowrap}\n.sec-csc pre{margin:0;font-family:ui-monospace,monospace;font-size:5.6px;line-height:1.7;color:var(--fg);white-space:pre;overflow:hidden;direction:ltr;text-align:left}"
+ },
+ {
+  "id": "form-otp-inputs",
+  "ar": "كود تحقق",
+  "en": "OTP Inputs",
+  "cat": "فورم",
+  "desc": "أربع خانات كود تحقق وإعادة إرسال.",
+  "html": "<section class=\"sec-otp\">\n  <b>كود التحقق</b>\n  <div class=\"otp-b\"><i>4</i><i>8</i><i>2</i><i class=\"otp-on\"></i></div>\n  <p>إعادة إرسال بعد ٣٠ ثانية</p>\n</section>",
+  "css": ".sec-otp{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:7px;justify-items:center}\n.sec-otp b{font-size:6.4px;white-space:nowrap}\n.sec-otp .otp-b{display:flex;gap:5px}\n.sec-otp .otp-b i{font-style:normal;width:20px;height:24px;border-radius:7px;border:1px solid var(--line);background:var(--surface-2);display:grid;place-items:center;font-size:8px;color:var(--fg);direction:ltr}\n.sec-otp .otp-b i.otp-on{border-color:var(--accent);box-shadow:0 0 0 2px rgba(99,102,241,.18)}\n.sec-otp p{margin:0;font-size:5px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "chat-input-row",
+  "ar": "خانة رسالة",
+  "en": "Chat Input",
+  "cat": "فورم",
+  "desc": "خانة كتابة رسالة مع زر إرسال.",
+  "html": "<section class=\"sec-cir\">\n  <div class=\"cir-in\"><em>اكتب رسالة…</em><i></i></div>\n</section>",
+  "css": ".sec-cir{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}\n.sec-cir .cir-in{display:flex;align-items:center;gap:6px;padding:5px 5px 5px 8px;border:1px solid var(--line);border-radius:99px;background:var(--surface-2);min-width:0}\n.sec-cir em{flex:1 1 auto;min-width:0;font-style:normal;font-size:5.4px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cir i{flex:0 0 auto;width:20px;height:20px;border-radius:50%;background:var(--accent);position:relative}\n.sec-cir i::after{content:\"\";position:absolute;inset:0;margin:auto;width:0;height:0;border-style:solid;border-width:4px 7px 4px 0;border-color:transparent #fff transparent transparent}"
+ },
+ {
+  "id": "weather-mini-card",
+  "ar": "بطاقة طقس",
+  "en": "Weather Card",
+  "cat": "كروت",
+  "desc": "بطاقة طقس صغيرة بحرارة ومدينة.",
+  "html": "<section class=\"sec-wmc\">\n  <div class=\"wmc-s\"></div>\n  <div><b>28°</b><p>الغردقة · صافي</p></div>\n</section>",
+  "css": ".sec-wmc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:9px}\n.sec-wmc .wmc-s{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,#f59e0b 0 42%,rgba(245,158,11,.28) 43% 100%);box-shadow:0 0 0 3px rgba(245,158,11,.12)}\n.sec-wmc b{font-size:11px;direction:ltr;display:block;line-height:1.1}\n.sec-wmc p{margin:0;font-size:5.2px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "cart-summary-mini",
+  "ar": "ملخص سلة",
+  "en": "Cart Summary",
+  "cat": "تجارة",
+  "desc": "سطرين منتجات والإجمالي.",
+  "html": "<section class=\"sec-csm\">\n  <div class=\"csm-r\"><span>قميص قطني</span><em>$24</em></div>\n  <div class=\"csm-r\"><span>كاب</span><em>$12</em></div>\n  <div class=\"csm-r csm-t\"><b>الإجمالي</b><em>$36</em></div>\n</section>",
+  "css": ".sec-csm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-csm .csm-r{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}\n.sec-csm .csm-r span{font-size:5.6px;color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-csm .csm-r em{font-style:normal;flex:0 0 auto;font-size:5.8px;color:var(--muted);direction:ltr}\n.sec-csm .csm-t{padding-top:5px;border-top:1px solid var(--line)}\n.sec-csm .csm-t b{font-size:6.4px;white-space:nowrap}\n.sec-csm .csm-t em{font-size:7.4px;color:var(--fg);font-weight:700}"
+ },
+ {
+  "id": "feature-icon-grid",
+  "ar": "شبكة ميزات",
+  "en": "Feature Grid",
+  "cat": "ميزات",
+  "desc": "أربع ميزات بأيقونات مربعة.",
+  "html": "<section class=\"sec-fig\">\n  <div><i></i><b>سريع</b></div>\n  <div><i class=\"fig-2\"></i><b>آمن</b></div>\n  <div><i class=\"fig-3\"></i><b>مرن</b></div>\n  <div><i class=\"fig-4\"></i><b>مدعوم</b></div>\n</section>",
+  "css": ".sec-fig{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.sec-fig div{display:flex;align-items:center;gap:6px;min-width:0}\n.sec-fig i{flex:0 0 auto;width:18px;height:18px;border-radius:6px;background:rgba(99,102,241,.16);border:1px solid var(--accent)}\n.sec-fig i.fig-2{background:rgba(16,185,129,.16);border-color:var(--ok)}\n.sec-fig i.fig-3{background:rgba(245,158,11,.16);border-color:#f59e0b}\n.sec-fig i.fig-4{background:rgba(34,211,238,.16);border-color:#22d3ee}\n.sec-fig b{font-size:5.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "card-metric-sparkline",
+  "ar": "مقياس بخط",
+  "en": "Metric Sparkline",
+  "cat": "كروت",
+  "desc": "رقم كبير مع خط بياني صغير.",
+  "html": "<section class=\"sec-msp\">\n  <div><b>+18.4%</b><p>نمو الشهر</p></div>\n  <svg viewBox=\"0 0 60 22\" preserveAspectRatio=\"none\"><polyline points=\"0,18 10,14 20,16 30,9 40,11 50,4 60,6\" fill=\"none\" stroke=\"var(--ok)\" stroke-width=\"2\"/></svg>\n</section>",
+  "css": ".sec-msp{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:10px}\n.sec-msp b{font-size:10px;direction:ltr;display:block;line-height:1.1;color:var(--ok)}\n.sec-msp p{margin:0;font-size:5.2px;color:var(--muted);white-space:nowrap}\n.sec-msp svg{flex:0 0 auto;width:64px;height:22px}"
  }
 ]
