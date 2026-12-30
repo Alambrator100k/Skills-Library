@@ -7909,5 +7909,95 @@
   "desc": "حقل بريد وزرار في سطر.",
   "html": "<section class=\"sec-fsi3\">\n  <div class=\"fsi3-r\"><i>بريدك</i><em>اشترك</em></div>\n  <span>بريد واحد كل جمعة</span>\n</section>",
   "css": ".sec-fsi3{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-fsi3 .fsi3-r{display:flex;align-items:center;gap:4px;padding:3px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);min-width:0}\n.sec-fsi3 .fsi3-r i{flex:1 1 auto;font-style:normal;font-size:3.7px;color:var(--muted);padding-inline-start:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}\n.sec-fsi3 .fsi3-r em{flex:0 0 auto;font-style:normal;font-size:3.7px;padding:3px 8px;border-radius:6px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-fsi3 span{font-size:3.3px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "hero-two-cards",
+  "ar": "هيرو بكارتين",
+  "en": "Two Card Hero",
+  "cat": "هيرو",
+  "desc": "عنوان وتحته كارتين.",
+  "html": "<section class=\"sec-htc\">\n  <b>ابدأ من هنا</b>\n  <div class=\"htc-r\">\n    <div><i>أقسام</i><span>٩ أنواع</span></div>\n    <div><i>أيقونات</i><span>٤٠ تصنيف</span></div>\n  </div>\n</section>",
+  "css": ".sec-htc{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-htc>b{font-size:5.6px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-htc .htc-r{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n.sec-htc .htc-r div{display:grid;gap:1px;padding:6px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line);min-width:0}\n.sec-htc .htc-r i{font-style:normal;font-size:3.4px;color:var(--muted);white-space:nowrap}\n.sec-htc .htc-r span{font-size:4.6px;white-space:nowrap}"
+ },
+ {
+  "id": "card-badge-list",
+  "ar": "كارت شارات",
+  "en": "Badge List",
+  "cat": "كروت",
+  "desc": "تلات شارات قصيرة.",
+  "html": "<section class=\"sec-cbl\">\n  <b>مميزات سريعة</b>\n  <div class=\"cbl-r\"><i>معاينة</i><i>كود</i><i>مجاني</i></div>\n</section>",
+  "css": ".sec-cbl{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-cbl>b{font-size:4.6px;white-space:nowrap}\n.sec-cbl .cbl-r{display:flex;flex-wrap:wrap;gap:4px;min-width:0}\n.sec-cbl .cbl-r i{font-style:normal;font-size:3.5px;padding:2px 7px;border-radius:99px;background:rgba(34,211,238,.16);border:1px solid rgba(34,211,238,.45);color:#22d3ee;white-space:nowrap}"
+ },
+ {
+  "id": "banner-progress-track",
+  "ar": "شريط تقدم",
+  "en": "Progress Banner",
+  "cat": "تنبيهات",
+  "desc": "إعلان بشريط تقدم.",
+  "html": "<section class=\"sec-bpt\">\n  <div class=\"bpt-t\"><b>اكتملت ٦ من ١٠</b><em>٦٠٪</em></div>\n  <div class=\"bpt-b\"><i style=\"width:60%\"></i></div>\n</section>",
+  "css": ".sec-bpt{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-bpt .bpt-t{display:flex;align-items:center;justify-content:space-between;gap:6px}\n.sec-bpt .bpt-t b{font-size:4.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}\n.sec-bpt .bpt-t em{font-style:normal;font-size:4px;color:var(--accent);white-space:nowrap;direction:ltr}\n.sec-bpt .bpt-b{height:5px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden}\n.sec-bpt .bpt-b i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),rgba(34,211,238,.9))}"
+ },
+ {
+  "id": "table-timeslots",
+  "ar": "جدول مواعيد متاحة",
+  "en": "Time Slots",
+  "cat": "جداول",
+  "desc": "مواعيد بحالة متاح ومحجوز.",
+  "html": "<section class=\"sec-tts\">\n  <div class=\"tts-r\"><span>١٠:٠٠</span><em class=\"ok\">متاح</em></div>\n  <div class=\"tts-r\"><span>١١:٣٠</span><em>محجوز</em></div>\n  <div class=\"tts-r\"><span>٠١:٠٠</span><em class=\"ok\">متاح</em></div>\n</section>",
+  "css": ".sec-tts{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-tts .tts-r{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 0;border-bottom:1px solid var(--line);min-width:0}\n.sec-tts .tts-r:last-child{border-bottom:0}\n.sec-tts .tts-r span{font-size:4.2px;white-space:nowrap;direction:ltr}\n.sec-tts .tts-r em{font-style:normal;font-size:3.4px;padding:2px 7px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);color:var(--muted);white-space:nowrap}\n.sec-tts .tts-r em.ok{background:rgba(34,197,94,.16);border-color:rgba(34,197,94,.5);color:#22c55e}"
+ },
+ {
+  "id": "footer-cookie-note",
+  "ar": "فوتر كوكيز",
+  "en": "Cookie Note",
+  "cat": "فوتر",
+  "desc": "سطر كوكيز وزرار.",
+  "html": "<section class=\"sec-fcn\">\n  <div class=\"fcn-t\"><b>بنستخدم كوكيز</b><span>عشان تحفظ اختياراتك</span></div>\n  <em>تمام</em>\n</section>",
+  "css": ".sec-fcn{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:6px}\n.sec-fcn .fcn-t{display:grid;gap:1px;min-width:0}\n.sec-fcn .fcn-t b{font-size:4.2px;white-space:nowrap}\n.sec-fcn .fcn-t span{font-size:3.3px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-fcn em{flex:0 0 auto;font-style:normal;font-size:3.6px;padding:3px 9px;border-radius:99px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "stats-meter-row",
+  "ar": "عدادات صغيرة",
+  "en": "Meter Row",
+  "cat": "أرقام",
+  "desc": "تلات عدادات بقوس.",
+  "html": "<section class=\"sec-smr\">\n  <div class=\"smr-c\"><div class=\"smr-a\" style=\"--p:75%\"></div><b>٧٥٪</b><span>سرعة</span></div>\n  <div class=\"smr-c\"><div class=\"smr-a\" style=\"--p:50%\"></div><b>٥٠٪</b><span>حمل</span></div>\n  <div class=\"smr-c\"><div class=\"smr-a\" style=\"--p:90%\"></div><b>٩٠٪</b><span>ثبات</span></div>\n</section>",
+  "css": ".sec-smr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}\n.sec-smr .smr-c{display:grid;gap:2px;justify-items:center;min-width:0}\n.sec-smr .smr-a{width:22px;height:22px;border-radius:50%;background:conic-gradient(var(--accent) 0 var(--p),var(--surface-2) var(--p) 100%);position:relative;margin-bottom:1px}\n.sec-smr .smr-a::after{content:\"\";position:absolute;inset:5px;border-radius:50%;background:var(--surface)}\n.sec-smr .smr-c b{font-size:4.4px;white-space:nowrap;direction:ltr}\n.sec-smr .smr-c span{font-size:3.2px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "steps-accordion",
+  "ar": "خطوات أكورديون",
+  "en": "Accordion Steps",
+  "cat": "خطوات",
+  "desc": "تلات خطوات واحدة مفتوحة.",
+  "html": "<section class=\"sec-sac\">\n  <div class=\"sac-r sac-op\"><b>١. اختار القسم</b><span>من المكتبة زي ما هو</span></div>\n  <div class=\"sac-r\"><b>٢. انسخ الكود</b></div>\n  <div class=\"sac-r\"><b>٣. الصقه في صفحتك</b></div>\n</section>",
+  "css": ".sec-sac{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-sac .sac-r{display:grid;gap:1px;padding:5px 6px;border-radius:7px;border:1px solid var(--line);background:var(--surface-2);min-width:0}\n.sec-sac .sac-r b{font-size:3.9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-sac .sac-r span{font-size:3.3px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-sac .sac-op{border-color:rgba(99,102,241,.6);background:rgba(99,102,241,.14)}"
+ },
+ {
+  "id": "pricing-coupon-row",
+  "ar": "سعر بكوبون",
+  "en": "Price Coupon",
+  "cat": "أسعار",
+  "desc": "سعر مع كود خصم.",
+  "html": "<section class=\"sec-pcr\">\n  <div class=\"pcr-h\"><b>الباقة الشهرية</b><em>٤٩</em></div>\n  <div class=\"pcr-c\"><i>SAVE30</i><span>خصم ٣٠٪ بكود</span></div>\n</section>",
+  "css": ".sec-pcr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-pcr .pcr-h{display:flex;align-items:baseline;justify-content:space-between;gap:6px;min-width:0}\n.sec-pcr .pcr-h b{font-size:4.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-pcr .pcr-h em{font-style:normal;font-size:6.4px;line-height:1;white-space:nowrap;direction:ltr}\n.sec-pcr .pcr-c{display:flex;align-items:center;gap:5px;padding-top:4px;border-top:1px dashed var(--line);min-width:0}\n.sec-pcr .pcr-c i{font-style:normal;font-size:3.6px;padding:2px 6px;border-radius:4px;background:rgba(234,179,8,.18);border:1px solid rgba(234,179,8,.5);color:#eab308;letter-spacing:.4px;direction:ltr;white-space:nowrap}\n.sec-pcr .pcr-c span{font-size:3.4px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "card-stats-side",
+  "ar": "كارت بأرقام جانبية",
+  "en": "Side Stats Card",
+  "cat": "كروت",
+  "desc": "نص وأرقام في جنب.",
+  "html": "<section class=\"sec-css2\">\n  <div class=\"css2-t\"><b>أداء أسرع</b><span>صفحة أخف بـ٤٠٪</span></div>\n  <div class=\"css2-n\"><em>٠.٤</em><i>ثانية تحميل</i></div>\n</section>",
+  "css": ".sec-css2{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:8px}\n.sec-css2 .css2-t{display:grid;gap:1px;min-width:0;flex:1 1 auto}\n.sec-css2 .css2-t b{font-size:4.4px;white-space:nowrap}\n.sec-css2 .css2-t span{font-size:3.3px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-css2 .css2-n{flex:0 0 auto;display:grid;gap:0;justify-items:center;padding-inline-start:8px;border-inline-start:1px solid var(--line)}\n.sec-css2 .css2-n em{font-style:normal;font-size:5.2px;white-space:nowrap;direction:ltr;color:var(--accent)}\n.sec-css2 .css2-n i{font-style:normal;font-size:3.1px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "form-feedback-compact",
+  "ar": "فيدباك مصغر",
+  "en": "Compact Feedback",
+  "cat": "فورم",
+  "desc": "تقييم بنجوم وزرار.",
+  "html": "<section class=\"sec-ffc\">\n  <b>قيّم القسم</b>\n  <div class=\"ffc-s\"><i>★</i><i>★</i><i>★</i><i>★</i><i>☆</i></div>\n  <em>ابعت</em>\n</section>",
+  "css": ".sec-ffc{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-ffc>b{font-size:4.2px;white-space:nowrap}\n.sec-ffc .ffc-s{display:flex;gap:3px}\n.sec-ffc .ffc-s i{font-style:normal;font-size:6px;line-height:1;color:#eab308}\n.sec-ffc .ffc-s i:last-child{color:var(--muted)}\n.sec-ffc em{font-style:normal;font-size:3.8px;text-align:center;padding:3px 0;border-radius:6px;background:var(--accent);color:#fff;white-space:nowrap}"
  }
 ]
