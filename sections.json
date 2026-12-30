@@ -4489,5 +4489,95 @@
   "desc": "سؤال كبير على جنب وجواب سطرين على الجنب التاني.",
   "html": "<section class=\"sec-fsa\">\n  <b>الأقسام بتشتغل من غير أي مكتبة؟</b>\n  <div><p>أيوه، كل قسم HTML وCSS لوحده، بتلصقه في أي صفحة وبيشتغل على طول.</p><small>مفيش جافاسكربت مطلوب</small></div>\n</section>",
   "css": ".sec-fsa{box-sizing:border-box;width:100%;display:grid;grid-template-columns:.9fr 1.1fr;gap:9px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);align-items:start}\n.sec-fsa>b{font-size:8.5px;line-height:1.5}\n.sec-fsa p{margin:0;font-size:7.2px;color:var(--muted);line-height:1.65}\n.sec-fsa small{display:block;margin-top:4px;font-size:6.5px;color:var(--accent);white-space:nowrap}"
+ },
+ {
+  "id": "hero-announcement-bar",
+  "ar": "هيرو بشريط إعلان",
+  "en": "Hero With Announcement",
+  "cat": "هيرو",
+  "desc": "شريط إعلان رفيع فوق عنوان وسطر وزرين.",
+  "html": "<section class=\"sec-hab\">\n  <div class=\"bar\">جديد: ١٠ أقسام كل أسبوع <a href=\"#\">شوف</a></div>\n  <b>ابدأ صفحتك في دقايق</b>\n  <small>أقسام جاهزة بتنسخها وتلصقها على طول.</small>\n  <div class=\"bt\"><a href=\"#\">اتفرج</a><a href=\"#\" class=\"gh\">اعرف أكتر</a></div>\n</section>",
+  "css": ".sec-hab{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:15px;background:var(--surface);display:grid;gap:5px}\n.sec-hab .bar{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:5px 9px;border-radius:20px;background:var(--surface-2);font-size:6.5px;color:var(--muted);margin-bottom:4px;min-width:0}\n.sec-hab .bar a{text-decoration:none;color:var(--accent);white-space:nowrap}\n.sec-hab>b{font-size:11px;line-height:1.4}\n.sec-hab>small{font-size:7px;color:var(--muted);line-height:1.5}\n.sec-hab .bt{display:flex;gap:6px;margin-top:3px}\n.sec-hab .bt a{text-decoration:none;font-size:7px;padding:6px 13px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-hab .bt a.gh{background:transparent;color:inherit;border:1px solid var(--line)}"
+ },
+ {
+  "id": "features-numbered-steps",
+  "ar": "ميزات بخطوات مرقّمة",
+  "en": "Numbered Feature Steps",
+  "cat": "ميزات",
+  "desc": "ثلاث ميزات بأرقام كبيرة على الجنب وعنوان وسطر.",
+  "html": "<section class=\"sec-fns\">\n  <div><b>١</b><p><b>اختار القسم</b><small>شوف المعاينة قبل أي حاجة</small></p></div>\n  <div><b>٢</b><p><b>انسخ الكود</b><small>HTML وCSS في كليك واحدة</small></p></div>\n  <div><b>٣</b><p><b>عدّل وانشر</b><small>غيّر اللون والكلام وخلاص</small></p></div>\n</section>",
+  "css": ".sec-fns{box-sizing:border-box;width:100%;display:grid;gap:7px}\n.sec-fns>div{display:flex;align-items:center;gap:10px;padding:9px 11px;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}\n.sec-fns>div>b{flex:none;font-size:15px;color:var(--accent);line-height:1;width:18px;text-align:center}\n.sec-fns p{margin:0;min-width:0;display:grid;gap:2px}\n.sec-fns p b{font-size:8px}\n.sec-fns small{font-size:6.8px;color:var(--muted);line-height:1.4}"
+ },
+ {
+  "id": "pricing-checks-two",
+  "ar": "سعرين بقوائم ميزات",
+  "en": "Two Plans With Checks",
+  "cat": "أسعار",
+  "desc": "كاردين سعر وكل واحد بقائمة ميزات بعلامات.",
+  "html": "<section class=\"sec-pc2\">\n  <div><b>شخصي</b><strong>٢٩</strong><ul><li>١٠ أقسام</li><li>دعم بالإيميل</li></ul><a href=\"#\">اختار</a></div>\n  <div class=\"hot\"><b>فريق</b><strong>٧٩</strong><ul><li>كل الأقسام</li><li>دعم فوري</li></ul><a href=\"#\">اختار</a></div>\n</section>",
+  "css": ".sec-pc2{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.sec-pc2>div{min-width:0;padding:10px 9px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:grid;gap:4px;justify-items:center}\n.sec-pc2>div.hot{border-color:var(--accent)}\n.sec-pc2 b{font-size:7px;color:var(--muted);white-space:nowrap}\n.sec-pc2 strong{font-size:13px;white-space:nowrap}\n.sec-pc2 ul{margin:2px 0 0;padding:0;list-style:none;display:grid;gap:3px;justify-items:center}\n.sec-pc2 li{font-size:6.5px;color:var(--muted);white-space:nowrap}\n.sec-pc2 li::before{content:\"✓ \";color:var(--accent)}\n.sec-pc2 a{text-decoration:none;margin-top:4px;font-size:6.5px;padding:5px 12px;border-radius:7px;border:1px solid var(--line);color:inherit;white-space:nowrap}\n.sec-pc2 .hot a{background:var(--accent);border-color:var(--accent);color:#fff}"
+ },
+ {
+  "id": "table-summary-footer",
+  "ar": "جدول بصف إجمالي",
+  "en": "Table With Summary",
+  "cat": "جداول",
+  "desc": "جدول بخانتين وصف إجمالي غامق في الآخر.",
+  "html": "<section class=\"sec-tsf\">\n  <div class=\"hd\"><span>البند</span><span>القيمة</span></div>\n  <div><span>تصميم</span><span>١٬٢٠٠</span></div>\n  <div><span>برمجة</span><span>٢٬٤٠٠</span></div>\n  <div class=\"sum\"><span>الإجمالي</span><span>٣٬٦٠٠</span></div>\n</section>",
+  "css": ".sec-tsf{box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:var(--surface)}\n.sec-tsf>div{display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 11px;font-size:7px;min-width:0}\n.sec-tsf>div+div{border-top:1px solid var(--line)}\n.sec-tsf .hd{font-size:6.3px;color:var(--muted);font-weight:700}\n.sec-tsf span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-tsf .sum{background:var(--surface-2);font-weight:700;font-size:7.5px}"
+ },
+ {
+  "id": "dash-activity-feed",
+  "ar": "لوحة بخلاصة نشاط",
+  "en": "Activity Feed Dashboard",
+  "cat": "لوحات تحكم",
+  "desc": "عنوان وثلاث أسطر نشاط بنقطة ووقت.",
+  "html": "<section class=\"sec-daf\">\n  <div class=\"hd\"><b>آخر النشاط</b><small>اليوم</small></div>\n  <div><i></i><p>نشر قسم الهيرو</p><small>١٠:٢٠</small></div>\n  <div><i></i><p>تعديل كارت السعر</p><small>٠٩:٤٥</small></div>\n  <div><i class=\"mut\"></i><p>مسوّدة جديدة</p><small>أمس</small></div>\n</section>",
+  "css": ".sec-daf{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:0}\n.sec-daf .hd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:7px;border-bottom:1px solid var(--line)}\n.sec-daf .hd b{font-size:8px}\n.sec-daf .hd small{font-size:6.5px;color:var(--muted);white-space:nowrap}\n.sec-daf>div:not(.hd){display:flex;align-items:center;gap:8px;padding:7px 0;min-width:0}\n.sec-daf>div+div:not(.hd){border-top:1px solid var(--line)}\n.sec-daf i{flex:none;width:6px;height:6px;border-radius:50%;background:var(--accent)}\n.sec-daf i.mut{background:var(--line)}\n.sec-daf p{margin:0;flex:1;min-width:0;font-size:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-daf>div>small{font-size:6.3px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "stats-bars-three",
+  "ar": "إحصائيات بأشرطة",
+  "en": "Stats With Bars",
+  "cat": "كروت إحصائية",
+  "desc": "ثلاث إحصائيات وكل واحدة بشريط نسبة تحتها.",
+  "html": "<section class=\"sec-sb3\">\n  <div><span>أقسام</span><b>١٢٤</b><i><em style=\"width:78%\"></em></i></div>\n  <div><span>أيقونات</span><b>٣٢٠</b><i><em style=\"width:56%\"></em></i></div>\n  <div><span>بالِتات</span><b>٢٤</b><i><em style=\"width:34%\"></em></i></div>\n</section>",
+  "css": ".sec-sb3{box-sizing:border-box;width:100%;display:grid;gap:7px;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-sb3>div{display:grid;grid-template-columns:1fr auto;gap:3px 8px;align-items:center;min-width:0}\n.sec-sb3 span{font-size:7px;color:var(--muted);white-space:nowrap}\n.sec-sb3 b{font-size:8px;white-space:nowrap}\n.sec-sb3 i{grid-column:1/-1;display:block;height:4px;border-radius:20px;background:var(--surface-2);overflow:hidden}\n.sec-sb3 em{display:block;height:100%;border-radius:20px;background:var(--accent)}"
+ },
+ {
+  "id": "testimonial-logo-row",
+  "ar": "آراء مع شعارات",
+  "en": "Testimonial With Logos",
+  "cat": "آراء",
+  "desc": "رأي قصير وتحته أربع شعارات صغيرة رمادية.",
+  "html": "<section class=\"sec-tlr2\">\n  <p>«بنستخدم الأقسام في كل مشروع جديد، ووفرت علينا أيام.»</p>\n  <small>مينا عبد الله، مدير منتج</small>\n  <div class=\"lg\"><span>نور</span><span>ميدان</span><span>ركيزة</span><span>بُعد</span></div>\n</section>",
+  "css": ".sec-tlr2{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:4px;text-align:center}\n.sec-tlr2 p{margin:0;font-size:8px;line-height:1.65}\n.sec-tlr2>small{font-size:6.5px;color:var(--muted)}\n.sec-tlr2 .lg{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:7px;padding-top:8px;border-top:1px solid var(--line)}\n.sec-tlr2 .lg span{font-size:7px;color:var(--muted);opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "team-featured-card",
+  "ar": "فريق بكارت بارز",
+  "en": "Featured Team Card",
+  "cat": "فريق",
+  "desc": "عضو بارز بصورة كبيرة واسم ودور وسطر تعريف.",
+  "html": "<section class=\"sec-tfc\">\n  <i>صورة</i>\n  <div><b>سلمى عبد الرحمن</b><small>مسؤولة التصميم</small><p>بتراجع كل قسم قبل النشر وبتظبط التفاصيل الصغيرة.</p></div>\n</section>",
+  "css": ".sec-tfc{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:auto 1fr;gap:9px;align-items:center}\n.sec-tfc i{flex:none;width:54px;height:54px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font-size:7px;color:var(--muted);background:repeating-linear-gradient(45deg,var(--surface-2) 0 6px,transparent 6px 12px)}\n.sec-tfc div{min-width:0;display:grid;gap:2px}\n.sec-tfc b{font-size:8.5px}\n.sec-tfc small{font-size:6.5px;color:var(--accent);white-space:nowrap}\n.sec-tfc p{margin:3px 0 0;font-size:6.8px;color:var(--muted);line-height:1.5}"
+ },
+ {
+  "id": "form-login-card",
+  "ar": "كارت تسجيل دخول",
+  "en": "Login Card",
+  "cat": "فورم",
+  "desc": "كارت تسجيل دخول بخانتين وزرار وسطر تحت.",
+  "html": "<section class=\"sec-flc\">\n  <b>أهلًا بيك تاني</b>\n  <input placeholder=\"الإيميل\">\n  <input type=\"password\" placeholder=\"كلمة السر\">\n  <a href=\"#\">ادخل</a>\n  <small>نسيت كلمة السر؟ <a href=\"#\">استرجعها</a></small>\n</section>",
+  "css": ".sec-flc{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:7px}\n.sec-flc>b{font-size:9px;text-align:center}\n.sec-flc input{min-width:0;width:100%;font:inherit;font-size:8px;padding:8px 9px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);color:inherit;outline:none}\n.sec-flc>a{text-decoration:none;text-align:center;font-size:8px;padding:8px;border-radius:9px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-flc small{font-size:6.5px;color:var(--muted);text-align:center}\n.sec-flc small a{color:var(--accent);text-decoration:none}"
+ },
+ {
+  "id": "cta-app-badges",
+  "ar": "دعوة بأزرار تحميل",
+  "en": "CTA App Badges",
+  "cat": "دعوة",
+  "desc": "عنوان وسطر وزرارين شكل متجر التطبيقات.",
+  "html": "<section class=\"sec-cab\">\n  <b>خد المكتبة معاك</b>\n  <small>الأقسام بتفتح على أي جهاز.</small>\n  <div class=\"bd\"><a href=\"#\"><i>◆</i><span><small>حمّل من</small>المتجر</span></a><a href=\"#\"><i>◈</i><span><small>جرّب على</small>الويب</span></a></div>\n</section>",
+  "css": ".sec-cab{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:15px;background:var(--surface);display:grid;gap:4px;justify-items:center;text-align:center}\n.sec-cab>b{font-size:9.5px}\n.sec-cab>small{font-size:7px;color:var(--muted)}\n.sec-cab .bd{display:flex;gap:6px;margin-top:5px;width:100%}\n.sec-cab .bd a{flex:1;min-width:0;text-decoration:none;display:flex;align-items:center;gap:6px;padding:6px 8px;border:1px solid var(--line);border-radius:9px;color:inherit;background:var(--surface-2)}\n.sec-cab .bd i{font-style:normal;font-size:10px;color:var(--accent);line-height:1}\n.sec-cab .bd span{display:grid;gap:0;font-size:7px;white-space:nowrap;text-align:right;min-width:0;overflow:hidden}\n.sec-cab .bd span small{font-size:5.8px;color:var(--muted)}"
  }
 ]
