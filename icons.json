@@ -10146,5 +10146,185 @@
   "color": "#A16207",
   "desc": "لافتة صغيرة مغروزة في الأرض.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3h6v7H9z\"/><path d=\"M12 10v11\"/><path d=\"M7 21h10\"/><path d=\"M11 6h2\"/></svg>"
+ },
+ {
+  "id": "fork-knife",
+  "ar": "شوكة وسكينة",
+  "en": "Fork and Knife",
+  "cat": "مطبخ",
+  "color": "#475569",
+  "desc": "شوكة وسكينة جنب بعض.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3v7a2 2 0 0 0 4 0V3\"/><path d=\"M8 12v9\"/><path d=\"M17 3c2 0 2 3 2 6s-1 3-2 3-2 0-2-3 0-6 2-6z\"/><path d=\"M17 12v9\"/></svg>"
+ },
+ {
+  "id": "clipboard",
+  "ar": "كلبشة أوراق",
+  "en": "Clipboard",
+  "cat": "مكتب",
+  "color": "#0E7490",
+  "desc": "لوح بمشبك وورقة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><rect x=\"9\" y=\"2\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"M9 11h6M9 15h4\"/></svg>"
+ },
+ {
+  "id": "whiteboard",
+  "ar": "سبورة",
+  "en": "Whiteboard",
+  "cat": "مكتب",
+  "color": "#0284C7",
+  "desc": "سبورة بحامل وعلامة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M7 8h7M7 11h4\"/><path d=\"M8 16v4M16 16v4\"/><path d=\"M18 12l2 1\"/></svg>"
+ },
+ {
+  "id": "marker",
+  "ar": "قلم ماركر",
+  "en": "Marker",
+  "cat": "مكتب",
+  "color": "#9333EA",
+  "desc": "قلم بغطاء وسن.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3h8v4H8z\"/><path d=\"M9 7h6v11H9z\"/><path d=\"M10 18h4l-2 4z\"/></svg>"
+ },
+ {
+  "id": "headset",
+  "ar": "هيدست",
+  "en": "Headset",
+  "cat": "مكتب",
+  "color": "#4338CA",
+  "desc": "سماعة بميكروفون.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 14v-2a8 8 0 0 1 16 0v2\"/><rect x=\"2\" y=\"13\" width=\"4\" height=\"6\" rx=\"2\"/><rect x=\"18\" y=\"13\" width=\"4\" height=\"6\" rx=\"2\"/><path d=\"M20 19v2h-6\"/></svg>"
+ },
+ {
+  "id": "peeler",
+  "ar": "قشارة",
+  "en": "Peeler",
+  "cat": "مطبخ",
+  "color": "#15803D",
+  "desc": "قشارة بمقبض وشفرتين.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20 12 8\"/><path d=\"M11 5l6 6\"/><path d=\"M13 4l7 7\"/><path d=\"M9 10l4 4\"/></svg>"
+ },
+ {
+  "id": "chopping-knife",
+  "ar": "سكينة تقطيع",
+  "en": "Chopping Knife",
+  "cat": "مطبخ",
+  "color": "#B91C1C",
+  "desc": "سكينة بنصل عريض ومقبض.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 14h12l-2 4H4z\"/><path d=\"M15 15l5-3 1 3-4 3z\"/></svg>"
+ },
+ {
+  "id": "mortar-pestle",
+  "ar": "مدقة وهاون",
+  "en": "Mortar and Pestle",
+  "cat": "مطبخ",
+  "color": "#7F1D1D",
+  "desc": "هاون بمدقة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 11h14a7 7 0 0 1-14 0z\"/><path d=\"M11 11V6\"/><path d=\"M9 6h4l-1-3h-2z\"/><path d=\"M4 21h14\"/></svg>"
+ },
+ {
+  "id": "lunch-box",
+  "ar": "علبة غداء",
+  "en": "Lunch Box",
+  "cat": "مطبخ",
+  "color": "#EA580C",
+  "desc": "علبة بمقبض وغطاء.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"9\" width=\"18\" height=\"11\" rx=\"2\"/><path d=\"M3 13h18\"/><path d=\"M9 9V7h6v2\"/></svg>"
+ },
+ {
+  "id": "coffee-grinder",
+  "ar": "مطحنة قهوة",
+  "en": "Coffee Grinder",
+  "cat": "مطبخ",
+  "color": "#78350F",
+  "desc": "مطحنة بغطاء وذراع.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 10h10v10H6z\"/><path d=\"M6 10V7h10v3\"/><path d=\"M16 6h3v3\"/><path d=\"M8 15h6\"/></svg>"
+ },
+ {
+  "id": "tea-pot",
+  "ar": "براد شاي",
+  "en": "Tea Pot",
+  "cat": "مطبخ",
+  "color": "#A21CAF",
+  "desc": "براد بمقبض وفوهة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9h9a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z\"/><path d=\"M6 12 2 9v5l4-2\"/><path d=\"M18 11c2 0 2 3 0 3\"/><path d=\"M11 9V7h2v2\"/></svg>"
+ },
+ {
+  "id": "ice-cube-tray",
+  "ar": "قالب تلج",
+  "en": "Ice Cube Tray",
+  "cat": "مطبخ",
+  "color": "#0891B2",
+  "desc": "قالب بست خانات.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"2\"/><path d=\"M9 7v10M15 7v10M3 12h18\"/></svg>"
+ },
+ {
+  "id": "sticky-notes",
+  "ar": "ورق لاصق",
+  "en": "Sticky Notes",
+  "cat": "مكتب",
+  "color": "#CA8A04",
+  "desc": "ورقتين لاصقتين مكدستين.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 3h10v10H5z\"/><path d=\"M9 7h10v10H9z\"/><path d=\"M12 11h4M12 14h3\"/></svg>"
+ },
+ {
+  "id": "hole-punch",
+  "ar": "خرامة ورق",
+  "en": "Hole Punch",
+  "cat": "مكتب",
+  "color": "#334155",
+  "desc": "خرامة بذراع ودبوسين.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16v6H4z\"/><path d=\"M6 12V8h12v4\"/><circle cx=\"8\" cy=\"16\" r=\"1\"/><circle cx=\"16\" cy=\"16\" r=\"1\"/></svg>"
+ },
+ {
+  "id": "sharpener",
+  "ar": "مبراة",
+  "en": "Sharpener",
+  "cat": "مكتب",
+  "color": "#C2410C",
+  "desc": "مبراة بفتحة وشفر.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"7\" width=\"14\" height=\"10\" rx=\"2\"/><circle cx=\"13\" cy=\"12\" r=\"2.6\"/><path d=\"M8 7v10\"/><path d=\"M8 12h2.4\"/><path d=\"M16 7l1.5-2.5\"/></svg>"
+ },
+ {
+  "id": "pencil-case",
+  "ar": "مقلمة",
+  "en": "Pencil Case",
+  "cat": "مكتب",
+  "color": "#BE185D",
+  "desc": "مقلمة بسحاب وأقلام.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9h18v8H3z\"/><path d=\"M3 12h18\"/><path d=\"M6 9V7h4v2M14 9V7h4v2\"/><path d=\"M16 9v8\"/></svg>"
+ },
+ {
+  "id": "desk-calendar",
+  "ar": "تقويم مكتب",
+  "en": "Desk Calendar",
+  "cat": "مكتب",
+  "color": "#0F766E",
+  "desc": "تقويم بحلقتين وأرقام.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"15\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"M8 3v4M16 3v4\"/><path d=\"M7 14h3M13 14h3M7 17h3\"/></svg>"
+ },
+ {
+  "id": "document-tray",
+  "ar": "صينية أوراق",
+  "en": "Document Tray",
+  "cat": "مكتب",
+  "color": "#64748B",
+  "desc": "صينية ملفات بطبقتين.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18l-2 4H5z\"/><path d=\"M5 14h14v5H5z\"/><path d=\"M8 7h8\"/></svg>"
+ },
+ {
+  "id": "name-badge",
+  "ar": "كارت اسم",
+  "en": "Name Badge",
+  "cat": "مكتب",
+  "color": "#2563EB",
+  "desc": "كارت بمشبك وسطرين.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"6\" width=\"14\" height=\"12\" rx=\"2\"/><path d=\"M9 3h6\"/><path d=\"M9 10h6M9 13h4\"/><path d=\"M12 3v3\"/></svg>"
+ },
+ {
+  "id": "desk-fan",
+  "ar": "مروحة مكتب",
+  "en": "Desk Fan",
+  "cat": "مكتب",
+  "color": "#0EA5A4",
+  "desc": "مروحة دايرية بقاعدة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"9\" r=\"6\"/><circle cx=\"12\" cy=\"9\" r=\"1.6\"/><path d=\"M12 3v3M12 12v3M6 9h3M15 9h3\"/><path d=\"M9 20h6M12 15v5\"/></svg>"
  }
 ]
