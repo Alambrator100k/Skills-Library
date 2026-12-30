@@ -6739,5 +6739,95 @@
   "desc": "مقياس توصية من ٠ لـ١٠ مع رقم مختار.",
   "html": "<section class=\"sec-nps\">\n  <b>قد إيه ترشحنا لصاحبك؟</b>\n  <div class=\"nps-s\"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i class=\"nps-on\">9</i><i>10</i></div>\n</section>",
   "css": ".sec-nps{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-nps b{font-size:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-nps .nps-s{display:flex;gap:2px}\n.sec-nps .nps-s i{flex:1 1 0;height:15px;border-radius:4px;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font-size:4.2px;color:var(--muted);background:var(--surface-2);direction:ltr}\n.sec-nps .nps-s i.nps-on{background:var(--ok);border-color:var(--ok);color:#fff}"
+ },
+ {
+  "id": "hero-search-box",
+  "ar": "بحث في الهيرو",
+  "en": "Hero Search",
+  "cat": "هيرو",
+  "desc": "عنوان وخانة بحث بزر.",
+  "html": "<section class=\"sec-hsb\">\n  <b>دور على اللي محتاجه</b>\n  <div class=\"hsb-f\"><em>اكتب كلمة…</em><span>بحث</span></div>\n  <p>٤٩٧٠ عنصر جاهز</p>\n</section>",
+  "css": ".sec-hsb{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-hsb b{font-size:7px;white-space:nowrap}\n.sec-hsb .hsb-f{display:flex;align-items:center;gap:5px;padding:4px 4px 4px 8px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);min-width:0}\n.sec-hsb em{flex:1 1 auto;min-width:0;font-style:normal;font-size:5.2px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-hsb span{flex:0 0 auto;font-size:5.2px;padding:4px 9px;border-radius:7px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-hsb p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "category-chips-row",
+  "ar": "شرائح تصنيفات",
+  "en": "Category Chips",
+  "cat": "واجهة",
+  "desc": "خمس شرائح تصنيف وواحدة نشطة.",
+  "html": "<section class=\"sec-ccr\">\n  <b>التصنيفات</b>\n  <div class=\"ccr-w\"><em class=\"ccr-on\">الكل</em><em>تصميم</em><em>كود</em><em>كروت</em><em>جداول</em></div>\n</section>",
+  "css": ".sec-ccr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-ccr b{font-size:6.2px;white-space:nowrap}\n.sec-ccr .ccr-w{display:flex;gap:4px;min-width:0;overflow:hidden}\n.sec-ccr em{font-style:normal;flex:0 0 auto;font-size:4.8px;padding:3px 8px;border-radius:99px;border:1px solid var(--line);color:var(--muted);background:var(--surface-2);white-space:nowrap}\n.sec-ccr em.ccr-on{background:var(--accent);border-color:var(--accent);color:#fff}"
+ },
+ {
+  "id": "table-actions-bar",
+  "ar": "شريط أدوات جدول",
+  "en": "Table Actions",
+  "cat": "جداول",
+  "desc": "شريط فلتر وأزرار فوق جدول.",
+  "html": "<section class=\"sec-tab\">\n  <div class=\"tab-l\"><em>فلتر</em><em>تصدير</em></div>\n  <span>إضافة صف</span>\n</section>",
+  "css": ".sec-tab{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:6px;padding:9px 12px}\n.sec-tab .tab-l{display:flex;gap:4px;min-width:0}\n.sec-tab em{font-style:normal;font-size:4.8px;padding:3px 8px;border-radius:6px;border:1px solid var(--line);color:var(--muted);background:var(--surface-2);white-space:nowrap}\n.sec-tab span{flex:0 0 auto;font-size:5px;padding:4px 9px;border-radius:7px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "blog-meta-row",
+  "ar": "ميتا مقال",
+  "en": "Blog Meta",
+  "cat": "محتوى",
+  "desc": "صف كاتب وتاريخ ووقت قراءة.",
+  "html": "<section class=\"sec-bmr\">\n  <i class=\"bmr-a\">أ</i>\n  <b>أيمن</b>\n  <em>١٥ ديسمبر</em>\n  <s></s>\n  <em>٦ دقايق</em>\n</section>",
+  "css": ".sec-bmr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:6px;padding:10px 12px;min-width:0}\n.sec-bmr .bmr-a{flex:0 0 auto;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#22d3ee);display:grid;place-items:center;font-style:normal;font-size:5px;color:#fff}\n.sec-bmr b{flex:0 0 auto;font-size:5.2px;white-space:nowrap}\n.sec-bmr em{flex:0 0 auto;font-style:normal;font-size:4.8px;color:var(--muted);white-space:nowrap}\n.sec-bmr s{flex:1 1 auto;height:1px;background:var(--line);display:block;min-width:6px;text-decoration:none}"
+ },
+ {
+  "id": "gallery-masonry-mini",
+  "ar": "شبكة صور",
+  "en": "Masonry Grid",
+  "cat": "معرض",
+  "desc": "خمس صور بارتفاعات مختلفة.",
+  "html": "<section class=\"sec-gmm\">\n  <div class=\"gmm-a\"></div><div class=\"gmm-b\"></div><div class=\"gmm-c\"></div><div class=\"gmm-d\"></div><div class=\"gmm-e\"></div>\n</section>",
+  "css": ".sec-gmm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;grid-template-columns:1fr 1fr 1fr;grid-auto-rows:22px;gap:4px}\n.sec-gmm div{border-radius:6px;background:repeating-linear-gradient(45deg,var(--surface-2) 0 5px,var(--line) 5px 6px);border:1px solid var(--line)}\n.sec-gmm .gmm-a{grid-row:span 2;background:repeating-linear-gradient(45deg,rgba(99,102,241,.14) 0 5px,rgba(99,102,241,.4) 5px 6px)}\n.sec-gmm .gmm-b{grid-column:span 2}\n.sec-gmm .gmm-e{grid-column:span 2;background:repeating-linear-gradient(-45deg,rgba(34,211,238,.14) 0 5px,rgba(34,211,238,.4) 5px 6px)}"
+ },
+ {
+  "id": "profile-completion-bar",
+  "ar": "إكمال الملف",
+  "en": "Profile Completion",
+  "cat": "كروت",
+  "desc": "شريط نسبة إكمال وخطوة جاية.",
+  "html": "<section class=\"sec-pcb\">\n  <div class=\"pcb-h\"><b>ملفك مكتمل ٧٥٪</b><em>٣ خطوات</em></div>\n  <div class=\"pcb-bar\"><i style=\"width:75%\"></i></div>\n  <p>ضيف صورة وشعار الشركة</p>\n</section>",
+  "css": ".sec-pcb{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-pcb .pcb-h{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}\n.sec-pcb b{font-size:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-pcb em{flex:0 0 auto;font-style:normal;font-size:4.6px;color:var(--muted);white-space:nowrap}\n.sec-pcb .pcb-bar{height:5px;border-radius:5px;background:var(--line);overflow:hidden}\n.sec-pcb .pcb-bar i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--accent),#22d3ee)}\n.sec-pcb p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "search-result-row",
+  "ar": "صف نتيجة بحث",
+  "en": "Search Result",
+  "cat": "كروت",
+  "desc": "نتيجة بحث بعنوان ووصف ورابط.",
+  "html": "<section class=\"sec-srr\">\n  <b>أقسام جاهزة للنسخ</b>\n  <p>أكثر من ٧٤٩ قسم بمعاينة حية وكود.</p>\n  <em>#/sections</em>\n</section>",
+  "css": ".sec-srr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px}\n.sec-srr b{font-size:6.2px;color:var(--accent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-srr p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-srr em{font-style:normal;font-size:4.4px;color:var(--ok);direction:ltr;text-align:right;white-space:nowrap}"
+ },
+ {
+  "id": "sidebar-filter-group",
+  "ar": "مجموعة فلتر",
+  "en": "Filter Group",
+  "cat": "واجهة",
+  "desc": "مجموعة فلتر بخمس خيارات.",
+  "html": "<section class=\"sec-sfg\">\n  <b>المستوى</b>\n  <div class=\"sfg-o\"><i class=\"sfg-c\"></i><span>مبتدئ</span></div>\n  <div class=\"sfg-o\"><i class=\"sfg-c sfg-on\"></i><span>متوسط</span></div>\n  <div class=\"sfg-o\"><i class=\"sfg-c\"></i><span>متقدم</span></div>\n</section>",
+  "css": ".sec-sfg{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-sfg b{font-size:6.2px;white-space:nowrap}\n.sec-sfg .sfg-o{display:flex;align-items:center;gap:6px;min-width:0}\n.sec-sfg .sfg-c{flex:0 0 auto;width:10px;height:10px;border-radius:3px;border:1.5px solid var(--line);display:block;position:relative}\n.sec-sfg .sfg-c.sfg-on{background:var(--accent);border-color:var(--accent)}\n.sec-sfg .sfg-c.sfg-on::after{content:\"\";position:absolute;inset:0;margin:auto;width:4px;height:2px;border-left:1.5px solid #fff;border-bottom:1.5px solid #fff;transform:rotate(-45deg) translate(0,-1px)}\n.sec-sfg span{font-size:5px;color:var(--fg);white-space:nowrap}"
+ },
+ {
+  "id": "code-tabs-switch",
+  "ar": "تبويبات كود",
+  "en": "Code Tabs",
+  "cat": "كروت",
+  "desc": "تبويبات لغات مع سطر كود.",
+  "html": "<section class=\"sec-cts\">\n  <div class=\"cts-t\"><em class=\"cts-on\">HTML</em><em>CSS</em><em>JS</em></div>\n  <pre>&lt;b class=\"x\"&gt;Hello&lt;/b&gt;</pre>\n</section>",
+  "css": ".sec-cts{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px;background:var(--surface-2)}\n.sec-cts .cts-t{display:flex;gap:4px;min-width:0}\n.sec-cts em{font-style:normal;font-size:4.8px;padding:2px 7px;border-radius:5px;color:var(--muted);white-space:nowrap;direction:ltr}\n.sec-cts em.cts-on{background:rgba(99,102,241,.18);color:var(--accent)}\n.sec-cts pre{margin:0;font-family:ui-monospace,monospace;font-size:5.2px;line-height:1.7;color:var(--fg);white-space:pre;overflow:hidden;direction:ltr;text-align:left}"
+ },
+ {
+  "id": "faq-price-mini",
+  "ar": "سؤال سعر",
+  "en": "Pricing FAQ",
+  "cat": "أسعار",
+  "desc": "سؤال وجواب تحت بطاقة سعر.",
+  "html": "<section class=\"sec-fpm\">\n  <div class=\"fpm-q\"><b>أقدر ألغي في أي وقت؟</b><i>+</i></div>\n  <p>أيوه، الإلغاء فوري ومن غير رسوم.</p>\n</section>",
+  "css": ".sec-fpm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-fpm .fpm-q{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}\n.sec-fpm b{font-size:5.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-fpm i{flex:0 0 auto;font-style:normal;font-size:8px;color:var(--accent);line-height:1}\n.sec-fpm p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
  }
 ]
