@@ -13326,5 +13326,145 @@
   "cat": "حدادة",
   "color": "#f59e0b",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3l6 9M18 3l-6 9\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><circle cx=\"18\" cy=\"18\" r=\"3\"/><path d=\"M9 15l6-3\"/></svg>"
+ },
+ {
+  "id": "clay-pot",
+  "ar": "قلة فخار",
+  "cat": "خزف",
+  "color": "#ef4444",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 3h4v3l3 4c1 1.5 1 3 1 4a6 6 0 0 1-12 0c0-1 0-2.5 1-4l3-4V3Z\"/><path d=\"M8 12h8\"/></svg>"
+ },
+ {
+  "id": "pottery-wheel",
+  "ar": "عجلة فخار",
+  "cat": "خزف",
+  "color": "#10b981",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"17\" rx=\"8\" ry=\"3\"/><path d=\"M12 14V9\"/><path d=\"M8 9h8l-1-5H9L8 9Z\"/></svg>"
+ },
+ {
+  "id": "kiln",
+  "ar": "فرن فخار",
+  "cat": "خزف",
+  "color": "#a855f7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 21V9a7 7 0 0 1 14 0v12\"/><path d=\"M9 21v-5a3 3 0 0 1 6 0v5\"/><path d=\"M12 3V1\"/></svg>"
+ },
+ {
+  "id": "vase-tall",
+  "ar": "مزهرية",
+  "cat": "خزف",
+  "color": "#ec4899",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ec4899\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 3h4l-1 5c3 1.5 4 3.5 4 6a5 5 0 0 1-10 0c0-2.5 1-4.5 4-6l-1-5Z\"/></svg>"
+ },
+ {
+  "id": "ceramic-bowl",
+  "ar": "طبق فخار",
+  "cat": "خزف",
+  "color": "#f97316",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 10h18c0 5-4 8-9 8s-9-3-9-8Z\"/><path d=\"M7 18h10\"/></svg>"
+ },
+ {
+  "id": "clay-mug",
+  "ar": "كوب فخار",
+  "cat": "خزف",
+  "color": "#84cc16",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 7h10v10a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V7Z\"/><path d=\"M15 10h3a2 2 0 0 1 0 5h-3\"/></svg>"
+ },
+ {
+  "id": "terracotta-tile",
+  "ar": "بلاطة",
+  "cat": "خزف",
+  "color": "#14b8a6",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#14b8a6\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"2\"/><path d=\"M3.5 9h17M3.5 15h17M9 3.5v17M15 3.5v17\"/></svg>"
+ },
+ {
+  "id": "clay-jug",
+  "ar": "إبريق فخار",
+  "cat": "خزف",
+  "color": "#e11d48",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 4h6l-1 4c3 1.5 4 4 4 7a5 5 0 0 1-10 0c0-3 1-5.5 4-7l-1-4Z\"/><path d=\"M14 8l4-2\"/></svg>"
+ },
+ {
+  "id": "glaze-brush",
+  "ar": "فرشاة تزجيج",
+  "cat": "خزف",
+  "color": "#8b5cf6",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#8b5cf6\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 3l6 6-9 9-6-6 9-9Z\"/><path d=\"M6 12l-3 8 8-3\"/></svg>"
+ },
+ {
+  "id": "sculpt-tool",
+  "ar": "أداة نحت",
+  "cat": "خزف",
+  "color": "#eab308",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20l5-5\"/><path d=\"M9 15l8-8 3 3-8 8-3-3Z\"/><path d=\"M16 4l4 4\"/></svg>"
+ },
+ {
+  "id": "clay-bag",
+  "ar": "شيكارة طين",
+  "cat": "خزف",
+  "color": "#06b6d4",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#06b6d4\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 8h10l1 12H6L7 8Z\"/><path d=\"M9 8V5h6v3\"/><path d=\"M10 13h4M10 17h4\"/></svg>"
+ },
+ {
+  "id": "pot-stand",
+  "ar": "حامل أطباق",
+  "cat": "خزف",
+  "color": "#6366f1",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#6366f1\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20h16\"/><path d=\"M6 20l2-6h8l2 6\"/><path d=\"M8 14h8\"/><path d=\"M9 10h6M10 6h4\"/></svg>"
+ },
+ {
+  "id": "ceramic-plate",
+  "ar": "طبق مسطح",
+  "cat": "خزف",
+  "color": "#22d3ee",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"4.5\"/></svg>"
+ },
+ {
+  "id": "teapot-clay",
+  "ar": "براد فخار",
+  "cat": "خزف",
+  "color": "#f59e0b",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 10h10v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4v-4Z\"/><path d=\"M15 11h3l1-2\"/><path d=\"M9 10V7h3v3\"/><path d=\"M5 12l-2 1\"/></svg>"
+ },
+ {
+  "id": "clay-jar",
+  "ar": "برطمان فخار",
+  "cat": "خزف",
+  "color": "#ef4444",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 6h8l1 12a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L8 6Z\"/><path d=\"M8 6V4h8v2\"/><path d=\"M9 11h6\"/></svg>"
+ },
+ {
+  "id": "pottery-hands",
+  "ar": "يد تشكيل",
+  "cat": "خزف",
+  "color": "#10b981",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20c0-4 3-6 8-6s8 2 8 6\"/><path d=\"M9 12V8a3 3 0 0 1 6 0v4\"/><path d=\"M7 10l2-2M17 10l-2-2\"/></svg>"
+ },
+ {
+  "id": "tile-cutter",
+  "ar": "قطاعة بلاط",
+  "cat": "خزف",
+  "color": "#a855f7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9h18\"/><path d=\"M5 9V6h14v3\"/><path d=\"M9 13h6v6H9z\"/></svg>"
+ },
+ {
+  "id": "ceramic-sink",
+  "ar": "حوض خزف",
+  "cat": "خزف",
+  "color": "#ec4899",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ec4899\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9h18v3a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6V9Z\"/><path d=\"M12 9V4\"/><path d=\"M10 4h4\"/></svg>"
+ },
+ {
+  "id": "clay-brick",
+  "ar": "طوب",
+  "cat": "خزف",
+  "color": "#f97316",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"5\" rx=\"1.5\"/><rect x=\"5\" y=\"13\" width=\"8\" height=\"5\" rx=\"1.5\"/><rect x=\"15\" y=\"13\" width=\"6\" height=\"5\" rx=\"1.5\"/></svg>"
+ },
+ {
+  "id": "pottery-tools",
+  "ar": "أدوات خزف",
+  "cat": "خزف",
+  "color": "#84cc16",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20l6-6\"/><path d=\"M10 14l4-4 2 2-4 4-2-2Z\"/><circle cx=\"17\" cy=\"7\" r=\"3\"/></svg>"
  }
 ]
