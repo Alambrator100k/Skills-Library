@@ -9966,5 +9966,185 @@
   "color": "#0F766E",
   "desc": "خطاف على حيطة عليه منشفة.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3h8v8H8z\"/><path d=\"M16 7h2v6h-2\"/><path d=\"M10 11h4\"/></svg>"
+ },
+ {
+  "id": "lawn-mower",
+  "ar": "ماكينة جز",
+  "en": "Lawn Mower",
+  "cat": "حديقة",
+  "color": "#15803D",
+  "desc": "ماكينة جز بمقبض وعجلات.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"11\" width=\"10\" height=\"6\" rx=\"1.5\"/><circle cx=\"7.5\" cy=\"19.5\" r=\"2\"/><circle cx=\"14.5\" cy=\"19.5\" r=\"2\"/><path d=\"M5 11 3 4h4\"/><path d=\"M10 13h3\"/></svg>"
+ },
+ {
+  "id": "garden-hose",
+  "ar": "خرطوم مياه",
+  "en": "Garden Hose",
+  "cat": "حديقة",
+  "color": "#0EA5A4",
+  "desc": "خرطوم ملفوف برشاش.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"13\" r=\"7\"/><circle cx=\"11\" cy=\"13\" r=\"3\"/><path d=\"M18 13h3v-4\"/><path d=\"M20 6h2\"/></svg>"
+ },
+ {
+  "id": "seed-packet",
+  "ar": "كيس بذور",
+  "en": "Seed Packet",
+  "cat": "حديقة",
+  "color": "#CA8A04",
+  "desc": "كيس بذور عليه ورقة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h12v18H6z\"/><path d=\"M6 3l6 3 6-3\"/><path d=\"M12 15V9\"/><path d=\"M12 12c-2 0-3-1-3-3 2 0 3 1 3 3zM12 12c2 0 3-1 3-3-2 0-3 1-3 3z\"/></svg>"
+ },
+ {
+  "id": "compost-bin",
+  "ar": "صندوق سماد",
+  "en": "Compost Bin",
+  "cat": "حديقة",
+  "color": "#65A30D",
+  "desc": "صندوق بغطاء وفتحات.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h14v13H5z\"/><path d=\"M4 4h16v4H4z\"/><path d=\"M9 13h6M9 17h6\"/></svg>"
+ },
+ {
+  "id": "bird-feeder",
+  "ar": "مغذية عصافير",
+  "en": "Bird Feeder",
+  "cat": "حديقة",
+  "color": "#0284C7",
+  "desc": "بيت صغير معلق بعصا.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 11h16l-2 10H6z\"/><path d=\"M4 11 12 4l8 7\"/><path d=\"M12 4V1\"/><path d=\"M9 15h6\"/></svg>"
+ },
+ {
+  "id": "mailbox",
+  "ar": "صندوق بريد",
+  "en": "Mailbox",
+  "cat": "حديقة",
+  "color": "#B91C1C",
+  "desc": "صندوق بريد بعمود وعلم.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v6H4z\"/><path d=\"M9 15v6M15 15v6\"/><path d=\"M18 6V3h3\"/></svg>"
+ },
+ {
+  "id": "porch-light",
+  "ar": "لمبة مدخل",
+  "en": "Porch Light",
+  "cat": "حديقة",
+  "color": "#D97706",
+  "desc": "لمبة حائط بشكل فانوس.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4h6v2H9z\"/><path d=\"M8 6h8l-1 9H9z\"/><path d=\"M12 15v3\"/><path d=\"M9 21h6\"/></svg>"
+ },
+ {
+  "id": "garden-glove",
+  "ar": "قفاز حديقة",
+  "en": "Garden Glove",
+  "cat": "حديقة",
+  "color": "#7C3AED",
+  "desc": "قفاز بأصابع وم cuff.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 21V9a2 2 0 0 1 4 0V7a2 2 0 0 1 4 0v3\"/><path d=\"M15 10a2 2 0 0 1 3 1v6a4 4 0 0 1-4 4H9\"/><path d=\"M7 16h9\"/></svg>"
+ },
+ {
+  "id": "bbq-grill",
+  "ar": "شواية",
+  "en": "BBQ Grill",
+  "cat": "حديقة",
+  "color": "#DC2626",
+  "desc": "شواية بحوض وشبكة وأرجل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9h16a8 8 0 0 1-16 0z\"/><path d=\"M8 13h8\"/><path d=\"M9 17l-2 4M15 17l2 4\"/><path d=\"M2 11h2\"/></svg>"
+ },
+ {
+  "id": "cooler-box",
+  "ar": "صندوق تبريد",
+  "en": "Cooler Box",
+  "cat": "حديقة",
+  "color": "#0891B2",
+  "desc": "صندوق بمقبض وغطاء.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"8\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M3 8h18v3H3z\"/><path d=\"M9 4h6v4H9z\"/><path d=\"M9 14h6\"/></svg>"
+ },
+ {
+  "id": "pruning-shears",
+  "ar": "مقص تقليم",
+  "en": "Pruning Shears",
+  "cat": "حديقة",
+  "color": "#16A34A",
+  "desc": "مقص بشفرتين ومقبضين.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 20 14 9\"/><path d=\"M17 20 10 9\"/><path d=\"M9 9h6\"/><path d=\"M12 9 12 4\"/></svg>"
+ },
+ {
+  "id": "water-tap",
+  "ar": "صنبور خارجي",
+  "en": "Outdoor Tap",
+  "cat": "حديقة",
+  "color": "#475569",
+  "desc": "صنبور بذراع ومخرج.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 9v6\"/><path d=\"M5 9h8v5H5z\"/><path d=\"M13 11h3v4\"/><path d=\"M7 9V5h4\"/><path d=\"M16 19v1\"/></svg>"
+ },
+ {
+  "id": "plant-sprayer",
+  "ar": "بخّاخ نبات",
+  "en": "Plant Sprayer",
+  "cat": "حديقة",
+  "color": "#0F766E",
+  "desc": "بخاخ برشاش وزر.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 9h8v12H7z\"/><path d=\"M9 9V6h4v3\"/><path d=\"M13 4h3l2 2\"/><path d=\"M9 13h4\"/></svg>"
+ },
+ {
+  "id": "sun-lounger",
+  "ar": "كرسي شمس",
+  "en": "Sun Lounger",
+  "cat": "حديقة",
+  "color": "#EA580C",
+  "desc": "كرسي شمس مائل بأرجل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 15h11v3H4z\"/><path d=\"M15 15 20 5\"/><path d=\"M5 18v3M14 18v3\"/><path d=\"M18 8l3 2\"/></svg>"
+ },
+ {
+  "id": "patio-table",
+  "ar": "طاولة حديقة",
+  "en": "Patio Table",
+  "cat": "حديقة",
+  "color": "#64748B",
+  "desc": "طاولة دايرية بعمود وقاعدة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"8\" rx=\"9\" ry=\"3\"/><path d=\"M12 11v8\"/><path d=\"M8 21h8\"/></svg>"
+ },
+ {
+  "id": "garden-fork",
+  "ar": "شوكة حديقة",
+  "en": "Garden Fork",
+  "cat": "حديقة",
+  "color": "#7F1D1D",
+  "desc": "شوكة بثلاث أسنان ومقبض.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 2h4v10h-4z\"/><path d=\"M8 12h8\"/><path d=\"M9 12v6M12 12v8M15 12v6\"/></svg>"
+ },
+ {
+  "id": "garden-trowel",
+  "ar": "مجرفة صغيرة",
+  "en": "Trowel",
+  "cat": "حديقة",
+  "color": "#C2410C",
+  "desc": "مجرفة بمقبض ورأس مدبب.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 2h6v3H9z\"/><path d=\"M11 5h2v3h-2z\"/><path d=\"M8 8h8l-4 11z\"/><path d=\"M10 12h4\"/></svg>"
+ },
+ {
+  "id": "bird-bath",
+  "ar": "حوض عصافير",
+  "en": "Bird Bath",
+  "cat": "حديقة",
+  "color": "#0D9488",
+  "desc": "حوض ماء على قاعدة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8h16a8 8 0 0 1-16 0z\"/><path d=\"M12 14v6\"/><path d=\"M8 21h8\"/><path d=\"M8 11h8\" opacity=\".5\"/></svg>"
+ },
+ {
+  "id": "patio-chair",
+  "ar": "كرسي حديقة",
+  "en": "Patio Chair",
+  "cat": "حديقة",
+  "color": "#4338CA",
+  "desc": "كرسي بمسند وأرجل مائلة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 12h11v4H6z\"/><path d=\"M6 12V5a2 2 0 0 1 4 0v7\"/><path d=\"M7 16v5M16 16v5\"/></svg>"
+ },
+ {
+  "id": "plant-label",
+  "ar": "لافتة نبات",
+  "en": "Plant Label",
+  "cat": "حديقة",
+  "color": "#A16207",
+  "desc": "لافتة صغيرة مغروزة في الأرض.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3h6v7H9z\"/><path d=\"M12 10v11\"/><path d=\"M7 21h10\"/><path d=\"M11 6h2\"/></svg>"
  }
 ]
