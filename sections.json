@@ -4849,5 +4849,95 @@
   "desc": "سؤال كبير وجواب كامل في كارت بإطار ملوّن.",
   "html": "<section class=\"sec-fsac\">\n  <b>ينفع أستخدم الأقسام في مشروع مدفوع؟</b>\n  <p>أيوه، الكود ليك، بتعدّله وتستخدمه في شغلك الشخصي أو شغل العملاء من غير ذكر مصدر.</p>\n</section>",
   "css": ".sec-fsac{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--accent);border-radius:14px;background:var(--surface);display:grid;gap:5px}\n.sec-fsac b{font-size:8.5px;line-height:1.45}\n.sec-fsac p{margin:0;font-size:7px;color:var(--muted);line-height:1.65}"
+ },
+ {
+  "id": "hero-quick-links",
+  "ar": "هيرو بروابط سريعة",
+  "en": "Hero With Quick Links",
+  "cat": "هيرو",
+  "desc": "عنوان وسطر وتحته ثلاثة روابط سريعة بسهم.",
+  "html": "<section class=\"sec-hql\">\n  <b>ابدأ من اللي محتاجه</b>\n  <small>اختار القسم اللي يناسب صفحتك.</small>\n  <div class=\"lk\"><a href=\"#\">أقسام ←</a><a href=\"#\">أيقونات ←</a><a href=\"#\">تدرجات ←</a></div>\n</section>",
+  "css": ".sec-hql{box-sizing:border-box;width:100%;padding:13px 12px;border:1px solid var(--line);border-radius:15px;background:var(--surface);display:grid;gap:5px}\n.sec-hql>b{font-size:11px;line-height:1.4}\n.sec-hql>small{font-size:7px;color:var(--muted)}\n.sec-hql .lk{display:grid;gap:6px;margin-top:5px}\n.sec-hql .lk a{text-decoration:none;display:flex;align-items:center;justify-content:space-between;font-size:7.5px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;color:inherit;white-space:nowrap;background:var(--surface-2)}"
+ },
+ {
+  "id": "features-icon-left-rows",
+  "ar": "ميزات بأيقونة شمال",
+  "en": "Features Icon Left",
+  "cat": "ميزات",
+  "desc": "ثلاث ميزات والأيقونة على الشمال والنص على اليمين.",
+  "html": "<section class=\"sec-fil\">\n  <div><i>◆</i><p><b>تركيب فوري</b><small>من غير خطوات زيادة</small></p></div>\n  <div><i>◈</i><p><b>تعديل سهل</b><small>كل حاجة على متغيّر</small></p></div>\n  <div><i>◇</i><p><b>حجم صغير</b><small>من غير صور تقيلة</small></p></div>\n</section>",
+  "css": ".sec-fil{box-sizing:border-box;width:100%;display:grid;gap:7px}\n.sec-fil>div{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:9px;padding:9px 11px;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}\n.sec-fil i{flex:none;width:22px;height:22px;border-radius:8px;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:9px}\n.sec-fil p{margin:0;min-width:0;display:grid;gap:2px;text-align:right}\n.sec-fil b{font-size:8px}\n.sec-fil small{font-size:6.8px;color:var(--muted);line-height:1.4}"
+ },
+ {
+  "id": "table-grouped-sections",
+  "ar": "جدول بمجموعات",
+  "en": "Grouped Table",
+  "cat": "جداول",
+  "desc": "جدول بعناوين مجموعات وصفوف تحتها.",
+  "html": "<section class=\"sec-tgs\">\n  <div class=\"gr\">التصميم</div>\n  <div><span>هيرو</span><span>١٢</span></div>\n  <div><span>كروت</span><span>٨</span></div>\n  <div class=\"gr\">الكود</div>\n  <div><span>جداول</span><span>٦</span></div>\n</section>",
+  "css": ".sec-tgs{box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:var(--surface)}\n.sec-tgs>div{display:grid;grid-template-columns:1fr auto;gap:8px;padding:7px 10px;font-size:7px;min-width:0}\n.sec-tgs>div+div{border-top:1px solid var(--line)}\n.sec-tgs .gr{background:var(--surface-2);font-size:6.4px;color:var(--muted);font-weight:700;grid-template-columns:1fr}\n.sec-tgs span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "dash-sparkline-card",
+  "ar": "لوحة بخط بياني",
+  "en": "Dashboard Sparkline",
+  "cat": "لوحات تحكم",
+  "desc": "رقم كبير وجنب شارته وفوق خط بياني صغير.",
+  "html": "<section class=\"sec-dsc\">\n  <div class=\"hd\"><div><small>الزيارات</small><b>١٬٢٤٠</b></div><em>+٨٪</em></div>\n  <svg viewBox=\"0 0 120 36\" preserveAspectRatio=\"none\"><polyline points=\"0,28 15,22 30,26 45,14 60,18 75,10 90,14 105,6 120,9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n</section>",
+  "css": ".sec-dsc{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:6px;color:var(--accent)}\n.sec-dsc .hd{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;color:inherit}\n.sec-dsc .hd small{display:block;font-size:6.5px;color:var(--muted);margin-bottom:2px;white-space:nowrap}\n.sec-dsc .hd b{font-size:13px;color:inherit;white-space:nowrap}\n.sec-dsc .hd em{font-style:normal;font-size:6.5px;padding:3px 7px;border-radius:20px;background:var(--surface-2);white-space:nowrap}\n.sec-dsc svg{width:100%;height:36px;display:block}"
+ },
+ {
+  "id": "stats-badge-row",
+  "ar": "إحصائيات بشارات",
+  "en": "Stats With Badges",
+  "cat": "كروت إحصائية",
+  "desc": "ثلاث إحصائيات كل واحدة بشارة صغيرة فوق الرقم.",
+  "html": "<section class=\"sec-sbr\">\n  <div><span>جديد</span><b>١٢٤</b><small>قسم</small></div>\n  <div><span>مميز</span><b>٣٢٠</b><small>أيقونة</small></div>\n  <div><span>محدّث</span><b>٢٤</b><small>بالِت</small></div>\n</section>",
+  "css": ".sec-sbr{box-sizing:border-box;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}\n.sec-sbr>div{min-width:0;padding:9px 6px;border:1px solid var(--line);border-radius:11px;background:var(--surface);display:grid;gap:2px;justify-items:center;text-align:center}\n.sec-sbr span{font-size:5.8px;padding:1px 6px;border-radius:20px;background:var(--surface-2);color:var(--accent);white-space:nowrap}\n.sec-sbr b{font-size:11px;white-space:nowrap}\n.sec-sbr small{font-size:6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "testimonial-dots-carousel",
+  "ar": "آراء بنقاط تنقل",
+  "en": "Testimonial Dots",
+  "cat": "آراء",
+  "desc": "رأي واحد ظاهر وتحته نقاط لثلاث آراء.",
+  "html": "<section class=\"sec-tdc\">\n  <p>«القسم ركّب معايا من غير أي تعديل.»</p>\n  <small>هند، صاحبة براند</small>\n  <div class=\"dt\"><span class=\"on\"></span><span></span><span></span></div>\n</section>",
+  "css": ".sec-tdc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:5px;justify-items:center;text-align:center}\n.sec-tdc p{margin:0;font-size:8px;line-height:1.65}\n.sec-tdc>small{font-size:6.5px;color:var(--muted);white-space:nowrap}\n.sec-tdc .dt{display:flex;gap:5px;margin-top:4px}\n.sec-tdc .dt span{width:5px;height:5px;border-radius:50%;background:var(--line)}\n.sec-tdc .dt span.on{background:var(--accent);width:12px;border-radius:3px}"
+ },
+ {
+  "id": "faq-category-chips",
+  "ar": "أسئلة بشرائح تصنيف",
+  "en": "FAQ Category Chips",
+  "cat": "أسئلة",
+  "desc": "شرائح تصنيف فوق وسؤالين بإجابتهم تحتها.",
+  "html": "<section class=\"sec-fcc\">\n  <div class=\"ch\"><span class=\"on\">الكل</span><span>الدفع</span><span>الاستخدام</span></div>\n  <div><b>أقدر ألغي في أي وقت؟</b><small>أيوه، من صفحة حسابك بضغطة.</small></div>\n  <div><b>فيه نسخة مجانية؟</b><small>أيوه، وفيها كل الأقسام الأساسية.</small></div>\n</section>",
+  "css": ".sec-fcc{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:7px}\n.sec-fcc .ch{display:flex;gap:4px;flex-wrap:wrap}\n.sec-fcc .ch span{font-size:6.3px;padding:3px 9px;border-radius:20px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}\n.sec-fcc .ch span.on{background:var(--accent);border-color:var(--accent);color:#fff}\n.sec-fcc>div:not(.ch){padding:8px 9px;border:1px solid var(--line);border-radius:10px;display:grid;gap:3px;min-width:0}\n.sec-fcc b{font-size:7.5px}\n.sec-fcc small{font-size:6.8px;color:var(--muted);line-height:1.45}"
+ },
+ {
+  "id": "cta-mini-steps",
+  "ar": "دعوة بخطوات صغيرة",
+  "en": "CTA With Mini Steps",
+  "cat": "دعوة",
+  "desc": "عنوان وزر وتحته ثلاث خطوات صغيرة بأرقام.",
+  "html": "<section class=\"sec-cms\">\n  <b>من الفكرة للنشر في ٣ خطوات</b>\n  <a href=\"#\">ابدأ الآن</a>\n  <div class=\"st\"><span>١ اختار</span><span>٢ انسخ</span><span>٣ انشر</span></div>\n</section>",
+  "css": ".sec-cms{box-sizing:border-box;width:100%;padding:13px 12px;border:1px solid var(--line);border-radius:15px;background:var(--surface);display:grid;gap:6px;justify-items:center;text-align:center}\n.sec-cms b{font-size:9.5px}\n.sec-cms a{text-decoration:none;font-size:7.5px;padding:7px 15px;border-radius:9px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-cms .st{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;margin-top:2px}\n.sec-cms .st span{font-size:6.2px;color:var(--muted);padding:2px 8px;border:1px solid var(--line);border-radius:20px;white-space:nowrap}"
+ },
+ {
+  "id": "pricing-free-trial-card",
+  "ar": "كارت تجربة مجانية",
+  "en": "Free Trial Card",
+  "cat": "أسعار",
+  "desc": "بانر تجربة فوق سطر سعر وزر.",
+  "html": "<section class=\"sec-pft\">\n  <div class=\"tr\">جرّب ١٤ يوم مجانًا</div>\n  <b>بعدها ٤٩ ج.م / شهر</b>\n  <small>تقدر تلغي في أي وقت من غير رسوم.</small>\n  <a href=\"#\">ابدأ التجربة</a>\n</section>",
+  "css": ".sec-pft{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:5px;justify-items:center;text-align:center}\n.sec-pft .tr{width:100%;padding:6px;border-radius:8px;background:var(--surface-2);color:var(--accent);font-size:7.5px;white-space:nowrap}\n.sec-pft>b{font-size:10px;margin-top:2px}\n.sec-pft small{font-size:6.8px;color:var(--muted);line-height:1.5}\n.sec-pft a{text-decoration:none;margin-top:3px;font-size:7.5px;padding:7px 15px;border-radius:9px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "gallery-before-after-pair",
+  "ar": "معرض قبل وبعد بسهم",
+  "en": "Before After Pair",
+  "cat": "معرض",
+  "desc": "صورتين جنب بعض بعنوان قبل وبعد وسهم بينهم.",
+  "html": "<section class=\"sec-gbp\">\n  <div><i>قبل</i><small>الصفحة القديمة</small></div>\n  <span>←</span>\n  <div><i>بعد</i><small>بالقسم الجديد</small></div>\n</section>",
+  "css": ".sec-gbp{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center}\n.sec-gbp>div{min-width:0;display:grid;gap:4px}\n.sec-gbp i{display:grid;place-items:center;height:72px;border-radius:9px;border:1px solid var(--line);font-style:normal;font-size:7px;color:var(--muted);background:repeating-linear-gradient(45deg,var(--surface-2) 0 6px,transparent 6px 12px)}\n.sec-gbp small{font-size:6.2px;color:var(--muted);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-gbp>span{font-size:9px;color:var(--accent);line-height:1}"
  }
 ]
