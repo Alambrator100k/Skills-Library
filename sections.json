@@ -4039,5 +4039,95 @@
   "desc": "سطر تنبيه بأيقونة صغيرة ونص قصير.",
   "html": "<section class=\"sec-ccs\">\n  <i>!</i>\n  <span>الأقسام بتتحدّث، خد نسخة قبل ما تعدّل.</span>\n</section>",
   "css": ".sec-ccs{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:8px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2)}\n.sec-ccs i{width:16px;height:16px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-style:normal;font-size:8px;flex:none}\n.sec-ccs span{font-size:8px;line-height:1.5;min-width:0}"
+ },
+ {
+  "id": "steps-cards-numbered",
+  "ar": "خطوات في كروت",
+  "en": "Steps In Cards",
+  "cat": "خطوات",
+  "desc": "كل خطوة في كارت صغير برقم وعنوان وسطر.",
+  "html": "<section class=\"sec-scn\">\n  <div><b>١</b><small>اختار القسم من المعرض</small></div>\n  <div><b>٢</b><small>انسخ الكود من الكارت</small></div>\n  <div><b>٣</b><small>الصقه في صفحتك</small></div>\n</section>",
+  "css": ".sec-scn{box-sizing:border-box;width:100%;display:grid;gap:7px}\n.sec-scn>div{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:9px;padding:9px 11px;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}\n.sec-scn b{width:20px;height:20px;border-radius:7px;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-size:8px;flex:none}\n.sec-scn small{font-size:8px;color:var(--muted);line-height:1.5;min-width:0}"
+ },
+ {
+  "id": "steps-progress-top",
+  "ar": "خطوات بشريط تقدم",
+  "en": "Steps With Progress",
+  "cat": "خطوات",
+  "desc": "شريط تقدم فوق وأسماء الخطوات تحته بأرقام.",
+  "html": "<section class=\"sec-spt\">\n  <div class=\"bar\"><i style=\"width:50%\"></i></div>\n  <div class=\"lb\"><span class=\"on\">١ اختار</span><span class=\"on\">٢ انسخ</span><span>٣ الصق</span></div>\n</section>",
+  "css": ".sec-spt{box-sizing:border-box;width:100%;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:8px}\n.sec-spt .bar{height:5px;border-radius:20px;background:var(--surface-2);overflow:hidden}\n.sec-spt .bar i{display:block;height:100%;background:var(--accent);border-radius:20px}\n.sec-spt .lb{display:flex;justify-content:space-between;gap:6px}\n.sec-spt span{font-size:7px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-spt span.on{color:inherit}"
+ },
+ {
+  "id": "clients-grid-six",
+  "ar": "شبكة ستة عملاء",
+  "en": "Six Client Grid",
+  "cat": "عملاء",
+  "desc": "ستة شعارات نصية في شبكة ٣×٢ بحدود خفيفة.",
+  "html": "<section class=\"sec-cg6\">\n  <div>نُور</div><div>مدار</div><div>كيان</div>\n  <div>سِتة</div><div>بيت</div><div>رمز</div>\n</section>",
+  "css": ".sec-cg6{box-sizing:border-box;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}\n.sec-cg6>div{min-width:0;padding:9px 4px;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:grid;place-items:center;font-size:8px;opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "clients-logos-bordered",
+  "ar": "شعارات بإطار",
+  "en": "Bordered Client Logos",
+  "cat": "عملاء",
+  "desc": "شعارات عملاء في سطر بإطار لكل واحد وخلفية شفافة.",
+  "html": "<section class=\"sec-clb\">\n  <span>نُور</span><span>مدار</span><span>كيان</span>\n</section>",
+  "css": ".sec-clb{box-sizing:border-box;width:100%;display:flex;flex-wrap:wrap;gap:6px;padding:11px;border:1px solid var(--line);border-radius:13px;background:transparent}\n.sec-clb span{flex:1 1 auto;min-width:0;text-align:center;font-size:8px;padding:6px 8px;border:1px solid var(--line);border-radius:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "cta-centered-big",
+  "ar": "دعوة كبيرة في النص",
+  "en": "Big Centered CTA",
+  "cat": "دعوة",
+  "desc": "دعوة كبيرة في النص بعنوان وسطر وزر عريض.",
+  "html": "<section class=\"sec-ccb\">\n  <b>ابدأ في أقل من دقيقة</b>\n  <small>اختار قسم، انسخ الكود، والصقه في صفحتك.</small>\n  <a href=\"#\">افتح المكتبة</a>\n</section>",
+  "css": ".sec-ccb{box-sizing:border-box;width:100%;padding:18px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface-2);display:grid;gap:6px;justify-items:center;text-align:center}\n.sec-ccb b{font-size:11px;line-height:1.4}\n.sec-ccb small{font-size:8px;color:var(--muted);line-height:1.6;max-width:220px}\n.sec-ccb a{margin-top:5px;width:100%;box-sizing:border-box;text-decoration:none;text-align:center;font-size:9px;padding:9px;border-radius:10px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "cta-inline-badge",
+  "ar": "دعوة بشارة",
+  "en": "CTA With Badge",
+  "cat": "دعوة",
+  "desc": "سطر دعوة وشارة صغيرة جنبه في نفس السطر.",
+  "html": "<section class=\"sec-cib\">\n  <div><b>النسخة الجديدة جاهزة</b><small>أقسام وأيقونات جديدة.</small></div>\n  <span class=\"bd\">جديد</span>\n</section>",
+  "css": ".sec-cib{box-sizing:border-box;width:100%;display:flex;align-items:center;justify-content:space-between;gap:9px;padding:11px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}\n.sec-cib>div{display:grid;gap:2px;min-width:0}\n.sec-cib b{font-size:9px;line-height:1.4}\n.sec-cib small{font-size:7px;color:var(--muted)}\n.sec-cib .bd{flex:none;font-size:7px;padding:3px 9px;border-radius:20px;background:var(--surface-2);color:var(--accent);white-space:nowrap}"
+ },
+ {
+  "id": "table-badge-column",
+  "ar": "جدول بعمود شارة",
+  "en": "Table With Badge Column",
+  "cat": "جداول",
+  "desc": "جدول بعمود حالة على شكل شارة صغيرة.",
+  "html": "<section class=\"sec-tbc\">\n  <div><span>نسخة ١٫٢</span><em>منشورة</em></div>\n  <div><span>نسخة ١٫٣</span><em class=\"w\">مراجعة</em></div>\n  <div><span>نسخة ١٫٤</span><em class=\"w\">مسودة</em></div>\n</section>",
+  "css": ".sec-tbc{box-sizing:border-box;width:100%;padding:11px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}\n.sec-tbc>div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0;min-width:0}\n.sec-tbc>div+div{border-top:1px solid var(--line)}\n.sec-tbc span{font-size:8px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.sec-tbc em{font-style:normal;font-size:7px;padding:2px 8px;border-radius:20px;background:rgba(22,163,74,.15);color:#16a34a;white-space:nowrap;flex:none}\n.sec-tbc em.w{background:var(--surface-2);color:var(--muted)}"
+ },
+ {
+  "id": "table-compact-two",
+  "ar": "جدول عمودين مضغوط",
+  "en": "Compact Two Column Table",
+  "cat": "جداول",
+  "desc": "جدول عمودين صغير بخطوط خفيفة ومسافات ضيقة.",
+  "html": "<section class=\"sec-tct2\">\n  <div><span>ملفات</span><b>٣</b></div>\n  <div><span>أسطر</span><b>١٢٠</b></div>\n  <div><span>ألوان</span><b>٤</b></div>\n</section>",
+  "css": ".sec-tct2{box-sizing:border-box;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}\n.sec-tct2>div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 0;min-width:0}\n.sec-tct2>div+div{border-top:1px solid var(--line)}\n.sec-tct2 span{font-size:7px;color:var(--muted);white-space:nowrap}\n.sec-tct2 b{font-size:8px;white-space:nowrap}"
+ },
+ {
+  "id": "team-avatar-grid-three",
+  "ar": "فريق بثلاث أفاتارات",
+  "en": "Three Avatar Team",
+  "cat": "فريق",
+  "desc": "ثلاث أعضاء في شبكة بأفاتارات صغيرة وأسماء.",
+  "html": "<section class=\"sec-tag3\">\n  <div><i>م</i><small>منى</small></div>\n  <div><i>ع</i><small>عمر</small></div>\n  <div><i>س</i><small>سلمى</small></div>\n</section>",
+  "css": ".sec-tag3{box-sizing:border-box;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}\n.sec-tag3>div{display:grid;gap:4px;justify-items:center;min-width:0}\n.sec-tag3 i{width:24px;height:24px;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:9px}\n.sec-tag3 small{font-size:7px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}"
+ },
+ {
+  "id": "hero-badge-cta-row",
+  "ar": "هيرو بشارة وزر",
+  "en": "Hero Badge CTA Row",
+  "cat": "هيرو",
+  "desc": "هيرو بشارة فوق وعنوان وسطر وزر جنب سطر صغير.",
+  "html": "<section class=\"sec-hbc\">\n  <span class=\"bd\">محدّث</span>\n  <b>كل عناصر الصفحة في مكان واحد</b>\n  <div class=\"rw\"><a href=\"#\">اتفرج</a><small>من غير تسجيل</small></div>\n</section>",
+  "css": ".sec-hbc{box-sizing:border-box;width:100%;padding:15px 13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:6px}\n.sec-hbc .bd{justify-self:start;font-size:7px;padding:3px 9px;border-radius:20px;background:var(--surface-2);color:var(--accent);white-space:nowrap}\n.sec-hbc b{font-size:11px;line-height:1.45}\n.sec-hbc .rw{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:3px}\n.sec-hbc a{text-decoration:none;font-size:8px;padding:7px 15px;border-radius:9px;background:var(--accent);color:#fff;white-space:nowrap}\n.sec-hbc small{font-size:7px;color:var(--muted);white-space:nowrap}"
  }
 ]
