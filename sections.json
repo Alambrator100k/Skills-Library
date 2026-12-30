@@ -6109,5 +6109,95 @@
   "desc": "اسم الموقع وسطر الحقوق وروابط صغيرة.",
   "html": "<section class=\"sec-fbl\">\n  <div class=\"t\"><b>مكتبة المهارات</b><span>© ٢٠٢٦</span></div>\n  <div class=\"l\"><a href=\"#\">الشروط</a><a href=\"#\">الخصوصية</a><a href=\"#\">تواصل</a></div>\n</section>",
   "css": ".sec-fbl{box-sizing:border-box;width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);display:grid;gap:5px;justify-items:center;text-align:center}\n.sec-fbl .t{display:flex;align-items:baseline;gap:6px}\n.sec-fbl b{font-size:6.4px;white-space:nowrap}\n.sec-fbl span{font-size:5.4px;color:var(--muted);white-space:nowrap}\n.sec-fbl .l{display:flex;gap:8px}\n.sec-fbl a{text-decoration:none;font-size:5.4px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "color-swatches-row",
+  "ar": "عينة ألوان",
+  "en": "Color Swatches",
+  "cat": "تصميم",
+  "desc": "خمس دوائر ألوان بأسمائها.",
+  "html": "<section class=\"sec-csw\">\n  <b>ألوان الواجهة</b>\n  <div><i style=\"background:#6366F1\"></i><i style=\"background:#22C55E\"></i><i style=\"background:#F59E0B\"></i><i style=\"background:#EF4444\"></i><i style=\"background:#0EA5E9\"></i></div>\n</section>",
+  "css": ".sec-csw{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:9px}\n.sec-csw b{font-size:6.6px;white-space:nowrap}\n.sec-csw div{display:flex;align-items:center;gap:8px}\n.sec-csw i{width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.14);display:block}"
+ },
+ {
+  "id": "font-scale-row",
+  "ar": "مقاسات خط",
+  "en": "Type Scale",
+  "cat": "تصميم",
+  "desc": "ثلاث مقاسات خط متدرجة بأسمائها.",
+  "html": "<section class=\"sec-fsr\">\n  <div><b style=\"font-size:13px\">Aa</b><span>عنوان ١٣</span></div>\n  <div><b style=\"font-size:9px\">Aa</b><span>فرعي ٩</span></div>\n  <div><b style=\"font-size:6px\">Aa</b><span>نص ٦</span></div>\n</section>",
+  "css": ".sec-fsr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:end}\n.sec-fsr div{min-width:0;display:grid;gap:3px;justify-items:center;padding:7px 4px;border-radius:9px;background:var(--surface-2);border:1px solid var(--line)}\n.sec-fsr b{line-height:1;white-space:nowrap}\n.sec-fsr span{font-size:5.2px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "shadow-tokens-row",
+  "ar": "عينة ظلال",
+  "en": "Shadow Tokens",
+  "cat": "تصميم",
+  "desc": "تلات مربعات بظلال مختلفة.",
+  "html": "<section class=\"sec-shr\">\n  <div class=\"a\">خفيف</div>\n  <div class=\"b\">متوسط</div>\n  <div class=\"c\">قوي</div>\n</section>",
+  "css": ".sec-shr{box-sizing:border-box;width:100%;padding:14px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;grid-template-columns:repeat(3,1fr);gap:9px}\n.sec-shr div{height:34px;border-radius:8px;background:var(--surface-2);display:grid;place-items:center;font-size:5.4px;color:var(--muted);white-space:nowrap}\n.sec-shr .a{box-shadow:0 2px 6px rgba(0,0,0,.25)}\n.sec-shr .b{box-shadow:0 4px 12px rgba(0,0,0,.38)}\n.sec-shr .c{box-shadow:0 8px 22px rgba(0,0,0,.5)}"
+ },
+ {
+  "id": "radius-tokens-row",
+  "ar": "عينة انحناءات",
+  "en": "Radius Tokens",
+  "cat": "تصميم",
+  "desc": "أربع زوايا متدرجة الانحناء.",
+  "html": "<section class=\"sec-rtr\">\n  <i style=\"border-radius:2px\"></i><i style=\"border-radius:6px\"></i><i style=\"border-radius:12px\"></i><i style=\"border-radius:99px\"></i>\n</section>",
+  "css": ".sec-rtr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:8px}\n.sec-rtr i{flex:1;height:26px;border:1px solid var(--accent);background:rgba(99,102,241,.12);display:block}"
+ },
+ {
+  "id": "spacing-tokens-row",
+  "ar": "عينة مسافات",
+  "en": "Spacing Tokens",
+  "cat": "تصميم",
+  "desc": "أربع مسافات متدرجة بشرائط.",
+  "html": "<section class=\"sec-spt\">\n  <div><i style=\"width:6px\"></i><span>٤</span></div>\n  <div><i style=\"width:12px\"></i><span>٨</span></div>\n  <div><i style=\"width:20px\"></i><span>١٦</span></div>\n  <div><i style=\"width:30px\"></i><span>٢٤</span></div>\n</section>",
+  "css": ".sec-spt{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-spt div{display:flex;align-items:center;gap:7px}\n.sec-spt i{height:8px;border-radius:2px;background:var(--accent);display:block;opacity:.8}\n.sec-spt span{font-size:5.4px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "otp-code-inputs",
+  "ar": "خانات كود تحقق",
+  "en": "OTP Inputs",
+  "cat": "فورم",
+  "desc": "أربع خانات كود تحقق وخانة فاضية.",
+  "html": "<section class=\"sec-otp\">\n  <b>اكتب كود التحقق</b>\n  <div><input value=\"٤\"><input value=\"٧\"><input value=\"١\"><input class=\"on\"></div>\n  <a href=\"#\">تأكيد</a>\n</section>",
+  "css": ".sec-otp{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:grid;gap:8px;justify-items:center;text-align:center}\n.sec-otp b{font-size:6.8px;white-space:nowrap}\n.sec-otp div{display:flex;gap:5px}\n.sec-otp input{width:22px;height:26px;text-align:center;font:inherit;font-size:9px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--fg);padding:0}\n.sec-otp input.on{border-color:var(--accent);box-shadow:0 0 0 2px rgba(99,102,241,.2)}\n.sec-otp a{text-decoration:none;font-size:6px;padding:5px 13px;border-radius:8px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "qr-card",
+  "ar": "كارت QR",
+  "en": "QR Card",
+  "cat": "عناصر واجهة",
+  "desc": "مربع QR بخطوط ونص تحته.",
+  "html": "<section class=\"sec-qrc\">\n  <div class=\"q\"><svg viewBox=\"0 0 29 29\" aria-hidden=\"true\"><rect width=\"29\" height=\"29\" fill=\"#fff\"/><g fill=\"#0F172A\"><rect x=\"0\" y=\"0\" width=\"7\" height=\"7\"/><rect x=\"22\" y=\"0\" width=\"7\" height=\"7\"/><rect x=\"0\" y=\"22\" width=\"7\" height=\"7\"/></g><g fill=\"#fff\"><rect x=\"1.6\" y=\"1.6\" width=\"3.8\" height=\"3.8\"/><rect x=\"23.6\" y=\"1.6\" width=\"3.8\" height=\"3.8\"/><rect x=\"1.6\" y=\"23.6\" width=\"3.8\" height=\"3.8\"/></g><g fill=\"#0F172A\"><rect x=\"2.6\" y=\"2.6\" width=\"1.8\" height=\"1.8\"/><rect x=\"24.6\" y=\"2.6\" width=\"1.8\" height=\"1.8\"/><rect x=\"2.6\" y=\"24.6\" width=\"1.8\" height=\"1.8\"/><rect x=\"9\" y=\"0\" width=\"2\" height=\"2\"/><rect x=\"13\" y=\"0\" width=\"2\" height=\"2\"/><rect x=\"17\" y=\"2\" width=\"2\" height=\"2\"/><rect x=\"9\" y=\"4\" width=\"2\" height=\"2\"/><rect x=\"13\" y=\"6\" width=\"2\" height=\"2\"/><rect x=\"0\" y=\"9\" width=\"2\" height=\"2\"/><rect x=\"4\" y=\"9\" width=\"2\" height=\"2\"/><rect x=\"8\" y=\"9\" width=\"2\" height=\"2\"/><rect x=\"12\" y=\"10\" width=\"2\" height=\"2\"/><rect x=\"16\" y=\"9\" width=\"2\" height=\"2\"/><rect x=\"20\" y=\"10\" width=\"2\" height=\"2\"/><rect x=\"24\" y=\"9\" width=\"2\" height=\"2\"/><rect x=\"2\" y=\"13\" width=\"2\" height=\"2\"/><rect x=\"6\" y=\"14\" width=\"2\" height=\"2\"/><rect x=\"10\" y=\"13\" width=\"2\" height=\"2\"/><rect x=\"14\" y=\"15\" width=\"2\" height=\"2\"/><rect x=\"18\" y=\"13\" width=\"2\" height=\"2\"/><rect x=\"22\" y=\"14\" width=\"2\" height=\"2\"/><rect x=\"26\" y=\"13\" width=\"2\" height=\"2\"/><rect x=\"0\" y=\"18\" width=\"2\" height=\"2\"/><rect x=\"5\" y=\"19\" width=\"2\" height=\"2\"/><rect x=\"9\" y=\"18\" width=\"2\" height=\"2\"/><rect x=\"13\" y=\"20\" width=\"2\" height=\"2\"/><rect x=\"17\" y=\"18\" width=\"2\" height=\"2\"/><rect x=\"21\" y=\"19\" width=\"2\" height=\"2\"/><rect x=\"25\" y=\"18\" width=\"2\" height=\"2\"/><rect x=\"9\" y=\"23\" width=\"2\" height=\"2\"/><rect x=\"13\" y=\"25\" width=\"2\" height=\"2\"/><rect x=\"17\" y=\"23\" width=\"2\" height=\"2\"/><rect x=\"21\" y=\"26\" width=\"2\" height=\"2\"/><rect x=\"25\" y=\"24\" width=\"2\" height=\"2\"/></g></svg></div>\n  <p>امسح الكود تفتح المكتبة</p>\n</section>",
+  "css": ".sec-qrc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:8px;justify-items:center}\n.sec-qrc .q{width:46px;height:46px;border-radius:6px;overflow:hidden;background:#fff;line-height:0}\n.sec-qrc .q svg{display:block;width:100%;height:100%}\n.sec-qrc p{margin:0;font-size:5.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "icon-grid-mini",
+  "ar": "شبكة أيقونات صغيرة",
+  "en": "Icon Grid Mini",
+  "cat": "عناصر واجهة",
+  "desc": "ست مربعات أيقونات مع تسمية.",
+  "html": "<section class=\"sec-igm\">\n  <div><i></i><span>قسم</span></div><div><i></i><span>أيقونة</span></div><div><i></i><span>ثيم</span></div>\n  <div><i></i><span>تدرج</span></div><div><i></i><span>ظل</span></div><div><i></i><span>برومبت</span></div>\n</section>",
+  "css": ".sec-igm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;grid-template-columns:repeat(3,1fr);gap:8px}\n.sec-igm div{min-width:0;display:grid;gap:3px;justify-items:center}\n.sec-igm i{width:22px;height:22px;border-radius:7px;border:1px solid var(--line);background:var(--surface-2);display:grid;place-items:center;position:relative}\n.sec-igm i::after{content:\"\";width:7px;height:7px;border-radius:50%;background:var(--accent);opacity:.85}\n.sec-igm span{font-size:5.2px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "segmented-buttons-mini",
+  "ar": "مجموعة أزرار مقسّمة",
+  "en": "Segmented Buttons",
+  "cat": "عناصر واجهة",
+  "desc": "تلات أزرار ملتصقة وواحد مختار.",
+  "html": "<section class=\"sec-sgb\">\n  <div><em>شهري</em><em class=\"on\">سنوي</em><em>دائم</em></div>\n  <span>وفّر شهرين مع السنوي</span>\n</section>",
+  "css": ".sec-sgb{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px;justify-items:center}\n.sec-sgb div{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}\n.sec-sgb em{font-style:normal;font-size:5.8px;padding:5px 10px;color:var(--muted);border-left:1px solid var(--line);white-space:nowrap}\n.sec-sgb em:first-child{border-left:0}\n.sec-sgb em.on{background:var(--accent);color:#fff;border-color:var(--accent)}\n.sec-sgb span{font-size:5.4px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "status-list-avatars",
+  "ar": "قائمة حالات بأفاتار",
+  "en": "Avatar Status List",
+  "cat": "عناصر واجهة",
+  "desc": "تلات صفوف بأفاتار ونقطة حالة.",
+  "html": "<section class=\"sec-sla\">\n  <div><i>أ</i><b>أحمد فتحي</b><em class=\"on\">متاح</em></div>\n  <div><i>م</i><b>منى شريف</b><em class=\"b\">مشغول</em></div>\n  <div><i>س</i><b>سارة علي</b><em>بعيد</em></div>\n</section>",
+  "css": ".sec-sla{box-sizing:border-box;width:100%;padding:6px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid}\n.sec-sla div{display:flex;align-items:center;gap:7px;padding:6px 0;border-bottom:1px solid var(--line)}\n.sec-sla div:last-child{border-bottom:0}\n.sec-sla i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:6.4px;border:1px solid var(--line);background:var(--surface-2);flex:none}\n.sec-sla b{flex:1;min-width:0;font-size:6.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-sla em{font-style:normal;font-size:5.2px;color:var(--muted);white-space:nowrap;flex:none;padding-right:9px;position:relative}\n.sec-sla em::before{content:\"\";position:absolute;right:0;top:50%;margin-top:-2px;width:4px;height:4px;border-radius:50%;background:var(--muted)}\n.sec-sla em.on{color:#16A34A}\n.sec-sla em.on::before{background:#16A34A}\n.sec-sla em.b{color:#D97706}\n.sec-sla em.b::before{background:#D97706}"
  }
 ]
