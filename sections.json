@@ -6559,5 +6559,95 @@
   "desc": "رقم كبير مع خط بياني صغير.",
   "html": "<section class=\"sec-msp\">\n  <div><b>+18.4%</b><p>نمو الشهر</p></div>\n  <svg viewBox=\"0 0 60 22\" preserveAspectRatio=\"none\"><polyline points=\"0,18 10,14 20,16 30,9 40,11 50,4 60,6\" fill=\"none\" stroke=\"var(--ok)\" stroke-width=\"2\"/></svg>\n</section>",
   "css": ".sec-msp{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:10px}\n.sec-msp b{font-size:10px;direction:ltr;display:block;line-height:1.1;color:var(--ok)}\n.sec-msp p{margin:0;font-size:5.2px;color:var(--muted);white-space:nowrap}\n.sec-msp svg{flex:0 0 auto;width:64px;height:22px}"
+ },
+ {
+  "id": "form-address-grid",
+  "ar": "خانات عنوان",
+  "en": "Address Fields",
+  "cat": "فورم",
+  "desc": "أربع خانات عنوان في شبكة.",
+  "html": "<section class=\"sec-fag\">\n  <b>عنوان التوصيل</b>\n  <div class=\"fag-g\"><em>المدينة</em><em>الشارع</em><em>المبنى</em><em>الدور</em></div>\n</section>",
+  "css": ".sec-fag{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-fag b{font-size:6.4px;white-space:nowrap}\n.sec-fag .fag-g{display:grid;grid-template-columns:1fr 1fr;gap:5px;min-width:0}\n.sec-fag em{font-style:normal;font-size:5.2px;color:var(--muted);padding:5px 7px;border-radius:7px;border:1px solid var(--line);background:var(--surface-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "stat-bars-compare",
+  "ar": "مقارنة أعمدة",
+  "en": "Bar Compare",
+  "cat": "إحصائيات",
+  "desc": "ثلاث أعمدة مقارنة بأرقام.",
+  "html": "<section class=\"sec-sbc\">\n  <b>المبيعات بالأسبوع</b>\n  <div class=\"sbc-c\"><i style=\"height:60%\"></i><i style=\"height:85%\"></i><i style=\"height:42%\"></i></div>\n  <div class=\"sbc-l\"><span>١</span><span>٢</span><span>٣</span></div>\n</section>",
+  "css": ".sec-sbc{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-sbc b{font-size:6.4px;white-space:nowrap}\n.sec-sbc .sbc-c{display:flex;align-items:flex-end;gap:6px;height:38px}\n.sec-sbc .sbc-c i{flex:1 1 0;border-radius:4px 4px 0 0;background:linear-gradient(180deg,var(--accent),rgba(99,102,241,.35));display:block}\n.sec-sbc .sbc-l{display:flex;gap:6px}\n.sec-sbc .sbc-l span{flex:1 1 0;text-align:center;font-size:4.8px;color:var(--muted)}"
+ },
+ {
+  "id": "notification-list-mini",
+  "ar": "قائمة إشعارات",
+  "en": "Notifications",
+  "cat": "كروت",
+  "desc": "تلات إشعارات بنقطة وحالة قراءة.",
+  "html": "<section class=\"sec-nlm\">\n  <b>الإشعارات</b>\n  <div class=\"nlm-r\"><i class=\"nlm-on\"></i><span>طلب جديد #٤٨٢</span><em>الآن</em></div>\n  <div class=\"nlm-r\"><i class=\"nlm-on\"></i><span>رسالة من سارة</span><em>٥ د</em></div>\n  <div class=\"nlm-r\"><i></i><span>اتحدث السعر</span><em>١ س</em></div>\n</section>",
+  "css": ".sec-nlm{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-nlm b{font-size:6.4px;white-space:nowrap}\n.sec-nlm .nlm-r{display:flex;align-items:center;gap:5px;min-width:0}\n.sec-nlm .nlm-r i{flex:0 0 auto;width:5px;height:5px;border-radius:50%;background:var(--line);display:block}\n.sec-nlm .nlm-r i.nlm-on{background:var(--accent)}\n.sec-nlm .nlm-r span{flex:1 1 auto;min-width:0;font-size:5.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-nlm .nlm-r em{flex:0 0 auto;font-style:normal;font-size:4.8px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "file-manager-row",
+  "ar": "صف ملف",
+  "en": "File Row",
+  "cat": "كروت",
+  "desc": "صف ملف بمجلد وحجمه.",
+  "html": "<section class=\"sec-fmr\">\n  <i class=\"fmr-ic\"></i>\n  <div><b>تقرير-ديسمبر.pdf</b><p>2.4 MB · PDF</p></div>\n  <em>⋮</em>\n</section>",
+  "css": ".sec-fmr{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:8px}\n.sec-fmr .fmr-ic{flex:0 0 auto;width:20px;height:24px;border-radius:4px;border:1.5px solid var(--accent);background:rgba(99,102,241,.12);position:relative}\n.sec-fmr .fmr-ic::after{content:\"\";position:absolute;top:0;left:0;width:7px;height:7px;border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);border-radius:0 0 3px 0}\n.sec-fmr div{min-width:0;flex:1 1 auto}\n.sec-fmr b{display:block;font-size:5.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-fmr p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap;direction:ltr;text-align:right}\n.sec-fmr em{flex:0 0 auto;font-style:normal;font-size:8px;color:var(--muted);line-height:1}"
+ },
+ {
+  "id": "subscription-card-active",
+  "ar": "اشتراك نشط",
+  "en": "Active Plan",
+  "cat": "كروت",
+  "desc": "بطاقة اشتراك نشط بتاريخ التجديد.",
+  "html": "<section class=\"sec-sca\">\n  <div class=\"sca-h\"><b>خطة برو</b><em>نشط</em></div>\n  <p>$19 / شهرياً</p>\n  <span>يتجدد ١٢ يناير</span>\n</section>",
+  "css": ".sec-sca{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-sca .sca-h{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}\n.sec-sca b{font-size:6.6px;white-space:nowrap}\n.sec-sca em{font-style:normal;flex:0 0 auto;font-size:4.8px;padding:2px 6px;border-radius:99px;background:rgba(16,185,129,.18);color:var(--ok);border:1px solid var(--ok)}\n.sec-sca p{margin:0;font-size:8px;font-weight:700;direction:ltr;text-align:right}\n.sec-sca span{font-size:5px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "download-progress-list",
+  "ar": "قائمة تحميلات",
+  "en": "Downloads",
+  "cat": "كروت",
+  "desc": "سطرين تحميل بنسبة تقدم.",
+  "html": "<section class=\"sec-dpl\">\n  <b>التحميلات</b>\n  <div class=\"dpl-r\"><span>assets.zip</span><em>72%</em></div>\n  <div class=\"dpl-bar\"><i style=\"width:72%\"></i></div>\n  <div class=\"dpl-r\"><span>video.mp4</span><em>34%</em></div>\n  <div class=\"dpl-bar\"><i style=\"width:34%\"></i></div>\n</section>",
+  "css": ".sec-dpl{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-dpl b{font-size:6.4px;white-space:nowrap}\n.sec-dpl .dpl-r{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}\n.sec-dpl .dpl-r span{font-size:5.2px;color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;direction:ltr}\n.sec-dpl .dpl-r em{flex:0 0 auto;font-style:normal;font-size:4.8px;color:var(--muted);direction:ltr}\n.sec-dpl .dpl-bar{height:3px;border-radius:3px;background:var(--line);overflow:hidden}\n.sec-dpl .dpl-bar i{display:block;height:100%;border-radius:3px;background:var(--accent)}"
+ },
+ {
+  "id": "tag-cloud-block",
+  "ar": "سحابة وسوم",
+  "en": "Tag Cloud",
+  "cat": "كروت",
+  "desc": "وسوم بأحجام مختلفة.",
+  "html": "<section class=\"sec-tcb\">\n  <b>الوسوم</b>\n  <div class=\"tcb-w\"><em>تصميم</em><em class=\"tcb-b\">كود</em><em>أيقونات</em><em class=\"tcb-b\">CSS</em><em>واجهة</em><em>أداء</em></div>\n</section>",
+  "css": ".sec-tcb{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-tcb b{font-size:6.4px;white-space:nowrap}\n.sec-tcb .tcb-w{display:flex;flex-wrap:wrap;gap:4px;min-width:0}\n.sec-tcb em{font-style:normal;font-size:4.8px;padding:2px 6px;border-radius:99px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted);white-space:nowrap}\n.sec-tcb em.tcb-b{font-size:5.8px;color:var(--accent);border-color:var(--accent);background:rgba(99,102,241,.12)}"
+ },
+ {
+  "id": "invoice-summary-table",
+  "ar": "ملخص فاتورة",
+  "en": "Invoice Summary",
+  "cat": "جداول",
+  "desc": "جدول فاتورة بثلاث بنود وإجمالي.",
+  "html": "<section class=\"sec-ist\">\n  <div class=\"ist-h\"><span>البند</span><span>المبلغ</span></div>\n  <div class=\"ist-r\"><span>تصميم</span><em>$400</em></div>\n  <div class=\"ist-r\"><span>تطوير</span><em>$900</em></div>\n  <div class=\"ist-r ist-t\"><b>الإجمالي</b><em>$1300</em></div>\n</section>",
+  "css": ".sec-ist{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-ist .ist-h,.sec-ist .ist-r{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}\n.sec-ist .ist-h span{font-size:4.8px;color:var(--muted);white-space:nowrap}\n.sec-ist .ist-r span{font-size:5.4px;white-space:nowrap}\n.sec-ist .ist-r em{font-style:normal;flex:0 0 auto;font-size:5.4px;color:var(--muted);direction:ltr}\n.sec-ist .ist-t{padding-top:4px;border-top:1px solid var(--line)}\n.sec-ist .ist-t b{font-size:6.2px}\n.sec-ist .ist-t em{font-size:6.6px;color:var(--fg);font-weight:700}"
+ },
+ {
+  "id": "order-item-row",
+  "ar": "صف منتج",
+  "en": "Order Item",
+  "cat": "تجارة",
+  "desc": "صف منتج بصورة صغيرة وكمية وسعر.",
+  "html": "<section class=\"sec-oir\">\n  <i class=\"oir-th\"></i>\n  <div><b>تيشيرت أسود</b><p>مقاس L</p></div>\n  <em class=\"oir-q\">×2</em>\n  <b class=\"oir-p\">$48</b>\n</section>",
+  "css": ".sec-oir{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:8px}\n.sec-oir .oir-th{flex:0 0 auto;width:26px;height:26px;border-radius:7px;background:repeating-linear-gradient(45deg,var(--surface-2) 0 5px,var(--line) 5px 6px);border:1px solid var(--line)}\n.sec-oir div{min-width:0;flex:1 1 auto}\n.sec-oir div b{display:block;font-size:5.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-oir div p{margin:0;font-size:4.8px;color:var(--muted);white-space:nowrap}\n.sec-oir .oir-q{flex:0 0 auto;font-style:normal;font-size:5px;color:var(--muted);white-space:nowrap}\n.sec-oir .oir-p{flex:0 0 auto;font-size:6.2px;direction:ltr;white-space:nowrap}"
+ },
+ {
+  "id": "onboarding-slide",
+  "ar": "شريحة تعريف",
+  "en": "Onboarding Slide",
+  "cat": "كروت",
+  "desc": "شريحة تعريف بنقاط تنقل وزر بدء.",
+  "html": "<section class=\"sec-obs\">\n  <div class=\"obs-ic\"></div>\n  <b>اتعرف على المكتبة</b>\n  <p>كل عنصر بمعاينة حية وكود جاهز</p>\n  <div class=\"obs-d\"><i class=\"obs-on\"></i><i></i><i></i></div>\n  <span>يلا نبدأ</span>\n</section>",
+  "css": ".sec-obs{box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;justify-items:center;gap:5px;text-align:center}\n.sec-obs .obs-ic{width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#22d3ee);opacity:.9}\n.sec-obs b{font-size:6.6px;white-space:nowrap}\n.sec-obs p{margin:0;font-size:5px;color:var(--muted);white-space:nowrap}\n.sec-obs .obs-d{display:flex;gap:3px;margin:1px 0}\n.sec-obs .obs-d i{width:4px;height:4px;border-radius:50%;background:var(--line);display:block}\n.sec-obs .obs-d i.obs-on{background:var(--accent);width:10px;border-radius:99px}\n.sec-obs span{font-size:5.6px;padding:4px 10px;border-radius:99px;background:var(--accent);color:#fff;white-space:nowrap}"
  }
 ]
