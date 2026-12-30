@@ -12486,5 +12486,145 @@
   "color": "#EF4444",
   "desc": "صينية أدوات.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"10\" width=\"18\" height=\"8\" rx=\"2\"/><path d=\"M3 10V8h18v2\"/><path d=\"M8 10v8M16 10v8\"/></svg>"
+ },
+ {
+  "id": "dice-five",
+  "ar": "زهر",
+  "cat": "ألعاب",
+  "color": "#eab308",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"4\"/><circle cx=\"8\" cy=\"8\" r=\"1.1\"/><circle cx=\"16\" cy=\"8\" r=\"1.1\"/><circle cx=\"12\" cy=\"12\" r=\"1.1\"/><circle cx=\"8\" cy=\"16\" r=\"1.1\"/><circle cx=\"16\" cy=\"16\" r=\"1.1\"/></svg>"
+ },
+ {
+  "id": "chess-knight",
+  "ar": "حصان شطرنج",
+  "cat": "ألعاب",
+  "color": "#22d3ee",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 20h9\"/><path d=\"M10 20c0-4 1-5 1-7 0-2-2-2-2-4 0-1.5 1-2.5 2.5-3l1-2 1 2c3 .5 4.5 3 4.5 6v8\"/><path d=\"M13 9h.01\"/></svg>"
+ },
+ {
+  "id": "puzzle-piece",
+  "ar": "حجر بازل",
+  "cat": "ألعاب",
+  "color": "#84cc16",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 4a2 2 0 1 1 4 0v1h3a1 1 0 0 1 1 1v3h-1a2 2 0 1 0 0 4h1v3a1 1 0 0 1-1 1h-3v1a2 2 0 1 1-4 0v-1H7a1 1 0 0 1-1-1v-3h1a2 2 0 1 0 0-4H6V6a1 1 0 0 1 1-1h3V4Z\"/></svg>"
+ },
+ {
+  "id": "playing-card",
+  "ar": "كوتشينة",
+  "cat": "ألعاب",
+  "color": "#eab308",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"3\" width=\"11\" height=\"18\" rx=\"2.5\"/><path d=\"M11.5 8c-1.6 1.3-2.6 2.4-2.6 3.6a1.6 1.6 0 0 0 2.6 1.2 1.6 1.6 0 0 0 2.6-1.2c0-1.2-1-2.3-2.6-3.6Z\"/></svg>"
+ },
+ {
+  "id": "dartboard",
+  "ar": "لوحة سهام",
+  "cat": "ألعاب",
+  "color": "#22d3ee",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1.6\"/><path d=\"M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3\"/></svg>"
+ },
+ {
+  "id": "spinning-top",
+  "ar": "بلبل",
+  "cat": "ألعاب",
+  "color": "#84cc16",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v3\"/><path d=\"M7 9h10l-1.5 5.5a4 4 0 0 1-3.5 2.5 4 4 0 0 1-3.5-2.5L7 9Z\"/><path d=\"M12 17v4\"/></svg>"
+ },
+ {
+  "id": "rubik-cube",
+  "ar": "مكعب روبيك",
+  "cat": "ألعاب",
+  "color": "#eab308",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z\"/><path d=\"M3 7l9 4.5L21 7M12 11.5v10\"/></svg>"
+ },
+ {
+  "id": "yoyo",
+  "ar": "يويو",
+  "cat": "ألعاب",
+  "color": "#22d3ee",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"14\" r=\"5.5\"/><path d=\"M12 8.5V4\"/><path d=\"M10 14h4\"/></svg>"
+ },
+ {
+  "id": "toy-car",
+  "ar": "عربية لعبة",
+  "cat": "ألعاب",
+  "color": "#84cc16",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3.5 16v-3l2-4h8l3 4h3v3\"/><path d=\"M3.5 16h17\"/><circle cx=\"7.5\" cy=\"17.5\" r=\"1.8\"/><circle cx=\"16.5\" cy=\"17.5\" r=\"1.8\"/><path d=\"M8 9h5\"/></svg>"
+ },
+ {
+  "id": "teddy",
+  "ar": "دبدوب",
+  "cat": "ألعاب",
+  "color": "#eab308",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"10\" r=\"4.5\"/><circle cx=\"8\" cy=\"5.5\" r=\"2\"/><circle cx=\"16\" cy=\"5.5\" r=\"2\"/><path d=\"M12 14.5V19\"/><path d=\"M9 21h6\"/><path d=\"M10.5 9.5h.01M13.5 9.5h.01\"/></svg>"
+ },
+ {
+  "id": "checkers",
+  "ar": "قطع ضامة",
+  "cat": "ألعاب",
+  "color": "#22d3ee",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"15\" r=\"4.5\"/><circle cx=\"15.5\" cy=\"8.5\" r=\"4.5\"/><path d=\"M7 15h4M13.5 8.5h4\"/></svg>"
+ },
+ {
+  "id": "toy-robot",
+  "ar": "روبوت لعبة",
+  "cat": "ألعاب",
+  "color": "#f97316",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"7\" width=\"14\" height=\"11\" rx=\"3\"/><path d=\"M12 3.5v3.5\"/><circle cx=\"9.5\" cy=\"12\" r=\"1\"/><circle cx=\"14.5\" cy=\"12\" r=\"1\"/><path d=\"M9.5 15.5h5\"/><path d=\"M5 11H3M19 11h2\"/></svg>"
+ },
+ {
+  "id": "marble-ball",
+  "ar": "كرة زجاجية",
+  "cat": "ألعاب",
+  "color": "#84cc16",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M7 9c2-2.5 6-3.5 9-2\"/><path d=\"M8.5 16.5c2.5 1.5 6 .8 7.5-1.5\"/></svg>"
+ },
+ {
+  "id": "joystick-game",
+  "ar": "عصا تحكم",
+  "cat": "ألعاب",
+  "color": "#eab308",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 14V6\"/><circle cx=\"12\" cy=\"5\" r=\"2.2\"/><path d=\"M7 14h10l-1 6H8l-1-6Z\"/><path d=\"M10.5 17h3\"/></svg>"
+ },
+ {
+  "id": "toy-train",
+  "ar": "قطر لعبة",
+  "cat": "ألعاب",
+  "color": "#22d3ee",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"9\" width=\"9\" height=\"6\" rx=\"2\"/><path d=\"M13 12h4l3 3v0\"/><path d=\"M13 15h7\"/><circle cx=\"7.5\" cy=\"17.5\" r=\"1.6\"/><circle cx=\"16.5\" cy=\"17.5\" r=\"1.6\"/><path d=\"M6 9V7h4v2\"/></svg>"
+ },
+ {
+  "id": "water-gun",
+  "ar": "مسدس مية",
+  "cat": "ألعاب",
+  "color": "#ef4444",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 11h9v4H6a2 2 0 0 1-2-2v-2Z\"/><path d=\"M13 12h5l2 2-2 2h-5\"/><path d=\"M8 11V9h4v2\"/><path d=\"M18 9.5c1 .5 1.5 1.2 1.5 2\"/></svg>"
+ },
+ {
+  "id": "frisbee",
+  "ar": "قرص طائر",
+  "cat": "ألعاب",
+  "color": "#10b981",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"10\" rx=\"9\" ry=\"3.5\"/><path d=\"M3.4 11c1.6 2.6 4.7 4 8.6 4s7-1.4 8.6-4\"/></svg>"
+ },
+ {
+  "id": "hula-hoop",
+  "ar": "طوق",
+  "cat": "ألعاب",
+  "color": "#a855f7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"12\" rx=\"8.5\" ry=\"6.5\"/><ellipse cx=\"12\" cy=\"12\" rx=\"6\" ry=\"4.2\"/></svg>"
+ },
+ {
+  "id": "playing-chips",
+  "ar": "رقائق لعب",
+  "cat": "ألعاب",
+  "color": "#ec4899",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ec4899\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"8\" rx=\"6\" ry=\"2.5\"/><path d=\"M6 8v4c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5V8\"/><path d=\"M6 12v4c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-4\"/></svg>"
+ },
+ {
+  "id": "kite-fly",
+  "ar": "طيّارة ورق",
+  "cat": "ألعاب",
+  "color": "#f97316",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.5l7.5 7-7.5 7.5L4.5 9.5l7.5-7Z\"/><path d=\"M4.5 9.5h15M12 2.5v14.5\"/><path d=\"M12 17c0 2.5-2.5 2-2.5 4.5\"/></svg>"
  }
 ]
