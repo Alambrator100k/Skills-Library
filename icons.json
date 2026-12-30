@@ -12766,5 +12766,145 @@
   "cat": "نظافة",
   "color": "#22d3ee",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 8c-2 2-2 6 0 8h7l4-4-3-3-2 2-1-3H7Z\"/><path d=\"M14 16v5\"/></svg>"
+ },
+ {
+  "id": "ink-cartridge",
+  "ar": "خرطوشة حبر",
+  "cat": "طباعة",
+  "color": "#ef4444",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 8h10v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V8Z\"/><path d=\"M9 8V5h6v3\"/><path d=\"M10 13h4\"/></svg>"
+ },
+ {
+  "id": "paper-stack",
+  "ar": "رزمة ورق",
+  "cat": "طباعة",
+  "color": "#10b981",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 4h12v4H6z\"/><path d=\"M6 10h12v4H6z\"/><path d=\"M6 16h12v4H6z\"/></svg>"
+ },
+ {
+  "id": "scanner-flatbed",
+  "ar": "سكانر",
+  "cat": "طباعة",
+  "color": "#a855f7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"11\" rx=\"2.5\"/><path d=\"M6 5h9l3 3\"/><path d=\"M7 13h10\"/></svg>"
+ },
+ {
+  "id": "photocopier",
+  "ar": "ماكينة تصوير",
+  "cat": "طباعة",
+  "color": "#ec4899",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ec4899\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"6\" width=\"16\" height=\"13\" rx=\"2.5\"/><path d=\"M8 6V3h8v3\"/><path d=\"M7 12h10v4H7z\"/><path d=\"M16 9h.01\"/></svg>"
+ },
+ {
+  "id": "paper-tray",
+  "ar": "درج ورق",
+  "cat": "طباعة",
+  "color": "#f97316",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12h16v6H4z\"/><path d=\"M6 12V6h12v6\"/><path d=\"M8 15h8\"/></svg>"
+ },
+ {
+  "id": "print-queue",
+  "ar": "طابور طباعة",
+  "cat": "طباعة",
+  "color": "#84cc16",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"3\" width=\"10\" height=\"8\" rx=\"2\"/><rect x=\"9\" y=\"13\" width=\"10\" height=\"8\" rx=\"2\"/><path d=\"M12 7h1M12 17h1\"/></svg>"
+ },
+ {
+  "id": "toner-bottle",
+  "ar": "عبوة حبر",
+  "cat": "طباعة",
+  "color": "#14b8a6",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#14b8a6\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 8h6v10a3 3 0 0 1-6 0V8Z\"/><path d=\"M10 8V5h4v3\"/><path d=\"M9 12h6\"/></svg>"
+ },
+ {
+  "id": "binding-comb",
+  "ar": "تجليد",
+  "cat": "طباعة",
+  "color": "#e11d48",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 7h14\"/><path d=\"M5 12h14\"/><path d=\"M5 17h14\"/><path d=\"M8 4v16M16 4v16\"/></svg>"
+ },
+ {
+  "id": "laminator",
+  "ar": "تغليف حراري",
+  "cat": "طباعة",
+  "color": "#8b5cf6",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#8b5cf6\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"3\"/><path d=\"M6 12h8\"/><path d=\"M17 10.5l2 1.5-2 1.5\"/></svg>"
+ },
+ {
+  "id": "paper-cutter",
+  "ar": "قطاعة ورق",
+  "cat": "طباعة",
+  "color": "#eab308",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 17h16\"/><path d=\"M6 17V9h12v8\"/><path d=\"M18 6l2 3-2 3\"/></svg>"
+ },
+ {
+  "id": "print-head",
+  "ar": "رأس طباعة",
+  "cat": "طباعة",
+  "color": "#06b6d4",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#06b6d4\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"8\" width=\"14\" height=\"6\" rx=\"2\"/><path d=\"M8 14v3M12 14v4M16 14v3\"/><path d=\"M8 8V5h8v3\"/></svg>"
+ },
+ {
+  "id": "document-print",
+  "ar": "مستند للطباعة",
+  "cat": "طباعة",
+  "color": "#6366f1",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#6366f1\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3h8l4 4v14H6V3Z\"/><path d=\"M14 3v4h4\"/><path d=\"M9 13h6M9 16h4\"/></svg>"
+ },
+ {
+  "id": "color-swatch-print",
+  "ar": "اختبار ألوان",
+  "cat": "طباعة",
+  "color": "#22d3ee",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"13.5\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"3.5\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"13.5\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"/></svg>"
+ },
+ {
+  "id": "paper-roll",
+  "ar": "رول ورق",
+  "cat": "طباعة",
+  "color": "#ef4444",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"9\" cy=\"8\" rx=\"5\" ry=\"3\"/><path d=\"M4 8v8c0 1.7 2.2 3 5 3s5-1.3 5-3V8\"/><path d=\"M14 8h6v9\"/></svg>"
+ },
+ {
+  "id": "envelope-print",
+  "ar": "ظرف طباعة",
+  "cat": "طباعة",
+  "color": "#10b981",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M3 8l9 6 9-6\"/></svg>"
+ },
+ {
+  "id": "stamp-print",
+  "ar": "ختم",
+  "cat": "طباعة",
+  "color": "#a855f7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 14h6l1 5H8l1-5Z\"/><path d=\"M10 14V9a2 2 0 0 1 4 0v5\"/><path d=\"M8 21h8\"/></svg>"
+ },
+ {
+  "id": "ink-drop",
+  "ar": "نقطة حبر",
+  "cat": "طباعة",
+  "color": "#ec4899",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ec4899\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3c3 4 5 6.5 5 9a5 5 0 0 1-10 0c0-2.5 2-5 5-9Z\"/><path d=\"M9.5 13a2.5 2.5 0 0 0 2.5 2.5\"/></svg>"
+ },
+ {
+  "id": "print-settings",
+  "ar": "إعدادات طباعة",
+  "cat": "طباعة",
+  "color": "#f97316",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"10\" width=\"16\" height=\"7\" rx=\"2\"/><path d=\"M7 10V5h10v5\"/><circle cx=\"12\" cy=\"13.5\" r=\"1.8\"/><path d=\"M9 20h6\"/></svg>"
+ },
+ {
+  "id": "paper-jam",
+  "ar": "ورق محشور",
+  "cat": "طباعة",
+  "color": "#84cc16",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 6h9v6H5z\"/><path d=\"M14 12c3 0 5 2 5 5\"/><path d=\"M17 15l2 2-2 2\"/></svg>"
+ },
+ {
+  "id": "print-preview",
+  "ar": "معاينة طباعة",
+  "cat": "طباعة",
+  "color": "#14b8a6",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#14b8a6\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 3h14v18H5z\"/><path d=\"M8 7h8M8 11h8M8 15h5\"/><circle cx=\"16.5\" cy=\"17.5\" r=\"2\"/></svg>"
  }
 ]
