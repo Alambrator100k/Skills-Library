@@ -10506,5 +10506,185 @@
   "color": "#65A30D",
   "desc": "عربة بحوض كبير وعجلة.",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8h14l-2 8H6z\"/><circle cx=\"8\" cy=\"19\" r=\"2.4\"/><path d=\"M17 10h4\"/><path d=\"M3 8 2 5\"/></svg>"
+ },
+ {
+  "id": "phone-stand",
+  "ar": "حامل موبايل",
+  "en": "Phone Stand",
+  "cat": "مكتب",
+  "color": "#334155",
+  "desc": "حامل مائل للموبايل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 4h10v14H7z\"/><path d=\"M7 18l-3 4h16l-3-4\"/><path d=\"M10 8h4\"/></svg>"
+ },
+ {
+  "id": "tablet-holder",
+  "ar": "حامل تابلت",
+  "en": "Tablet Holder",
+  "cat": "مكتب",
+  "color": "#0E7490",
+  "desc": "حامل بذراع وقاعدة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"8\" y=\"2\" width=\"8\" height=\"11\" rx=\"1.5\"/><path d=\"M12 13v5\"/><path d=\"M7 21h10\"/><path d=\"M11 5h2\"/></svg>"
+ },
+ {
+  "id": "cable-clip",
+  "ar": "مشبك كابل",
+  "en": "Cable Clip",
+  "cat": "مكتب",
+  "color": "#B45309",
+  "desc": "مشبك لاصق يمسك كابل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"9\" width=\"16\" height=\"6\" rx=\"3\"/><path d=\"M8 9V6M16 9V6\"/><path d=\"M4 12h3M17 12h3\"/></svg>"
+ },
+ {
+  "id": "power-adapter",
+  "ar": "محول كهربا",
+  "en": "Power Adapter",
+  "cat": "مكتب",
+  "color": "#475569",
+  "desc": "محول بفيشة وكابل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"12\" height=\"8\" rx=\"2\"/><path d=\"M15 12h4\"/><path d=\"M19 10v4\"/><path d=\"M6 8V4M11 8V4\"/></svg>"
+ },
+ {
+  "id": "ethernet-plug",
+  "ar": "فيشة شبكة",
+  "en": "Ethernet Plug",
+  "cat": "مكتب",
+  "color": "#0F766E",
+  "desc": "فيشة شبكة بلسان تثبيت.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"8\" width=\"10\" height=\"8\" rx=\"1.5\"/><path d=\"M14 10h4v4h-4\"/><path d=\"M7 8V5h4v3\"/><path d=\"M6 16v3h6v-3\"/></svg>"
+ },
+ {
+  "id": "usb-stick",
+  "ar": "فلاشة USB",
+  "en": "USB Stick",
+  "cat": "مكتب",
+  "color": "#9333EA",
+  "desc": "فلاشة بغطاء ومخرج.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"9\" width=\"13\" height=\"6\" rx=\"2\"/><path d=\"M16 10h3v4h-3\"/><path d=\"M19 11h2v2h-2\"/><path d=\"M6 12h4\"/></svg>"
+ },
+ {
+  "id": "memory-card",
+  "ar": "كارت ذاكرة",
+  "en": "Memory Card",
+  "cat": "مكتب",
+  "color": "#0284C7",
+  "desc": "كارت بزاوية مقطوعة وشرائح.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 3h9l5 5v13H5z\"/><path d=\"M14 3v5h5\"/><path d=\"M8 12h2M12 12h2M8 16h2M12 16h2\"/></svg>"
+ },
+ {
+  "id": "speaker-box",
+  "ar": "سماعة مكتب",
+  "en": "Speaker Box",
+  "cat": "مكتب",
+  "color": "#7C3AED",
+  "desc": "سماعة بمخروط وصوت.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2\"/><circle cx=\"12\" cy=\"9\" r=\"2.6\"/><circle cx=\"12\" cy=\"16\" r=\"1.6\"/></svg>"
+ },
+ {
+  "id": "studio-mic",
+  "ar": "ميكروفون",
+  "en": "Studio Mic",
+  "cat": "مكتب",
+  "color": "#0D9488",
+  "desc": "ميكروفون على حامل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"2\" width=\"6\" height=\"9\" rx=\"3\"/><path d=\"M6 10a6 6 0 0 0 12 0\"/><path d=\"M12 16v4M9 21h6\"/></svg>"
+ },
+ {
+  "id": "camera-tripod",
+  "ar": "ترايبود",
+  "en": "Camera Tripod",
+  "cat": "مكتب",
+  "color": "#64748B",
+  "desc": "حامل ثلاثي بذراع.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3v9\"/><path d=\"M12 12 6 21M12 12l6 9M12 12v9\"/><rect x=\"9\" y=\"1\" width=\"6\" height=\"3\" rx=\"1\"/></svg>"
+ },
+ {
+  "id": "ring-light",
+  "ar": "رينج لايت",
+  "en": "Ring Light",
+  "cat": "مكتب",
+  "color": "#E11D48",
+  "desc": "إضاءة دايرية على حامل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"5\"/><circle cx=\"12\" cy=\"8\" r=\"1.4\"/><path d=\"M12 13v6M8 21h8\"/></svg>"
+ },
+ {
+  "id": "sd-card-reader",
+  "ar": "قارئ كروت",
+  "en": "Card Reader",
+  "cat": "مكتب",
+  "color": "#0EA5A4",
+  "desc": "قارئ بفتحة وكابل.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"7\" width=\"13\" height=\"10\" rx=\"2\"/><path d=\"M8 7V4h6v3\"/><path d=\"M17 11h3v3h-3\"/><path d=\"M8 12h4\"/></svg>"
+ },
+ {
+  "id": "filing-box",
+  "ar": "صندوق ملفات",
+  "en": "Filing Box",
+  "cat": "مكتب",
+  "color": "#B91C1C",
+  "desc": "صندوق بأوراق بارزة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 9h16v12H4z\"/><path d=\"M6 9V5h5l2 2h5v2\"/><path d=\"M8 14h8\"/></svg>"
+ },
+ {
+  "id": "label-maker",
+  "ar": "آلة بطاقات",
+  "en": "Label Maker",
+  "cat": "مكتب",
+  "color": "#7F1D1D",
+  "desc": "آلة طباعة بطاقات بشريط.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"14\" height=\"9\" rx=\"2\"/><path d=\"M17 11h4v3h-4\"/><path d=\"M6 8V5h8v3\"/><path d=\"M6 13h6\"/></svg>"
+ },
+ {
+  "id": "paper-clip-stand",
+  "ar": "حامل مشابك",
+  "en": "Clip Holder",
+  "cat": "مكتب",
+  "color": "#0891B2",
+  "desc": "حامل مغناطيسي فيه مشابك.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20h16l-2-6H6z\"/><path d=\"M12 3a4 4 0 0 0-4 4v6\"/><path d=\"M12 3a4 4 0 0 1 4 4v6\"/><path d=\"M8 13h8\"/></svg>"
+ },
+ {
+  "id": "desk-clock",
+  "ar": "ساعة مكتب",
+  "en": "Desk Clock",
+  "cat": "مكتب",
+  "color": "#2563EB",
+  "desc": "ساعة مربعة بقاعدة.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"5\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M12 9v3l2 1\"/><path d=\"M9 20h6M12 17v3\"/></svg>"
+ },
+ {
+  "id": "smart-watch",
+  "ar": "ساعة ذكية",
+  "en": "Smart Watch",
+  "cat": "مكتب",
+  "color": "#1D4ED8",
+  "desc": "ساعة بشاشة وسوار.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"6\" width=\"10\" height=\"12\" rx=\"3\"/><path d=\"M9 6V3h6v3M9 18v3h6v-3\"/><path d=\"M12 10v3\"/></svg>"
+ },
+ {
+  "id": "vr-headset",
+  "ar": "نظارة VR",
+  "en": "VR Headset",
+  "cat": "مكتب",
+  "color": "#7E22CE",
+  "desc": "نظارة بحزام وعدستين.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"8\" width=\"20\" height=\"9\" rx=\"3\"/><circle cx=\"8\" cy=\"12.5\" r=\"2\"/><circle cx=\"16\" cy=\"12.5\" r=\"2\"/><path d=\"M4 8 2 6M20 8l2-2\"/></svg>"
+ },
+ {
+  "id": "game-controller",
+  "ar": "دراع ألعاب",
+  "en": "Game Controller",
+  "cat": "مكتب",
+  "color": "#DB2777",
+  "desc": "دراع بأزرار وعصا.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 8h10a5 5 0 0 1 5 5v2a3 3 0 0 1-5 2l-2-2H9l-2 2a3 3 0 0 1-5-2v-2a5 5 0 0 1 5-5z\"/><path d=\"M7 11v3M5.5 12.5h3\"/><circle cx=\"16\" cy=\"12\" r=\"1\"/></svg>"
+ },
+ {
+  "id": "graphics-tablet",
+  "ar": "تابلت رسم",
+  "en": "Graphics Tablet",
+  "cat": "مكتب",
+  "color": "#0F766E",
+  "desc": "لوح رسم وقلم.",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M7 14h4\"/><path d=\"M15 3l4 4-6 6-3 1 1-3z\"/></svg>"
  }
 ]
