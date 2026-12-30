@@ -7549,5 +7549,95 @@
   "desc": "عنوان وزرارين على خلفية غامقة.",
   "html": "<section class=\"sec-hbd\">\n  <b>كل حاجة تحتاجها في مكان واحد</b>\n  <div class=\"hbd-a\"><em class=\"hbd-p\">ابدأ</em><em>اعرف أكتر</em></div>\n</section>",
   "css": ".sec-hbd{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:7px;justify-items:center;text-align:center;background:radial-gradient(circle at 50% 0,rgba(99,102,241,.28),transparent 70%),var(--surface)}\n.sec-hbd b{font-size:6.6px;line-height:1.35}\n.sec-hbd .hbd-a{display:flex;gap:5px}\n.sec-hbd .hbd-a em{font-style:normal;font-size:4.4px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--fg);white-space:nowrap}\n.sec-hbd .hbd-a em.hbd-p{background:var(--accent);border-color:var(--accent);color:#fff}"
+ },
+ {
+  "id": "hero-cta-pill",
+  "ar": "هيرو بزر كبسولة",
+  "en": "Pill CTA",
+  "cat": "هيرو",
+  "desc": "عنوان وزرار كبسولة عريض.",
+  "html": "<section class=\"sec-hcp\">\n  <b>أقسام جاهزة لكل صفحة</b>\n  <p>بدون مكتبات، بدون تعقيد.</p>\n  <em>اتفرج دلوقتي</em>\n</section>",
+  "css": ".sec-hcp{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px;justify-items:center;text-align:center}\n.sec-hcp b{font-size:7px;line-height:1.3}\n.sec-hcp p{margin:0;font-size:4.6px;color:var(--muted);white-space:nowrap}\n.sec-hcp em{font-style:normal;font-size:4.6px;padding:5px 16px;border-radius:99px;background:var(--accent);color:#fff;white-space:nowrap;margin-top:1px}"
+ },
+ {
+  "id": "card-info-triple",
+  "ar": "ثلاث معلومات",
+  "en": "Info Triple",
+  "cat": "كروت",
+  "desc": "تلات سطور معلومة.",
+  "html": "<section class=\"sec-cit\">\n  <div class=\"cit-r\"><i></i><span>الترخيص</span><b>مجاني</b></div>\n  <div class=\"cit-r\"><i></i><span>التحديث</span><b>أسبوعي</b></div>\n  <div class=\"cit-r\"><i></i><span>الدعم</span><b>واتس</b></div>\n</section>",
+  "css": ".sec-cit{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:5px}\n.sec-cit .cit-r{display:grid;grid-template-columns:6px 1fr auto;gap:5px;align-items:center}\n.sec-cit .cit-r i{width:6px;height:6px;border-radius:2px;background:var(--accent);display:block}\n.sec-cit .cit-r span{font-size:4.4px;color:var(--muted);white-space:nowrap}\n.sec-cit .cit-r b{font-size:4.6px;white-space:nowrap}"
+ },
+ {
+  "id": "banner-steps-note",
+  "ar": "ملاحظة مرقّمة",
+  "en": "Numbered Note",
+  "cat": "تنبيهات",
+  "desc": "ملاحظة برقم وخط جانبي.",
+  "html": "<section class=\"sec-bsn\">\n  <i class=\"bsn-n\">١</i>\n  <div><b>قبل ما تنسخ</b><span>تأكد إن الملف فيه ستايل الصفحة.</span></div>\n</section>",
+  "css": ".sec-bsn{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;gap:6px;align-items:flex-start;border-inline-start:2.5px solid var(--accent)}\n.sec-bsn .bsn-n{flex:0 0 auto;width:12px;height:12px;border-radius:50%;background:rgba(99,102,241,.18);color:var(--accent);display:grid;place-items:center;font-style:normal;font-size:5px}\n.sec-bsn div{display:grid;gap:1px;min-width:0}\n.sec-bsn b{font-size:4.8px;white-space:nowrap}\n.sec-bsn span{font-size:4.2px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "table-top-list",
+  "ar": "قائمة الأفضل",
+  "en": "Top List",
+  "cat": "جداول",
+  "desc": "ترتيب بثلاث صفوف.",
+  "html": "<section class=\"sec-ttl\">\n  <div class=\"ttl-h\"><b>#</b><b>العنصر</b><b>النقاط</b></div>\n  <div class=\"ttl-r\"><em>١</em><span>هيرو بسيط</span><b>٩٨</b></div>\n  <div class=\"ttl-r\"><em>٢</em><span>كارت سعر</span><b>٩١</b></div>\n  <div class=\"ttl-r\"><em>٣</em><span>جدول فاتورة</span><b>٨٧</b></div>\n</section>",
+  "css": ".sec-ttl{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-ttl .ttl-h,.sec-ttl .ttl-r{display:grid;grid-template-columns:16px 1fr 26px;gap:5px;align-items:center}\n.sec-ttl .ttl-h b{font-size:4px;color:var(--muted);font-weight:400;white-space:nowrap}\n.sec-ttl .ttl-h b:last-child{text-align:end}\n.sec-ttl .ttl-r{border-top:1px solid var(--line);padding-top:4px}\n.sec-ttl .ttl-r em{font-style:normal;font-size:4.2px;color:var(--accent);text-align:center}\n.sec-ttl .ttl-r span{font-size:4.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-ttl .ttl-r b{font-size:4.4px;text-align:end;direction:ltr;white-space:nowrap}"
+ },
+ {
+  "id": "footer-contact-row",
+  "ar": "فوتر تواصل",
+  "en": "Contact Row",
+  "cat": "فوتر",
+  "desc": "إيميل وتليفون في سطر.",
+  "html": "<section class=\"sec-fcr\">\n  <span>hello@skills.dev</span>\n  <i></i>\n  <span>+20 100 000 0000</span>\n</section>",
+  "css": ".sec-fcr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}\n.sec-fcr span{font-size:4.2px;color:var(--muted);white-space:nowrap;direction:ltr}\n.sec-fcr i{width:1px;height:8px;background:var(--line);display:block}"
+ },
+ {
+  "id": "form-two-buttons",
+  "ar": "زرارين فورم",
+  "en": "Two Buttons",
+  "cat": "فورم",
+  "desc": "زرار أساسي وزرار ثانوي.",
+  "html": "<section class=\"sec-ftb\">\n  <b>احفظ التغييرات؟</b>\n  <div class=\"ftb-r\"><em>حفظ</em><span>إلغاء</span></div>\n</section>",
+  "css": ".sec-ftb{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px}\n.sec-ftb b{font-size:5.2px;white-space:nowrap}\n.sec-ftb .ftb-r{display:grid;grid-template-columns:1fr 1fr;gap:5px}\n.sec-ftb .ftb-r em,.sec-ftb .ftb-r span{font-size:4.4px;text-align:center;padding:5px;border-radius:8px;white-space:nowrap}\n.sec-ftb .ftb-r em{font-style:normal;background:var(--accent);color:#fff}\n.sec-ftb .ftb-r span{border:1px solid var(--line);color:var(--muted)}"
+ },
+ {
+  "id": "stats-ring-row",
+  "ar": "حلقات نسب",
+  "en": "Ring Row",
+  "cat": "إحصائيات",
+  "desc": "تلات حلقات صغيرة بنسب.",
+  "html": "<section class=\"sec-srr\">\n  <i class=\"srr-c\" style=\"--p:82%\"><b>٨٢٪</b></i>\n  <i class=\"srr-c\" style=\"--p:64%\"><b>٦٤٪</b></i>\n  <i class=\"srr-c\" style=\"--p:45%\"><b>٤٥٪</b></i>\n</section>",
+  "css": ".sec-srr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-around;gap:6px}\n.sec-srr .srr-c{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--accent) var(--p),var(--surface-2) var(--p))}\n.sec-srr .srr-c b{width:23px;height:23px;border-radius:50%;background:var(--surface);display:grid;place-items:center;font-size:5.4px;direction:ltr;font-style:normal;font-weight:600}"
+ },
+ {
+  "id": "card-compare-mini",
+  "ar": "مقارنة مصغرة",
+  "en": "Compare Mini",
+  "cat": "أسعار",
+  "desc": "شارتين مقارنة بسيطة.",
+  "html": "<section class=\"sec-ccm\">\n  <div class=\"ccm-c\"><b>شهري</b><em>٤٩</em></div>\n  <div class=\"ccm-c ccm-on\"><b>سنوي</b><em>٤٤٩</em></div>\n</section>",
+  "css": ".sec-ccm{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;gap:6px;align-items:stretch}\n.sec-ccm .ccm-c{flex:1 1 0;display:flex;align-items:center;justify-content:space-between;gap:4px;padding:6px 7px;border-radius:9px;border:1px solid var(--line);background:var(--surface-2);min-width:0}\n.sec-ccm .ccm-c b{font-size:4.2px;color:var(--muted);white-space:nowrap;font-weight:400}\n.sec-ccm .ccm-c em{font-style:normal;font-size:6.4px;direction:ltr}\n.sec-ccm .ccm-c.ccm-on{border-color:var(--accent);background:rgba(99,102,241,.12)}\n.sec-ccm .ccm-c.ccm-on b,.sec-ccm .ccm-c.ccm-on em{color:var(--accent)}"
+ },
+ {
+  "id": "steps-dots-row",
+  "ar": "نقاط خطوات",
+  "en": "Steps Dots",
+  "cat": "خطوات",
+  "desc": "خمس نقاط وتسمية.",
+  "html": "<section class=\"sec-sdr2\">\n  <div class=\"sdr2-r\"><i></i><i></i><i></i><i></i><i></i></div>\n  <span>الخطوة ٣ من ٥</span>\n</section>",
+  "css": ".sec-sdr2{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:6px;justify-items:center}\n.sec-sdr2 .sdr2-r{display:flex;gap:4px}\n.sec-sdr2 .sdr2-r i{width:6px;height:6px;border-radius:50%;background:var(--line);display:block}\n.sec-sdr2 .sdr2-r i:nth-child(-n+3){background:var(--accent)}\n.sec-sdr2 span{font-size:4.2px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "pricing-toggle-cards",
+  "ar": "سعرين بمفتاح",
+  "en": "Price Toggle",
+  "cat": "أسعار",
+  "desc": "مفتاح وسعرين.",
+  "html": "<section class=\"sec-ptc\">\n  <div class=\"ptc-t\"><em>شهري</em><i class=\"ptc-sw\"><b></b></i><em>سنوي</em></div>\n  <div class=\"ptc-p\"><b>٣٩٩</b><span>ر.س / سنة</span></div>\n</section>",
+  "css": ".sec-ptc{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:7px;justify-items:center}\n.sec-ptc .ptc-t{display:flex;align-items:center;gap:5px}\n.sec-ptc .ptc-t em{font-style:normal;font-size:4.2px;color:var(--muted);white-space:nowrap}\n.sec-ptc .ptc-sw{width:20px;height:11px;border-radius:99px;background:var(--accent);display:flex;align-items:center;padding:0 1.5px;justify-content:flex-end}\n.sec-ptc .ptc-sw b{width:8px;height:8px;border-radius:50%;background:#fff;display:block}\n.sec-ptc .ptc-p{display:flex;align-items:baseline;gap:3px}\n.sec-ptc .ptc-p b{font-size:13px;line-height:1;direction:ltr}\n.sec-ptc .ptc-p span{font-size:4.2px;color:var(--muted);white-space:nowrap}"
  }
 ]
