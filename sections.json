@@ -8539,5 +8539,95 @@
   "desc": "عنوان وملاحظة وزرار.",
   "html": "<section class=\"sec-hnc\">\n  <b>كل حاجة في مكان</b>\n  <span>عناصر وأكواد ومعاينة</span>\n  <em>يلا بينا</em>\n</section>",
   "css": ".sec-hnc{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px;justify-items:center;text-align:center}\n.sec-hnc>b{font-size:4.4px;white-space:nowrap}\n.sec-hnc>span{font-size:2.9px;color:var(--muted);white-space:nowrap}\n.sec-hnc em{font-style:normal;font-size:3.1px;padding:3px 10px;border-radius:99px;background:var(--accent);color:#fff;white-space:nowrap;margin-top:1px}"
+ },
+ {
+  "id": "card-media-row",
+  "ar": "كارت فيديو",
+  "en": "Media Row",
+  "cat": "كروت",
+  "desc": "صورة بمدة وشريط.",
+  "html": "<section class=\"sec-cmr\">\n  <div class=\"cmr-th\"><em>٢:٤٠</em></div>\n  <div class=\"cmr-t\"><b>شرح المكتبة</b><span>١٢ ألف مشاهدة</span></div>\n</section>",
+  "css": ".sec-cmr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:5px}\n.sec-cmr .cmr-th{flex:0 0 auto;width:40px;height:26px;border-radius:6px;border:1px solid var(--line);background:repeating-linear-gradient(45deg,rgba(148,163,184,.16) 0 6px,transparent 6px 12px);display:grid;place-items:end center;padding-bottom:2px}\n.sec-cmr .cmr-th em{font-style:normal;font-size:2.4px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:0 3px;white-space:nowrap;direction:ltr}\n.sec-cmr .cmr-t{display:grid;gap:1px;min-width:0}\n.sec-cmr .cmr-t b{font-size:3.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cmr .cmr-t span{font-size:2.7px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "form-otp-row",
+  "ar": "فورم كود تحقق",
+  "en": "OTP Row",
+  "cat": "فورم",
+  "desc": "أربع خانات كود.",
+  "html": "<section class=\"sec-fot\">\n  <b>كود التحقق</b>\n  <div class=\"fot-r\"><i>٤</i><i>٨</i><i>٢</i><i>—</i></div>\n  <em>تأكيد</em>\n</section>",
+  "css": ".sec-fot{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px;justify-items:center;text-align:center}\n.sec-fot>b{font-size:3.6px;white-space:nowrap}\n.sec-fot .fot-r{display:flex;gap:4px}\n.sec-fot .fot-r i{flex:0 0 auto;font-style:normal;width:14px;height:16px;display:grid;place-items:center;border:1px solid var(--line);border-radius:5px;background:var(--surface-2);font-size:4.4px;color:var(--accent)}\n.sec-fot em{font-style:normal;font-size:3px;padding:2px 12px;border-radius:99px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "footer-social-icons",
+  "ar": "فوتر تواصل اجتماعي",
+  "en": "Social Footer",
+  "cat": "فوتر",
+  "desc": "أيقونات روابط صغيرة.",
+  "html": "<section class=\"sec-fso\">\n  <div class=\"fso-r\"><i>f</i><i>x</i><i>in</i><i>ig</i></div>\n  <span>تابعنا على السوشيال</span>\n</section>",
+  "css": ".sec-fso{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px;padding:8px 12px;justify-items:center;text-align:center}\n.sec-fso .fso-r{display:flex;gap:4px}\n.sec-fso .fso-r i{font-style:normal;width:12px;height:12px;border-radius:99px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted);display:grid;place-items:center;font-size:2.6px;direction:ltr}\n.sec-fso span{font-size:2.7px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "stats-big-number",
+  "ar": "رقم كبير",
+  "en": "Big Number",
+  "cat": "إحصائيات",
+  "desc": "رقم ضخم بوصف قصير.",
+  "html": "<section class=\"sec-sbn\">\n  <b>١٢٤٠</b>\n  <span>عنصر اتنسخ الشهر ده</span>\n  <div class=\"sbn-l\"><i></i></div>\n</section>",
+  "css": ".sec-sbn{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:2px;justify-items:center;text-align:center}\n.sec-sbn>b{font-size:9px;line-height:1.05;white-space:nowrap;direction:ltr}\n.sec-sbn>span{font-size:2.8px;color:var(--muted);white-space:nowrap}\n.sec-sbn .sbn-l{width:100%;height:3px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);margin-top:2px}\n.sec-sbn .sbn-l i{display:block;height:100%;width:68%;background:var(--accent);border-radius:99px}"
+ },
+ {
+  "id": "pricing-strike-row",
+  "ar": "سعر مشطوب",
+  "en": "Strike Price",
+  "cat": "أسعار",
+  "desc": "سعر قديم وجديد.",
+  "html": "<section class=\"sec-psr\">\n  <div class=\"psr-p\"><s>٤٩٩ ج</s><b>٣٤٩ ج</b></div>\n  <span>العرض لفترة محدودة</span>\n</section>",
+  "css": ".sec-psr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:2px;justify-items:center;text-align:center}\n.sec-psr .psr-p{display:flex;align-items:baseline;gap:4px}\n.sec-psr .psr-p s{font-size:3.4px;color:var(--muted)}\n.sec-psr .psr-p b{font-size:7px;line-height:1.1;white-space:nowrap}\n.sec-psr>span{font-size:2.7px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "card-tag-list",
+  "ar": "كارت وسوم",
+  "en": "Tag List",
+  "cat": "كروت",
+  "desc": "وسوم متفرقة.",
+  "html": "<section class=\"sec-ctl\">\n  <b>الوسوم</b>\n  <div class=\"ctl-r\"><em>هيرو</em><em>كروت</em><em>جداول</em><em>فورم</em></div>\n</section>",
+  "css": ".sec-ctl{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-ctl>b{font-size:3.4px;white-space:nowrap}\n.sec-ctl .ctl-r{display:flex;flex-wrap:wrap;gap:3px;min-width:0}\n.sec-ctl .ctl-r em{font-style:normal;font-size:2.6px;padding:2px 5px;border:1px solid var(--line);border-radius:99px;background:var(--surface-2);color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "banner-trial-end",
+  "ar": "شريط نهاية التجربة",
+  "en": "Trial End",
+  "cat": "تنبيهات",
+  "desc": "تنبيه قرب الانتهاء.",
+  "html": "<section class=\"sec-bte\">\n  <i><svg viewBox=\"0 0 24 24\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg></i>\n  <div class=\"bte-t\"><b>فاضل ٣ أيام</b><span>على نهاية التجربة</span></div>\n  <em>جدّد</em>\n</section>",
+  "css": ".sec-bte{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:5px;background:rgba(245,158,11,.12);border-color:rgba(245,158,11,.5)}\n.sec-bte>i{flex:0 0 auto;display:grid;place-items:center;line-height:0}\n.sec-bte .bte-t{display:grid;gap:1px;flex:1 1 auto;min-width:0}\n.sec-bte .bte-t b{font-size:3.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-bte .bte-t span{font-size:2.6px;color:var(--muted);white-space:nowrap}\n.sec-bte em{flex:0 0 auto;font-style:normal;font-size:2.7px;padding:2px 6px;border-radius:99px;background:#f59e0b;color:#1a1a1a;white-space:nowrap}"
+ },
+ {
+  "id": "steps-side-progress",
+  "ar": "خطوات بشريط جانبي",
+  "en": "Side Steps",
+  "cat": "خطوات",
+  "desc": "ثلاث خطوات وشريط.",
+  "html": "<section class=\"sec-ssp\">\n  <div class=\"ssp-b\"><i></i></div>\n  <div class=\"ssp-l\"><span>سجّل</span><span>اختار</span><span>نزّل</span></div>\n</section>",
+  "css": ".sec-ssp{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px;grid-template-columns:5px 1fr;align-items:stretch}\n.sec-ssp .ssp-b{border-radius:99px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden;display:block;min-height:26px}\n.sec-ssp .ssp-b i{display:block;width:100%;height:55%;background:var(--accent)}\n.sec-ssp .ssp-l{display:grid;gap:2px;align-content:space-between;min-width:0}\n.sec-ssp .ssp-l span{font-size:2.9px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-ssp .ssp-l span:first-child{color:var(--text)}"
+ },
+ {
+  "id": "hero-mini-stat",
+  "ar": "هيرو برقم صغير",
+  "en": "Mini Stat Hero",
+  "cat": "هيرو",
+  "desc": "عنوان ورقم جانبي.",
+  "html": "<section class=\"sec-hms\">\n  <div class=\"hms-t\"><b>مكتبة واحدة لكل حاجة</b><span>عناصر وأكواد</span></div>\n  <div class=\"hms-n\"><em>٩</em><span>أنواع</span></div>\n</section>",
+  "css": ".sec-hms{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:6px}\n.sec-hms .hms-t{display:grid;gap:1px;min-width:0}\n.sec-hms .hms-t b{font-size:3.9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-hms .hms-t span{font-size:2.7px;color:var(--muted);white-space:nowrap}\n.sec-hms .hms-n{flex:0 0 auto;display:grid;gap:0;justify-items:center;padding:3px 6px;border-radius:7px;background:rgba(99,102,241,.14);border:1px solid rgba(99,102,241,.45)}\n.sec-hms .hms-n em{font-style:normal;font-size:5.4px;line-height:1.1;color:var(--accent);white-space:nowrap}\n.sec-hms .hms-n span{font-size:2.4px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "table-expense-rows",
+  "ar": "جدول مصاريف",
+  "en": "Expense Rows",
+  "cat": "جداول",
+  "desc": "مصاريف بأرقام.",
+  "html": "<section class=\"sec-ter\">\n  <div class=\"ter-h\"><span>البند</span><em>المبلغ</em></div>\n  <div class=\"ter-r\"><span>إيجار</span><em>٣٠٠٠</em></div>\n  <div class=\"ter-r\"><span>كهربا</span><em>٤٥٠</em></div>\n  <div class=\"ter-r\"><span>نت</span><em>٣٠٠</em></div>\n</section>",
+  "css": ".sec-ter{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px}\n.sec-ter>div{display:grid;grid-template-columns:1fr 42px;align-items:center;gap:2px;padding:3px 0;border-bottom:1px solid var(--line)}\n.sec-ter>div:last-child{border-bottom:0}\n.sec-ter span{font-size:3.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}\n.sec-ter em{font-style:normal;font-size:3.1px;text-align:left;white-space:nowrap;direction:ltr}"
  }
 ]
