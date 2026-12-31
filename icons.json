@@ -15286,5 +15286,145 @@
   "cat": "تخييم",
   "color": "#ea580c",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 21L15 7\"/><path d=\"M15 7c1.6-1.2 1.8-2.8.9-4.4-.4 1.9-1.8 2.2-1.8 3.6 0 .5.4.9.9.8z\"/><path d=\"M5 21h6\"/></svg>"
+ },
+ {
+  "id": "kt-pot",
+  "ar": "حلة",
+  "cat": "أدوات مطبخ",
+  "color": "#334155",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"9\" width=\"16\" height=\"11\" rx=\"3\"/><path d=\"M2 12h2M20 12h2\"/><path d=\"M9 6h6\"/><path d=\"M12 6V4\"/></svg>"
+ },
+ {
+  "id": "kt-pan",
+  "ar": "مقلاة",
+  "cat": "أدوات مطبخ",
+  "color": "#0f172a",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 13h11v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3z\"/><path d=\"M15 14h5\"/><path d=\"M6 10c1-1 3-1 4 0\"/></svg>"
+ },
+ {
+  "id": "kt-kettle",
+  "ar": "غلاية",
+  "cat": "أدوات مطبخ",
+  "color": "#b91c1c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 10h9l-1 9a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2l-1-9z\"/><path d=\"M16 11h1.5a2 2 0 0 1 0 4H15.5\"/><path d=\"M7 11L4 8\"/><path d=\"M11 10V7\"/><path d=\"M9 7h4\"/></svg>"
+ },
+ {
+  "id": "kt-cleaver",
+  "ar": "سكين تقطيع",
+  "cat": "أدوات مطبخ",
+  "color": "#475569",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6h9a4 4 0 0 1 0 12H4V6z\"/><path d=\"M4 12h9\"/><path d=\"M16 10h4v4h-4\"/></svg>"
+ },
+ {
+  "id": "kt-board",
+  "ar": "لوح تقطيع",
+  "cat": "أدوات مطبخ",
+  "color": "#a16207",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a16207\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"5\" width=\"16\" height=\"14\" rx=\"2\"/><path d=\"M9 5v14\"/><circle cx=\"14.5\" cy=\"9\" r=\"1\"/><circle cx=\"17\" cy=\"13\" r=\"1\"/></svg>"
+ },
+ {
+  "id": "kt-whisk",
+  "ar": "مضرب",
+  "cat": "أدوات مطبخ",
+  "color": "#0e7490",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0e7490\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22v-7\"/><ellipse cx=\"12\" cy=\"8.5\" rx=\"4.5\" ry=\"6.5\"/><path d=\"M12 2v13\"/><path d=\"M8 8.5h8\"/></svg>"
+ },
+ {
+  "id": "kt-ladle",
+  "ar": "مغرفة",
+  "cat": "أدوات مطبخ",
+  "color": "#64748b",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12h10a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z\"/><path d=\"M13 12l7-7\"/></svg>"
+ },
+ {
+  "id": "kt-spatula",
+  "ar": "ملعقة سليكون",
+  "cat": "أدوات مطبخ",
+  "color": "#ea580c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21v-9\"/><path d=\"M8 4h8v5a4 4 0 0 1-8 0V4z\"/><path d=\"M10 21h4\"/></svg>"
+ },
+ {
+  "id": "kt-grater",
+  "ar": "مبشرة",
+  "cat": "أدوات مطبخ",
+  "color": "#71717a",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#71717a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 6l3 14h8l3-14z\"/><circle cx=\"10\" cy=\"11\" r=\".9\"/><circle cx=\"14\" cy=\"14\" r=\".9\"/><circle cx=\"12\" cy=\"8\" r=\".9\"/></svg>"
+ },
+ {
+  "id": "kt-strainer",
+  "ar": "مصفاة",
+  "cat": "أدوات مطبخ",
+  "color": "#0891b2",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0891b2\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 11h12a6 6 0 0 1-12 0z\"/><path d=\"M15 12h6\"/><circle cx=\"7\" cy=\"14\" r=\".8\"/><circle cx=\"11\" cy=\"14\" r=\".8\"/></svg>"
+ },
+ {
+  "id": "kt-scale",
+  "ar": "ميزان مطبخ",
+  "cat": "أدوات مطبخ",
+  "color": "#1d4ed8",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"12\" width=\"18\" height=\"8\" rx=\"2\"/><path d=\"M12 12V9\"/><circle cx=\"12\" cy=\"6.5\" r=\"2.5\"/><path d=\"M8 16h8\"/></svg>"
+ },
+ {
+  "id": "kt-timer",
+  "ar": "مؤقت مطبخ",
+  "cat": "أدوات مطبخ",
+  "color": "#dc2626",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"14\" r=\"7\"/><path d=\"M12 11v3l2 2\"/><path d=\"M9 3h6\"/><path d=\"M12 3v4\"/></svg>"
+ },
+ {
+  "id": "kt-apron",
+  "ar": "مريلة",
+  "cat": "أدوات مطبخ",
+  "color": "#15803d",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 3h8l1 4-2 1v12H9V8L7 7l1-4z\"/><path d=\"M8 3L5 5M16 3l3 2\"/><path d=\"M9 14h6\"/></svg>"
+ },
+ {
+  "id": "kt-glove",
+  "ar": "قفاز فرن",
+  "cat": "أدوات مطبخ",
+  "color": "#c2410c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 20V11a3 3 0 0 1 6 0V9a2 2 0 0 1 4 0v3a2 2 0 0 1 3 1.7V18a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z\"/><path d=\"M6 17h13\"/></svg>"
+ },
+ {
+  "id": "kt-mug",
+  "ar": "كوب",
+  "cat": "أدوات مطبخ",
+  "color": "#7c3aed",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 8h11v9a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V8z\"/><path d=\"M15 10h2.5a2.5 2.5 0 0 1 0 5H15\"/></svg>"
+ },
+ {
+  "id": "kt-plate",
+  "ar": "طبق",
+  "cat": "أدوات مطبخ",
+  "color": "#0284c7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"4.5\"/></svg>"
+ },
+ {
+  "id": "kt-bowl",
+  "ar": "سلطانية",
+  "cat": "أدوات مطبخ",
+  "color": "#be123c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#be123c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 11h18a9 9 0 0 1-18 0z\"/><path d=\"M8 19h8\"/></svg>"
+ },
+ {
+  "id": "kt-jar",
+  "ar": "برطمان",
+  "cat": "أدوات مطبخ",
+  "color": "#65a30d",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#65a30d\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 7h8v11a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3V7z\"/><path d=\"M7 4h10v3H7z\"/><path d=\"M8 12h8\"/></svg>"
+ },
+ {
+  "id": "kt-blender",
+  "ar": "خلاط",
+  "cat": "أدوات مطبخ",
+  "color": "#9333ea",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#9333ea\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 3h10l-1.5 11h-7L7 3z\"/><rect x=\"8\" y=\"16\" width=\"8\" height=\"5\" rx=\"1.5\"/><path d=\"M9 20h6\"/></svg>"
+ },
+ {
+  "id": "kt-toaster",
+  "ar": "محمصة",
+  "cat": "أدوات مطبخ",
+  "color": "#ca8a04",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ca8a04\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"10\" width=\"18\" height=\"9\" rx=\"2\"/><path d=\"M7 10V6h4v4\"/><path d=\"M13 10V6h4v4\"/><path d=\"M9 15h6\"/></svg>"
  }
 ]
