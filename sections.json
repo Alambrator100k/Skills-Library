@@ -8359,5 +8359,95 @@
   "desc": "دايرة نسبة ووصف.",
   "html": "<section class=\"sec-srp\">\n  <div class=\"srp-o\"><div class=\"srp-i\"><b>٧٢٪</b></div></div>\n  <div class=\"srp-t\"><span>معدل الإنجاز</span><em>٤٤ من ٦١</em></div>\n</section>",
   "css": ".sec-srp{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:7px}\n.sec-srp .srp-o{flex:0 0 auto;width:34px;height:34px;border-radius:99px;background:conic-gradient(var(--accent) 0 72%,var(--surface-2) 72% 100%);display:grid;place-items:center}\n.sec-srp .srp-i{width:26px;height:26px;border-radius:99px;background:var(--surface);display:grid;place-items:center}\n.sec-srp .srp-i b{font-size:4.6px;white-space:nowrap;direction:ltr}\n.sec-srp .srp-t{display:grid;gap:1px;min-width:0}\n.sec-srp .srp-t span{font-size:3.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-srp .srp-t em{font-style:normal;font-size:2.9px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "card-price-badge",
+  "ar": "كارت سعر بشارة",
+  "en": "Price Badge",
+  "cat": "كروت",
+  "desc": "سعر وشريط خصم.",
+  "html": "<section class=\"sec-cpb\">\n  <div class=\"cpb-h\"><b>الباقة السنوية</b><em>وفّر ٢٠٪</em></div>\n  <div class=\"cpb-p\"><strong>١٤٩٩</strong><span>ج / سنة</span></div>\n  <i></i>\n</section>",
+  "css": ".sec-cpb{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-cpb .cpb-h{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0}\n.sec-cpb .cpb-h b{font-size:3.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cpb .cpb-h em{flex:0 0 auto;font-style:normal;font-size:2.8px;padding:2px 5px;border-radius:99px;background:rgba(34,197,94,.16);border:1px solid rgba(34,197,94,.5);color:#22c55e;white-space:nowrap}\n.sec-cpb .cpb-p{display:flex;align-items:baseline;gap:3px;min-width:0}\n.sec-cpb .cpb-p strong{font-size:7.5px;line-height:1.1;white-space:nowrap}\n.sec-cpb .cpb-p span{font-size:2.9px;color:var(--muted);white-space:nowrap}\n.sec-cpb>i{display:block;height:3px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line)}"
+ },
+ {
+  "id": "hero-search-bar",
+  "ar": "هيرو بشريط بحث",
+  "en": "Search Hero",
+  "cat": "هيرو",
+  "desc": "عنوان وحقل بحث.",
+  "html": "<section class=\"sec-hsb\">\n  <b>دوّر على العنصر</b>\n  <div class=\"hsb-r\"><i>اكتب كلمة</i><em>بحث</em></div>\n</section>",
+  "css": ".sec-hsb{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-hsb>b{font-size:4.4px;white-space:nowrap;text-align:center}\n.sec-hsb .hsb-r{display:flex;align-items:center;gap:3px;min-width:0;padding:2px;border:1px solid var(--line);border-radius:99px;background:var(--surface-2)}\n.sec-hsb .hsb-r i{flex:1 1 auto;min-width:0;font-style:normal;font-size:3px;color:var(--muted);padding:2px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-hsb .hsb-r em{flex:0 0 auto;font-style:normal;font-size:3px;padding:2px 8px;border-radius:99px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "footer-contact-mini",
+  "ar": "فوتر تواصل",
+  "en": "Contact Footer",
+  "cat": "فوتر",
+  "desc": "بريد ورقم.",
+  "html": "<section class=\"sec-fct\">\n  <div class=\"fct-r\"><b>تواصل</b><span>hello@site.com</span><span>+20 100 000 0000</span></div>\n</section>",
+  "css": ".sec-fct{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px;padding:8px 12px}\n.sec-fct .fct-r{display:grid;gap:1px;min-width:0}\n.sec-fct .fct-r b{font-size:3.2px;white-space:nowrap}\n.sec-fct .fct-r span{font-size:2.9px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;direction:ltr;text-align:right}"
+ },
+ {
+  "id": "pricing-note-card",
+  "ar": "سعر بملاحظة",
+  "en": "Price Note",
+  "cat": "أسعار",
+  "desc": "سعر وسطر ملاحظة.",
+  "html": "<section class=\"sec-pnc\">\n  <b>٢٩٩ ج</b>\n  <span>مرة واحدة، من غير تجديد</span>\n  <i>دفع آمن</i>\n</section>",
+  "css": ".sec-pnc{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:2px;justify-items:center;text-align:center}\n.sec-pnc>b{font-size:7px;line-height:1.1;white-space:nowrap}\n.sec-pnc>span{font-size:2.9px;color:var(--muted);white-space:nowrap}\n.sec-pnc>i{font-style:normal;font-size:2.6px;color:#22c55e;padding:1px 6px;border-radius:99px;border:1px solid rgba(34,197,94,.45);background:rgba(34,197,94,.12);white-space:nowrap;margin-top:1px}"
+ },
+ {
+  "id": "card-event-row",
+  "ar": "كارت موعد",
+  "en": "Event Row",
+  "cat": "كروت",
+  "desc": "موعد بتاريخ ومكان.",
+  "html": "<section class=\"sec-cer\">\n  <div class=\"cer-d\"><b>١٢</b><span>ديسمبر</span></div>\n  <div class=\"cer-t\"><strong>ورشة تصميم</strong><span>٦:٠٠ م · أونلاين</span></div>\n</section>",
+  "css": ".sec-cer{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:5px}\n.sec-cer .cer-d{flex:0 0 auto;display:grid;gap:0;justify-items:center;padding:2px 5px;border-radius:6px;background:rgba(99,102,241,.16);border:1px solid rgba(99,102,241,.5)}\n.sec-cer .cer-d b{font-size:5px;line-height:1.1;color:var(--accent);white-space:nowrap}\n.sec-cer .cer-d span{font-size:2.5px;color:var(--muted);white-space:nowrap}\n.sec-cer .cer-t{display:grid;gap:1px;min-width:0}\n.sec-cer .cer-t strong{font-size:3.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cer .cer-t span{font-size:2.8px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"
+ },
+ {
+  "id": "banner-cookie-mini",
+  "ar": "شريط كوكيز",
+  "en": "Cookie Bar",
+  "cat": "تنبيهات",
+  "desc": "موافقة بكوكيز.",
+  "html": "<section class=\"sec-bcm\">\n  <span>بنستخدم كوكيز لتحسين التجربة</span>\n  <em>موافق</em>\n</section>",
+  "css": ".sec-bcm{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 12px;background:var(--surface-2)}\n.sec-bcm span{font-size:2.9px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}\n.sec-bcm em{flex:0 0 auto;font-style:normal;font-size:3px;padding:3px 8px;border-radius:99px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "steps-dotted-track",
+  "ar": "خطوات بنقط",
+  "en": "Dotted Steps",
+  "cat": "خطوات",
+  "desc": "أربع نقاط بمسار.",
+  "html": "<section class=\"sec-sdt\">\n  <div class=\"sdt-r\"><i class=\"on\"></i><i class=\"on\"></i><i></i><i></i></div>\n  <div class=\"sdt-l\"><span>اختار</span><span>عدّل</span><span>انشر</span><span>تابع</span></div>\n</section>",
+  "css": ".sec-sdt{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px}\n.sec-sdt .sdt-r{display:flex;align-items:center;gap:3px;position:relative}\n.sec-sdt .sdt-r i{flex:1 1 0;height:5px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);display:block;min-width:0}\n.sec-sdt .sdt-r i.on{background:var(--accent);border-color:var(--accent)}\n.sec-sdt .sdt-l{display:flex;gap:3px}\n.sec-sdt .sdt-l span{flex:1 1 0;text-align:center;font-size:2.6px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "card-subscribe-row",
+  "ar": "كارت اشتراك",
+  "en": "Subscribe Row",
+  "cat": "كروت",
+  "desc": "اشتراك بحقل وزرار.",
+  "html": "<section class=\"sec-csb\">\n  <div class=\"csb-t\"><b>اشترك في النشرة</b><span>عنصر جديد كل أسبوع</span></div>\n  <div class=\"csb-r\"><i>بريدك</i><em>اشترك</em></div>\n</section>",
+  "css": ".sec-csb{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px}\n.sec-csb .csb-t{display:grid;gap:1px;min-width:0}\n.sec-csb .csb-t b{font-size:3.6px;white-space:nowrap}\n.sec-csb .csb-t span{font-size:2.7px;color:var(--muted);white-space:nowrap}\n.sec-csb .csb-r{display:flex;align-items:center;gap:3px;min-width:0}\n.sec-csb .csb-r i{flex:1 1 auto;min-width:0;font-style:normal;font-size:2.8px;color:var(--muted);padding:3px 5px;border:1px solid var(--line);border-radius:5px;background:var(--surface-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-csb .csb-r em{flex:0 0 auto;font-style:normal;font-size:2.8px;padding:3px 7px;border-radius:5px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "table-daily-goals",
+  "ar": "جدول أهداف",
+  "en": "Daily Goals",
+  "cat": "جداول",
+  "desc": "أهداف ونسب إنجاز.",
+  "html": "<section class=\"sec-tdg\">\n  <div class=\"tdg-h\"><span>الهدف</span><em>تم</em></div>\n  <div class=\"tdg-r\"><span>مراجعة</span><em>٨٠٪</em></div>\n  <div class=\"tdg-r\"><span>نشر</span><em>٤٠٪</em></div>\n  <div class=\"tdg-r\"><span>ردود</span><em>١٠٠٪</em></div>\n</section>",
+  "css": ".sec-tdg{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px}\n.sec-tdg>div{display:grid;grid-template-columns:1fr 40px;align-items:center;gap:2px;padding:3px 0;border-bottom:1px solid var(--line)}\n.sec-tdg>div:last-child{border-bottom:0}\n.sec-tdg span{font-size:3.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}\n.sec-tdg em{font-style:normal;font-size:3px;color:var(--muted);text-align:left;white-space:nowrap;direction:ltr}"
+ },
+ {
+  "id": "form-scale-row",
+  "ar": "فورم مقياس",
+  "en": "Scale Form",
+  "cat": "فورم",
+  "desc": "مقياس ١ لـ ٥.",
+  "html": "<section class=\"sec-fsr\">\n  <b>قد إيه سهل؟</b>\n  <div class=\"fsr-r\"><i>١</i><i>٢</i><i class=\"on\">٣</i><i>٤</i><i>٥</i></div>\n</section>",
+  "css": ".sec-fsr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-fsr>b{font-size:3.6px;white-space:nowrap}\n.sec-fsr .fsr-r{display:flex;gap:3px}\n.sec-fsr .fsr-r i{flex:1 1 0;min-width:0;font-style:normal;font-size:3px;text-align:center;padding:3px 0;border:1px solid var(--line);border-radius:5px;background:var(--surface-2);color:var(--muted);white-space:nowrap}\n.sec-fsr .fsr-r i.on{background:var(--accent);border-color:var(--accent);color:#fff}"
  }
 ]
