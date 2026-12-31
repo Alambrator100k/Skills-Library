@@ -15566,5 +15566,145 @@
   "cat": "أدوات مكتب",
   "color": "#4b5563",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#4b5563\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"12\" width=\"18\" height=\"8\" rx=\"2\"/><circle cx=\"9\" cy=\"16\" r=\"1.2\"/><circle cx=\"15\" cy=\"16\" r=\"1.2\"/><path d=\"M12 4v6M9 7l3 3 3-3\"/></svg>"
+ },
+ {
+  "id": "mu-guitar",
+  "ar": "جيتار",
+  "cat": "أدوات موسيقى",
+  "color": "#b45309",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 4l5 5\"/><path d=\"M13 6l5 5\"/><path d=\"M9 10c-2 0-4 2-4 4.5S7 19 9.5 19s4.5-2 4.5-4.5c0-1 .5-1.5 1-2l-3-3c-.5.5-1 .5-3 .5z\"/><circle cx=\"9\" cy=\"15\" r=\"1.2\"/></svg>"
+ },
+ {
+  "id": "mu-piano",
+  "ar": "بيانو",
+  "cat": "أدوات موسيقى",
+  "color": "#334155",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"1.5\"/><path d=\"M7 7v6M11 7v6M15 7v6M19 7v6\"/><path d=\"M3 13h18\"/></svg>"
+ },
+ {
+  "id": "mu-drum",
+  "ar": "طبلة",
+  "cat": "أدوات موسيقى",
+  "color": "#dc2626",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"8\" rx=\"8\" ry=\"3\"/><path d=\"M4 8v7c0 1.7 3.6 3 8 3s8-1.3 8-3V8\"/><path d=\"M6 9l12 6M18 9L6 15\"/></svg>"
+ },
+ {
+  "id": "mu-violin",
+  "ar": "كمان",
+  "cat": "أدوات موسيقى",
+  "color": "#7c2d12",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#7c2d12\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"4\" r=\"1.4\"/><path d=\"M12 5.4V9\"/><path d=\"M9 9.5C7 10.5 6 12 6 14c0 3 2.5 5 6 5s6-2 6-5c0-2-1-3.5-3-4.5\"/><path d=\"M10 12.5v2M14 12.5v2\"/><path d=\"M8 19v2M16 19v2\"/></svg>"
+ },
+ {
+  "id": "mu-flute",
+  "ar": "ناي",
+  "cat": "أدوات موسيقى",
+  "color": "#0891b2",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0891b2\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 15l15-8 3 3-15 8-3-3z\"/><circle cx=\"8\" cy=\"13\" r=\".9\"/><circle cx=\"12\" cy=\"11\" r=\".9\"/></svg>"
+ },
+ {
+  "id": "mu-tambourine",
+  "ar": "دف",
+  "cat": "أدوات موسيقى",
+  "color": "#ca8a04",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ca8a04\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5.5\"/><path d=\"M12 3v3M12 18v3M3 12h3M18 12h3\"/></svg>"
+ },
+ {
+  "id": "mu-microphone",
+  "ar": "ميكروفون",
+  "cat": "أدوات موسيقى",
+  "color": "#475569",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"9\" y=\"2\" width=\"6\" height=\"10\" rx=\"3\"/><path d=\"M5 11a7 7 0 0 0 14 0\"/><path d=\"M12 18v4M9 22h6\"/></svg>"
+ },
+ {
+  "id": "mu-headphones",
+  "ar": "سماعة رأس",
+  "cat": "أدوات موسيقى",
+  "color": "#1d4ed8",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 14v-2a8 8 0 0 1 16 0v2\"/><rect x=\"2\" y=\"13\" width=\"4\" height=\"7\" rx=\"1.5\"/><rect x=\"18\" y=\"13\" width=\"4\" height=\"7\" rx=\"1.5\"/></svg>"
+ },
+ {
+  "id": "mu-note",
+  "ar": "نوتة",
+  "cat": "أدوات موسيقى",
+  "color": "#9333ea",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#9333ea\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"8\" cy=\"17\" r=\"3\"/><path d=\"M11 17V5l7-2v9\"/><circle cx=\"15\" cy=\"14\" r=\"3\"/></svg>"
+ },
+ {
+  "id": "mu-note-single",
+  "ar": "نغمة",
+  "cat": "أدوات موسيقى",
+  "color": "#db2777",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"18\" r=\"3.5\"/><path d=\"M12.5 18V6l6-2v9\"/></svg>"
+ },
+ {
+  "id": "mu-speaker",
+  "ar": "مكبر صوت",
+  "cat": "أدوات موسيقى",
+  "color": "#0f172a",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\"/><circle cx=\"12\" cy=\"9\" r=\"3\"/><circle cx=\"12\" cy=\"17\" r=\"1.6\"/></svg>"
+ },
+ {
+  "id": "mu-radio",
+  "ar": "راديو",
+  "cat": "أدوات موسيقى",
+  "color": "#0d9488",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 8l8-5\"/><circle cx=\"8.5\" cy=\"14\" r=\"2.5\"/><path d=\"M14 13h5M14 16h5\"/></svg>"
+ },
+ {
+  "id": "mu-cassette",
+  "ar": "شريط كاسيت",
+  "cat": "أدوات موسيقى",
+  "color": "#a16207",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a16207\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"9\" cy=\"12\" r=\"2\"/><circle cx=\"15\" cy=\"12\" r=\"2\"/><path d=\"M9 12h6\"/></svg>"
+ },
+ {
+  "id": "mu-vinyl",
+  "ar": "أسطوانة",
+  "cat": "أدوات موسيقى",
+  "color": "#334155",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/></svg>"
+ },
+ {
+  "id": "mu-metronome",
+  "ar": "مقياس إيقاع",
+  "cat": "أدوات موسيقى",
+  "color": "#b91c1c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 21h8L13 4h-2L8 21z\"/><path d=\"M9 16h6\"/><path d=\"M12 13l4-6\"/></svg>"
+ },
+ {
+  "id": "mu-tuningfork",
+  "ar": "شوكة رنين",
+  "cat": "أدوات موسيقى",
+  "color": "#64748b",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 3v7a4 4 0 0 0 8 0V3\"/><path d=\"M12 14v7\"/></svg>"
+ },
+ {
+  "id": "mu-trumpet",
+  "ar": "ترومبيت",
+  "cat": "أدوات موسيقى",
+  "color": "#ea580c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 10h11l3 3-3 3H3z\"/><path d=\"M17 10l4-2v10l-4-2\"/><path d=\"M7 10v6\"/></svg>"
+ },
+ {
+  "id": "mu-saxophone",
+  "ar": "ساكسفون",
+  "cat": "أدوات موسيقى",
+  "color": "#f59e0b",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h4v9a4 4 0 0 1-8 0\"/><path d=\"M13 12a5 5 0 0 0 5 5\"/><path d=\"M18 17c0 2-1 3-3 3\"/></svg>"
+ },
+ {
+  "id": "mu-accordion",
+  "ar": "أكورديون",
+  "cat": "أدوات موسيقى",
+  "color": "#be123c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#be123c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"6\" width=\"6\" height=\"12\" rx=\"1.5\"/><rect x=\"15\" y=\"6\" width=\"6\" height=\"12\" rx=\"1.5\"/><path d=\"M9 8h6M9 12h6M9 16h6\"/></svg>"
+ },
+ {
+  "id": "mu-cymbal",
+  "ar": "صنوج",
+  "cat": "أدوات موسيقى",
+  "color": "#0284c7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M12 3v7M12 14v7M3 12h7M14 12h7\"/></svg>"
  }
 ]
