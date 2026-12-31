@@ -15706,5 +15706,145 @@
   "cat": "أدوات موسيقى",
   "color": "#0284c7",
   "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M12 3v7M12 14v7M3 12h7M14 12h7\"/></svg>"
+ },
+ {
+  "id": "cr-sewing-machine",
+  "ar": "ماكينة خياطة",
+  "cat": "حرف يدوية",
+  "color": "#334155",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 17h18\"/><path d=\"M6 17V9h9l3 4v4\"/><path d=\"M9 9V6h4v3\"/><circle cx=\"14\" cy=\"13\" r=\"1.2\"/></svg>"
+ },
+ {
+  "id": "cr-thread",
+  "ar": "بكرة خيط",
+  "cat": "حرف يدوية",
+  "color": "#0e7490",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0e7490\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"7\" y=\"4\" width=\"10\" height=\"16\" rx=\"2\"/><path d=\"M7 8h10M7 12h10M7 16h10\"/><path d=\"M17 12h4\"/></svg>"
+ },
+ {
+  "id": "cr-needle",
+  "ar": "إبرة وخيط",
+  "cat": "حرف يدوية",
+  "color": "#64748b",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 21L16.5 7.5\"/><ellipse cx=\"17.5\" cy=\"5.8\" rx=\"1.5\" ry=\"2.2\"/><path d=\"M19 6.5c1.6 1.2 2 2.8 1.4 4.2s-1.9 1.9-1.9 3.3\"/></svg>"
+ },
+ {
+  "id": "cr-yarn",
+  "ar": "صوف",
+  "cat": "حرف يدوية",
+  "color": "#be123c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#be123c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M6 6c5 2 8 6 8 12M18 6c-5 2-8 6-8 12M4 14h16\"/></svg>"
+ },
+ {
+  "id": "cr-knitting",
+  "ar": "إبر تريكو",
+  "cat": "حرف يدوية",
+  "color": "#a16207",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#a16207\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20L17 7\"/><path d=\"M18 6a2 2 0 1 1-3-3 2 2 0 0 1 3 3z\"/><path d=\"M9 20L22 7\"/><path d=\"M20 3a2 2 0 1 1 3 3\"/></svg>"
+ },
+ {
+  "id": "cr-brush",
+  "ar": "فرشاة رسم",
+  "cat": "حرف يدوية",
+  "color": "#ea580c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 3l7 7-8 8-7-7 8-8z\"/><path d=\"M6 11l-3 6 6-3\"/></svg>"
+ },
+ {
+  "id": "cr-palette",
+  "ar": "ألوان",
+  "cat": "حرف يدوية",
+  "color": "#9333ea",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#9333ea\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4-4-8-9-8z\"/><circle cx=\"8\" cy=\"9\" r=\"1\"/><circle cx=\"12\" cy=\"7\" r=\"1\"/><circle cx=\"7\" cy=\"14\" r=\"1\"/></svg>"
+ },
+ {
+  "id": "cr-canvas",
+  "ar": "لوحة رسم",
+  "cat": "حرف يدوية",
+  "color": "#0f766e",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M8 18v3M16 18v3\"/><path d=\"M7 13l3-3 3 2 4-4\"/></svg>"
+ },
+ {
+  "id": "cr-glue",
+  "ar": "صمغ",
+  "cat": "حرف يدوية",
+  "color": "#f59e0b",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 9h8v9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V9z\"/><path d=\"M10 9V5h4v4\"/><path d=\"M12 3v2\"/><path d=\"M10 14h4\"/></svg>"
+ },
+ {
+  "id": "cr-fabric",
+  "ar": "قماش",
+  "cat": "حرف يدوية",
+  "color": "#db2777",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#db2777\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 6c3-2 6 2 9 0s6 2 9 0v12c-3 2-6-2-9 0s-6-2-9 0V6z\"/><path d=\"M8 6v12M16 6v12\"/></svg>"
+ },
+ {
+  "id": "cr-button",
+  "ar": "زر",
+  "cat": "حرف يدوية",
+  "color": "#0284c7",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"9.5\" cy=\"9.5\" r=\"1\"/><circle cx=\"14.5\" cy=\"9.5\" r=\"1\"/><circle cx=\"9.5\" cy=\"14.5\" r=\"1\"/><circle cx=\"14.5\" cy=\"14.5\" r=\"1\"/></svg>"
+ },
+ {
+  "id": "cr-zipper",
+  "ar": "سحاب",
+  "cat": "حرف يدوية",
+  "color": "#475569",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 3v18\"/><path d=\"M16 3v18\"/><path d=\"M8 7h8M8 11h8M8 15h8\"/><path d=\"M14 3h4v4h-4z\"/></svg>"
+ },
+ {
+  "id": "cr-pin",
+  "ar": "دبوس خياطة",
+  "cat": "حرف يدوية",
+  "color": "#e11d48",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l3 3-3 3-3-3 3-3z\"/><path d=\"M12 9v12\"/></svg>"
+ },
+ {
+  "id": "cr-paint-bucket",
+  "ar": "علبة دهان",
+  "cat": "حرف يدوية",
+  "color": "#0891b2",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0891b2\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9h12l-1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 9z\"/><path d=\"M6 9c0-2 3-3 6-3s6 1 6 3\"/><path d=\"M9 14h6\"/></svg>"
+ },
+ {
+  "id": "cr-roller",
+  "ar": "رول دهان",
+  "cat": "حرف يدوية",
+  "color": "#ca8a04",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ca8a04\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"12\" height=\"6\" rx=\"1.5\"/><path d=\"M16 7h3v4h-6\"/><path d=\"M12 11v4\"/><rect x=\"10\" y=\"15\" width=\"4\" height=\"6\" rx=\"1\"/></svg>"
+ },
+ {
+  "id": "cr-clay",
+  "ar": "صلصال",
+  "cat": "حرف يدوية",
+  "color": "#b45309",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 16c0-4 3.5-7 8-7s8 3 8 7c0 2.5-3.5 4-8 4s-8-1.5-8-4z\"/><path d=\"M9 9c1-2 3-3 5-2\"/></svg>"
+ },
+ {
+  "id": "cr-cardboard",
+  "ar": "ورق مقوى",
+  "cat": "حرف يدوية",
+  "color": "#78716c",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#78716c\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 7l9-4 9 4v10l-9 4-9-4V7z\"/><path d=\"M3 7l9 4 9-4\"/><path d=\"M12 11v10\"/></svg>"
+ },
+ {
+  "id": "cr-tape-measure",
+  "ar": "شريط قياس",
+  "cat": "حرف يدوية",
+  "color": "#16a34a",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"10\" cy=\"12\" r=\"7\"/><path d=\"M17 12h5\"/><path d=\"M10 8v4l3 2\"/></svg>"
+ },
+ {
+  "id": "cr-wire",
+  "ar": "سلك",
+  "cat": "حرف يدوية",
+  "color": "#64748b",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 8c4 0 4 8 8 8s4-8 8-8\"/><path d=\"M4 16h4\"/><path d=\"M16 8h4\"/></svg>"
+ },
+ {
+  "id": "cr-beads",
+  "ar": "خرز",
+  "cat": "حرف يدوية",
+  "color": "#7c3aed",
+  "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 16c0-4 3.5-7 8-7s8 3 8 7\"/><circle cx=\"6\" cy=\"17\" r=\"2\"/><circle cx=\"12\" cy=\"18\" r=\"2\"/><circle cx=\"18\" cy=\"17\" r=\"2\"/></svg>"
  }
 ]
