@@ -8269,5 +8269,95 @@
   "desc": "متوسط تقييم وعدد.",
   "html": "<section class=\"sec-crs\">\n  <div class=\"crs-s\"><b>٤٫٨</b><span>★★★★★</span></div>\n  <div class=\"crs-t\"><em>١٢٤ تقييم</em><i></i><i></i><i></i></div>\n</section>",
   "css": ".sec-crs{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:7px}\n.sec-crs .crs-s{display:grid;gap:1px;justify-items:center;flex:0 0 auto}\n.sec-crs .crs-s b{font-size:7px;line-height:1.1;white-space:nowrap;direction:ltr}\n.sec-crs .crs-s span{font-size:3.4px;color:#f59e0b;letter-spacing:.06em;white-space:nowrap;direction:ltr}\n.sec-crs .crs-t{display:grid;gap:2px;flex:1 1 auto;min-width:0}\n.sec-crs .crs-t em{font-style:normal;font-size:2.9px;color:var(--muted);white-space:nowrap}\n.sec-crs .crs-t i{display:block;height:3px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line)}\n.sec-crs .crs-t i:nth-child(2){width:92%;background:var(--accent);border-color:var(--accent)}\n.sec-crs .crs-t i:nth-child(3){width:64%}\n.sec-crs .crs-t i:nth-child(4){width:38%}"
+ },
+ {
+  "id": "card-order-summary",
+  "ar": "ملخص طلب",
+  "en": "Order Summary",
+  "cat": "كروت",
+  "desc": "بنود وإجمالي.",
+  "html": "<section class=\"sec-cos\">\n  <b>ملخص الطلب</b>\n  <div class=\"cos-r\"><span>عنصر</span><em>١٢٠ ج</em></div>\n  <div class=\"cos-r\"><span>توصيل</span><em>٢٥ ج</em></div>\n  <div class=\"cos-t\"><span>الإجمالي</span><b>١٤٥ ج</b></div>\n</section>",
+  "css": ".sec-cos{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px}\n.sec-cos>b{font-size:4.2px;white-space:nowrap}\n.sec-cos .cos-r{display:flex;align-items:center;justify-content:space-between;gap:5px;min-width:0}\n.sec-cos .cos-r span{font-size:3.3px;color:var(--muted);white-space:nowrap}\n.sec-cos .cos-r em{font-style:normal;font-size:3.3px;white-space:nowrap}\n.sec-cos .cos-t{display:flex;align-items:center;justify-content:space-between;gap:5px;padding-top:4px;border-top:1px solid var(--line);min-width:0}\n.sec-cos .cos-t span{font-size:3.4px;white-space:nowrap}\n.sec-cos .cos-t b{font-size:4.4px;white-space:nowrap}"
+ },
+ {
+  "id": "hero-cta-pair",
+  "ar": "هيرو بزرين",
+  "en": "Hero CTAs",
+  "cat": "هيرو",
+  "desc": "عنوان وزرارين.",
+  "html": "<section class=\"sec-hcp\">\n  <b>ابدأ من هنا</b>\n  <span>عناصر جاهزة للنسخ</span>\n  <div class=\"hcp-r\"><em class=\"p\">اتفرج</em><em>الكود</em></div>\n</section>",
+  "css": ".sec-hcp{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px;justify-items:center;text-align:center}\n.sec-hcp>b{font-size:4.6px;white-space:nowrap}\n.sec-hcp>span{font-size:3px;color:var(--muted);white-space:nowrap}\n.sec-hcp .hcp-r{display:flex;gap:4px;margin-top:1px}\n.sec-hcp .hcp-r em{font-style:normal;font-size:3.2px;padding:3px 8px;border-radius:99px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted);white-space:nowrap}\n.sec-hcp .hcp-r em.p{background:var(--accent);border-color:var(--accent);color:#fff}"
+ },
+ {
+  "id": "table-top-customers",
+  "ar": "جدول أفضل عملاء",
+  "en": "Top Customers",
+  "cat": "جداول",
+  "desc": "عملاء وعدد الطلبات.",
+  "html": "<section class=\"sec-ttc\">\n  <div class=\"ttc-h\"><span>العميل</span><em>طلبات</em></div>\n  <div class=\"ttc-r\"><span>نور</span><em>٤٢</em></div>\n  <div class=\"ttc-r\"><span>سيف</span><em>٣١</em></div>\n  <div class=\"ttc-r\"><span>هبة</span><em>١٨</em></div>\n</section>",
+  "css": ".sec-ttc{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:3px}\n.sec-ttc>div{display:grid;grid-template-columns:1fr 38px;align-items:center;gap:2px;padding:3px 0;border-bottom:1px solid var(--line)}\n.sec-ttc>div:last-child{border-bottom:0}\n.sec-ttc span{font-size:3.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}\n.sec-ttc em{font-style:normal;font-size:3.2px;color:var(--muted);text-align:left;white-space:nowrap}"
+ },
+ {
+  "id": "footer-links-cols",
+  "ar": "فوتر بعمودين",
+  "en": "Footer Columns",
+  "cat": "فوتر",
+  "desc": "روابط وحقوق.",
+  "html": "<section class=\"sec-flc\">\n  <div class=\"flc-c\"><b>الموقع</b><span>الرئيسية</span><span>المكتبة</span></div>\n  <div class=\"flc-c\"><b>الشفافية</b><span>الأكواد</span><span>الرخصة</span></div>\n  <div class=\"flc-x\"><span>© ٢٠٢٦</span></div>\n</section>",
+  "css": ".sec-flc{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;flex-wrap:wrap;gap:4px}\n.sec-flc .flc-c{flex:1 1 0;min-width:0;display:grid;gap:1px}\n.sec-flc .flc-c b{font-size:3.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-flc .flc-c span{font-size:2.9px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-flc .flc-x{flex:1 1 100%;border-top:1px solid var(--line);padding-top:3px}\n.sec-flc .flc-x span{font-size:2.8px;color:var(--muted);white-space:nowrap}"
+ },
+ {
+  "id": "pricing-tier-row",
+  "ar": "صف باقات",
+  "en": "Tier Row",
+  "cat": "أسعار",
+  "desc": "ثلاث باقات جانبية.",
+  "html": "<section class=\"sec-ptr\">\n  <div class=\"ptr-c\"><b>أساسي</b><em>٠</em></div>\n  <div class=\"ptr-c on\"><b>برو</b><em>٩٩</em></div>\n  <div class=\"ptr-c\"><b>فريق</b><em>٢٤٩</em></div>\n</section>",
+  "css": ".sec-ptr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;gap:4px}\n.sec-ptr .ptr-c{flex:1 1 0;min-width:0;display:grid;gap:1px;justify-items:center;padding:5px 2px;border:1px solid var(--line);border-radius:7px;background:var(--surface-2)}\n.sec-ptr .ptr-c.on{border-color:var(--accent);background:rgba(99,102,241,.14)}\n.sec-ptr .ptr-c b{font-size:3.1px;color:var(--muted);white-space:nowrap}\n.sec-ptr .ptr-c.on b{color:var(--accent)}\n.sec-ptr .ptr-c em{font-style:normal;font-size:5px;line-height:1.1;white-space:nowrap}"
+ },
+ {
+  "id": "card-file-row",
+  "ar": "كارت ملف",
+  "en": "File Row",
+  "cat": "كروت",
+  "desc": "ملف بحجم وزرار تحميل.",
+  "html": "<section class=\"sec-cfr\">\n  <div class=\"cfr-i\">PDF</div>\n  <div class=\"cfr-t\"><b>دليل الاستخدام</b><span>٢٫٤ ميجا</span></div>\n  <em>تحميل</em>\n</section>",
+  "css": ".sec-cfr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:5px}\n.sec-cfr .cfr-i{flex:0 0 auto;width:16px;height:18px;border-radius:4px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted);display:grid;place-items:center;font-size:2.6px;direction:ltr}\n.sec-cfr .cfr-t{display:grid;gap:1px;flex:1 1 auto;min-width:0}\n.sec-cfr .cfr-t b{font-size:3.7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-cfr .cfr-t span{font-size:2.9px;color:var(--muted);white-space:nowrap}\n.sec-cfr em{flex:0 0 auto;font-style:normal;font-size:3px;padding:3px 7px;border-radius:99px;background:var(--accent);color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "banner-stock-low",
+  "ar": "شريط آخر كمية",
+  "en": "Low Stock",
+  "cat": "تنبيهات",
+  "desc": "تنبيه كمية محدودة.",
+  "html": "<section class=\"sec-bsl\">\n  <div class=\"bsl-t\"><b>فاضل ٣ قطع</b><span>آخر كمية</span></div>\n  <em>اطلب</em>\n</section>",
+  "css": ".sec-bsl{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:6px;background:rgba(239,68,68,.12);border-color:rgba(239,68,68,.5)}\n.sec-bsl .bsl-t{display:grid;gap:1px;min-width:0}\n.sec-bsl .bsl-t b{font-size:3.9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-bsl .bsl-t span{font-size:2.9px;color:var(--muted);white-space:nowrap}\n.sec-bsl em{flex:0 0 auto;font-style:normal;font-size:3px;padding:3px 8px;border-radius:99px;background:#ef4444;color:#fff;white-space:nowrap}"
+ },
+ {
+  "id": "steps-numbered-list",
+  "ar": "خطوات مرقمة",
+  "en": "Numbered Steps",
+  "cat": "خطوات",
+  "desc": "ثلاث خطوات بأرقام.",
+  "html": "<section class=\"sec-snl\">\n  <div class=\"snl-r\"><i>١</i><span>اختار عنصر</span></div>\n  <div class=\"snl-r\"><i>٢</i><span>انسخ الكود</span></div>\n  <div class=\"snl-r\"><i>٣</i><span>الصقه عندك</span></div>\n</section>",
+  "css": ".sec-snl{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;gap:4px}\n.sec-snl .snl-r{display:flex;align-items:center;gap:5px;min-width:0}\n.sec-snl .snl-r i{flex:0 0 auto;font-style:normal;width:12px;height:12px;border-radius:99px;background:rgba(99,102,241,.16);border:1px solid rgba(99,102,241,.5);color:var(--accent);display:grid;place-items:center;font-size:3.2px}\n.sec-snl .snl-r span{font-size:3.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}"
+ },
+ {
+  "id": "card-support-row",
+  "ar": "كارت دعم",
+  "en": "Support Row",
+  "cat": "كروت",
+  "desc": "تواصل مع الدعم.",
+  "html": "<section class=\"sec-csr\">\n  <div class=\"csr-i\">؟</div>\n  <div class=\"csr-t\"><b>محتاج مساعدة؟</b><span>رد في ٢٤ ساعة</span></div>\n  <em>كلّمنا</em>\n</section>",
+  "css": ".sec-csr{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:5px}\n.sec-csr .csr-i{flex:0 0 auto;width:14px;height:14px;border-radius:99px;background:rgba(14,165,233,.16);border:1px solid rgba(14,165,233,.5);color:#0ea5e9;display:grid;place-items:center;font-size:5px}\n.sec-csr .csr-t{display:grid;gap:1px;flex:1 1 auto;min-width:0}\n.sec-csr .csr-t b{font-size:3.7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-csr .csr-t span{font-size:2.9px;color:var(--muted);white-space:nowrap}\n.sec-csr em{flex:0 0 auto;font-style:normal;font-size:3px;padding:3px 7px;border-radius:99px;border:1px solid var(--accent);color:var(--accent);white-space:nowrap}"
+ },
+ {
+  "id": "stats-ring-percent",
+  "ar": "نسبة دايرة",
+  "en": "Ring Percent",
+  "cat": "إحصائيات",
+  "desc": "دايرة نسبة ووصف.",
+  "html": "<section class=\"sec-srp\">\n  <div class=\"srp-o\"><div class=\"srp-i\"><b>٧٢٪</b></div></div>\n  <div class=\"srp-t\"><span>معدل الإنجاز</span><em>٤٤ من ٦١</em></div>\n</section>",
+  "css": ".sec-srp{font-size:5px;line-height:1.45;box-sizing:border-box;width:100%;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:flex;align-items:center;gap:7px}\n.sec-srp .srp-o{flex:0 0 auto;width:34px;height:34px;border-radius:99px;background:conic-gradient(var(--accent) 0 72%,var(--surface-2) 72% 100%);display:grid;place-items:center}\n.sec-srp .srp-i{width:26px;height:26px;border-radius:99px;background:var(--surface);display:grid;place-items:center}\n.sec-srp .srp-i b{font-size:4.6px;white-space:nowrap;direction:ltr}\n.sec-srp .srp-t{display:grid;gap:1px;min-width:0}\n.sec-srp .srp-t span{font-size:3.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.sec-srp .srp-t em{font-style:normal;font-size:2.9px;color:var(--muted);white-space:nowrap}"
  }
 ]
